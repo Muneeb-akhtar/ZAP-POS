@@ -1082,6 +1082,22 @@
             "href": "/zap-pos-vs-transactflow"
           },
           {
+            "label": "ZAP POS vs Loyverse",
+            "href": "/zap-pos-vs-loyverse"
+          },
+          {
+            "label": "ZAP POS vs Square POS",
+            "href": "/zap-pos-vs-square"
+          },
+          {
+            "label": "ZAP POS vs Shopify POS",
+            "href": "/zap-pos-vs-shopify-pos"
+          },
+          {
+            "label": "ZAP POS vs CloudPOS",
+            "href": "/zap-pos-vs-cloudpos"
+          },
+          {
             "label": "Cloud vs offline POS",
             "href": "/cloud-pos-vs-offline-pos"
           }
@@ -4318,6 +4334,435 @@
         "ctaTitle": "See ZAP POS with the router off",
         "ctaText": "Book a free demo and compare it with whatever you are using now.",
         "published": "2026-11-24"
+      },
+      {
+        "slug": "zap-pos-vs-loyverse",
+        "menu": "ZAP POS vs Loyverse",
+        "icon": "receipt",
+        "seoTitle": "ZAP POS vs Loyverse: Honest Comparison (2026)",
+        "seoDescription": "Loyverse and ZAP POS compared on price, offline billing, FBR, branches, hardware and support, from each company's own public pages.",
+        "kicker": "Comparison",
+        "title": "ZAP POS vs Loyverse,",
+        "titleHighlight": "which fits your shop?",
+        "description": "Loyverse is a free POS app that runs on a phone or tablet, with paid add-ons. ZAP POS is built for Pakistani shops and runs on your own PCs. Here is the side-by-side.",
+        "shortAnswer": "Loyverse is a free-to-start POS app for phones and tablets, with paid add-ons for staff management and advanced inventory. ZAP POS runs on your own Windows PCs and is built around Pakistani shop needs such as FBR invoicing. Test both with the router switched off.",
+        "compare": {
+          "title": "Side by side",
+          "columns": [
+            "ZAP POS",
+            "Loyverse"
+          ],
+          "rows": [
+            {
+              "f": "How it runs",
+              "a": "Installed on your own Windows PCs. One main PC per branch holds the data; counters bill through it over your shop network.",
+              "b": "Its pricing page says you sell from a phone, tablet or supported POS device, with a web back office."
+            },
+            {
+              "f": "Billing when the internet drops",
+              "a": "Yes. The internet is never needed to make a bill, and bills are sent when it returns. If the main PC goes off, counters keep billing on their own for a few hours.",
+              "b": "Its site lists offline sales among its features; sales sync when the connection returns."
+            },
+            {
+              "f": "FBR",
+              "a": "Prints FBR's invoice number and QR code on the receipt, sends returns as credit notes. ZAP POS holds an FBR integrator licence.",
+              "b": "FBR is not mentioned on the pages we read."
+            },
+            {
+              "f": "Price",
+              "a": "Dukaan (1 shop, 1 counter) Rs 3,499 a month or Rs 29,988 a year. Brand Rs 8,999 a month per branch. Free trial on every plan.",
+              "b": "Free to use. Optional add-ons per store: employee management and advanced inventory are each US$25 a month or US$250 a year, and unlimited sales history is US$5 a month or US$50 a year."
+            },
+            {
+              "f": "Staff and permissions",
+              "a": "Cashier logins and roles on Brand and Enterprise; manager approval for discounts and cancelled bills.",
+              "b": "Employee management (staff accounts, time cards, access rights) is a paid add-on."
+            },
+            {
+              "f": "Stock, suppliers and transfers",
+              "a": "Inventory, purchases and ledger included on every plan; real-time stock across branches on Brand and Enterprise.",
+              "b": "Essential inventory is free. Suppliers, transfers, counts and production need the advanced inventory add-on."
+            },
+            {
+              "f": "Several branches",
+              "a": "Each branch runs its own main PC, so one branch's problem does not stop the others. Brand plan adds the multi-branch dashboard.",
+              "b": "Multi-store management is listed among the free features."
+            },
+            {
+              "f": "Hardware",
+              "a": "Standard thermal receipt printers, USB barcode scanners, cash drawers, label printers.",
+              "b": "Receipt printers, barcode scanners and cash drawers are supported, according to its listings."
+            },
+            {
+              "f": "Setup and support",
+              "a": "Set up with the owner over WhatsApp. Made in Lahore.",
+              "b": "Help articles and community support; live support is not described on the pages we read."
+            }
+          ],
+          "note": "Checked on 29 November 2026 from each company's own public pages. Features and prices change, so confirm with them before you decide. Where their site does not say, we write that it is not stated, not that it is missing."
+        },
+        "faqTitle": "Quick answers",
+        "faq": [
+          {
+            "q": "Is Loyverse really free?",
+            "a": "Its pricing page says the POS is free to use, with optional paid add-ons. Staff management and advanced inventory cost US$25 a month per store each, so a shop that needs both pays more than the headline suggests."
+          },
+          {
+            "q": "Does Loyverse support FBR invoicing?",
+            "a": "FBR is not mentioned on the pages we read. If you must report to FBR, ask them directly before you start."
+          },
+          {
+            "q": "Does ZAP POS need a phone or tablet?",
+            "a": "No. ZAP POS runs on Windows PCs in the shop. Owners can also check every branch from a phone."
+          },
+          {
+            "q": "Can I try ZAP POS before paying?",
+            "a": "Yes. Every plan has a free trial. Book a demo and ask to see it with the router switched off."
+          }
+        ],
+        "ctaTitle": "See ZAP POS with the router off",
+        "ctaText": "Book a free demo and compare it with whatever you are using now.",
+        "published": "2026-11-29",
+        "article": [
+          {
+            "h": "Who each one suits",
+            "p": [
+              "Loyverse suits a small shop or cafe that wants a free app on a phone or tablet and does not need to report to FBR through the software. ZAP POS suits a Pakistani shop that wants every counter to bill from computers in the shop, needs FBR invoice numbers and QR codes on receipts, and wants stock, purchases and ledger without buying add-ons one by one.",
+              "The best test is the same for both: switch the router off, make a bill, then check what the owner sees afterwards."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Loyverse phone ya tablet par chalne wali free app hai, staff aur advanced inventory ke liye paid add-ons hain. ZAP POS aap ke apne PC par chalta hai aur FBR ke saath bana hai. Dono ko router band karke test karein.",
+          "ur": "لویرس فون یا ٹیبلٹ پر چلنے والی مفت ایپ ہے اور اسٹاف اور ایڈوانس انوینٹری کے لیے ادا شدہ ایڈ آنز ہیں۔ زیپ پوس آپ کے اپنے پی سی پر چلتا ہے اور ایف بی آر کے ساتھ بنا ہے۔ دونوں کو راؤٹر بند کر کے ٹیسٹ کریں۔"
+        },
+        "related": [
+          "zap-pos-vs-square",
+          "zap-pos-vs-shopify-pos",
+          "zap-pos-vs-cloudpos",
+          "cloud-pos-vs-offline-pos",
+          "offline-billing",
+          "plans"
+        ]
+      },
+      {
+        "slug": "zap-pos-vs-square",
+        "menu": "ZAP POS vs Square POS",
+        "icon": "receipt",
+        "seoTitle": "ZAP POS vs Square POS: Honest Comparison (2026)",
+        "seoDescription": "Square POS and ZAP POS compared for Pakistani shops: availability, card payments, FBR, offline billing, price and support, from each company's public pages.",
+        "kicker": "Comparison",
+        "title": "ZAP POS vs Square POS,",
+        "titleHighlight": "which fits your shop?",
+        "description": "Square is a well-known POS from the US. Its card payments are limited to a short list of countries. Here is how it compares with ZAP POS for a Pakistani shop.",
+        "shortAnswer": "Square's POS app is free in most countries, but its card payments work only in a short list of countries that does not include Pakistan. ZAP POS is built for Pakistani shops: FBR invoicing, rupees and billing without internet. Check what you need from Square before you rely on it.",
+        "compare": {
+          "title": "Side by side",
+          "columns": [
+            "ZAP POS",
+            "Square POS"
+          ],
+          "rows": [
+            {
+              "f": "Where it works",
+              "a": "Made for Pakistan, in rupees, with FBR invoicing built in.",
+              "b": "Its help page says Square Point of Sale is free in most countries listed in the Apple App Store and Google Play."
+            },
+            {
+              "f": "Card payments",
+              "a": "Not a payment processor. You keep your own card terminal or bank arrangement.",
+              "b": "Card payment acceptance is available in the United States, Canada, Australia, Japan, the United Kingdom, Ireland, France and Spain. Pakistan is not on that list."
+            },
+            {
+              "f": "How it runs",
+              "a": "Installed on your own Windows PCs. One main PC per branch holds the data; counters bill through it over your shop network.",
+              "b": "Phone, tablet or Square hardware, with a web dashboard."
+            },
+            {
+              "f": "Billing when the internet drops",
+              "a": "Yes. The internet is never needed to make a bill, and bills are sent when it returns. If the main PC goes off, counters keep billing on their own for a few hours.",
+              "b": "Not covered on the pages we read."
+            },
+            {
+              "f": "FBR",
+              "a": "Prints FBR's invoice number and QR code on the receipt, sends returns as credit notes. ZAP POS holds an FBR integrator licence.",
+              "b": "FBR is not mentioned on the pages we read."
+            },
+            {
+              "f": "Hardware",
+              "a": "Standard thermal receipt printers, USB barcode scanners, cash drawers, label printers.",
+              "b": "Its help page says Square's own hardware is approved only for use in the country it is intended for."
+            },
+            {
+              "f": "Price",
+              "a": "Dukaan (1 shop, 1 counter) Rs 3,499 a month or Rs 29,988 a year. Brand Rs 8,999 a month per branch. Enterprise is custom. Free trial on every plan.",
+              "b": "The POS app is free in most countries. We did not check its other plan prices."
+            },
+            {
+              "f": "Setup and support",
+              "a": "Set up with the owner over WhatsApp. Made in Lahore.",
+              "b": "Online help and support; local support in Pakistan is not described."
+            }
+          ],
+          "note": "Checked on 29 November 2026 from each company's own public pages. Features and prices change, so confirm with them before you decide. Where their site does not say, we write that it is not stated, not that it is missing."
+        },
+        "faqTitle": "Quick answers",
+        "faq": [
+          {
+            "q": "Does Square work in Pakistan?",
+            "a": "Square's help page lists the countries where card payments work, and Pakistan is not among them. Its POS app can be downloaded in most countries, but card processing and Square hardware are tied to the supported countries."
+          },
+          {
+            "q": "Can I use Square to issue FBR invoices?",
+            "a": "FBR is not mentioned on the pages we read. A Pakistani shop that must report to FBR should check this with the vendor first."
+          },
+          {
+            "q": "Does ZAP POS take card payments?",
+            "a": "ZAP POS records the payment method on each bill. It does not process cards itself, so you keep using your own card terminal or bank arrangement."
+          },
+          {
+            "q": "Can I try ZAP POS before paying?",
+            "a": "Yes. Every plan has a free trial."
+          }
+        ],
+        "ctaTitle": "See ZAP POS with the router off",
+        "ctaText": "Book a free demo and compare it with whatever you are using now.",
+        "published": "2026-11-29",
+        "article": [
+          {
+            "h": "Who each one suits",
+            "p": [
+              "Square suits a business in one of the countries where Square processes cards. For a Pakistani shop its card payments and hardware are not an option today, so it would only record sales. ZAP POS suits a shop that wants rupee billing, FBR invoice numbers and QR codes, and counters that keep billing when the internet drops.",
+              "Whichever you test, switch the router off, make a bill, and check what the owner sees afterwards."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Square ka POS app zyada tar mulkon mein free hai, lekin card payments sirf chand mulkon mein chalti hain aur Pakistan unmein nahi hai. ZAP POS Pakistani dukanon ke liye bana hai: rupees, FBR invoice aur internet ke baghair billing.",
+          "ur": "اسکوائر کی پوس ایپ زیادہ تر ملکوں میں مفت ہے لیکن کارڈ پیمنٹس صرف چند ممالک میں چلتی ہیں اور پاکستان ان میں شامل نہیں۔ زیپ پوس پاکستانی دکانوں کے لیے بنا ہے: روپے، ایف بی آر انوائس اور انٹرنیٹ کے بغیر بلنگ۔"
+        },
+        "related": [
+          "zap-pos-vs-loyverse",
+          "zap-pos-vs-shopify-pos",
+          "zap-pos-vs-cloudpos",
+          "cloud-pos-vs-offline-pos",
+          "offline-billing",
+          "plans"
+        ]
+      },
+      {
+        "slug": "zap-pos-vs-shopify-pos",
+        "menu": "ZAP POS vs Shopify POS",
+        "icon": "receipt",
+        "seoTitle": "ZAP POS vs Shopify POS: Honest Comparison (2026)",
+        "seoDescription": "Shopify POS and ZAP POS compared for Pakistani shops: price in rupees and dollars, FBR, offline billing, branches and support, from each company's public pages.",
+        "kicker": "Comparison",
+        "title": "ZAP POS vs Shopify POS,",
+        "titleHighlight": "which fits your shop?",
+        "description": "Shopify POS is built around Shopify's online store platform. ZAP POS is a stand-alone shop POS for Pakistan. Here is the side-by-side.",
+        "shortAnswer": "Shopify POS comes with a Shopify plan: POS Lite is included, and POS Pro costs US$89 a month per location, billed in US dollars. ZAP POS is a stand-alone Pakistani shop POS billed in rupees, with FBR invoicing built in. If you do not sell on Shopify, you pay for a platform you may not need.",
+        "compare": {
+          "title": "Side by side",
+          "columns": [
+            "ZAP POS",
+            "Shopify POS"
+          ],
+          "rows": [
+            {
+              "f": "What you need first",
+              "a": "Nothing else. ZAP POS is stand-alone.",
+              "b": "A Shopify plan. Its app page says POS Lite is included with all Shopify plans."
+            },
+            {
+              "f": "Price",
+              "a": "Dukaan (1 shop, 1 counter) Rs 3,499 a month or Rs 29,988 a year. Brand Rs 8,999 a month per branch. Billed in rupees.",
+              "b": "POS Lite is free with a Shopify plan. POS Pro is US$89 a month per location, billed in US dollars, with a 14-day free trial."
+            },
+            {
+              "f": "How it runs",
+              "a": "Installed on your own Windows PCs. One main PC per branch holds the data; counters bill through it over your shop network.",
+              "b": "Apps for phone and tablet, tied to your Shopify store."
+            },
+            {
+              "f": "Billing when the internet drops",
+              "a": "Yes. The internet is never needed to make a bill, and bills are sent when it returns. If the main PC goes off, counters keep billing on their own for a few hours.",
+              "b": "Not covered on the pages we read. Ask for a demo with the router off."
+            },
+            {
+              "f": "FBR",
+              "a": "Prints FBR's invoice number and QR code on the receipt, sends returns as credit notes. ZAP POS holds an FBR integrator licence.",
+              "b": "FBR is not mentioned on the pages we read."
+            },
+            {
+              "f": "Online store link",
+              "a": "No online store. ZAP POS is for the shop counter.",
+              "b": "Built for selling in store and online from one place."
+            },
+            {
+              "f": "Several branches",
+              "a": "Each branch runs its own main PC, so one branch's problem does not stop the others. Brand plan adds the multi-branch dashboard.",
+              "b": "POS Pro is priced per location."
+            },
+            {
+              "f": "Setup and support",
+              "a": "Set up with the owner over WhatsApp. Made in Lahore.",
+              "b": "Online help and support; local support in Pakistan is not described."
+            }
+          ],
+          "note": "Checked on 29 November 2026 from each company's own public pages. Features and prices change, so confirm with them before you decide. Where their site does not say, we write that it is not stated, not that it is missing."
+        },
+        "faqTitle": "Quick answers",
+        "faq": [
+          {
+            "q": "Is Shopify POS free?",
+            "a": "POS Lite is included with a Shopify plan, which is itself paid. Its app page prices POS Pro at US$89 a month per location, with a 14-day free trial."
+          },
+          {
+            "q": "Does Shopify POS report to FBR?",
+            "a": "FBR is not mentioned on the pages we read. Check with Shopify before you rely on it for FBR invoicing."
+          },
+          {
+            "q": "I sell online as well. Which one should I use?",
+            "a": "If your main sales are online and the shop is a side channel, Shopify POS keeps both in one system. If the shop counter is the main business, ZAP POS is built for that."
+          },
+          {
+            "q": "Can I try ZAP POS before paying?",
+            "a": "Yes. Every plan has a free trial."
+          }
+        ],
+        "ctaTitle": "See ZAP POS with the router off",
+        "ctaText": "Book a free demo and compare it with whatever you are using now.",
+        "published": "2026-11-29",
+        "article": [
+          {
+            "h": "Who each one suits",
+            "p": [
+              "Shopify POS suits a business that already runs its online store on Shopify and wants the shop counter in the same system. ZAP POS suits a shop whose main business is the counter, wants rupee pricing, FBR invoice numbers and QR codes, and counters that keep billing when the internet drops.",
+              "Whichever you test, switch the router off, make a bill, and check what the owner sees afterwards."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Shopify POS Shopify plan ke saath aata hai: POS Lite saath hai aur POS Pro 89 dollar mahina har location ka hai. ZAP POS alag se chalne wala Pakistani dukaan ka POS hai, rupees mein, FBR ke saath.",
+          "ur": "شاپیفائی پوس شاپیفائی پلان کے ساتھ آتا ہے: پوس لائٹ ساتھ ہے اور پوس پرو ہر لوکیشن کے لیے 89 ڈالر ماہانہ ہے۔ زیپ پوس الگ سے چلنے والا پاکستانی دکان کا پوس ہے، روپوں میں، ایف بی آر کے ساتھ۔"
+        },
+        "related": [
+          "zap-pos-vs-loyverse",
+          "zap-pos-vs-square",
+          "zap-pos-vs-cloudpos",
+          "cloud-pos-vs-offline-pos",
+          "offline-billing",
+          "plans"
+        ]
+      },
+      {
+        "slug": "zap-pos-vs-cloudpos",
+        "menu": "ZAP POS vs CloudPOS",
+        "icon": "receipt",
+        "seoTitle": "ZAP POS vs CloudPOS: Honest Comparison (2026)",
+        "seoDescription": "CloudPOS and ZAP POS compared on yearly price, setup fee, add-ons, offline billing, FBR, branches and support, from each company's public pages.",
+        "kicker": "Comparison",
+        "title": "ZAP POS vs CloudPOS,",
+        "titleHighlight": "which fits your shop?",
+        "description": "CloudPOS (cloudpos.pk) is a Pakistani POS sold by yearly plan with add-ons. ZAP POS is billed monthly or yearly with its plans listed in rupees. Here is the side-by-side.",
+        "shortAnswer": "CloudPOS (cloudpos.pk) sells yearly plans from PKR 25,000 plus a setup fee, and lists offline billing, FBR integration and the mobile app as add-ons on its lower plans. ZAP POS is billed monthly or yearly in rupees and runs on your own Windows PCs. Compare the full first-year cost, not the headline price.",
+        "compare": {
+          "title": "Side by side",
+          "columns": [
+            "ZAP POS",
+            "CloudPOS"
+          ],
+          "rows": [
+            {
+              "f": "How it runs",
+              "a": "Installed on your own Windows PCs. One main PC per branch holds the data; counters bill through it over your shop network.",
+              "b": "Sold as a cloud POS. Its page says it works in online and offline modes."
+            },
+            {
+              "f": "Billing when the internet drops",
+              "a": "Yes. The internet is never needed to make a bill, and bills are sent when it returns. If the main PC goes off, counters keep billing on their own for a few hours.",
+              "b": "Its page says offline sales sync once the connection is back. An Offline Point of Sale add-on is listed at PKR 5,000 per system, and the page does not say whether offline is included in each plan."
+            },
+            {
+              "f": "FBR",
+              "a": "Prints FBR's invoice number and QR code on the receipt, sends returns as credit notes. ZAP POS holds an FBR integrator licence.",
+              "b": "FBR, SRB and KPRA tax integration is listed. It is included in its Enterprise plan and sold as a PKR 20,000 add-on otherwise."
+            },
+            {
+              "f": "Plans and price",
+              "a": "Dukaan (1 shop, 1 counter) Rs 3,499 a month or Rs 29,988 a year. Brand Rs 8,999 a month per branch. Enterprise is custom. Free trial on every plan.",
+              "b": "Basic PKR 25,000 a year plus PKR 10,000 setup (one branch, one user). Business Pro PKR 50,000 plus PKR 20,000 setup. Enterprise PKR 80,000 plus PKR 35,000 setup. A minimum one-year contract on all plans."
+            },
+            {
+              "f": "Add-ons",
+              "a": "Barcode scanning, printing, inventory, purchases, ledger and daily cloud backup are in the plan lines.",
+              "b": "Extra branch PKR 20,000 a year, extra user PKR 500 a month, mobile app PKR 20,000, WhatsApp bill sharing and SMS alerts PKR 5,000 a month each, dedicated support PKR 10,000 a month."
+            },
+            {
+              "f": "Several branches",
+              "a": "Each branch runs its own main PC, so one branch's problem does not stop the others. Brand plan adds the multi-branch dashboard.",
+              "b": "Included in Enterprise. Basic and Business Pro cover one branch."
+            },
+            {
+              "f": "Free trial",
+              "a": "Free trial on every plan.",
+              "b": "Its page states a 7-day free trial, no credit card required."
+            },
+            {
+              "f": "Setup and support",
+              "a": "Set up with the owner over WhatsApp. Made in Lahore.",
+              "b": "Contact hours Monday to Saturday, 9:00am to 5:00pm; Sunday closed. Dedicated support is an add-on."
+            }
+          ],
+          "note": "Checked on 29 November 2026 from each company's own public pages. Features and prices change, so confirm with them before you decide. Where their site does not say, we write that it is not stated, not that it is missing."
+        },
+        "faqTitle": "Quick answers",
+        "faq": [
+          {
+            "q": "How much does CloudPOS cost?",
+            "a": "Its page lists Basic at PKR 25,000 a year plus a PKR 10,000 setup fee, Business Pro at PKR 50,000 plus PKR 20,000, and Enterprise at PKR 80,000 plus PKR 35,000, each with a one-year minimum. Offline billing, FBR integration and the mobile app are listed as separate add-ons."
+          },
+          {
+            "q": "Does CloudPOS work offline?",
+            "a": "Its page says it works online and offline and syncs when the connection returns. It also lists an Offline Point of Sale add-on at PKR 5,000 per system, so ask which plans include it."
+          },
+          {
+            "q": "What does ZAP POS cost?",
+            "a": "Dukaan is Rs 3,499 a month or Rs 29,988 a year for one shop and one counter. Brand is Rs 8,999 a month per branch. Enterprise is custom. Every plan has a free trial."
+          },
+          {
+            "q": "Can I switch between them?",
+            "a": "Ask any vendor how your items, customers and sales history are exported before you start."
+          }
+        ],
+        "ctaTitle": "See ZAP POS with the router off",
+        "ctaText": "Book a free demo and compare it with whatever you are using now.",
+        "published": "2026-11-29",
+        "article": [
+          {
+            "h": "Who each one suits",
+            "p": [
+              "CloudPOS suits a shop that wants a yearly plan from a Pakistani vendor and has checked which add-ons it needs. ZAP POS suits a shop that wants every counter to bill from its own computers, wants to pay monthly if it likes, and wants FBR invoicing, offline billing and the owner app explained in one price.",
+              "Add up the first year for each: plan, setup, the add-ons you need, extra users and branches. Then test both with the router off."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "CloudPOS saalana plan bechta hai, aur offline, FBR aur mobile app kuch plans mein alag add-on hain. ZAP POS mahine ya saal ke hisab se rupees mein hai aur aap ke apne PC par chalta hai. Pehle saal ka poora kharcha jod kar dekhein.",
+          "ur": "کلاؤڈ پوس سالانہ پلان بیچتا ہے اور آف لائن، ایف بی آر اور موبائل ایپ کچھ پلانز میں الگ ایڈ آن ہیں۔ زیپ پوس ماہانہ یا سالانہ روپوں میں ہے اور آپ کے اپنے پی سی پر چلتا ہے۔ پہلے سال کا پورا خرچ جوڑ کر دیکھیں۔"
+        },
+        "related": [
+          "zap-pos-vs-loyverse",
+          "zap-pos-vs-square",
+          "zap-pos-vs-shopify-pos",
+          "cloud-pos-vs-offline-pos",
+          "offline-billing",
+          "plans"
+        ]
       },
       {
         "slug": "billing-during-load-shedding",

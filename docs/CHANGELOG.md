@@ -2,6 +2,10 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-11-29: Four comparison pages (Loyverse, Square POS, Shopify POS, CloudPOS)
+- New pages in `pages.items` after "vs TransactFlow": `/zap-pos-vs-loyverse`, `/zap-pos-vs-square`, `/zap-pos-vs-shopify-pos`, `/zap-pos-vs-cloudpos`, each with a side-by-side table, short answer, four FAQs, an "Urdu mein" card, related links and a share image; footer Compare column has the four links. Sitemap 45 → 49 addresses; they are also in `llms.txt`.
+- Facts come only from each vendor's own public pages, checked 29 Nov 2026 (Loyverse pricing page: free POS, add-ons per store; Square help page: card payments only in eight countries, Pakistan not listed; Shopify app page: POS Lite with a Shopify plan, POS Pro US$89 a month per location; cloudpos.pk grocery page: Basic/Business Pro/Enterprise yearly plans, setup fees, add-ons). Where a page does not say (FBR for Loyverse, Square and Shopify; offline for Square and Shopify; Square prices) the table says "not stated" / "not covered on the pages we read". ZAP POS columns reuse existing site wording and published prices. Files: `landing-content.json`, `public/og/*.jpg` (regenerated with `scripts/make-og-images.py`), docs.
+
 ## 2026-11-28: FBR and "POS kya hota hai" pages tuned to what Google already shows
 - Search Console (7 days) showed our first impressions for "fbr pos invoicing system", "fbr pos invoice", "pos kya hota hai" and "zap pos". Page titles now carry those words: `/fbr-invoicing` ("FBR POS Invoicing System in Pakistan | FBR Invoice | ZAP POS", new description and short answer, two new FAQ items "What is an FBR POS invoice?" and "How does the FBR POS invoicing system work in ZAP POS?"), `/fbr-pos-integration-guide` (title with "FBR POS Invoice") and `/pos-software-kya-hai` (title starts "POS Kya Hota Hai?"). New wording uses only claims already on the site (POS ID and token, fiscal format, invoice number and QR code, tax by payment method). Files: `landing-content.json`, docs.
 
