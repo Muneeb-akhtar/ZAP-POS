@@ -1172,6 +1172,10 @@
             "href": "/about"
           },
           {
+            "label": "Our customers",
+            "href": "/zap-pos-customers"
+          },
+          {
             "label": "FAQ",
             "href": "/#faq"
           }
@@ -5959,6 +5963,79 @@
           "pos-software-lahore",
           "download",
           "fbr-invoicing"
+        ]
+      },
+      {
+        "slug": "zap-pos-customers",
+        "menu": "Our customers",
+        "icon": "id",
+        "seoTitle": "ZAP POS Customers: Quick ADD and Hira, Two-Branch Shops",
+        "seoDescription": "Quick ADD and Hira are among the first shops to buy ZAP POS. Each chose the Brand plan for two branches, billed yearly, after a demo in person. What the plan includes.",
+        "kicker": "Our customers",
+        "title": "Shops that chose ZAP POS,",
+        "titleHighlight": "two branches at a time.",
+        "description": "Quick ADD and Hira are two of our first customers. Each saw ZAP POS demonstrated in person and chose the Brand plan for two branches. Here is what they bought and what it gives a shop with more than one branch.",
+        "shortAnswer": "Quick ADD and Hira each bought the ZAP POS Brand plan, billed yearly, for two branches, after seeing a live demo in person. Brand covers many counters, every branch on one dashboard, live stock across branches and the owner app.",
+        "article": [
+          {
+            "h": "Quick ADD",
+            "p": [
+              "Quick ADD saw ZAP POS demonstrated in person and chose the Brand plan for two branches, billed yearly. Both branches bill on their own PCs, so a dropped internet connection in one branch does not stop the counter, and the owner sees the sales of both branches in one place."
+            ]
+          },
+          {
+            "h": "Hira",
+            "p": [
+              "Hira also saw the demo in person and chose the Brand plan for two branches, billed yearly. Each branch has its own main PC with its counters, and the owner checks both branches from the phone or the web, without calling the shop to ask for the day's total."
+            ]
+          },
+          {
+            "h": "What the Brand plan gives a two-branch shop",
+            "p": [
+              "Unlimited counters in each branch, [stock that is right in every branch](/branch-stock-transfer), cashier logins with manager approval for discounts and cancelled bills, and an [owner view of every branch](/multi-branch-pos) on the phone and the web. Every bill can carry the FBR invoice number and QR code, and [billing keeps working when the internet drops](/offline-billing).",
+              "See the plan and price on the [plans page](/plans)."
+            ]
+          },
+          {
+            "h": "About this page",
+            "p": [
+              "This is a short note about who chose ZAP POS and what they bought, shared with their permission. It is not a review and has no quotes or sales figures. When a customer is happy to share their own words, we will add them here, named."
+            ]
+          }
+        ],
+        "faqTitle": "Quick answers",
+        "faq": [
+          {
+            "q": "Who are ZAP POS's first customers?",
+            "a": "Quick ADD and Hira. Each saw a live demo in person and chose the Brand plan for two branches, billed yearly."
+          },
+          {
+            "q": "Is this a customer review?",
+            "a": "No. It states who bought which plan, with their permission. There are no quotes, ratings or sales numbers on it."
+          },
+          {
+            "q": "Can I see ZAP POS running before I buy?",
+            "a": "Yes. Book a free demo on WhatsApp and we will show it, including with the router switched off. Every plan also has a free trial."
+          },
+          {
+            "q": "What does the Brand plan cost?",
+            "a": "Rs 8,999 a month per branch. See the plans page for the yearly price."
+          }
+        ],
+        "ctaTitle": "Run more than one branch?",
+        "ctaText": "Book a free demo and see both branches on one screen.",
+        "published": "2026-11-29",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Quick ADD aur Hira ZAP POS ke pehle customers mein se hain. Dono ne live demo dekh kar do branches ke liye Brand plan saalana liya. Brand plan mein har branch ka stock, sab branches ka dashboard aur owner app shamil hai.",
+          "ur": "کوئیک ایڈ اور ہیرا زیپ پوس کے پہلے کسٹمرز میں سے ہیں۔ دونوں نے لائیو ڈیمو دیکھ کر دو برانچوں کے لیے برانڈ پلان سالانہ لیا۔ برانڈ پلان میں ہر برانچ کا اسٹاک، تمام برانچوں کا ڈیش بورڈ اور اونر ایپ شامل ہے۔"
+        },
+        "related": [
+          "multi-branch-pos",
+          "branch-stock-transfer",
+          "plans",
+          "offline-billing",
+          "about"
         ]
       },
       {

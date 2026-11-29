@@ -2,6 +2,10 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-11-29: "Our customers" page (Quick ADD and Hira)
+- New page `/zap-pos-customers` (pages.items, after "about"; footer Help link; share image; sitemap 49 → 50). It says who bought what, with the owner's confirmation that both customers agreed: each saw a live demo in person and bought Brand yearly for two branches. No quotes, ratings, sales figures or photos (owner: no pictures, for privacy); a line on the page says it is not a review. Follows rule 2 (no invented reviews): add a customer's own words, named, only when they share them.
+- Files: `landing-content.json`, `public/og/zap-pos-customers.jpg`, docs.
+
 ## 2026-11-29: Four comparison pages (Loyverse, Square POS, Shopify POS, CloudPOS)
 - New pages in `pages.items` after "vs TransactFlow": `/zap-pos-vs-loyverse`, `/zap-pos-vs-square`, `/zap-pos-vs-shopify-pos`, `/zap-pos-vs-cloudpos`, each with a side-by-side table, short answer, four FAQs, an "Urdu mein" card, related links and a share image; footer Compare column has the four links. Sitemap 45 → 49 addresses; they are also in `llms.txt`.
 - Facts come only from each vendor's own public pages, checked 29 Nov 2026 (Loyverse pricing page: free POS, add-ons per store; Square help page: card payments only in eight countries, Pakistan not listed; Shopify app page: POS Lite with a Shopify plan, POS Pro US$89 a month per location; cloudpos.pk grocery page: Basic/Business Pro/Enterprise yearly plans, setup fees, add-ons). Where a page does not say (FBR for Loyverse, Square and Shopify; offline for Square and Shopify; Square prices) the table says "not stated" / "not covered on the pages we read". ZAP POS columns reuse existing site wording and published prices. Files: `landing-content.json`, `public/og/*.jpg` (regenerated with `scripts/make-og-images.py`), docs.
