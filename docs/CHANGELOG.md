@@ -2,6 +2,11 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-02: Multan, Sialkot, Gujranwala and Quetta pages written out and opened to Google
+- The four city pages were short (about 280 words) and marked `noindex`. Each now has its own text of about 460 to 500 words: real local markets, the shops found there, the tax authority (PRA in Punjab, the Balochistan Revenue Authority for Quetta services, FBR for shops that sell goods), a "which shops use what" section, a buyer's checklist, five FAQs and an Urdu card. Sialkot is about sizes and colours, Gujranwala about kitchen printers and barcodes, Quetta about selling by weight (quantities carry three decimals), Multan about family shops moving from paper.
+- Only facts the site already states about ZAP POS are used (offline billing, FBR number and QR, kitchen printers, barcodes per size and colour, Rs 3,499 and Rs 8,999 plans, WhatsApp setup). No reviews, customer names or numbers were invented.
+- `noindex` removed from the four pages, so they join the sitemap (50 to 54 addresses). File: `landing-content.json`.
+
 ## 2026-12-02: Search descriptions shortened, listing links added to structured data
 - Seven page descriptions (`fbr-invoicing`, the four city pages, `daily-cash-closing-shop`, `zap-pos-customers`) were 167 to 188 characters; Google cuts at about 160. Each is now 160 or less, same meaning, in `landing-content.json`.
 - `index.html`: the Organization `sameAs` list now also has the live Toolradar and TechnologyCounter pages for ZAP POS.

@@ -3217,7 +3217,7 @@
         "kicker": "POS in Multan",
         "title": "POS software for Multan shops,",
         "titleHighlight": "a gentle move from paper to POS.",
-        "description": "Many Multan shops are family businesses that bill on paper. ZAP POS is simple enough for existing staff, and we set it up with the owner over WhatsApp.",
+        "description": "Many Multan shops are family businesses that bill on paper. ZAP POS is simple enough for existing staff, bills without the internet, and we set it up with the owner over WhatsApp.",
         "faqTitle": "Quick answers",
         "faq": [
           {
@@ -3226,11 +3226,15 @@
           },
           {
             "q": "Can I bring my item list across?",
-            "a": "Ask us about importing your items and prices before you start."
+            "a": "Ask us about importing your items and prices before you start, so you do not type them all again."
           },
           {
             "q": "Which authority applies in Multan?",
             "a": "Multan is in Punjab: PRA for services such as restaurants, FBR for shops that sell goods."
+          },
+          {
+            "q": "I have a shop in Multan and one in another city. Can I see both?",
+            "a": "Each branch runs its own main PC, so one shop's problem does not stop the other. The Brand plan adds the multi-branch dashboard, priced per branch from Rs 8,999 a month."
           },
           {
             "q": "What if my electricity goes off?",
@@ -3245,7 +3249,7 @@
           {
             "h": "Shops that use POS software in Multan",
             "p": [
-              "In Multan, ZAP POS is used for the kind of shops you find across the city: Chowk and Hussain Agahi bazaar shops, general stores and [kiryana](/kiryana-store-pos) shops, pharmacies, and sweet shops and restaurants. The common problem is the same everywhere: bills must be fast, the stock must be right, and the counter must not stop when the internet does."
+              "In Multan, ZAP POS is used for the kind of shops you find across the city: Hussain Agahi and Chowk bazaar shops, cloth and garment sellers, general stores and [kiryana](/kiryana-store-pos) shops, [pharmacies](/pharmacy-pos), sweet shops and restaurants, and the shops in Cantt, Gulgasht and along Bosan Road. The common problem is the same everywhere: bills must be fast, the stock must be right, and the counter must not stop when the internet does."
             ]
           },
           {
@@ -3258,7 +3262,14 @@
           {
             "h": "How Multan shops actually work",
             "p": [
-              "Many Multan shops are family businesses that have billed on paper for years. The move to a POS works best when setup is guided by the owner on a call, the screens are simple enough for existing staff, and the old prices and items can be brought across."
+              "Many Multan shops are family businesses that have billed on paper for years. The move to a POS works best when setup is guided by the owner on a call, the screens are simple enough for existing staff, and the old prices and items can be brought across.",
+              "Some owners also have a second shop in another city. Each branch of ZAP POS runs its own main PC, so a problem in one shop does not stop the other, and the Brand plan adds one place to see every branch."
+            ]
+          },
+          {
+            "h": "Which Multan shops use what",
+            "p": [
+              "Cloth and garment shops keep stock by size and colour and print a barcode tag for each. Pharmacies check expiry before a medicine reaches the bill. Kiryana and general stores sell loose items with a quick sale and see what is running out. Sweet shops and restaurants send each order to the right kitchen printer, and give a receipt with the tax shown."
             ]
           },
           {
@@ -3266,17 +3277,17 @@
             "p": [
               "Start with how long your staff need to learn it. Ask a cashier to try the screen during the demo.",
               "Ask how you bring across your items and prices, so you do not type everything again.",
-              "Check that the receipt prints your NTN and tax office, and that FBR numbers appear if you need them.",
-              "We set up every shop with the owner over WhatsApp, so no one needs to visit."
+              "Check that the receipt prints your NTN and tax office, and that FBR numbers appear if you need them. If you run a restaurant, ask how receipts carry the PRA e-IMS invoice number and QR code, and test a bill yourself.",
+              "A PC on a UPS keeps billing when the power goes; one without a UPS switches off with the power. Switch the router off during the demo and make a bill, so you see it yourself.",
+              "The Dukaan plan is Rs 3,499 a month for one shop and one counter, with a free trial. We set up every shop with the owner over WhatsApp, so no one needs to visit."
             ]
           }
         ],
         "urdu": {
           "title": "Urdu mein · اردو میں",
-          "roman": "Multan ki family dukaanon ke liye aasaan screens, owner ke saath WhatsApp par setup, aur purane saman aur qeematein naye system mein.",
-          "ur": "ملتان کی خاندانی دکانوں کے لیے آسان اسکرینز، مالک کے ساتھ واٹس ایپ پر سیٹ اپ، اور پرانا سامان اور قیمتیں نئے نظام میں۔"
+          "roman": "Multan ki family dukaanon ke liye aasaan screens. Hussain Agahi, Chowk, Cantt, Gulgasht aur Bosan Road ki dukaanon ke liye offline billing, FBR aur PRA receipts, aur owner ke saath WhatsApp par setup.",
+          "ur": "ملتان کی خاندانی دکانوں کے لیے آسان اسکرینز۔ حسین آگاہی، چوک، کینٹ، گلگشت اور بوسن روڈ کی دکانوں کے لیے آف لائن بلنگ، ایف بی آر اور پی آر اے رسیدیں، اور مالک کے ساتھ واٹس ایپ پر سیٹ اپ۔"
         },
-        "noindex": true,
         "related": [
           "kiryana-store-pos",
           "pharmacy-pos",
@@ -3372,25 +3383,29 @@
         "seoDescription": "POS software for shops, pharmacies and restaurants in Sialkot: offline billing, FBR invoice number and QR code, many counters and branches. Free demo.",
         "kicker": "POS in Sialkot",
         "title": "POS software for Sialkot shops,",
-        "titleHighlight": "retail and bulk billing for Sialkot shops.",
-        "description": "Sialkot shops often sell to shoppers and to business buyers. ZAP POS keeps retail and bulk prices, customer accounts and clean sales records.",
+        "titleHighlight": "built for shops with sizes and colours.",
+        "description": "Sialkot shops bill faster with a barcode for each size and colour. ZAP POS bills without the internet, prints FBR and PRA-ready receipts, and is set up with the owner over WhatsApp.",
         "faqTitle": "Quick answers",
         "faq": [
           {
-            "q": "Can I keep retail and bulk prices?",
-            "a": "ZAP POS supports bulk prices and customer accounts. Check the setup in a demo."
+            "q": "I sell sports goods and shoes. Can ZAP POS handle sizes and colours?",
+            "a": "Yes. Each size and colour gets its own barcode and price, so the cashier scans instead of searching."
           },
           {
-            "q": "How do I see who bought what?",
-            "a": "Sales are recorded on each bill, with customer accounts for regular buyers."
+            "q": "My family also runs a workshop. Does ZAP POS cover that?",
+            "a": "ZAP POS is for the shop counter: billing, stock, purchases, suppliers and customer ledger. Factory and export accounts are a different job, so keep them where they are."
           },
           {
             "q": "Which authority applies in Sialkot?",
             "a": "Sialkot is in Punjab: PRA for services such as restaurants, FBR for shops that sell goods."
           },
           {
-            "q": "Does it work with standard printers and scanners?",
-            "a": "Yes, with standard thermal printers and USB barcode scanners."
+            "q": "Can I try it before paying?",
+            "a": "Yes, there is a free trial. Book a demo and we will switch the router off and keep billing."
+          },
+          {
+            "q": "What if my electricity goes off?",
+            "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
           }
         ],
         "ctaTitle": "Want to see it in your Sialkot shop?",
@@ -3401,7 +3416,7 @@
           {
             "h": "Shops that use POS software in Sialkot",
             "p": [
-              "In Sialkot, ZAP POS is used for the kind of shops you find across the city: retail shops in Cantt and Paris Road, sports goods and surgical instrument sellers, cafes and restaurants, and pharmacies and general stores. The common problem is the same everywhere: bills must be fast, the stock must be right, and the counter must not stop when the internet does."
+              "In Sialkot, ZAP POS is used for the kind of shops you find across the city: sports goods and shoe shops, garment and cloth sellers, mobile and electronics shops, pharmacies, general stores and [kiryana](/kiryana-store-pos) shops, and restaurants and bakeries around Paris Road, Cantt and Rangpura. The common problem is the same everywhere: bills must be fast, the stock must be right, and the counter must not stop when the internet does."
             ]
           },
           {
@@ -3414,25 +3429,31 @@
           {
             "h": "How Sialkot shops actually work",
             "p": [
-              "Sialkot has many shops that sell both to local customers and to business buyers, so a POS needs separate retail and bulk prices, customer accounts, and clean records of what was sold and to whom."
+              "Sialkot is known for making sports goods, surgical instruments and leather goods. If your family also runs a workshop or an export side, keep the two apart: use ZAP POS for the shop counter, where customers pay at the till, and keep factory and export accounts where they are today.",
+              "A retail shop in Sialkot often has one main counter and a second one on a busy day. Each counter bills on its own, and the owner sees one set of sales for the day."
+            ]
+          },
+          {
+            "h": "Which Sialkot shops use what",
+            "p": [
+              "Sports goods and shoe shops keep stock by size and colour, and print a barcode tag for each pair or item, so the cashier scans instead of searching. Mobile and electronics shops give each model and colour its own barcode. Pharmacies check expiry before a medicine reaches the bill. Restaurants and bakeries send each order to the right kitchen printer."
             ]
           },
           {
             "h": "What to check before you choose in Sialkot",
             "p": [
-              "Ask how the POS handles two price levels, retail and bulk, and how you give a buyer an account.",
-              "Check that every sale shows what was sold, to whom, and on which bill.",
-              "For cafes and restaurants, Punjab's PRA rules apply. Ask how the receipt handles the [e-IMS](/fbr-pos-integration-guide) requirement.",
-              "We set up every shop with the owner over WhatsApp."
+              "Ask how stock by size and colour works, and have a cashier scan a few items in the demo.",
+              "Check that the receipt prints your NTN and tax office, and that FBR numbers appear if you need them. If you run a restaurant, ask how receipts carry the PRA e-IMS invoice number and QR code, and test a bill yourself.",
+              "A PC on a UPS keeps billing when the power goes; one without a UPS switches off with the power. Switch the router off during the demo and make a bill, so you see it yourself.",
+              "The Dukaan plan is Rs 3,499 a month for one shop and one counter, with a free trial. We set up every shop with the owner over WhatsApp, so no one needs to visit."
             ]
           }
         ],
         "urdu": {
           "title": "Urdu mein · اردو میں",
-          "roman": "Sialkot ki dukaanon ke liye retail aur bulk alag qeematein, customer accounts, aur saaf record ke kya kis ko becha.",
-          "ur": "سیالکوٹ کی دکانوں کے لیے ریٹیل اور تھوک الگ قیمتیں، کسٹمر اکاؤنٹس، اور صاف ریکارڈ کہ کیا کس کو بیچا۔"
+          "roman": "Sialkot ki dukaanon ke liye size aur colour ke hisaab se barcode, offline billing, FBR aur PRA receipts. Paris Road, Cantt aur Rangpura ki dukaanon ke liye, owner ke saath WhatsApp par setup.",
+          "ur": "سیالکوٹ کی دکانوں کے لیے سائز اور رنگ کے حساب سے بار کوڈ، آف لائن بلنگ، ایف بی آر اور پی آر اے رسیدیں۔ پیرس روڈ، کینٹ اور رنگ پورہ کی دکانوں کے لیے، مالک کے ساتھ واٹس ایپ پر سیٹ اپ۔"
         },
-        "noindex": true,
         "related": [
           "hardware-store-pos",
           "clothing-store-pos",
@@ -3450,25 +3471,29 @@
         "seoDescription": "POS software for shops, pharmacies and restaurants in Gujranwala: offline billing, FBR invoice number and QR code, many counters and branches. Free demo.",
         "kicker": "POS in Gujranwala",
         "title": "POS software for Gujranwala shops,",
-        "titleHighlight": "order-to-kitchen billing for Gujranwala's food trade.",
-        "description": "Gujranwala's food businesses need table, takeaway and delivery billing with kitchen printing. ZAP POS handles each order and keeps PRA's e-IMS requirement in view.",
+        "titleHighlight": "from the kitchen to the till.",
+        "description": "Gujranwala restaurants and shops bill faster with kitchen printers and a barcode for each model. ZAP POS bills without the internet and prints FBR and PRA-ready receipts.",
         "faqTitle": "Quick answers",
         "faq": [
           {
-            "q": "Does ZAP POS send orders to the kitchen?",
-            "a": "Yes. Each item goes to the right kitchen printer by station."
+            "q": "I run a restaurant on GT Road. Do I need PRA's e-IMS?",
+            "a": "Hotels, restaurants, coffee shops and marriage halls in Punjab are expected to issue computerised receipts through PRA's e-IMS. Check your own case with PRA or a consultant, and ask us how ZAP POS handles the receipt."
           },
           {
-            "q": "Does a Gujranwala restaurant need PRA's e-IMS?",
-            "a": "Restaurants in Punjab are expected to issue computerised receipts through e-IMS. Check your case with PRA or a consultant."
+            "q": "Can orders print in the kitchen?",
+            "a": "Yes. Each order can go to the right kitchen printer, so the cashier does not shout or write slips."
           },
           {
-            "q": "Can I take takeaway and delivery orders?",
-            "a": "Yes. Table, takeaway and delivery orders are supported."
+            "q": "I sell home appliances. Can I scan each model?",
+            "a": "Yes. Each model and colour gets its own barcode and price, so the cashier scans instead of searching."
           },
           {
-            "q": "Can tax change by payment method?",
-            "a": "Yes, each way of paying has its own rate."
+            "q": "Which authority applies in Gujranwala?",
+            "a": "Gujranwala is in Punjab: PRA for services such as restaurants, FBR for shops that sell goods."
+          },
+          {
+            "q": "What if my electricity goes off?",
+            "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
           }
         ],
         "ctaTitle": "Want to see it in your Gujranwala shop?",
@@ -3479,38 +3504,45 @@
           {
             "h": "Shops that use POS software in Gujranwala",
             "p": [
-              "In Gujranwala, ZAP POS is used for the kind of shops you find across the city: Satellite Town and G.T. Road retailers, food and restaurant businesses, general stores and pharmacies, and shops that sell appliances and electronics. The common problem is the same everywhere: bills must be fast, the stock must be right, and the counter must not stop when the internet does."
+              "In Gujranwala, ZAP POS is used for the kind of shops you find across the city: restaurants, tikka and sweet shops on and around GT Road, home appliance and electronics shops, cloth and garment sellers, pharmacies, general stores and [kiryana](/kiryana-store-pos) shops in Satellite Town, Model Town and the older bazaars. The common problem is the same everywhere: bills must be fast, the stock must be right, and the counter must not stop when the internet does."
             ]
           },
           {
             "h": "Tax and FBR in Gujranwala",
             "p": [
-              "Punjab collects sales tax on services through the Punjab Revenue Authority. Hotels, restaurants, coffee shops and marriage halls there are expected to issue computerised receipts through PRA's Electronic Invoice Monitoring System, e-IMS, with a unique invoice number and a PRA QR code. Shops that sell goods report to FBR, and [Tier-1 retailer](/fbr-pos-integration-guide)s must integrate with FBR's system.",
+              "Punjab collects sales tax on services through the Punjab Revenue Authority. Hotels, restaurants, coffee shops and marriage halls there are expected to issue computerised receipts through PRA's Electronic Invoice Monitoring System, e-IMS, with a unique invoice number and a PRA QR code. Shops that sell goods report to FBR, and [Tier-1 retailer](/fbr-pos-integration-guide)s must integrate with FBR's system. Gujranwala has many restaurants and sweet shops, so the PRA receipt is often the first rule to check.",
               "ZAP POS prints FBR's invoice number and QR code on the receipt, since it holds an [FBR integrator licence](/fbr-invoicing), and applies the tax rate you set for each way of paying. This is a summary, not tax advice, so confirm your own obligations with a tax consultant."
             ]
           },
           {
             "h": "How Gujranwala shops actually work",
             "p": [
-              "Gujranwala is known for its food and its restaurants, so many businesses here need table, takeaway and delivery billing, kitchen printing, and the right tax on each order, along with receipts that meet PRA's [e-IMS](/fbr-pos-integration-guide) requirement."
+              "A busy restaurant or sweet shop takes many small orders at once, and the kitchen needs each order straight away. That is where paper slips go wrong. With ZAP POS the cashier takes the order, the right kitchen printer prints it, and the bill carries the tax and the receipt number.",
+              "Shops that sell home appliances or electronics give each model and colour its own barcode and price, so the till and the stock list always agree."
+            ]
+          },
+          {
+            "h": "Which Gujranwala shops use what",
+            "p": [
+              "Restaurants and tikka shops send each order to the right kitchen printer. Sweet shops and bakeries sell by weight and by piece. Appliance and electronics shops scan a barcode for each model. Pharmacies check expiry before a medicine reaches the bill. Kiryana stores sell loose items with a quick sale and see what is running out."
             ]
           },
           {
             "h": "What to check before you choose in Gujranwala",
             "p": [
-              "Ask how each order goes to the right kitchen printer, for table, takeaway and delivery.",
-              "Ask how the receipt shows the unique invoice number and PRA QR code that e-IMS expects.",
-              "Check what happens at the busiest hour of the day when two waiters and a delivery rider send orders at once.",
-              "We set up every shop with the owner over WhatsApp."
+              "If you run a restaurant, ask how receipts carry the PRA e-IMS invoice number and QR code, and test a bill yourself.",
+              "Ask how orders reach the kitchen, and whether you can print to more than one printer.",
+              "Check that the receipt prints your NTN and tax office, and that FBR numbers appear if you need them.",
+              "A PC on a UPS keeps billing when the power goes; one without a UPS switches off with the power. Switch the router off during the demo and make a bill, so you see it yourself.",
+              "The Dukaan plan is Rs 3,499 a month for one shop and one counter, with a free trial. We set up every shop with the owner over WhatsApp, so no one needs to visit."
             ]
           }
         ],
         "urdu": {
           "title": "Urdu mein · اردو میں",
-          "roman": "Gujranwala ke restaurants aur khane ki dukaanon ke liye table, takeaway aur delivery billing, kitchen printer, aur PRA e-IMS ke mutabiq receipts.",
-          "ur": "گوجرانوالہ کے ریستورانوں اور کھانے کی دکانوں کے لیے ٹیبل، ٹیک اوے اور ڈیلیوری بلنگ، کچن پرنٹر، اور پی آر اے ای آئی ایم ایس کے مطابق رسیدیں۔"
+          "roman": "Gujranwala ke restaurants, tikka aur mithai ki dukaanon, aur appliance shops ke liye kitchen printer, barcode, offline billing, FBR aur PRA receipts. GT Road, Satellite Town aur Model Town ke liye, owner ke saath WhatsApp par setup.",
+          "ur": "گوجرانوالہ کے ریسٹورنٹس، تکہ اور مٹھائی کی دکانوں، اور اپلائنس شاپس کے لیے کچن پرنٹر، بار کوڈ، آف لائن بلنگ، ایف بی آر اور پی آر اے رسیدیں۔ جی ٹی روڈ، سیٹلائٹ ٹاؤن اور ماڈل ٹاؤن کے لیے، مالک کے ساتھ واٹس ایپ پر سیٹ اپ۔"
         },
-        "noindex": true,
         "related": [
           "restaurant-pos",
           "bakery-pos",
@@ -3528,25 +3560,29 @@
         "seoDescription": "POS software for shops, pharmacies and restaurants in Quetta: offline billing, FBR invoice number and QR code, many counters and branches. Free demo.",
         "kicker": "POS in Quetta",
         "title": "POS software for Quetta shops,",
-        "titleHighlight": "billing that keeps going when the connection does not.",
-        "description": "Where internet in Quetta is slow or drops, billing should not stop. ZAP POS bills from the shop's own computer and syncs later.",
+        "titleHighlight": "billing by weight, even offline.",
+        "description": "Quetta shops that sell by weight bill faster with ZAP POS. It bills without the internet, prints FBR-ready receipts, and is set up with the owner over WhatsApp.",
         "faqTitle": "Quick answers",
         "faq": [
           {
-            "q": "Does ZAP POS need a constant internet connection?",
-            "a": "No. Billing runs on your own computer, and syncing waits for the internet."
+            "q": "I sell dry fruit by weight. Can ZAP POS handle that?",
+            "a": "Yes. Quantities go to three decimal places, so 1.250 kg is a normal sale, and the price follows the weight."
           },
           {
             "q": "Which authority applies in Quetta?",
-            "a": "Balochistan has its own revenue authority for services, and shops that sell goods report to FBR. Ask us what ZAP POS supports for your authority."
+            "a": "Balochistan collects sales tax on services through the Balochistan Revenue Authority, and shops that sell goods report to FBR. Ask your tax consultant which receipt format your business needs."
           },
           {
-            "q": "What do I need to run it?",
-            "a": "A Windows 10 or 11 PC, a thermal receipt printer and a USB barcode scanner."
+            "q": "I am in Quetta. Do you need to visit my shop?",
+            "a": "No. We set up every shop with the owner over WhatsApp."
           },
           {
-            "q": "Can I get set up without a visit?",
-            "a": "We set up every shop with the owner over WhatsApp."
+            "q": "I have a shop in Quetta and another in a different city. Can I see both?",
+            "a": "Each branch runs its own main PC, so one shop's problem does not stop the other. The Brand plan adds the multi-branch dashboard, priced per branch from Rs 8,999 a month."
+          },
+          {
+            "q": "What if my electricity goes off?",
+            "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
           }
         ],
         "ctaTitle": "Want to see it in your Quetta shop?",
@@ -3557,38 +3593,45 @@
           {
             "h": "Shops that use POS software in Quetta",
             "p": [
-              "In Quetta, ZAP POS is used for the kind of shops you find across the city: Jinnah Road and Liaquat Bazaar shops, dry fruit and general stores, mobile sellers, and pharmacies and restaurants. The common problem is the same everywhere: bills must be fast, the stock must be right, and the counter must not stop when the internet does."
+              "In Quetta, ZAP POS is used for the kind of shops you find across the city: Jinnah Road and Liaquat Bazaar shops, dry fruit and grocery stores, cloth and garment sellers, pharmacies, mobile and electronics shops, general stores and [kiryana](/kiryana-store-pos) shops, and restaurants and bakeries in Sariab Road, Zarghoon Road and Satellite Town. The common problem is the same everywhere: bills must be fast, the stock must be right, and the counter must not stop when the internet does."
             ]
           },
           {
             "h": "Tax and FBR in Quetta",
             "p": [
-              "Balochistan has its own revenue authority for service taxes, and shops that sell goods report to FBR. Check which one applies to you, and ask us before you buy what ZAP POS supports for your authority.",
+              "Balochistan collects sales tax on services through the Balochistan Revenue Authority, so restaurants, hotels and similar services there answer to that authority, not to PRA. Shops that sell goods report to FBR, and [Tier-1 retailer](/fbr-pos-integration-guide)s must integrate with FBR's system. The rules and forms differ by province, so ask your tax consultant which receipt format your business needs.",
               "ZAP POS prints FBR's invoice number and QR code on the receipt, since it holds an [FBR integrator licence](/fbr-invoicing), and applies the tax rate you set for each way of paying. This is a summary, not tax advice, so confirm your own obligations with a tax consultant."
             ]
           },
           {
             "h": "How Quetta shops actually work",
             "p": [
-              "Internet in many parts of Quetta can be slow or drop, so billing that depends on the internet is risky. A POS that bills from the shop's own computer and syncs later keeps the counter moving."
+              "Quetta shops are often long-running family businesses, and many sell by weight: dry fruit, spices, tea and grain. The cashier needs to enter a weight such as 1.250 kg and see the right price at once, with no calculator. ZAP POS takes quantities to three decimal places, so a loose item sells by weight as easily as by piece.",
+              "Some owners have a shop here and another in a different city. Each branch runs its own main PC, so one shop's problem does not stop the other, and the Brand plan adds one place to see every branch."
+            ]
+          },
+          {
+            "h": "Which Quetta shops use what",
+            "p": [
+              "Dry fruit and grocery stores sell loose items by weight and see what is running out. Cloth and garment shops keep stock by size and colour and print a barcode tag for each. Mobile and electronics shops give each model and colour its own barcode. Pharmacies check expiry before a medicine reaches the bill. Restaurants and bakeries send each order to the right kitchen printer."
             ]
           },
           {
             "h": "What to check before you choose in Quetta",
             "p": [
-              "Ask the vendor to bill with the router off, and to show the bill reaching the report later.",
-              "Check which tax authority applies to you. Balochistan has its own revenue authority for services. Ask what the vendor supports for it before you buy.",
-              "Ask what hardware you need: a Windows PC, a thermal printer and a USB scanner.",
-              "We set up every shop with the owner over WhatsApp, so distance is not a problem."
+              "Ask a cashier to sell an item by weight during the demo, and check that the price is right to the paisa.",
+              "Because we set up every shop over WhatsApp, nobody has to travel to your shop. Ask how setup works for you, and what a new branch costs.",
+              "Check that the receipt prints your NTN and tax office, and that FBR numbers appear if you need them.",
+              "A PC on a UPS keeps billing when the power goes; one without a UPS switches off with the power. Switch the router off during the demo and make a bill, so you see it yourself.",
+              "The Dukaan plan is Rs 3,499 a month for one shop and one counter, with a free trial."
             ]
           }
         ],
         "urdu": {
           "title": "Urdu mein · اردو میں",
-          "roman": "Quetta mein internet kamzor ho ya band ho to bhi billing jari rakhne ke liye ZAP POS dukaan ke apne computer par chalta hai aur baad mein sync karta hai.",
-          "ur": "کوئٹہ میں انٹرنیٹ کمزور ہو یا بند ہو تو بھی بلنگ جاری رکھنے کے لیے زیپ پوس دکان کے اپنے کمپیوٹر پر چلتا ہے اور بعد میں سنک کرتا ہے۔"
+          "roman": "Quetta ki dukaanon ke liye wazan ke hisaab se bikri, offline billing, aur FBR receipts. Jinnah Road, Liaquat Bazaar, Sariab Road aur Zarghoon Road ki dukaanon ke liye, owner ke saath WhatsApp par setup.",
+          "ur": "کوئٹہ کی دکانوں کے لیے وزن کے حساب سے فروخت، آف لائن بلنگ، اور ایف بی آر رسیدیں۔ جناح روڈ، لیاقت بازار، سریاب روڈ اور زرغون روڈ کی دکانوں کے لیے، مالک کے ساتھ واٹس ایپ پر سیٹ اپ۔"
         },
-        "noindex": true,
         "related": [
           "kiryana-store-pos",
           "mobile-accessories-shop-pos",
