@@ -2,6 +2,11 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-02: Search descriptions shortened, listing links added to structured data
+- Seven page descriptions (`fbr-invoicing`, the four city pages, `daily-cash-closing-shop`, `zap-pos-customers`) were 167 to 188 characters; Google cuts at about 160. Each is now 160 or less, same meaning, in `landing-content.json`.
+- `index.html`: the Organization `sameAs` list now also has the live Toolradar and TechnologyCounter pages for ZAP POS.
+- No layout, price or page-count change. The four city pages stay noindex (unchanged).
+
 ## 2026-11-29: "Our customers" page (Quick ADD and Hira)
 - New page `/zap-pos-customers` (pages.items, after "about"; footer Help link; share image; sitemap 49 → 50). It says who bought what, with the owner's confirmation that both customers agreed: each saw a live demo in person and bought Brand yearly for two branches. No quotes, ratings, sales figures or photos (owner: no pictures, for privacy); a line on the page says it is not a review. Follows rule 2 (no invented reviews): add a customer's own words, named, only when they share them.
 - Files: `landing-content.json`, `public/og/zap-pos-customers.jpg`, docs.
