@@ -2,6 +2,9 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-02: Byline back to "the ZAP POS team"
+- Owner decision: the guide byline names the team, not a person. `pages.author` was removed from `landing-content.json`; the code that shows a name and writes a `Person` author stays, and is used again if `pages.author` is filled in the admin.
+
 ## 2026-12-02: Founder byline on guide pages, six long titles shortened
 - Guide pages said "By the ZAP POS team" and named the company as author in Google data. They now show the founder (Muneeb Akhtar, Founder, ZAP POS) in the byline and as a `Person` author in the Article data, which gives Google a real author. Text lives in `pages.author` in `landing-content.json` (editable in admin → Extra pages); if it is empty the old "ZAP POS team" wording is used.
 - Titles over 60 characters were shortened so Google does not cut them: the four city pages (dropped "FBR Ready"), `fbr-invoicing` and `daily-cash-closing-shop`.
