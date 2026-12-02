@@ -2,6 +2,11 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-02: Founder byline on guide pages, six long titles shortened
+- Guide pages said "By the ZAP POS team" and named the company as author in Google data. They now show the founder (Muneeb Akhtar, Founder, ZAP POS) in the byline and as a `Person` author in the Article data, which gives Google a real author. Text lives in `pages.author` in `landing-content.json` (editable in admin → Extra pages); if it is empty the old "ZAP POS team" wording is used.
+- Titles over 60 characters were shortened so Google does not cut them: the four city pages (dropped "FBR Ready"), `fbr-invoicing` and `daily-cash-closing-shop`.
+- Files: `landing-content.json`, `scripts/prerender.mjs`, `components/InfoPage.jsx`, `admin/sections.js`.
+
 ## 2026-12-02: Multan, Sialkot, Gujranwala and Quetta pages written out and opened to Google
 - The four city pages were short (about 280 words) and marked `noindex`. Each now has its own text of about 460 to 500 words: real local markets, the shops found there, the tax authority (PRA in Punjab, the Balochistan Revenue Authority for Quetta services, FBR for shops that sell goods), a "which shops use what" section, a buyer's checklist, five FAQs and an Urdu card. Sialkot is about sizes and colours, Gujranwala about kitchen printers and barcodes, Quetta about selling by weight (quantities carry three decimals), Multan about family shops moving from paper.
 - Only facts the site already states about ZAP POS are used (offline billing, FBR number and QR, kitchen printers, barcodes per size and colour, Rs 3,499 and Rs 8,999 plans, WhatsApp setup). No reviews, customer names or numbers were invented.

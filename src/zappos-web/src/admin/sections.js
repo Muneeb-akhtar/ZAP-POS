@@ -67,6 +67,7 @@ const LABELS = {
   showPricing: 'Show the plans (Pricing section)',
   showDownload: 'Show the download box',
   solvedLine: 'Line under the problems',
+  author: 'Name and role shown in the byline of guide pages and in Google structured data',
   relatedTitle: 'Title above the links to other pages',
   groups: 'Link columns',
   article: 'Article sections (guides)',
