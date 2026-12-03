@@ -2,6 +2,10 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-04: Muneeb Khan and Sohaib Awan reviews added to the Google data
+- Owner confirmed the two remaining Google reviews on the page are real, so they join the `Review` list in `index.html` (4 ratings, 5 of 5). A fifth is added only with its exact text and name from a real Google review.
+- Files: `index.html`, `CLAUDE.md`.
+
 ## 2026-12-04: Review stars in Google data, from the two paying customers
 - Owner request: add real reviews to structured data (Mint POS shows stars in Google results). The home page `SoftwareApplication` JSON-LD in `index.html` now has `aggregateRating` (5 of 5, 2 ratings) and the two `Review`s from paying Brand customers Quick ADD and Hira Akhtar, word for word as shown on the page and on Google Maps. Muneeb Khan's and Sohaib Awan's reviews stay on the page but are not marked up: earlier notes say the first Maps reviews came from accounts close to the owner, and the owner did not confirm they are independent customers. Google may or may not show stars; it decides.
 - Files: `index.html`, `CLAUDE.md`.
