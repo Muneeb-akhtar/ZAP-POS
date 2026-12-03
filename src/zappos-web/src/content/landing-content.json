@@ -946,6 +946,10 @@
             "href": "/branch-stock-transfer"
           },
           {
+            "label": "Owner app",
+            "href": "/pos-mobile-app"
+          },
+          {
             "label": "Printers & scanners",
             "href": "/pos-hardware"
           },
@@ -5517,7 +5521,8 @@
           "multi-branch-pos",
           "about",
           "download",
-          "plans"
+          "plans",
+          "pos-mobile-app"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
@@ -5843,7 +5848,8 @@
           "clothing-store-pos",
           "pos-software-lahore",
           "plans",
-          "how-it-works"
+          "how-it-works",
+          "pos-mobile-app"
         ]
       },
       {
@@ -5947,6 +5953,130 @@
           "shoe-store-pos",
           "plans",
           "how-it-works"
+        ]
+      },
+      {
+        "slug": "pos-mobile-app",
+        "menu": "Owner app",
+        "icon": "phone",
+        "seoTitle": "POS Mobile App for Shop Owners in Pakistan | ZAP POS",
+        "seoDescription": "ZAP POS owner app for Android and iPhone: see every branch's sales, stock, customers and cash on your phone, and manage products and shifts from anywhere.",
+        "kicker": "Owner app · Android & iPhone",
+        "title": "Your shop on your phone.",
+        "titleHighlight": "Every branch, live.",
+        "description": "The ZAP POS owner app shows today's sales of every branch, what is running low and who owes you, and lets you add products, record purchases and open or close a shift from your phone. It installs from zappos.pk/account in under a minute.",
+        "stats": [
+          {
+            "value": "Android",
+            "label": "and iPhone"
+          },
+          {
+            "value": "Every branch",
+            "label": "in one app"
+          },
+          {
+            "value": "Same login",
+            "label": "as ZAP POS"
+          },
+          {
+            "value": "1 minute",
+            "label": "to install"
+          }
+        ],
+        "shortLabel": "Short answer",
+        "shortAnswer": "Yes, ZAP POS has an owner app for Android and iPhone. You install it from zappos.pk/account (it is not in the Play Store or App Store yet) and sign in with your ZAP POS login. It shows each branch's sales, bills, cash, stock and customers, and you can manage products, purchases and shifts from it.",
+        "urdu": {
+          "title": "Mukhtasar jawab",
+          "roman": "Haan, ZAP POS ki owner app Android aur iPhone dono par chalti hai. Phone par zappos.pk/account kholein, login karein aur app install kar lein. Har branch ki aaj ki sale, stock, customers aur cash aap ke phone par.",
+          "ur": "جی ہاں، زیپ پوس کی اونر ایپ اینڈرائیڈ اور آئی فون دونوں پر چلتی ہے۔ فون پر zappos.pk/account کھولیں، لاگ ان کریں اور ایپ انسٹال کر لیں۔ ہر برانچ کی آج کی سیل، اسٹاک، کسٹمرز اور کیش آپ کے فون پر۔"
+        },
+        "problemsTitle": "Why owners want it",
+        "problems": [
+          "You have to call the shop to ask how much was sold today.",
+          "You find out an item ran out only when a customer asks for it.",
+          "You can't tell which branch is doing well without visiting.",
+          "Adding a new product means going to the counter PC."
+        ],
+        "solvedLine": "The owner app answers all of these from your pocket.",
+        "featuresTitle": "What you can do in the app",
+        "features": [
+          {
+            "icon": "chart",
+            "title": "Today's sales, in plain words",
+            "text": "Today's total, bills, cash, refunds, discounts and cancelled bills, compared with the same day last week, plus the last 7 days."
+          },
+          {
+            "icon": "server",
+            "title": "Every branch, side by side",
+            "text": "A ranked list of your branches. Tap one to see its day, its top sellers and what is running low."
+          },
+          {
+            "icon": "box",
+            "title": "Stock at a glance",
+            "text": "Items out of stock or running low across all branches, and stock transfers that are on the way."
+          },
+          {
+            "icon": "tag",
+            "title": "Products and categories",
+            "text": "Add or edit products and categories from your phone; the counters pick up the change."
+          },
+          {
+            "icon": "id",
+            "title": "Customers, suppliers and ledger",
+            "text": "See who owes you and whom you owe, and record purchases from suppliers."
+          },
+          {
+            "icon": "lock",
+            "title": "Open or close a shift",
+            "text": "Open or close a counter's shift from the app. Someone still counts the cash at the counter."
+          }
+        ],
+        "stepsTitle": "Installing it",
+        "steps": [
+          {
+            "title": "Open zappos.pk/account on your phone",
+            "text": "Use Chrome on Android or Safari on iPhone."
+          },
+          {
+            "title": "Sign in",
+            "text": "Use the same login as your ZAP POS on the shop PC."
+          },
+          {
+            "title": "Add it to your home screen",
+            "text": "Android: tap Install app. iPhone: tap Share, then Add to Home Screen. It opens like any other app."
+          }
+        ],
+        "faqTitle": "Owner app questions",
+        "faq": [
+          {
+            "q": "Is the ZAP POS app in the Play Store or App Store?",
+            "a": "Not yet. It installs straight from zappos.pk/account on your phone and works like a normal app on the home screen."
+          },
+          {
+            "q": "Does the shop need internet for the app to show sales?",
+            "a": "The counters keep billing without internet. Each branch's main PC sends its figures whenever it has internet, so the app shows the latest figures it has received."
+          },
+          {
+            "q": "Which plan includes the owner app?",
+            "a": "The owner app is part of the Brand plan, which is priced per branch, and of the Enterprise plan for 4 or more branches. See the plans page for prices."
+          },
+          {
+            "q": "Can my staff see the owner app?",
+            "a": "Only someone who signs in with the owner's ZAP POS login sees the shop in the app. Cashiers use their own logins on the counter."
+          },
+          {
+            "q": "Does it work on a computer?",
+            "a": "The phone app installs on phones only. On a computer, open zappos.pk/account in the browser to see the same figures."
+          }
+        ],
+        "ctaTitle": "Want to see your shop from your phone?",
+        "ctaText": "Book a free demo and we will set up ZAP POS and the owner app with you.",
+        "related": [
+          "multi-branch-pos",
+          "how-it-works",
+          "branch-stock-transfer",
+          "daily-cash-closing-shop",
+          "plans"
         ]
       },
       {

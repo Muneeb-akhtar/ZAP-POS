@@ -2,6 +2,11 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-04: Owner app page (/pos-mobile-app)
+- Owner request: the owner app was mentioned across the site but had no page of its own, so Google had nothing to rank for "POS mobile app" searches (Mint POS has a Play Store app). New `pages.items` entry `pos-mobile-app`: what the app shows (sales, branches, stock, products, customers, suppliers, ledger, purchases, shifts), how to install it from zappos.pk/account, and FAQ. It says plainly the app is not in the Play Store or App Store yet and is part of the Brand and Enterprise plans (as `pricing` says).
+- Linked from the footer "ZAP POS" group and the `related` lists of `multi-branch-pos` and `how-it-works`.
+- Files: `content/landing-content.json`.
+
 ## 2026-12-04: Free sales tax calculator page (/sales-tax-calculator)
 - New tool page meant to earn backlinks: a free Pakistan sales tax calculator. It adds tax to a price, or takes it out of a price that already includes it, at 18% (standard federal rate on goods) or any rate typed in, with a switch for the extra 4% tax on supplies to unregistered buyers. It runs in the browser only; nothing is stored or sent.
 - It is a normal `pages.items` entry (slug `sales-tax-calculator`) with a new optional `calculator` block (words, rates, `extraRate`), so it gets its own head tags, sitemap entry, FAQPage/Article data and llms.txt line from prerender. Linked from the footer "Explore" group and from the `related` lists of `fbr-invoicing` and `fbr-pos-integration-guide`.
