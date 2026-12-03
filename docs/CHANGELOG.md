@@ -4,7 +4,7 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 ## 2026-12-04: Free sales tax calculator page (/sales-tax-calculator)
 - New tool page meant to earn backlinks: a free Pakistan sales tax calculator. It adds tax to a price, or takes it out of a price that already includes it, at 18% (standard federal rate on goods) or any rate typed in, with a switch for the extra 4% tax on supplies to unregistered buyers. It runs in the browser only; nothing is stored or sent.
-- It is a normal `pages.items` entry (slug `sales-tax-calculator`) with a new optional `calculator` block (words, rates, `extraRate`), so it gets its own head tags, sitemap entry, FAQPage/Article data and llms.txt line from prerender. Linked from the footer "Explore" group and from `fbr-invoicing` related pages only through its own `related` list.
+- It is a normal `pages.items` entry (slug `sales-tax-calculator`) with a new optional `calculator` block (words, rates, `extraRate`), so it gets its own head tags, sitemap entry, FAQPage/Article data and llms.txt line from prerender. Linked from the footer "Explore" group and from the `related` lists of `fbr-invoicing` and `fbr-pos-integration-guide`.
 - Rates checked against FBR and press reports of the 2025-26 and 2026 framework (18% standard; extra 4% for unregistered buyers). Text tells readers to confirm their own case.
 - Files: `components/TaxCalculator.jsx` (new), `components/InfoPage.jsx`, `content/landing-content.json`, `styles.css` (block "Sales tax calculator"), `admin/sections.js`.
 
