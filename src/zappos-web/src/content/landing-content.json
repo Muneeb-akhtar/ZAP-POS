@@ -1114,6 +1114,26 @@
             "href": "/zap-pos-vs-nosh"
           },
           {
+            "label": "ZAP POS vs Candela RMS",
+            "href": "/zap-pos-vs-candela-rms"
+          },
+          {
+            "label": "ZAP POS vs Corn POS",
+            "href": "/zap-pos-vs-corn-pos"
+          },
+          {
+            "label": "ZAP POS vs Hulm POS",
+            "href": "/zap-pos-vs-hulm"
+          },
+          {
+            "label": "ZAP POS vs Foodnerd",
+            "href": "/zap-pos-vs-foodnerd"
+          },
+          {
+            "label": "ZAP POS vs CISePOS",
+            "href": "/zap-pos-vs-cisepos"
+          },
+          {
             "label": "Cloud vs offline POS",
             "href": "/cloud-pos-vs-offline-pos"
           }
@@ -1968,7 +1988,8 @@
           "kiryana-store-pos",
           "multi-branch-pos",
           "pos-software-islamabad",
-          "pos-software-lahore"
+          "pos-software-lahore",
+          "zap-pos-vs-hulm"
         ]
       },
       {
@@ -2074,7 +2095,9 @@
           "bakery-pos",
           "pos-software-lahore",
           "pos-software-islamabad",
-          "zap-pos-vs-nosh"
+          "zap-pos-vs-nosh",
+          "zap-pos-vs-corn-pos",
+          "zap-pos-vs-foodnerd"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
@@ -2536,7 +2559,8 @@
           "barcode-system-for-your-shop",
           "multi-branch-pos",
           "pos-software-faisalabad",
-          "pos-software-lahore"
+          "pos-software-lahore",
+          "zap-pos-vs-candela-rms"
         ]
       },
       {
@@ -3918,7 +3942,9 @@
           "fbr-pos-integration-guide",
           "what-is-pos-software",
           "about",
-          "pos-software-price-pakistan"
+          "pos-software-price-pakistan",
+          "zap-pos-vs-hulm",
+          "zap-pos-vs-candela-rms"
         ]
       },
       {
@@ -5155,6 +5181,473 @@
           "restaurant-pos",
           "zap-pos-vs-oscar-pos",
           "zap-pos-vs-moneypex",
+          "pos-software-price-pakistan",
+          "offline-billing",
+          "plans",
+          "zap-pos-vs-corn-pos",
+          "zap-pos-vs-foodnerd"
+        ]
+      },
+      {
+        "slug": "zap-pos-vs-candela-rms",
+        "menu": "ZAP POS vs Candela RMS",
+        "icon": "receipt",
+        "seoTitle": "ZAP POS vs Candela RMS: Honest Comparison (2026)",
+        "seoDescription": "ZAP POS and Candela RMS compared on how they run, offline billing, FBR, branches and price, from public pages checked on 4 Dec 2026.",
+        "kicker": "Comparison",
+        "title": "ZAP POS vs Candela RMS,",
+        "titleHighlight": "which fits your shop?",
+        "description": "Candela RMS is one of Pakistan's oldest retail systems, from LumenSoft in Lahore, with strong size and colour features, a manufacturing module and Urdu and Arabic screens. ZAP POS is a newer offline-first POS with FBR invoicing and an owner app. Here is the side-by-side.",
+        "shortAnswer": "Candela RMS, by LumenSoft Technologies of Lahore, is a long-established POS and inventory system for retail, with size-and-colour features for apparel and footwear, a garment manufacturing module and Urdu and Arabic screens; its prices are not published. ZAP POS runs on your own Windows PCs, bills when the internet drops, prints FBR invoices and costs from Rs 3,499 a month. A large apparel group with production may lean to Candela; a shop that wants a simple monthly plan may lean to ZAP POS.",
+        "compare": {
+          "title": "Side by side",
+          "columns": [
+            "ZAP POS",
+            "Candela RMS"
+          ],
+          "rows": [
+            {
+              "f": "Company",
+              "a": "ZAP POS, made in Pakistan.",
+              "b": "LumenSoft Technologies, Lahore. Its site says 25 years in retail software."
+            },
+            {
+              "f": "How it runs",
+              "a": "Installed on your own Windows PCs. One main PC per branch holds the data; counters bill through it over your shop network.",
+              "b": "Downloadable retail software with a free version to try, according to its site. Other listings mention a cloud server option for multi-store data."
+            },
+            {
+              "f": "Billing when the internet drops",
+              "a": "Yes. The internet is never needed to make a bill; bills are sent when it returns. If the main PC goes off, counters keep billing on their own for a few hours.",
+              "b": "Not stated on the home page we read."
+            },
+            {
+              "f": "Clothing and shoes",
+              "a": "Each size and colour is its own item with its own barcode and stock.",
+              "b": "Strong focus: size and colour matrix, assortment replenishment and cut-sizes for apparel and footwear."
+            },
+            {
+              "f": "Extras",
+              "a": "Owner app on Android and iPhone; stock transfers between branches.",
+              "b": "Garment manufacturing module, business intelligence, Urdu and Arabic interface, e-commerce and accounting integrations."
+            },
+            {
+              "f": "FBR",
+              "a": "FBR and PRA invoicing built in; the receipt prints FBR's invoice number and QR code.",
+              "b": "Not stated on the home page we read."
+            },
+            {
+              "f": "Price",
+              "a": "Dukaan Rs 3,499 a month (1 shop, 1 counter). Brand Rs 8,999 a month per branch, unlimited counters. Enterprise custom. Free trial.",
+              "b": "Not published on the pages we read; a free version can be downloaded."
+            }
+          ],
+          "note": "Checked on 4 December 2026 from candelarms.com (home page) and directory listings of Candela RMS. Where a page does not say, we write that it is not stated, not that it is missing. Confirm with each company before you decide."
+        },
+        "published": "2026-12-04",
+        "article": [
+          {
+            "h": "Who each one suits",
+            "p": [
+              "Candela RMS has a long history with Pakistani retail chains, especially fashion and footwear, and adds manufacturing, business intelligence and Urdu or Arabic screens. It suits a group that wants one long-term system from shop floor to factory and is ready for a quote-based price.",
+              "ZAP POS suits a shop or small chain that wants a clear monthly price in rupees, every counter billing from its own network when the internet drops, FBR receipts and an owner app on the phone. Ask both for a demo with the router switched off."
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "Is Candela RMS free?",
+            "a": "Its site offers a free version to download and try. Prices for the full system are not published on the pages we read, so ask LumenSoft for a quote."
+          },
+          {
+            "q": "Which is better for a clothing store?",
+            "a": "Both handle sizes and colours. Candela adds assortment replenishment and a manufacturing module; ZAP POS adds offline counters, FBR receipts and a fixed monthly price."
+          },
+          {
+            "q": "Does ZAP POS have an Urdu interface?",
+            "a": "Not yet. The ZAP POS screens are in English; an Urdu interface is planned."
+          },
+          {
+            "q": "How do I compare them fairly?",
+            "a": "Ask each for the yearly total for your counters and branches, and a demo with the internet switched off."
+          }
+        ],
+        "ctaTitle": "See ZAP POS with the router off",
+        "ctaText": "Book a free demo and compare it with whatever you are using now.",
+        "related": [
+          "clothing-store-pos",
+          "shoe-store-pos",
+          "zap-pos-vs-oscar-pos",
+          "pos-software-price-pakistan",
+          "multi-branch-pos",
+          "plans"
+        ]
+      },
+      {
+        "slug": "zap-pos-vs-corn-pos",
+        "menu": "ZAP POS vs Corn POS",
+        "icon": "receipt",
+        "seoTitle": "ZAP POS vs Corn POS: Honest Comparison (2026)",
+        "seoDescription": "ZAP POS and Corn POS compared on how they run, offline billing, FBR, branches and price, from public pages checked on 4 Dec 2026.",
+        "kicker": "Comparison",
+        "title": "ZAP POS vs Corn POS,",
+        "titleHighlight": "which fits your shop?",
+        "description": "Corn POS is a cloud-based POS from Pakistan, mostly for restaurants, with tablet order booking, recipes, loyalty and a white-label ordering app. ZAP POS runs on your own PCs and keeps billing when the internet drops. Here is the side-by-side.",
+        "shortAnswer": "Corn POS is a cloud-based point of sale from Pakistan, focused on restaurants and also used by retail, with tablet order booking, recipe management, loyalty points, rider tracking and a white-label app; its prices are not published on the pages we read. ZAP POS runs on your own Windows PCs, bills offline, prints FBR invoices and kitchen tickets per station, from Rs 3,499 a month.",
+        "compare": {
+          "title": "Side by side",
+          "columns": [
+            "ZAP POS",
+            "Corn POS"
+          ],
+          "rows": [
+            {
+              "f": "Made for",
+              "a": "Shops, pharmacies, supermarkets and restaurants.",
+              "b": "Mainly restaurants and cafes; its site also has pages for clothing, meat shops and houseware."
+            },
+            {
+              "f": "How it runs",
+              "a": "Installed on your own Windows PCs. One main PC per branch holds the data; counters bill through it over your shop network.",
+              "b": "Cloud-based, according to its site, with centralized management for all outlets."
+            },
+            {
+              "f": "Billing when the internet drops",
+              "a": "Yes. The internet is never needed to make a bill; bills are sent when it returns. If the main PC goes off, counters keep billing on their own for a few hours.",
+              "b": "Not stated on the pages we read."
+            },
+            {
+              "f": "Restaurant tools",
+              "a": "Tables, takeaway and delivery bills; kitchen tickets print at each station's printer.",
+              "b": "Order booking on Android tablet or iPad, table and reservation management, recipe management, rider tracking."
+            },
+            {
+              "f": "Ordering and loyalty",
+              "a": "No online ordering or loyalty points.",
+              "b": "White-label Android and iPhone app, orders from your website or app straight to the POS, loyalty and reward points."
+            },
+            {
+              "f": "FBR",
+              "a": "FBR and PRA invoicing built in; the receipt prints FBR's invoice number and QR code.",
+              "b": "Its site lists tax options and mentions tax compliance."
+            },
+            {
+              "f": "Price",
+              "a": "Dukaan Rs 3,499 a month (1 shop, 1 counter). Brand Rs 8,999 a month per branch, unlimited counters. Enterprise custom. Free trial.",
+              "b": "Not published on the pages we read. A directory listing shows a 7-day trial."
+            }
+          ],
+          "note": "Checked on 4 December 2026 from cornpos.com pages and its directory listings. Where a page does not say, we write that it is not stated, not that it is missing. Confirm with each company before you decide."
+        },
+        "published": "2026-12-04",
+        "article": [
+          {
+            "h": "Who each one suits",
+            "p": [
+              "Corn POS suits a restaurant that wants a cloud system with tablet ordering, its own branded ordering app, loyalty points and rider tracking.",
+              "ZAP POS suits a shop or restaurant that wants every counter to keep billing from its own computers when the internet drops, with FBR receipts, printed kitchen tickets and retail features like barcodes, stock and ledgers."
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "Is Corn POS cloud-based?",
+            "a": "Yes, its site describes it as a cloud-based POS. Ask what happens to billing when the internet drops."
+          },
+          {
+            "q": "Does ZAP POS have tablet ordering for waiters?",
+            "a": "No. ZAP POS bills from Windows counters, with tables, takeaway and delivery bills and kitchen tickets per station."
+          },
+          {
+            "q": "Which costs less?",
+            "a": "Corn POS does not publish prices on the pages we read. ZAP POS starts at Rs 3,499 a month. Ask both for a yearly total."
+          },
+          {
+            "q": "Can I try both?",
+            "a": "ZAP POS has a free trial, and a directory listing shows a 7-day trial for Corn POS."
+          }
+        ],
+        "ctaTitle": "See ZAP POS with the router off",
+        "ctaText": "Book a free demo and compare it with whatever you are using now.",
+        "related": [
+          "restaurant-pos",
+          "zap-pos-vs-nosh",
+          "zap-pos-vs-foodnerd",
+          "offline-billing",
+          "pos-software-price-pakistan",
+          "plans"
+        ]
+      },
+      {
+        "slug": "zap-pos-vs-hulm",
+        "menu": "ZAP POS vs Hulm POS",
+        "icon": "receipt",
+        "seoTitle": "ZAP POS vs Hulm POS: Honest Comparison (2026)",
+        "seoDescription": "ZAP POS and Hulm POS compared on how they run, offline billing, FBR, branches and price, from public pages checked on 4 Dec 2026.",
+        "kicker": "Comparison",
+        "title": "ZAP POS vs Hulm POS,",
+        "titleHighlight": "which fits your shop?",
+        "description": "Hulm POS is a cloud POS from Pakistan with retail, pharmacy and restaurant editions, priced per user. ZAP POS runs on your own PCs with plans priced per shop or per branch. Here is the side-by-side.",
+        "shortAnswer": "Hulm POS is cloud-based POS software from Pakistan with editions for retail, pharmacies and restaurants, FBR-integrated invoices, multi-branch and offline billing with cloud sync, from PKR 2,500 a month per user with a 14-day trial. ZAP POS runs on your own Windows PCs and is priced per shop or branch, not per user: Rs 3,499 a month for one shop and one counter, or Rs 8,999 a month per branch with unlimited counters.",
+        "compare": {
+          "title": "Side by side",
+          "columns": [
+            "ZAP POS",
+            "Hulm POS"
+          ],
+          "rows": [
+            {
+              "f": "How it runs",
+              "a": "Installed on your own Windows PCs. One main PC per branch holds the data; counters bill through it over your shop network.",
+              "b": "Cloud-based, according to its site, with offline billing and automatic cloud sync."
+            },
+            {
+              "f": "Billing when the internet drops",
+              "a": "Yes. The internet is never needed to make a bill; bills are sent when it returns. If the main PC goes off, counters keep billing on their own for a few hours.",
+              "b": "Its site lists offline billing with auto cloud-sync."
+            },
+            {
+              "f": "Editions",
+              "a": "One system for shops, pharmacies, supermarkets and restaurants.",
+              "b": "Separate retail, pharmacy and restaurant editions."
+            },
+            {
+              "f": "Tax",
+              "a": "FBR and PRA invoicing built in; the receipt prints FBR's invoice number and QR code.",
+              "b": "FBR-integrated invoices; its site also explains SRB and PRA integration."
+            },
+            {
+              "f": "Several branches",
+              "a": "Each branch runs its own main PC, so one branch's problem does not stop the others. Brand plan adds the multi-branch dashboard, stock transfers and the owner app.",
+              "b": "Centralized multi-branch with live stock across locations."
+            },
+            {
+              "f": "Price",
+              "a": "Dukaan Rs 3,499 a month (1 shop, 1 counter). Brand Rs 8,999 a month per branch, unlimited counters. Enterprise custom. Free trial.",
+              "b": "From PKR 2,500 a month per user, 14-day free trial. A directory listing says optional data migration is PKR 10,000 and training PKR 5,000."
+            }
+          ],
+          "note": "Checked on 4 December 2026 from hulmsolutions.com (home page) and its Slashdot listing. Where a page does not say, we write that it is not stated, not that it is missing. Confirm with each company before you decide."
+        },
+        "published": "2026-12-04",
+        "article": [
+          {
+            "h": "Per user or per shop?",
+            "p": [
+              "The biggest difference is how the price grows. Hulm is priced per user, so a shop with four cashiers pays four times the starting price. ZAP POS is priced per shop on Dukaan and per branch on Brand, with unlimited counters on Brand, so adding cashiers does not change the bill.",
+              "Work out the yearly total for your real number of cashiers, counters and branches before you choose."
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "How much does Hulm POS cost?",
+            "a": "Its site says plans start from PKR 2,500 a month per user, with a 14-day free trial."
+          },
+          {
+            "q": "Does Hulm POS work offline?",
+            "a": "Its site lists offline billing with auto cloud-sync. Ask for a demo with the router off."
+          },
+          {
+            "q": "Is ZAP POS priced per user?",
+            "a": "No. Dukaan is per shop (one counter) and Brand is per branch with unlimited counters and cashier logins."
+          },
+          {
+            "q": "Which is better for a pharmacy?",
+            "a": "Both cover pharmacies. Compare expiry and batch handling in a demo, and the yearly total for your cashiers."
+          }
+        ],
+        "ctaTitle": "See ZAP POS with the router off",
+        "ctaText": "Book a free demo and compare it with whatever you are using now.",
+        "related": [
+          "pharmacy-pos",
+          "zap-pos-vs-moneypex",
+          "zap-pos-vs-oscar-pos",
+          "pos-software-price-pakistan",
+          "multi-counter-pos",
+          "plans"
+        ]
+      },
+      {
+        "slug": "zap-pos-vs-foodnerd",
+        "menu": "ZAP POS vs Foodnerd",
+        "icon": "receipt",
+        "seoTitle": "ZAP POS vs Foodnerd: Honest Comparison (2026)",
+        "seoDescription": "ZAP POS and Foodnerd compared on how they run, offline billing, FBR, branches and price, from public pages checked on 4 Dec 2026.",
+        "kicker": "Comparison",
+        "title": "ZAP POS vs Foodnerd,",
+        "titleHighlight": "which fits your shop?",
+        "description": "Foodnerd is a cloud restaurant POS for Pakistan and Saudi Arabia with online order management and FBR integration. ZAP POS runs on your own PCs and keeps billing when the internet drops. Here is the side-by-side.",
+        "shortAnswer": "Foodnerd (POS Orderdock) is a cloud-based restaurant POS for Pakistan and Saudi Arabia with online order management, multi-language support and FBR integration, according to its App Store listing; prices are not published there. ZAP POS runs on your own Windows PCs for shops and restaurants, bills offline, prints FBR invoices and kitchen tickets per station, from Rs 3,499 a month.",
+        "compare": {
+          "title": "Side by side",
+          "columns": [
+            "ZAP POS",
+            "Foodnerd"
+          ],
+          "rows": [
+            {
+              "f": "Made for",
+              "a": "Shops, pharmacies, supermarkets and restaurants in Pakistan.",
+              "b": "Restaurants in Pakistan and Saudi Arabia."
+            },
+            {
+              "f": "How it runs",
+              "a": "Installed on your own Windows PCs. One main PC per branch holds the data; counters bill through it over your shop network.",
+              "b": "Cloud-based POS, with an iPad app (Orderdock)."
+            },
+            {
+              "f": "Billing when the internet drops",
+              "a": "Yes. The internet is never needed to make a bill; bills are sent when it returns. If the main PC goes off, counters keep billing on their own for a few hours.",
+              "b": "Not stated on the listing we read."
+            },
+            {
+              "f": "Online orders",
+              "a": "No online ordering; takeaway and delivery bills at the counter.",
+              "b": "Online order management is listed as a key feature."
+            },
+            {
+              "f": "Kitchen",
+              "a": "Kitchen tickets print at each station's printer, with a backup station.",
+              "b": "Kitchen order management is listed."
+            },
+            {
+              "f": "FBR",
+              "a": "FBR and PRA invoicing built in; the receipt prints FBR's invoice number and QR code.",
+              "b": "Says it is integrated with FBR."
+            },
+            {
+              "f": "Price",
+              "a": "Dukaan Rs 3,499 a month (1 shop, 1 counter). Brand Rs 8,999 a month per branch, unlimited counters. Enterprise custom. Free trial.",
+              "b": "Not published on the listing we read; directory listings show a free trial."
+            }
+          ],
+          "note": "Checked on 4 December 2026 from Foodnerd's App Store listing (OrderDock - Foodnerd) and directory listings. Where a page does not say, we write that it is not stated, not that it is missing. Confirm with each company before you decide."
+        },
+        "published": "2026-12-04",
+        "article": [
+          {
+            "h": "Who each one suits",
+            "p": [
+              "Foodnerd suits a restaurant that runs on an iPad and wants online orders and kitchen orders in one cloud system, especially one that also operates in Saudi Arabia.",
+              "ZAP POS suits a restaurant or shop that bills from Windows counters and needs billing to carry on when the internet drops, with FBR receipts and printed kitchen tickets."
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "Does Foodnerd work offline?",
+            "a": "Its App Store listing does not say. Ask for a demo with the internet switched off."
+          },
+          {
+            "q": "Does ZAP POS run on an iPad?",
+            "a": "No. The counters run on Windows PCs. The owner app runs on Android and iPhone."
+          },
+          {
+            "q": "Which is FBR integrated?",
+            "a": "Both say they integrate with FBR. ZAP POS prints FBR's invoice number and QR code on the receipt."
+          },
+          {
+            "q": "Can ZAP POS take online orders?",
+            "a": "No. If online ordering is central to your restaurant, look at a system built around it."
+          }
+        ],
+        "ctaTitle": "See ZAP POS with the router off",
+        "ctaText": "Book a free demo and compare it with whatever you are using now.",
+        "related": [
+          "restaurant-pos",
+          "zap-pos-vs-nosh",
+          "zap-pos-vs-corn-pos",
+          "fbr-invoicing",
+          "pos-software-price-pakistan",
+          "plans"
+        ]
+      },
+      {
+        "slug": "zap-pos-vs-cisepos",
+        "menu": "ZAP POS vs CISePOS",
+        "icon": "receipt",
+        "seoTitle": "ZAP POS vs CISePOS: Honest Comparison (2026)",
+        "seoDescription": "ZAP POS and CISePOS compared on how they run, offline billing, FBR, branches and price, from public pages checked on 4 Dec 2026.",
+        "kicker": "Comparison",
+        "title": "ZAP POS vs CISePOS,",
+        "titleHighlight": "which fits your shop?",
+        "description": "CISePOS is a cloud POS for single and multi-store businesses, with a dashboard app on iPhone and iPad. ZAP POS runs on your own PCs and keeps billing when the internet drops. Here is the side-by-side.",
+        "shortAnswer": "CISePOS is a cloud-based POS for single and multi-store retail and restaurants, with a CISePOS Dashboard app for iPhone and iPad; a directory lists it from $79 a month. ZAP POS runs on your own Windows PCs, bills when the internet drops, prints FBR invoices and costs from Rs 3,499 a month, with an owner app on Android and iPhone.",
+        "compare": {
+          "title": "Side by side",
+          "columns": [
+            "ZAP POS",
+            "CISePOS"
+          ],
+          "rows": [
+            {
+              "f": "How it runs",
+              "a": "Installed on your own Windows PCs. One main PC per branch holds the data; counters bill through it over your shop network.",
+              "b": "Cloud-based, according to directory listings."
+            },
+            {
+              "f": "Billing when the internet drops",
+              "a": "Yes. The internet is never needed to make a bill; bills are sent when it returns. If the main PC goes off, counters keep billing on their own for a few hours.",
+              "b": "Not stated on the listings we read."
+            },
+            {
+              "f": "Owner app",
+              "a": "Owner app on Android and iPhone: sales, branches, stock, customers, purchases and shifts.",
+              "b": "CISePOS Dashboard app for iPhone and iPad: sales by outlet, hot-selling items and categories."
+            },
+            {
+              "f": "Several branches",
+              "a": "Each branch runs its own main PC, so one branch's problem does not stop the others. Brand plan adds the multi-branch dashboard, stock transfers and the owner app.",
+              "b": "Built to manage single and multi-store operations from one dashboard."
+            },
+            {
+              "f": "FBR",
+              "a": "FBR and PRA invoicing built in; the receipt prints FBR's invoice number and QR code.",
+              "b": "Not stated on the listings we read."
+            },
+            {
+              "f": "Price",
+              "a": "Dukaan Rs 3,499 a month (1 shop, 1 counter). Brand Rs 8,999 a month per branch, unlimited counters. Enterprise custom. Free trial.",
+              "b": "From $79 a month according to a SoftwareSuggest listing; not checked on its own site."
+            }
+          ],
+          "note": "Checked on 4 December 2026 from the CISePOS Dashboard App Store listing and directory listings (G2, SoftwareSuggest); we could not read the company's own pricing page. Where a page does not say, we write that it is not stated, not that it is missing. Confirm with CISePOS before you decide."
+        },
+        "published": "2026-12-04",
+        "article": [
+          {
+            "h": "Who each one suits",
+            "p": [
+              "CISePOS suits a store or chain that wants a cloud system and checks its outlets from an iPhone or iPad dashboard.",
+              "ZAP POS suits a Pakistani shop or chain that needs counters to keep billing during internet drops, FBR receipts, and a price in rupees."
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "How much does CISePOS cost?",
+            "a": "A SoftwareSuggest listing shows a starting price of $79 a month. Ask CISePOS for a current quote in rupees."
+          },
+          {
+            "q": "Does CISePOS have a mobile app?",
+            "a": "Yes, the CISePOS Dashboard app for iPhone and iPad shows sales by outlet and top items."
+          },
+          {
+            "q": "Does ZAP POS have a mobile app?",
+            "a": "Yes, the ZAP POS owner app on Android and iPhone, installed from zappos.pk/account."
+          },
+          {
+            "q": "Is CISePOS FBR integrated?",
+            "a": "The listings we read do not say. Ask before you buy if you are on FBR's POS system."
+          }
+        ],
+        "ctaTitle": "See ZAP POS with the router off",
+        "ctaText": "Book a free demo and compare it with whatever you are using now.",
+        "related": [
+          "multi-branch-pos",
+          "pos-mobile-app",
+          "zap-pos-vs-oscar-pos",
           "pos-software-price-pakistan",
           "offline-billing",
           "plans"

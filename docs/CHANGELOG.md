@@ -2,6 +2,11 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-04: Five more comparison pages (Candela RMS, Corn POS, Hulm, Foodnerd, CISePOS)
+- Owner request: the rest of the comparisons Mint POS has. New `pages.items`: `zap-pos-vs-candela-rms`, `zap-pos-vs-corn-pos`, `zap-pos-vs-hulm`, `zap-pos-vs-foodnerd`, `zap-pos-vs-cisepos`, same shape as the other comparisons. Facts from each company's own site where reachable (candelarms.com, cornpos.com, hulmsolutions.com, Foodnerd's and CISePOS's App Store listings) and clearly labelled directory listings otherwise; "not stated" where a page does not say. LookPOS and Hisaab were skipped: too little public information (LookPOS) or not a POS (Hisaab.pk is accounting software).
+- Linked from the footer Compare group and the `related` lists of `restaurant-pos`, `clothing-store-pos`, `pharmacy-pos`, `zap-pos-vs-nosh` and `best-pos-software-pakistan`.
+- Files: `content/landing-content.json`.
+
 ## 2026-12-04: POS price guide and ZAP POS vs Nosh, first pages from the Mint POS study
 - Owner request: copy what works on mintpos.pk (studied today: ~200 URLs, 16 comparisons, price guide, feature pages, ~140 city × shop-type template pages, guides since April 2025). Template pages are not copied (Google's scaled-content rules); the gaps go to the weekly page task instead.
 - New guide `pos-software-price-pakistan`: published monthly prices of seven systems (Tier3, Nosh, Mint POS, ZAP POS, Amanat POS, HysabOne, Moneypex add-ons), each with its source and the check date, plus the hidden costs to ask about. New comparison `zap-pos-vs-nosh` from noshpk.com's home and pricing pages, read today.
