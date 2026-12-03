@@ -70,7 +70,7 @@ for (const p of merged.pages.items) {
         { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
         { '@type': 'ListItem', position: 2, name: p.menu, item: address },
       ] },
-      ...(p.article?.length ? [{ '@type': 'Article', headline: p.seoTitle, description: p.seoDescription, mainEntityOfPage: { '@id': `${address}#page` }, author: merged.pages.author?.name ? { '@type': 'Person', name: merged.pages.author.name, jobTitle: merged.pages.author.role, worksFor: { '@id': `${site}/#organization` } } : { '@id': `${site}/#organization` }, publisher: { '@id': `${site}/#organization` }, ...(p.published ? { datePublished: p.published } : {}) }] : []),
+      ...(p.article?.length ? [{ '@type': 'Article', headline: p.seoTitle, description: p.seoDescription, mainEntityOfPage: { '@id': `${address}#page` }, author: merged.pages.author?.name ? { '@type': 'Person', name: merged.pages.author.name, jobTitle: merged.pages.author.role, worksFor: { '@id': `${site}/#organization` } } : { '@id': `${site}/#organization` }, publisher: { '@id': `${site}/#organization` }, ...(p.published ? { datePublished: p.published } : {}), ...(p.updated ? { dateModified: p.updated } : {}) }] : []),
       ...(p.faq?.length ? [{ '@type': 'FAQPage', mainEntity: p.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
     ],
   }
@@ -119,8 +119,8 @@ for (const p of merged.pages.items) {
 
 // Sitemap: home + every inner page.
 const indexed = merged.pages.items.filter((p) => !p.noindex)
-// lastmod only where the page carries a real publish date; a made-up date would teach Google to ignore the field.
-const lastmod = new Map(indexed.filter((p) => p.published).map((p) => [`${site}/${p.slug}`, p.published]))
+// lastmod only where the page carries a real publish date (or `updated`, the day its content really changed); a made-up date would teach Google to ignore the field.
+const lastmod = new Map(indexed.filter((p) => p.published).map((p) => [`${site}/${p.slug}`, p.updated ?? p.published]))
 const urls = [`${site}/`, ...indexed.map((p) => `${site}/${p.slug}`)]
 await writeFile(resolve(root, 'dist/sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${u}</loc>${lastmod.get(u) ? `<lastmod>${lastmod.get(u)}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`)
 

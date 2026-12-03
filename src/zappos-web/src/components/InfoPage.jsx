@@ -140,7 +140,7 @@ export default function InfoPage({ page, pages, pricing, finalCta, brand, links,
       {page.article?.length > 0 && (
         <section className="ip-block">
           <article className="container ip-article">
-            {page.published && <p className="ip-byline">By {pages.author?.name ? `${pages.author.name}, ${pages.author.role}` : 'the ZAP POS team'} · Published <time dateTime={page.published}>{dateLabel(page.published)}</time></p>}
+            {page.published && <p className="ip-byline">By {pages.author?.name ? `${pages.author.name}, ${pages.author.role}` : 'the ZAP POS team'} · Published <time dateTime={page.published}>{dateLabel(page.published)}</time>{page.updated && <> · Updated <time dateTime={page.updated}>{dateLabel(page.updated)}</time></>}</p>}
             {page.article.map((sec) => (
               <div key={sec.h}>
                 <h2>{sec.h}</h2>

@@ -2,6 +2,12 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-04: "Best POS software in Pakistan" becomes a 16-system comparison; `updated` date on pages
+- Owner's Google screenshots ("best pos in pakistan", "top pos in pakistan", Lahore) show Mint POS ranking #1 with its home page and #3 with "Best POS Software in Pakistan 2026: 10 Systems Compared" (updated 3 days before), and other "N compared" list pages ranking too. Our `best-pos-software-pakistan` was a how-to-choose checklist. It now opens with 16 systems in a few lines each (ZAP POS marked "ours", Mint POS, and the 14 systems with a comparison page, built from those pages' sourced rows with a link to each), then keeps the 10-question checklist. New title "Best POS Software in Pakistan 2026: 16 Systems Compared".
+- New optional page field `updated` (date the content really changed): byline shows "Updated <date>", Article JSON-LD gets `dateModified`, and the sitemap `<lastmod>` uses it over `published`. Set only when content really changes.
+- Not copied: Mint's 5-star rating in results comes from review markup; we add ratings only from real reviews (CLAUDE.md rule 2).
+- Files: `content/landing-content.json`, `scripts/prerender.mjs`, `components/InfoPage.jsx`.
+
 ## 2026-12-04: More pages from keyword research: dukan ka hisab, billing software, title fixes
 - New Roman Urdu guide `dukan-ka-hisab-kaise-rakhein` (autocomplete: "dukan ka hisab kaise rakhe / rakhne wala app / kitab kaise kare") and product page `billing-software-pakistan` ("billing software in pakistan / for retail shop / supermarket billing software"). Linked from the footer and related lists.
 - `download` title now "POS Software Download for PC (Windows)" (searches: "pos software free download for pc"); `pharmacy-pos` title adds "Medical Store"; `what-is-pos-software` gets FAQs on the POS full form and what POS means at a bank.
