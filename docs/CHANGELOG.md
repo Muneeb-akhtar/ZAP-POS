@@ -2,6 +2,12 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-04: Guides from keyword research: FBR invoice verification and Tier-1 retailers
+- Owner request: pages for questions people really ask Google. Google autocomplete (gl=pk) shows big clusters with no page on the site: "fbr invoice verification / online / qr code / how to verify fbr pos invoice" and "tier 1 retailers fbr / list / definition / meaning in urdu".
+- New guides `fbr-invoice-verification` (Tax Asaan app steps and SMS 9966, from FBR's POS Invoice Verification page; what a shop should do when a check fails) and `tier-1-retailer-fbr` (section 2(43A) as revised by the Finance Act 2026: chains, AC malls/plazas, Rs 1.2m electricity, Rs 200m turnover, FBR-prescribed; not tax advice).
+- Linked from the footer next to the sales tax calculator and from the `related` lists of `fbr-invoicing` and `fbr-pos-integration-guide`.
+- Files: `content/landing-content.json`.
+
 ## 2026-12-04: Five more comparison pages (Candela RMS, Corn POS, Hulm, Foodnerd, CISePOS)
 - Owner request: the rest of the comparisons Mint POS has. New `pages.items`: `zap-pos-vs-candela-rms`, `zap-pos-vs-corn-pos`, `zap-pos-vs-hulm`, `zap-pos-vs-foodnerd`, `zap-pos-vs-cisepos`, same shape as the other comparisons. Facts from each company's own site where reachable (candelarms.com, cornpos.com, hulmsolutions.com, Foodnerd's and CISePOS's App Store listings) and clearly labelled directory listings otherwise; "not stated" where a page does not say. LookPOS and Hisaab were skipped: too little public information (LookPOS) or not a POS (Hisaab.pk is accounting software).
 - Linked from the footer Compare group and the `related` lists of `restaurant-pos`, `clothing-store-pos`, `pharmacy-pos`, `zap-pos-vs-nosh` and `best-pos-software-pakistan`.

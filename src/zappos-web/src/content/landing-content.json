@@ -975,6 +975,14 @@
             "href": "/sales-tax-calculator"
           },
           {
+            "label": "Verify an FBR invoice",
+            "href": "/fbr-invoice-verification"
+          },
+          {
+            "label": "Tier-1 retailers",
+            "href": "/tier-1-retailer-fbr"
+          },
+          {
             "label": "Plans",
             "href": "/plans"
           },
@@ -1395,7 +1403,9 @@
           "plans",
           "best-pos-software-pakistan",
           "pos-software-lahore",
-          "sales-tax-calculator"
+          "sales-tax-calculator",
+          "fbr-invoice-verification",
+          "tier-1-retailer-fbr"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
@@ -1511,7 +1521,9 @@
           "best-pos-software-pakistan",
           "cloud-pos-vs-offline-pos",
           "plans",
-          "sales-tax-calculator"
+          "sales-tax-calculator",
+          "tier-1-retailer-fbr",
+          "fbr-invoice-verification"
         ]
       },
       {
@@ -1618,6 +1630,180 @@
           "fbr-pos-integration-guide",
           "what-is-pos-software",
           "plans"
+        ]
+      },
+      {
+        "slug": "fbr-invoice-verification",
+        "menu": "Verify an FBR invoice",
+        "icon": "scan",
+        "seoTitle": "FBR Invoice Verification: Check a POS Receipt Online",
+        "seoDescription": "How to verify an FBR POS invoice: scan the QR code or enter the FBR invoice number in the Tax Asaan app, or SMS the number to 9966. Steps for shoppers and shops.",
+        "kicker": "Guide · for shoppers and shop owners",
+        "title": "How to verify an FBR invoice,",
+        "titleHighlight": "in under a minute.",
+        "description": "Every receipt from an FBR-integrated shop carries an FBR invoice number and a QR code. You can check that the sale really reached FBR with the Tax Asaan app or by SMS. Here are the steps, and what a shop owner should do if a customer's check fails.",
+        "shortLabel": "Short answer",
+        "shortAnswer": "To verify an FBR POS invoice, open FBR's Tax Asaan app, go to the FBR POS menu, tap Verify Invoice, then scan the QR code on the receipt or type the FBR invoice number. You can also send the FBR invoice number by SMS to 9966. The app tells you whether the invoice is verified.",
+        "urdu": {
+          "title": "Mukhtasar jawab",
+          "roman": "FBR invoice check karne ke liye Tax Asaan app kholein, FBR POS menu mein Verify Invoice dabayein, aur receipt ka QR code scan karein ya FBR invoice number likhein. Aap invoice number SMS kar ke 9966 par bhi bhej sakte hain.",
+          "ur": "ایف بی آر انوائس چیک کرنے کے لیے ٹیکس آسان ایپ کھولیں، ایف بی آر پی او ایس مینو میں ویریفائی انوائس دبائیں، اور رسید کا کیو آر کوڈ اسکین کریں یا ایف بی آر انوائس نمبر لکھیں۔ آپ انوائس نمبر ایس ایم ایس کر کے 9966 پر بھی بھیج سکتے ہیں۔"
+        },
+        "stepsTitle": "Verify in the Tax Asaan app",
+        "steps": [
+          {
+            "title": "Install Tax Asaan",
+            "text": "It is FBR's own app, on the Google Play Store and the Apple App Store. Register with your mobile number."
+          },
+          {
+            "title": "Open the FBR POS menu",
+            "text": "From the home screen, open the Point of Sale (FBR POS) section."
+          },
+          {
+            "title": "Tap Verify Invoice",
+            "text": "Scan the QR code printed on the receipt, or type the FBR invoice number printed next to it."
+          },
+          {
+            "title": "Read the result",
+            "text": "The app shows whether the invoice is verified or unverified."
+          }
+        ],
+        "published": "2026-12-04",
+        "article": [
+          {
+            "h": "Where to find the FBR invoice number",
+            "p": [
+              "On a receipt from an FBR-integrated shop, the FBR invoice number is printed near the bottom, next to a small square QR code and the FBR POS logo. It is a long number made of the shop's POS ID, the date and time, and a counter, so it looks different from the shop's own bill number.",
+              "If a receipt from a large shop has no FBR invoice number and no QR code, it was not reported to FBR."
+            ]
+          },
+          {
+            "h": "Verify by SMS",
+            "p": [
+              "If you do not have the app, send the FBR invoice number by SMS to 9966. FBR's own POS invoice verification page lists both ways: the Tax Asaan app and SMS to 9966."
+            ]
+          },
+          {
+            "h": "Why verify at all",
+            "p": [
+              "Verifying shows that the sales tax you paid is reported to FBR, not kept by the shop. FBR has also run a POS prize scheme for customers who verify receipts from integrated shops; check FBR's site for whether a draw is running."
+            ]
+          },
+          {
+            "h": "For shop owners: when a customer's check fails",
+            "p": [
+              "A failed check usually means the bill did not reach FBR, for example because the POS was not connected to FBR or the bill was printed without an FBR number. Your POS should show which bills were sent to FBR, which are still waiting and which failed, so you can resend them.",
+              "ZAP POS prints FBR's invoice number and QR code on the receipt and keeps a status for every bill sent to FBR: sent, waiting, unsure or failed, with the reason. See [FBR invoicing](/fbr-invoicing) for how it works."
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "How do I check if an FBR invoice is real?",
+            "a": "Scan its QR code or enter its FBR invoice number in the Tax Asaan app under FBR POS, Verify Invoice. You can also SMS the FBR invoice number to 9966."
+          },
+          {
+            "q": "What is the SMS number for FBR invoice verification?",
+            "a": "9966. Send the FBR invoice number printed on the receipt."
+          },
+          {
+            "q": "Can I verify an FBR invoice online without the app?",
+            "a": "FBR's verification page lists the Tax Asaan app and SMS to 9966 as the ways to verify a POS invoice."
+          },
+          {
+            "q": "My receipt has no QR code. What does that mean?",
+            "a": "The sale was not issued through FBR's POS system. A Tier-1 retailer is required to issue integrated invoices, so you can ask the shop for a proper receipt."
+          },
+          {
+            "q": "Does ZAP POS print the FBR QR code?",
+            "a": "Yes. ZAP POS prints FBR's invoice number and QR code on every reported bill, so customers can verify it."
+          }
+        ],
+        "ctaTitle": "Want FBR receipts your customers can verify?",
+        "ctaText": "Book a free demo and we will set up FBR invoicing on your counter.",
+        "related": [
+          "fbr-invoicing",
+          "fbr-pos-integration-guide",
+          "tier-1-retailer-fbr",
+          "sales-tax-calculator",
+          "pos-software-price-pakistan"
+        ]
+      },
+      {
+        "slug": "tier-1-retailer-fbr",
+        "menu": "Tier-1 retailers",
+        "icon": "layers",
+        "seoTitle": "Tier-1 Retailer FBR: Definition and Who Must Integrate",
+        "seoDescription": "Who is a Tier-1 retailer under Pakistan's Sales Tax Act after the Finance Act 2026: chains, malls, Rs 1.2 million electricity bills, Rs 200 million turnover.",
+        "kicker": "Guide · Sales Tax Act, section 2(43A)",
+        "title": "Are you a Tier-1 retailer?",
+        "titleHighlight": "Check the five tests.",
+        "description": "Tier-1 retailers must integrate their shops with FBR's POS system and issue receipts with an FBR invoice number and QR code. The Finance Act 2026 changed who counts. Here is the current definition in plain words.",
+        "shortLabel": "Short answer",
+        "shortAnswer": "Under section 2(43A) of the Sales Tax Act 1990, as amended by the Finance Act 2026, a Tier-1 retailer is one that is part of a national or international chain, is in an air-conditioned mall or plaza (not a kiosk), had electricity bills over Rs 1.2 million in the last 12 months, or has annual turnover over Rs 200 million, plus anyone FBR prescribes. Tier-1 retailers must integrate with FBR's POS system.",
+        "urdu": {
+          "title": "Mukhtasar jawab",
+          "roman": "Tier-1 retailer woh dukaan hai jo kisi chain ka hissa ho, AC mall ya plaza mein ho, jiska pichle 12 mahine ka bijli ka bill 12 lakh se zyada ho, ya jiski saalana sale 20 crore se zyada ho. Aisi dukaan ko FBR ke POS system se judna lazmi hai.",
+          "ur": "ٹیئر ون ریٹیلر وہ دکان ہے جو کسی چین کا حصہ ہو، اے سی مال یا پلازہ میں ہو، جس کا پچھلے بارہ مہینے کا بجلی کا بل بارہ لاکھ سے زیادہ ہو، یا جس کی سالانہ سیل بیس کروڑ سے زیادہ ہو۔ ایسی دکان کو ایف بی آر کے پی او ایس سسٹم سے جڑنا لازمی ہے۔"
+        },
+        "published": "2026-12-04",
+        "article": [
+          {
+            "h": "The current definition",
+            "p": [
+              "The Finance Act 2026 revised the definition of a Tier-1 retailer in section 2(43A) of the Sales Tax Act 1990. A retailer is Tier-1 if it falls into one or more of these categories:",
+              "1. A unit of a national or international chain of stores.",
+              "2. A retailer in an air-conditioned shopping mall, plaza or shopping centre, except kiosks.",
+              "3. A retailer whose total electricity bill in the previous 12 consecutive months was more than Rs 1.2 million.",
+              "4. A wholesaler-cum-retailer with annual turnover over Rs 200 million that imports and supplies consumer goods in bulk and also sells to the public.",
+              "5. A retailer with annual turnover over Rs 200 million, worked out from its own declaration or from tax deducted under sections 236G or 236H of the Income Tax Ordinance in the previous 12 months.",
+              "FBR can also add any other person or class of persons, and can exclude some by notification. Reports on FBR's Circular 1 of 2026 say the turnover test applies from Tax Year 2027."
+            ]
+          },
+          {
+            "h": "What a Tier-1 retailer must do",
+            "p": [
+              "A Tier-1 retailer must register for sales tax and integrate its retail outlets with FBR's computerised system, so every sale is reported in real time and the receipt carries an FBR invoice number and QR code. FBR's rules set out a penalty for Tier-1 retailers who do not integrate.",
+              "In practice this means getting a POS ID from FBR for each outlet and using POS software that reports each bill to FBR. See our [FBR POS integration guide](/fbr-pos-integration-guide) for the steps."
+            ]
+          },
+          {
+            "h": "If you are not sure",
+            "p": [
+              "The tests and the thresholds change with each Finance Act and FBR notification, so confirm your own position with your tax advisor or your Regional Tax Office before you decide. This page explains the law in plain words; it is not tax advice."
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "What is a Tier-1 retailer in Pakistan?",
+            "a": "A retailer that meets any of the tests in section 2(43A) of the Sales Tax Act: part of a chain, in an air-conditioned mall or plaza (not a kiosk), electricity bills over Rs 1.2 million in 12 months, turnover over Rs 200 million, or prescribed by FBR."
+          },
+          {
+            "q": "Is FBR POS integration mandatory for Tier-1 retailers?",
+            "a": "Yes. Tier-1 retailers must integrate their outlets with FBR's POS system, and FBR's rules provide a penalty for not integrating."
+          },
+          {
+            "q": "Is a small kiryana store a Tier-1 retailer?",
+            "a": "Usually not, unless it meets one of the tests, for example a very high electricity bill or turnover over Rs 200 million. Check with your tax advisor."
+          },
+          {
+            "q": "Tier-1 retailer meaning in Urdu?",
+            "a": "Tier-1 retailer yani bari ya mukammal dastaveezi dukaan, jaise chain store, AC mall ki dukaan, ya bohat zyada bijli bill ya sale wali dukaan, jise FBR POS se judna lazmi hai."
+          },
+          {
+            "q": "Can ZAP POS handle FBR integration?",
+            "a": "Yes. ZAP POS reports each bill to FBR and prints the FBR invoice number and QR code on the receipt, and bills keep printing when the internet drops."
+          }
+        ],
+        "ctaTitle": "Need FBR POS for your outlets?",
+        "ctaText": "Book a free demo and we will go through your POS IDs and tax setup with you.",
+        "related": [
+          "fbr-pos-integration-guide",
+          "fbr-invoicing",
+          "fbr-invoice-verification",
+          "sales-tax-calculator",
+          "multi-branch-pos"
         ]
       },
       {
