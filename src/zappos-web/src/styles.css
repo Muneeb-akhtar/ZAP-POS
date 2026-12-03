@@ -665,6 +665,32 @@ h2 .hl { display: block; }
 .ip-short { max-width: 760px; margin: 0 auto; padding: 22px 26px 24px; transform: rotate(-.6deg); }
 .ip-short-label { display: inline-block; font-family: var(--font-hand); font-size: 26px; font-weight: 700; color: #075fb3; transform: rotate(-2deg); margin-bottom: 6px; }
 .ip-short p { font-family: var(--font); font-size: 18px; line-height: 1.65; color: #1f2937; }
+
+/* Sales tax calculator (/sales-tax-calculator): form on the left, paper receipt on the right */
+.calc { display: grid; grid-template-columns: 1.1fr 1fr; gap: 28px; align-items: start; max-width: 980px; margin: 0 auto; }
+.calc-form { background: var(--surface); border: 1.5px solid var(--line); border-radius: 18px; padding: 24px; display: grid; gap: 18px; box-shadow: var(--shadow-sm); }
+.calc-form h2 { font-size: 22px; }
+.calc-field { display: grid; gap: 8px; border: 0; padding: 0; margin: 0; min-width: 0; }
+.calc-field > span, .calc-field > legend { font-size: 14px; font-weight: 600; color: var(--ink); padding: 0; }
+.calc-field input[type="text"], .calc-custom { width: 100%; font: 600 18px var(--font-mono); color: var(--ink); background: var(--bg-soft); border: 1.5px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.calc-field input[type="text"]:focus, .calc-custom:focus { outline: 2px solid var(--brand-500); outline-offset: 1px; }
+.calc-field input[aria-invalid="true"], .calc-custom[aria-invalid="true"] { border-color: #dc2626; }
+.calc-custom { margin-top: 8px; max-width: 140px; }
+.calc-choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.calc-choices label { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--text); background: var(--bg-soft); border: 1.5px solid var(--line); border-radius: 999px; padding: 8px 14px; cursor: pointer; }
+.calc-choices label.on { border-color: var(--brand-500); color: var(--ink); background: var(--brand-50); }
+:root[data-theme="dark"] .calc-choices label.on { background: var(--tint); }
+.calc-choices input { accent-color: var(--brand-500); }
+.calc-extra { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; color: var(--text); cursor: pointer; }
+.calc-extra input { margin-top: 3px; accent-color: var(--brand-500); }
+.calc-form .btn { justify-self: start; }
+.calc-result { padding: 22px 24px 20px; transform: rotate(.5deg); }
+.calc-result .rp-head { display: flex; justify-content: space-between; align-items: baseline; }
+.calc-line, .calc-total { display: flex; justify-content: space-between; gap: 12px; font-family: var(--font-mono); font-size: 15px; color: var(--on-paper); padding: 5px 0; }
+.calc-total { font-size: 20px; font-weight: 700; }
+.calc-note { display: block; margin-top: 14px; font-size: 12px; line-height: 1.5; color: var(--on-paper); opacity: .7; }
+.calc-error { font-size: 14px; color: var(--on-paper); padding: 8px 0; }
+@media (max-width: 760px) { .calc { grid-template-columns: 1fr; } .calc-result { transform: none; } }
 .ip-compare { display: grid; gap: 12px; }
 .ip-cmp-head { display: none; }
 .ip-cmp-row { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; display: grid; gap: 8px; }

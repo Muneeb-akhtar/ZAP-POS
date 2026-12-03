@@ -2,6 +2,7 @@ import Icon from './Icons.jsx'
 import { Kicker, Scribble, Squiggle, Barcode } from './Bits.jsx'
 import Pricing from './Pricing.jsx'
 import DownloadLink from './DownloadLink.jsx'
+import TaxCalculator from './TaxCalculator.jsx'
 import { FinalCta } from './Sections.jsx'
 import { sizeLabel } from '../lib/release.js'
 
@@ -96,6 +97,7 @@ export default function InfoPage({ page, pages, pricing, finalCta, brand, links,
           </div>
         </section>
       )}
+      {page.calculator && <TaxCalculator data={page.calculator} />}
       {page.image && (
         <section className="ip-block ip-shot-wrap">
           <div className="container">

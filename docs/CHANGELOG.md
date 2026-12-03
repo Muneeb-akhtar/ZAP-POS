@@ -2,6 +2,12 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-04: Free sales tax calculator page (/sales-tax-calculator)
+- New tool page meant to earn backlinks: a free Pakistan sales tax calculator. It adds tax to a price, or takes it out of a price that already includes it, at 18% (standard federal rate on goods) or any rate typed in, with a switch for the extra 4% tax on supplies to unregistered buyers. It runs in the browser only; nothing is stored or sent.
+- It is a normal `pages.items` entry (slug `sales-tax-calculator`) with a new optional `calculator` block (words, rates, `extraRate`), so it gets its own head tags, sitemap entry, FAQPage/Article data and llms.txt line from prerender. Linked from the footer "Explore" group and from `fbr-invoicing` related pages only through its own `related` list.
+- Rates checked against FBR and press reports of the 2025-26 and 2026 framework (18% standard; extra 4% for unregistered buyers). Text tells readers to confirm their own case.
+- Files: `components/TaxCalculator.jsx` (new), `components/InfoPage.jsx`, `content/landing-content.json`, `styles.css` (block "Sales tax calculator"), `admin/sections.js`.
+
 ## 2026-12-02: Byline back to "the ZAP POS team"
 - Owner decision: the guide byline names the team, not a person. `pages.author` was removed from `landing-content.json`; the code that shows a name and writes a `Person` author stays, and is used again if `pages.author` is filled in the admin.
 

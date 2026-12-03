@@ -963,6 +963,10 @@
             "href": "/fbr-invoicing"
           },
           {
+            "label": "Sales tax calculator",
+            "href": "/sales-tax-calculator"
+          },
+          {
             "label": "Plans",
             "href": "/plans"
           },
@@ -1469,6 +1473,112 @@
           "offline-billing",
           "best-pos-software-pakistan",
           "cloud-pos-vs-offline-pos",
+          "plans"
+        ]
+      },
+      {
+        "slug": "sales-tax-calculator",
+        "menu": "Sales tax calculator",
+        "icon": "receipt",
+        "seoTitle": "Sales Tax Calculator Pakistan (18% GST) | ZAP POS",
+        "seoDescription": "Free sales tax calculator for Pakistan. Add 18% sales tax to a price or take it out of a price that already includes it, with the extra 4% for unregistered buyers.",
+        "kicker": "Free tool",
+        "title": "Pakistan sales tax calculator.",
+        "titleHighlight": "Works in seconds.",
+        "description": "Type a price and see the sales tax and the total. You can add tax to a price, or take it out of a price that already includes it. Nothing is saved and nothing is sent anywhere.",
+        "shortLabel": "Short answer",
+        "shortAnswer": "The standard federal sales tax rate on goods in Pakistan is 18%. To add it, multiply the price by 1.18. To take it out of a price that already includes it, divide by 1.18. A supply to a buyer who is not sales tax registered can carry an additional 4% tax on top. Check your own case with your tax advisor.",
+        "calculator": {
+          "title": "Work out the tax",
+          "amountLabel": "Amount (Rs)",
+          "modeLabel": "What is the amount?",
+          "modes": [
+            {
+              "id": "excluding",
+              "label": "Price before tax"
+            },
+            {
+              "id": "included",
+              "label": "Price with tax already inside"
+            }
+          ],
+          "rateLabel": "Tax rate",
+          "rates": [
+            {
+              "value": 18,
+              "label": "18% standard (goods)"
+            }
+          ],
+          "customLabel": "Another rate",
+          "extraLabel": "Add the extra 4% tax (buyer is not registered)",
+          "resetLabel": "Start again",
+          "resultTitle": "Tax summary",
+          "netLabel": "Price before tax",
+          "taxLabel": "Sales tax",
+          "extraResultLabel": "Extra tax (4%)",
+          "totalLabel": "Total",
+          "errorText": "Type a number for the amount, and a rate between 0 and 100.",
+          "note": "A guide only. Special rates, exemptions and retail-price items can differ.",
+          "extraRate": 4
+        },
+        "article": [
+          {
+            "h": "The two sums you need",
+            "p": [
+              "To add sales tax: tax = price × rate ÷ 100, and total = price + tax. At 18%, a price of Rs 1,000 gets Rs 180 of tax and the customer pays Rs 1,180.",
+              "To take tax out of a price that already includes it: price before tax = total ÷ (1 + rate ÷ 100). At 18%, a total of Rs 1,180 divided by 1.18 is Rs 1,000, so Rs 180 of it is tax."
+            ]
+          },
+          {
+            "h": "Which rate to use",
+            "p": [
+              "For goods sold in Pakistan, the standard federal rate is 18%. Some goods have special treatment, and the Third Schedule items are taxed on the retail price printed on the pack. Services are taxed separately by Islamabad and each province, at their own rates.",
+              "If you are not sure which rate applies to an item, ask your accountant or check the schedule on the FBR website. The calculator lets you type any other rate."
+            ]
+          },
+          {
+            "h": "The extra 4% for unregistered buyers",
+            "p": [
+              "When a registered seller supplies goods to a buyer who is not registered for sales tax, an additional 4% tax can apply on top of the standard rate. Tick the box in the calculator to see the total with it.",
+              "Whether it applies to a given sale depends on the buyer and the goods, so confirm it for your case."
+            ]
+          },
+          {
+            "h": "What your POS should do",
+            "p": [
+              "A shop that is on FBR's POS system should not work these sums by hand at the counter. The POS charges the right tax on each item and prints the tax on the bill with the FBR invoice number and QR code. See [FBR invoicing](/fbr-invoicing) for how ZAP POS does that."
+            ]
+          }
+        ],
+        "published": "2026-12-04",
+        "faq": [
+          {
+            "q": "What is the sales tax rate in Pakistan?",
+            "a": "The standard federal sales tax rate on goods is 18%. Services are taxed by Islamabad and the provinces at their own rates, and some goods have special rates or are exempt."
+          },
+          {
+            "q": "How do I take sales tax out of a price that includes it?",
+            "a": "Divide the total by 1.18 if the rate is 18%. The answer is the price before tax, and the difference is the tax. Choose \"Price with tax already inside\" in the calculator to do it for you."
+          },
+          {
+            "q": "What is the extra 4% tax?",
+            "a": "It is an additional tax that can apply when a registered seller supplies goods to a buyer who is not registered for sales tax. It is charged on top of the standard rate. Check with your tax advisor whether it applies to your sale."
+          },
+          {
+            "q": "Is this calculator saved or shared?",
+            "a": "No. It runs in your browser. The numbers you type are not stored and not sent to any server."
+          },
+          {
+            "q": "Can I rely on this for my tax return?",
+            "a": "Use it as a quick guide. Rates, exemptions and special rules change, and your own case may differ, so confirm with your tax advisor or the FBR before you file."
+          }
+        ],
+        "ctaTitle": "Stop doing tax sums at the counter.",
+        "ctaText": "ZAP POS adds the right tax to every bill and prints the FBR invoice number and QR code. Book a free demo and we will show you.",
+        "related": [
+          "fbr-invoicing",
+          "fbr-pos-integration-guide",
+          "what-is-pos-software",
           "plans"
         ]
       },
