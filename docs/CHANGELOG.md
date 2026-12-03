@@ -2,6 +2,10 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-04: Plans page explains which plan fits, from a small shop to a big brand
+- Owner request: tell clients how each package works for their size. The `plans` page gets a `steps` block "Which plan fits you" with four paper tickets: one counter → Dukaan, more counters → Brand, 2–3 branches → Brand per branch, 4+ branches or a premium brand → Enterprise, each with its real price (from `pricing`) and what that size gains. Two FAQs added (one shop with two counters; start small and move up).
+- Files: `content/landing-content.json`.
+
 ## 2026-12-04: Cloud sync page (/pos-cloud-sync)
 - Owner request: a page for the syncing feature. New `pages.items` entry `pos-cloud-sync`: counters sync with the main PC over the shop network (and bill on their own when it is off), the main PC sends the branch's changes to the cloud about every 30 seconds when online (outbox, nothing skipped), every bill saved exactly once, counters share offline sales for stock, sync problems shown on the main PC, FBR bills and owner-app data catch up. Facts checked against the desktop repo's ARCHITECTURE (Cloud sync, Sync health, offline billing). The power-cut FAQ keeps the UPS wording (CLAUDE.md rule 5b).
 - Linked from the footer "ZAP POS" group and the `related` lists of `offline-billing`, `how-it-works` and `cloud-pos-vs-offline-pos`.

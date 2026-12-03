@@ -1643,6 +1643,14 @@
             "a": "Dukaan is made for one shop with one counter. When you add counters or branches, move to Brand."
           },
           {
+            "q": "I have one shop but two counters. Which plan?",
+            "a": "Brand. Dukaan covers one counter; Brand gives one branch as many counters as you need, priced per branch."
+          },
+          {
+            "q": "Can I start small and move up later?",
+            "a": "Yes. Start on Dukaan and move to Brand when you add a counter or a branch. We send a new licence key on WhatsApp and it replaces the old one, with no reinstall and no data lost."
+          },
+          {
             "q": "Can I add counters later?",
             "a": "Yes. Tell us on WhatsApp and we send a new licence key. It replaces the old one by itself, with no reinstall."
           },
@@ -1695,6 +1703,25 @@
           "multi-branch-pos",
           "best-pos-software-pakistan",
           "zap-pos-vs-oscar-pos"
+        ],
+        "stepsTitle": "Which plan fits you: from a small shop to a big brand",
+        "steps": [
+          {
+            "title": "A small shop with one counter → Dukaan",
+            "text": "Rs 3,499 a month, or Rs 29,988 a year (about Rs 2,499 a month). One PC does everything: billing that keeps going when the internet drops, barcode scanner and thermal printer, stock, purchases, supplier and customer ledgers, daily reports and a daily cloud backup. Ideal for a kiryana store, pharmacy, bakery or mobile shop run from one counter."
+          },
+          {
+            "title": "A busy shop with more counters → Brand",
+            "text": "Rs 8,999 a month per branch, or Rs 83,988 a year (about Rs 6,999 a month). As many counters as you need, all sharing live stock. Each cashier has their own login and role, so you know who billed what, and the owner app shows the day's sale on your phone. Counters keep billing on their own even if the main PC goes off."
+          },
+          {
+            "title": "Two or three branches → Brand, per branch",
+            "text": "Every branch bills on its own and has its own invoice numbers, and you see all of them together on one dashboard and in the owner app. Stock moves between branches with numbered transfer slips, and you can open or close shifts from your phone."
+          },
+          {
+            "title": "Four or more branches, or a premium brand → Enterprise",
+            "text": "A custom price based on your real branch count. Everything in Brand, plus a central warehouse, on-site setup and staff training, custom reports, priority support and your own account manager. Made for clothing chains, shoe brands and retail groups."
+          }
         ]
       },
       {
