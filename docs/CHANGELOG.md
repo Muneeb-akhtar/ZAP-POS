@@ -2,6 +2,12 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-04: More pages from keyword research: dukan ka hisab, billing software, title fixes
+- New Roman Urdu guide `dukan-ka-hisab-kaise-rakhein` (autocomplete: "dukan ka hisab kaise rakhe / rakhne wala app / kitab kaise kare") and product page `billing-software-pakistan` ("billing software in pakistan / for retail shop / supermarket billing software"). Linked from the footer and related lists.
+- `download` title now "POS Software Download for PC (Windows)" (searches: "pos software free download for pc"); `pharmacy-pos` title adds "Medical Store"; `what-is-pos-software` gets FAQs on the POS full form and what POS means at a bank.
+- Credit sales: the desktop app refuses new udhaar bills since migration 0016 (customer ledgers and balances remain), so the new pages do not claim credit billing. Note: `clothing-store-pos` still has a "Customers and udhaar" feature card written earlier; check it with the owner.
+- Files: `content/landing-content.json`.
+
 ## 2026-12-04: Guides from keyword research: FBR invoice verification and Tier-1 retailers
 - Owner request: pages for questions people really ask Google. Google autocomplete (gl=pk) shows big clusters with no page on the site: "fbr invoice verification / online / qr code / how to verify fbr pos invoice" and "tier 1 retailers fbr / list / definition / meaning in urdu".
 - New guides `fbr-invoice-verification` (Tax Asaan app steps and SMS 9966, from FBR's POS Invoice Verification page; what a shop should do when a check fails) and `tier-1-retailer-fbr` (section 2(43A) as revised by the Finance Act 2026: chains, AC malls/plazas, Rs 1.2m electricity, Rs 200m turnover, FBR-prescribed; not tax advice).

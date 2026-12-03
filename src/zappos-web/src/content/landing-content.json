@@ -1012,6 +1012,10 @@
             "href": "/kiryana-store-pos"
           },
           {
+            "label": "Billing software",
+            "href": "/billing-software-pakistan"
+          },
+          {
             "label": "Bakeries",
             "href": "/bakery-pos"
           },
@@ -1193,6 +1197,10 @@
           {
             "label": "POS kya hai?",
             "href": "/pos-software-kya-hai"
+          },
+          {
+            "label": "Dukan ka hisab",
+            "href": "/dukan-ka-hisab-kaise-rakhein"
           },
           {
             "label": "FBR POS guide",
@@ -1943,8 +1951,8 @@
         "slug": "download",
         "menu": "Get ZAP POS",
         "icon": "windows",
-        "seoTitle": "Download ZAP POS for Windows 10 and 11",
-        "seoDescription": "Download the ZAP POS installer for Windows. One program for the main PC and every counter, with offline billing and automatic updates.",
+        "seoTitle": "POS Software Download for PC (Windows) | ZAP POS",
+        "seoDescription": "Download ZAP POS for Windows 10 and 11 PCs and start with a free trial. One program for the main PC and every counter, offline billing and automatic updates.",
         "kicker": "Download",
         "title": "Get ZAP POS",
         "titleHighlight": "on your counter.",
@@ -2076,7 +2084,7 @@
         "slug": "pharmacy-pos",
         "menu": "Pharmacies",
         "icon": "box",
-        "seoTitle": "Pharmacy POS Software in Pakistan | Expiry Alerts | ZAP POS",
+        "seoTitle": "Pharmacy & Medical Store POS Software in Pakistan | ZAP POS",
         "seoDescription": "POS software for medical stores in Pakistan: expired medicines can't be sold, 30-day expiry alerts, strip and box packs, supplier purchases, FBR invoicing.",
         "kicker": "For pharmacies & medical stores",
         "title": "Never sell an",
@@ -2394,7 +2402,8 @@
           "barcode-system-for-your-shop",
           "how-to-count-stock-in-a-shop",
           "pos-hardware",
-          "pos-software-karachi"
+          "pos-software-karachi",
+          "billing-software-pakistan"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
@@ -2504,7 +2513,8 @@
           "barcode-system-for-your-shop",
           "offline-billing",
           "pos-vs-register-excel",
-          "pos-software-rawalpindi"
+          "pos-software-rawalpindi",
+          "billing-software-pakistan"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
@@ -3166,6 +3176,122 @@
           "how-to-count-stock-in-a-shop",
           "barcode-system-for-your-shop",
           "offline-billing",
+          "plans"
+        ]
+      },
+      {
+        "slug": "billing-software-pakistan",
+        "menu": "Billing software",
+        "icon": "printer",
+        "seoTitle": "Billing Software for Shops in Pakistan | ZAP POS",
+        "seoDescription": "Billing software for retail shops and supermarkets in Pakistan: barcode billing, printed receipts, FBR invoices, returns, daily reports and offline billing.",
+        "kicker": "Billing software",
+        "title": "Fast billing at the counter.",
+        "titleHighlight": "Even when the internet drops.",
+        "description": "ZAP POS is billing software for Pakistani shops: scan or tap items, take cash, card or wallet, print the receipt with FBR's invoice number and QR code, and keep stock and accounts right with every bill.",
+        "stats": [
+          {
+            "value": "Barcode",
+            "label": "scan to bill"
+          },
+          {
+            "value": "FBR",
+            "label": "number and QR on receipt"
+          },
+          {
+            "value": "Offline",
+            "label": "billing without internet"
+          },
+          {
+            "value": "Rs 3,499",
+            "label": "a month, 1 counter"
+          }
+        ],
+        "shortLabel": "Short answer",
+        "shortAnswer": "Billing software makes the bill at the counter, takes the payment, prints the receipt and updates stock. ZAP POS does this on your own Windows PC, scans barcodes, prints FBR invoices, handles returns as credit notes, and keeps billing when the internet drops. Plans start at Rs 3,499 a month.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "ZAP POS dukaan ka billing software hai: barcode scan karein, paisay lein, FBR receipt print karein, aur stock aur hisab khud theek rahe. Internet band ho tab bhi bill bante hain.",
+          "ur": "زیپ پوس دکان کا بلنگ سافٹ ویئر ہے: بارکوڈ اسکین کریں، پیسے لیں، ایف بی آر رسید پرنٹ کریں، اور اسٹاک اور حساب خود ٹھیک رہے۔"
+        },
+        "problemsTitle": "What goes wrong with billing by hand",
+        "problems": [
+          "Totals added wrong in the rush.",
+          "Bills not written, so the cash never matches.",
+          "Nobody knows what is left on the shelf.",
+          "Returns handled by tearing up the bill."
+        ],
+        "solvedLine": "Billing software fixes all four with every bill it makes.",
+        "featuresTitle": "What ZAP POS billing does",
+        "features": [
+          {
+            "icon": "scan",
+            "title": "Scan or tap to bill",
+            "text": "USB barcode scanners, your own barcodes, or tap items on the screen."
+          },
+          {
+            "icon": "printer",
+            "title": "Printed receipts",
+            "text": "Standard thermal receipt printers and cash drawers, with your shop's name, NTN and STRN on the receipt."
+          },
+          {
+            "icon": "receipt",
+            "title": "FBR invoices",
+            "text": "FBR's invoice number and QR code printed on the receipt, and bills sent to FBR."
+          },
+          {
+            "icon": "card",
+            "title": "Cash, card or wallet",
+            "text": "Take each payment method, with a separate tax rate per method where your province requires it."
+          },
+          {
+            "icon": "refresh",
+            "title": "Returns as credit notes",
+            "text": "Refunds are recorded as credit notes, never by deleting the bill."
+          },
+          {
+            "icon": "users",
+            "title": "Customer and supplier records",
+            "text": "Keep customers and suppliers with their account balances, and record payments received at the counter."
+          },
+          {
+            "icon": "wifiOff",
+            "title": "Bills without internet",
+            "text": "The internet is never needed to make a bill; everything syncs later."
+          },
+          {
+            "icon": "chart",
+            "title": "Daily reports",
+            "text": "Sales, top products and cash drawer totals for every day."
+          }
+        ],
+        "faqTitle": "Billing questions",
+        "faq": [
+          {
+            "q": "What is the best billing software for a retail shop in Pakistan?",
+            "a": "Look for barcode billing, printed receipts, FBR invoices if you need them, stock that updates with each bill, returns, and billing that keeps working when the internet drops. Try any system with the router switched off."
+          },
+          {
+            "q": "Is there free billing software?",
+            "a": "Some systems offer a free start or trial. ZAP POS has a free trial on every plan, then starts at Rs 3,499 a month."
+          },
+          {
+            "q": "Can I use billing software on my PC?",
+            "a": "Yes. ZAP POS runs on Windows 10 and 11 PCs. Download it from the download page."
+          },
+          {
+            "q": "Does it work for a supermarket?",
+            "a": "Yes. Many counters can bill from the same live stock; see the supermarket and many-counters pages."
+          }
+        ],
+        "ctaTitle": "See ZAP POS billing on your products",
+        "ctaText": "Book a free demo and bill your own items in minutes.",
+        "related": [
+          "supermarket-pos",
+          "kiryana-store-pos",
+          "multi-counter-pos",
+          "fbr-invoicing",
+          "download",
           "plans"
         ]
       },
@@ -5927,6 +6053,14 @@
         "faqTitle": "Quick answers",
         "faq": [
           {
+            "q": "What is the full form of POS?",
+            "a": "POS stands for point of sale: the place where a customer pays. POS software is the program on the counter computer that makes the bill, takes the payment and updates stock."
+          },
+          {
+            "q": "What does POS mean at a bank?",
+            "a": "At a bank or on a card statement, POS usually means a card payment made on a shop's card machine (a POS terminal). That machine takes card payments; POS software is the billing and stock program the shop runs on its own computer."
+          },
+          {
             "q": "Do I need a barcode scanner?",
             "a": "No, but it makes billing faster and cuts typing mistakes. Without one, you can search by name or tap a product tile."
           },
@@ -6249,7 +6383,8 @@
           "multi-counter-pos",
           "what-is-pos-software",
           "pos-hardware",
-          "about"
+          "about",
+          "dukan-ka-hisab-kaise-rakhein"
         ]
       },
       {
@@ -6328,7 +6463,101 @@
           "offline-billing",
           "kiryana-store-pos",
           "plans",
-          "download"
+          "download",
+          "dukan-ka-hisab-kaise-rakhein"
+        ]
+      },
+      {
+        "slug": "dukan-ka-hisab-kaise-rakhein",
+        "menu": "Dukan ka hisab",
+        "icon": "receipt",
+        "lang": "ur-Latn",
+        "seoTitle": "Dukan Ka Hisab Kaise Rakhein? Asaan Tareeqa | ZAP POS",
+        "seoDescription": "Dukan ka hisab kitab kaise rakhein: roz ki sale, cash milana, udhaar khata, purchase, kharcha aur stock. Pakistani dukandaron ke liye asaan Roman Urdu guide.",
+        "kicker": "Guide · Roman Urdu",
+        "title": "Dukan ka hisab kaise rakhein?",
+        "titleHighlight": "Chhe asaan cheezein.",
+        "description": "Dukan ka hisab sirf sale likhna nahi. Roz ka cash, udhaar, maal ki khareed, kharcha aur stock, yeh sab mil kar batate hain ke dukaan nafa de rahi hai ya nahi. Yahan har cheez ka asaan tareeqa hai, copy ke saath bhi aur software ke saath bhi.",
+        "shortLabel": "Mukhtasar jawab",
+        "shortAnswer": "Dukan ka hisab rakhne ke liye roz chhe cheezein likhein: har bill ki sale, din ke aakhir mein cash ka hisab, udhaar (khata), maal ki khareed aur supplier ka baqaya, dukaan ka kharcha, aur mahine mein aik dafa stock ki ginti. Copy se ho sakta hai, lekin POS software yeh sab har bill ke saath khud likh deta hai.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "",
+          "ur": "دکان کا حساب رکھنے کے لیے روز کی سیل، کیش، ادھار، خریداری، خرچہ اور اسٹاک لکھیں۔ پی او ایس سافٹ ویئر یہ سب ہر بل کے ساتھ خود لکھ دیتا ہے۔"
+        },
+        "published": "2026-12-04",
+        "article": [
+          {
+            "h": "1. Roz ki sale",
+            "p": [
+              "Har bill likhein: kya bika, kitne ka, aur paisay kaise mile (cash, card ya wallet). Copy mein yeh sab se mushkil kaam hai kyunke rush mein bill reh jate hain. POS software mein har bill khud save hota hai aur receipt print hoti hai."
+            ]
+          },
+          {
+            "h": "2. Din ke aakhir mein cash milana",
+            "p": [
+              "Raat ko galle ka cash ginein aur us din ki cash sale se milayein. Farq ho to wahi din, cashier ke naam ke saath likh lein. Roz milane se choti ghalti aaj hi pakdi jati hai. Tafseel ke liye hamari [cash closing guide](/daily-cash-closing-shop) dekhein."
+            ]
+          },
+          {
+            "h": "3. Udhaar ka khata",
+            "p": [
+              "Har customer ka alag khata rakhein: kab kitna maal liya, kab kitna paisa diya, aur ab kitna baqaya hai. Mahine ke aakhir mein sab baqaya customers ki list dekhein."
+            ]
+          },
+          {
+            "h": "4. Maal ki khareed aur supplier ka baqaya",
+            "p": [
+              "Jo maal aaye, uski parchi par se purchase likhein: kaun sa maal, kitna, kis qeemat par, aur supplier ko kitna dena baqi hai. Is se stock bhi theek rehta hai aur supplier ke saath hisab bhi."
+            ]
+          },
+          {
+            "h": "5. Dukaan ka kharcha",
+            "p": [
+              "Bijli, kiraya, tankhwah, chai paani, sab kharche alag likhein. Sale minus khareed minus kharcha hi asal nafa hai. Kharcha na likha jaye to dukaan nafa mein lagti hai magar jeb mein paisa nahi hota."
+            ]
+          },
+          {
+            "h": "6. Stock ki ginti",
+            "p": [
+              "Mahine mein aik dafa, ya kam az kam tez bikne wale maal ki, ginti karein aur record se milayein. Kam maal chori, ghalat bill ya kharab maal ki nishani hai. Tareeqa hamari [stock count guide](/how-to-count-stock-in-a-shop) mein hai."
+            ]
+          },
+          {
+            "h": "Copy, app ya POS software?",
+            "p": [
+              "Choti dukaan copy se shuru kar sakti hai. Jab bill zyada hon, cashier aik se zyada hon ya udhaar barh jaye, to copy mein ghaltiyan barhti hain. POS software mein har bill ke saath sale, stock aur cash khud likhe jate hain, aur din ke aakhir mein report tayyar milti hai.",
+              "ZAP POS mein billing, stock, khareed, supplier aur customer ke khate, kharcha aur roz ki reports aik hi jagah hain, aur internet band ho jaye tab bhi bill bante rehte hain. Dekhein [ZAP POS kya karta hai](/pos-software-kya-hai)."
+            ]
+          }
+        ],
+        "faqTitle": "Mukhtasar sawal jawab",
+        "faq": [
+          {
+            "q": "Dukan ka hisab rakhne wala app kaun sa hai?",
+            "a": "Kai apps aur POS software hain. Dekhein ke woh bill, stock, khate aur cash aik saath rakhta ho, aur internet band hone par bhi kaam kare. ZAP POS counter ke computer par chalta hai aur owner app par phone par sale dikhata hai."
+          },
+          {
+            "q": "Kya copy se hisab rakhna theek hai?",
+            "a": "Choti dukaan ke liye haan, agar roz likha jaye aur roz cash milaya jaye. Bill barhne par ghaltiyan barhti hain, tab software behtar hai."
+          },
+          {
+            "q": "Udhaar ka hisab kaise rakhein?",
+            "a": "Har customer ka alag khata rakhein: maal kab liya, paisa kab diya, aur baqaya kitna hai. Mahine mein aik dafa sab baqaya dekhein."
+          },
+          {
+            "q": "Nafa kaise nikalta hai?",
+            "a": "Mahine ki sale mein se bike hue maal ki khareed qeemat aur dukaan ka sara kharcha minus karein. Jo bache woh nafa hai."
+          }
+        ],
+        "ctaTitle": "Hisab khud likhwana chahte hain?",
+        "ctaText": "Free demo book karein, hum aap ke products ke saath ZAP POS dikhayenge.",
+        "related": [
+          "pos-software-kya-hai",
+          "pos-software-sawal-jawab",
+          "daily-cash-closing-shop",
+          "how-to-count-stock-in-a-shop",
+          "kiryana-store-pos"
         ]
       },
       {
