@@ -1110,6 +1110,10 @@
             "href": "/zap-pos-vs-cloudpos"
           },
           {
+            "label": "ZAP POS vs Nosh",
+            "href": "/zap-pos-vs-nosh"
+          },
+          {
             "label": "Cloud vs offline POS",
             "href": "/cloud-pos-vs-offline-pos"
           }
@@ -1121,6 +1125,10 @@
           {
             "label": "Choosing a POS",
             "href": "/best-pos-software-pakistan"
+          },
+          {
+            "label": "POS software price",
+            "href": "/pos-software-price-pakistan"
           },
           {
             "label": "POS vs register & Excel",
@@ -1702,7 +1710,8 @@
           "fbr-invoicing",
           "multi-branch-pos",
           "best-pos-software-pakistan",
-          "zap-pos-vs-oscar-pos"
+          "zap-pos-vs-oscar-pos",
+          "pos-software-price-pakistan"
         ],
         "stepsTitle": "Which plan fits you: from a small shop to a big brand",
         "steps": [
@@ -2064,7 +2073,8 @@
           "pos-hardware",
           "bakery-pos",
           "pos-software-lahore",
-          "pos-software-islamabad"
+          "pos-software-islamabad",
+          "zap-pos-vs-nosh"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
@@ -3907,7 +3917,97 @@
           "zap-pos-vs-moneypex",
           "fbr-pos-integration-guide",
           "what-is-pos-software",
-          "about"
+          "about",
+          "pos-software-price-pakistan"
+        ]
+      },
+      {
+        "slug": "pos-software-price-pakistan",
+        "menu": "POS software price",
+        "icon": "card",
+        "seoTitle": "POS Software Price in Pakistan (2026): Real PKR Prices",
+        "seoDescription": "What POS software costs in Pakistan in 2026: real monthly prices from 7 systems, the extra fees to ask about (setup, users, branches, FBR) and how to compare.",
+        "kicker": "Price guide · checked 4 Dec 2026",
+        "title": "What POS software costs in Pakistan,",
+        "titleHighlight": "in real rupees.",
+        "description": "Most POS software in Pakistan costs somewhere between Rs 1,000 and Rs 9,000 a month for a single shop or branch, but the number on the price page is rarely the whole bill. Here are published prices from seven systems and the extra fees to ask about.",
+        "shortLabel": "Short answer",
+        "shortAnswer": "Published monthly prices for POS software in Pakistan start at about Rs 1,000 and go up to around Rs 9,000 per shop or branch, with custom pricing for big chains. The real cost also depends on one-time setup fees, charges per user or counter, extra branches, FBR integration and hardware. Always ask for the full yearly total for your number of counters and branches.",
+        "urdu": {
+          "title": "Mukhtasar jawab",
+          "roman": "Pakistan mein POS software ki qeemat aam tor par Rs 1,000 se Rs 9,000 mahana fi dukaan ya branch hai. Lekin setup fee, har user ya counter ki fee, FBR aur hardware alag ho sakte hain, is liye poore saal ka total zaroor poochein.",
+          "ur": "پاکستان میں پی او ایس سافٹ ویئر کی قیمت عام طور پر ایک ہزار سے نو ہزار روپے ماہانہ فی دکان یا برانچ ہے۔ لیکن سیٹ اپ فیس، ہر یوزر یا کاؤنٹر کی فیس، ایف بی آر اور ہارڈویئر الگ ہو سکتے ہیں، اس لیے پورے سال کا ٹوٹل ضرور پوچھیں۔"
+        },
+        "published": "2026-12-04",
+        "article": [
+          {
+            "h": "Published prices, side by side",
+            "p": [
+              "These are the prices each company publishes, as we read them on 4 December 2026. Prices change often, so treat this as a starting point and confirm with the company.",
+              "Tier3 POS: Rs 1,000 a month, with setup and FBR integration listed as free (tier3.pk).",
+              "Nosh (restaurants): Starter Rs 1,999 a month per branch for up to 5 team members, Growth Rs 4,999 a month per branch for up to 15, Pro on custom pricing. One-time onboarding of Rs 5,000, Rs 10,000 or Rs 15,000 depending on the plan; prices exclude taxes (noshpk.com/pricing).",
+              "Mint POS: from Rs 2,499 a month, billed yearly (mintpos.pk).",
+              "ZAP POS: Dukaan Rs 3,499 a month for one shop and one counter (Rs 29,988 a year), Brand Rs 8,999 a month per branch with as many counters as you need (Rs 83,988 a year), Enterprise custom for 4 or more branches. See [our plans](/plans).",
+              "Amanat POS: Retail edition Rs 4,999 a month per user, Restaurant edition Rs 5,999 a month per user (as listed on GetApp).",
+              "HysabOne: POS from Rs 6,563 a month, billed yearly (hysabone.com).",
+              "Moneypex: lists add-on charges on its pharmacy page of Rs 2,500 a month per extra user, Rs 500 per terminal, Rs 18,000 per additional branch and Rs 2,000 for FBR integration (moneypex.com)."
+            ]
+          },
+          {
+            "h": "Why the cheapest price is often not the cheapest",
+            "p": [
+              "A low headline price can grow quickly. Some systems charge per user, so five cashiers cost five times the price. Some charge per terminal, per extra branch, or a monthly fee for FBR integration. Others add a one-time onboarding or setup fee before you bill a single customer.",
+              "The fair way to compare is one number: the total for a full year, for your real number of counters, users and branches, with FBR switched on and setup included. Ask every company for that number in writing."
+            ]
+          },
+          {
+            "h": "Costs that are not software",
+            "p": [
+              "Hardware is usually separate: a Windows PC for each counter, a thermal receipt printer, a barcode scanner, a cash drawer and, for restaurants, a kitchen printer. A UPS for the PC, printer and router is worth having in Pakistan, because billing only continues during load shedding if the machines have power.",
+              "If you are on FBR's POS system, you also need your POS ID and the integration set up. Ask whether the software company does this for you and whether it charges for it."
+            ]
+          },
+          {
+            "h": "Questions to ask before you pay",
+            "p": [
+              "Does billing continue when the internet drops? Ask for a demo with the router switched off.",
+              "What is the yearly total for my counters, users and branches, including setup and FBR?",
+              "Is there a free trial, and what happens to my data if I stop paying?",
+              "Who sets it up, and how do I reach support at 9 PM on a Saturday?"
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "How much does POS software cost in Pakistan?",
+            "a": "Published prices start at about Rs 1,000 a month and go up to around Rs 9,000 a month per shop or branch, with custom prices for large chains. Add setup, per-user or per-counter fees, FBR integration and hardware to get the real cost."
+          },
+          {
+            "q": "Is there free POS software in Pakistan?",
+            "a": "Some systems advertise a free start or a free trial. Check what is included, whether FBR reporting and offline billing are part of it, and what you pay after the trial."
+          },
+          {
+            "q": "Is FBR integration included in the price?",
+            "a": "It depends on the company. Some include it and some charge a monthly add-on for it. Ask before you buy."
+          },
+          {
+            "q": "How much does ZAP POS cost?",
+            "a": "Dukaan is Rs 3,499 a month for one shop and one counter. Brand is Rs 8,999 a month per branch with unlimited counters. Enterprise is custom for 4 or more branches. Every plan has a free trial."
+          },
+          {
+            "q": "Should I pay monthly or yearly?",
+            "a": "Yearly is usually cheaper. ZAP POS Dukaan works out to about Rs 2,499 a month when paid yearly, and Brand to about Rs 6,999 a month per branch."
+          }
+        ],
+        "ctaTitle": "Want the full yearly price for your shop?",
+        "ctaText": "Tell us your counters and branches on WhatsApp and we will send one clear yearly total.",
+        "related": [
+          "plans",
+          "best-pos-software-pakistan",
+          "pos-hardware",
+          "zap-pos-vs-moneypex",
+          "zap-pos-vs-nosh",
+          "fbr-invoicing"
         ]
       },
       {
@@ -4955,6 +5055,107 @@
           "zap-pos-vs-square",
           "zap-pos-vs-shopify-pos",
           "cloud-pos-vs-offline-pos",
+          "offline-billing",
+          "plans"
+        ]
+      },
+      {
+        "slug": "zap-pos-vs-nosh",
+        "menu": "ZAP POS vs Nosh",
+        "icon": "receipt",
+        "seoTitle": "ZAP POS vs Nosh POS: Honest Comparison (2026)",
+        "seoDescription": "ZAP POS and Nosh compared on offline billing, tax, kitchen, branches, delivery and price, from each company's own public pages.",
+        "kicker": "Comparison",
+        "title": "ZAP POS vs Nosh,",
+        "titleHighlight": "which fits your business?",
+        "description": "Nosh is a cloud restaurant system with online ordering, a kitchen screen and delivery tools. ZAP POS runs on your own PCs in the shop and is built for shops and restaurants that must keep billing when the internet drops. Here is the side-by-side.",
+        "shortAnswer": "Nosh is a cloud-based restaurant POS with a kitchen display, online ordering website, delivery riders and foodpanda on its Pro plan, from Rs 1,999 a month per branch plus onboarding. ZAP POS runs on your own Windows PCs for shops and restaurants, prints kitchen tickets per station and bills offline, from Rs 3,499 a month. A restaurant that lives on delivery and online orders may prefer Nosh; a shop or restaurant that needs counters on its own network may prefer ZAP POS.",
+        "compare": {
+          "title": "Side by side",
+          "columns": [
+            "ZAP POS",
+            "Nosh"
+          ],
+          "rows": [
+            {
+              "f": "Made for",
+              "a": "Shops, pharmacies, supermarkets and restaurants.",
+              "b": "Restaurants, cafes, food chains and cloud kitchens."
+            },
+            {
+              "f": "How it runs",
+              "a": "Installed on your own Windows PCs. One main PC per branch holds the data; counters bill through it over your shop network.",
+              "b": "A cloud-based system, according to its site, with a POS that switches to offline mode."
+            },
+            {
+              "f": "Billing when the internet drops",
+              "a": "Yes. The internet is never needed to make a bill; bills are sent when it returns. If the main PC goes off, counters keep billing on their own for a few hours.",
+              "b": "Says it switches to offline mode by itself, billing and printing carry on, and orders sync when back online."
+            },
+            {
+              "f": "Tax authorities",
+              "a": "FBR and PRA invoicing built in; the receipt prints FBR's invoice number and QR code.",
+              "b": "Says each bill goes to FBR, PRA, SRB or KPRA with the official number and QR code. Tax integration is listed on the Pro plan."
+            },
+            {
+              "f": "Kitchen",
+              "a": "Kitchen tickets print at each station's printer, with a backup station if a printer stops answering.",
+              "b": "Kitchen display screen (KDS) on Growth and Pro, multi kitchens on Pro."
+            },
+            {
+              "f": "Online orders and delivery",
+              "a": "Takeaway and delivery bills at the counter. No online ordering website or rider app.",
+              "b": "Online ordering website, delivery and rider management, call center and foodpanda integration (some on Pro only)."
+            },
+            {
+              "f": "Retail shops",
+              "a": "Barcodes, stock, purchases, supplier and customer ledgers, sizes and colours.",
+              "b": "Not stated; its pages are about restaurants."
+            },
+            {
+              "f": "Price",
+              "a": "Dukaan Rs 3,499 a month (1 shop, 1 counter). Brand Rs 8,999 a month per branch, unlimited counters. Enterprise custom. Free trial.",
+              "b": "Starter Rs 1,999 and Growth Rs 4,999 a month per branch, Pro custom; plus one-time onboarding of Rs 5,000 to Rs 15,000. Prices exclude taxes."
+            }
+          ],
+          "note": "Checked on 4 December 2026 from noshpk.com (home and pricing pages) and our own pages. Features and prices change, so confirm with each company before you decide. Where a site does not say, we write that it is not stated, not that it is missing."
+        },
+        "published": "2026-12-04",
+        "article": [
+          {
+            "h": "Who each one suits",
+            "p": [
+              "Nosh suits a restaurant whose business is built around online orders, delivery riders and foodpanda, and that wants a kitchen screen, an ordering website and a call center in one package. Its plans are priced per branch, with a limit on team members and a one-time onboarding fee.",
+              "ZAP POS suits a shop, pharmacy, supermarket or restaurant that wants every counter to bill from its own computers in the shop, with printed kitchen tickets per station and stock, purchases and ledgers for retail. The internet is used to sync and report, never to make a bill.",
+              "For a restaurant that is mostly dine-in and takeaway, both can work. Try each with the router switched off and see what happens to the kitchen and the bill."
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "Is Nosh cheaper than ZAP POS?",
+            "a": "Nosh Starter is Rs 1,999 a month per branch, which is lower than ZAP POS Dukaan at Rs 3,499, but Nosh adds a one-time onboarding fee of Rs 5,000 to Rs 15,000 and its prices exclude taxes. Compare the yearly total for your setup."
+          },
+          {
+            "q": "Does Nosh work offline?",
+            "a": "Nosh says its POS switches to offline mode when the internet drops and syncs when it returns. Ask for a demo with the router off."
+          },
+          {
+            "q": "Does ZAP POS have a kitchen display screen?",
+            "a": "ZAP POS prints kitchen tickets at each station's printer. It does not have a kitchen display screen."
+          },
+          {
+            "q": "Can ZAP POS take foodpanda or online orders?",
+            "a": "No. ZAP POS handles dine-in, takeaway and delivery bills at the counter. If online ordering and riders are central to your business, look at a restaurant system that has them."
+          }
+        ],
+        "ctaTitle": "See ZAP POS with the router off",
+        "ctaText": "Book a free demo and compare it with whatever you are using now.",
+        "related": [
+          "restaurant-pos",
+          "zap-pos-vs-oscar-pos",
+          "zap-pos-vs-moneypex",
+          "pos-software-price-pakistan",
           "offline-billing",
           "plans"
         ]

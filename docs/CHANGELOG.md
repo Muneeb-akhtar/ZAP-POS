@@ -2,6 +2,12 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-04: POS price guide and ZAP POS vs Nosh, first pages from the Mint POS study
+- Owner request: copy what works on mintpos.pk (studied today: ~200 URLs, 16 comparisons, price guide, feature pages, ~140 city × shop-type template pages, guides since April 2025). Template pages are not copied (Google's scaled-content rules); the gaps go to the weekly page task instead.
+- New guide `pos-software-price-pakistan`: published monthly prices of seven systems (Tier3, Nosh, Mint POS, ZAP POS, Amanat POS, HysabOne, Moneypex add-ons), each with its source and the check date, plus the hidden costs to ask about. New comparison `zap-pos-vs-nosh` from noshpk.com's home and pricing pages, read today.
+- Linked from the footer (Compare group) and the `related` lists of `plans`, `best-pos-software-pakistan` and `restaurant-pos`.
+- Files: `content/landing-content.json`.
+
 ## 2026-12-04: Plans page explains which plan fits, from a small shop to a big brand
 - Owner request: tell clients how each package works for their size. The `plans` page gets a `steps` block "Which plan fits you" with four paper tickets: one counter → Dukaan, more counters → Brand, 2–3 branches → Brand per branch, 4+ branches or a premium brand → Enterprise, each with its real price (from `pricing`) and what that size gains. Two FAQs added (one shop with two counters; start small and move up).
 - Files: `content/landing-content.json`.
