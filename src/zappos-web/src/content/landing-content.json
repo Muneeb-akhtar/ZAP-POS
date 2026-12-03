@@ -934,6 +934,10 @@
             "href": "/offline-billing"
           },
           {
+            "label": "Cloud sync",
+            "href": "/pos-cloud-sync"
+          },
+          {
             "label": "Many counters",
             "href": "/multi-counter-pos"
           },
@@ -4061,7 +4065,8 @@
           "zap-pos-vs-moneypex",
           "billing-during-load-shedding",
           "best-pos-software-pakistan",
-          "how-it-works"
+          "how-it-works",
+          "pos-cloud-sync"
         ]
       },
       {
@@ -5522,7 +5527,8 @@
           "about",
           "download",
           "plans",
-          "pos-mobile-app"
+          "pos-mobile-app",
+          "pos-cloud-sync"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
@@ -5632,7 +5638,8 @@
           "how-it-works",
           "multi-counter-pos",
           "fbr-invoicing",
-          "plans"
+          "plans",
+          "pos-cloud-sync"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
@@ -5640,6 +5647,145 @@
           "width": 840,
           "height": 442
         }
+      },
+      {
+        "slug": "pos-cloud-sync",
+        "menu": "Cloud sync",
+        "icon": "cloud",
+        "seoTitle": "POS Software with Cloud Sync in Pakistan | ZAP POS",
+        "seoDescription": "How ZAP POS syncs: counters to the main PC on the shop network, each branch to the cloud when the internet is there. Every bill saved once, nothing lost.",
+        "kicker": "Sync · counters, branches, cloud",
+        "title": "Bill offline.",
+        "titleHighlight": "Everything catches up by itself.",
+        "description": "ZAP POS never waits for the internet to bill. Counters sync with the shop's main PC over the shop network, and each branch sends its records to the ZAP cloud whenever the internet is there. Every bill arrives exactly once, in order, and your phone shows the latest figures.",
+        "stats": [
+          {
+            "value": "Every 30 s",
+            "label": "branch to cloud, when online"
+          },
+          {
+            "value": "Exactly once",
+            "label": "every bill, however often sent"
+          },
+          {
+            "value": "No internet",
+            "label": "needed to bill"
+          },
+          {
+            "value": "All branches",
+            "label": "on your phone"
+          }
+        ],
+        "shortLabel": "Short answer",
+        "shortAnswer": "ZAP POS syncs in two steps. Counters send each bill to the shop's main PC over the shop network, and keep billing on their own if the main PC is off. The main PC sends the branch's records to the cloud about every 30 seconds whenever the internet is on, and holds them safely when it is off. Each bill is saved once, however many times it is sent.",
+        "urdu": {
+          "title": "Mukhtasar jawab",
+          "roman": "ZAP POS internet ke baghair bill banata hai. Counters dukaan ke network par main PC ko bills bhejte hain, aur jab internet aata hai to main PC sab kuch cloud par bhej deta hai. Har bill sirf aik dafa save hota hai, koi bill gum nahi hota.",
+          "ur": "زیپ پوس انٹرنیٹ کے بغیر بل بناتا ہے۔ کاؤنٹر دکان کے نیٹ ورک پر مین پی سی کو بل بھیجتے ہیں، اور جب انٹرنیٹ آتا ہے تو مین پی سی سب کچھ کلاؤڈ پر بھیج دیتا ہے۔ ہر بل صرف ایک دفعہ محفوظ ہوتا ہے، کوئی بل گم نہیں ہوتا۔"
+        },
+        "problemsTitle": "What goes wrong with sync in other systems",
+        "problems": [
+          "The internet drops and the counter stops billing until it comes back.",
+          "A bill is sent twice and the day's sale looks bigger than it was.",
+          "Bills made offline go missing when the connection returns.",
+          "The owner's report shows yesterday's numbers because sync quietly stopped."
+        ],
+        "solvedLine": "ZAP POS is built so none of these can happen quietly.",
+        "featuresTitle": "How ZAP POS keeps everything in sync",
+        "features": [
+          {
+            "icon": "monitor",
+            "title": "Counter to main PC",
+            "text": "Each counter sends its bills to the main PC over the shop network. No internet is used for this."
+          },
+          {
+            "icon": "wifiOff",
+            "title": "Counters bill on their own",
+            "text": "If the main PC goes off, counters keep billing and keep a safe record of every bill, then send them when the main PC is back."
+          },
+          {
+            "icon": "check",
+            "title": "Every bill saved once",
+            "text": "Each bill carries its own id, so sending it again after a dropped connection never makes a second copy."
+          },
+          {
+            "icon": "cloud",
+            "title": "Branch to cloud",
+            "text": "The main PC sends the branch's changes to the ZAP cloud about every 30 seconds when the internet is on. Nothing is skipped; when the internet is off, changes wait and go later."
+          },
+          {
+            "icon": "box",
+            "title": "Stock stays right offline",
+            "text": "While the main PC is off, counters tell each other what they sold over the shop network, so the out-of-stock check keeps working."
+          },
+          {
+            "icon": "refresh",
+            "title": "Sync problems are shown, not hidden",
+            "text": "The main PC shows any counter holding unsent bills and any bill it refused, with the reason. Refused bills stay on the counter and can be sent again."
+          },
+          {
+            "icon": "receipt",
+            "title": "FBR bills catch up too",
+            "text": "Bills for FBR are queued and sent when the connection returns, and the FBR invoice number is recorded against each bill."
+          },
+          {
+            "icon": "phone",
+            "title": "Your phone stays current",
+            "text": "Sales, top sellers, low stock, customers, purchases and stock transfers reach the owner app with each sync."
+          }
+        ],
+        "stepsTitle": "What happens to one bill",
+        "steps": [
+          {
+            "title": "The cashier bills",
+            "text": "The counter saves the bill and prints the receipt at once, internet or not."
+          },
+          {
+            "title": "The counter sends it to the main PC",
+            "text": "Over the shop network. If the main PC is off, the counter keeps it safely and sends it later."
+          },
+          {
+            "title": "The main PC sends it to the cloud",
+            "text": "Whenever the internet is on, about every 30 seconds. If not, it waits in line and nothing is lost."
+          },
+          {
+            "title": "You see it on your phone",
+            "text": "The owner app shows the branch's sales once the cloud has the latest records."
+          }
+        ],
+        "faqTitle": "Sync questions",
+        "faq": [
+          {
+            "q": "Does ZAP POS need the internet to sync between counters?",
+            "a": "No. Counters sync with the main PC over the shop's own network. The internet is only used to send a copy of the records to the cloud, check the licence and get updates."
+          },
+          {
+            "q": "What happens to bills made while the internet is down?",
+            "a": "They are saved on the main PC as normal and sent to the cloud when the internet comes back. Billing does not stop."
+          },
+          {
+            "q": "Can a bill be counted twice after a bad connection?",
+            "a": "No. Every bill has its own id, so if it is sent again it is recognised and saved only once."
+          },
+          {
+            "q": "How often does the cloud update?",
+            "a": "About every 30 seconds while the main PC has internet. If the internet is off for hours, everything waiting is sent when it returns."
+          },
+          {
+            "q": "Does sync work during a power cut?",
+            "a": "Only if the PCs have power. Put the main PC, counters, printer and network switch on a UPS; billing and the shop network keep working while the router is off, and the cloud catches up later."
+          }
+        ],
+        "ctaTitle": "Want to see sync working on your counters?",
+        "ctaText": "Book a free demo and we will switch the internet off and show you billing carry on.",
+        "related": [
+          "offline-billing",
+          "how-it-works",
+          "multi-counter-pos",
+          "multi-branch-pos",
+          "pos-mobile-app",
+          "cloud-pos-vs-offline-pos"
+        ]
       },
       {
         "slug": "multi-counter-pos",
