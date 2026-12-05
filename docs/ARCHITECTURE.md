@@ -152,6 +152,7 @@ Gotchas:
 - **Top menu:** `nav[{href, label, icon}]`; `Navbar` always adds Home first (`pages.homeLabel`); folds into ☰ below 1100 px. Right side: theme toggle, Log in (text link above 1100 px), Download button; on phones (≤720 px) Download is swapped for a blue Log in button (`.nav-login-phone`), since phones can't run the Windows app.
 - **Footer:** `footer.groups[{title, links[{label, href}]}]`; hrefs may be `/page`, `/#section` or `#demo`.
 - **A published change reaches crawlers only after the next deploy** (visitors still get it at once). To refresh it without a code change, redeploy the latest production deployment in Vercel (or add a Deploy Hook later).
+- **IndexNow** (`.github/workflows/indexnow.yml`): after each push that touches `src/zappos-web/`, it waits 3 minutes for Vercel, reads the live `sitemap.xml` and sends the pages whose `<lastmod>` is today or yesterday (Pakistan time) to `api.indexnow.org` (Bing, Yandex, Seznam, Naver; Bing feeds ChatGPT search and Copilot). Run it by hand with "all" to send every page. Key file: `public/bb26471c6824bcb785ba543a29dd6ba1.txt` (the key is also in the workflow; change both together). Google does not use IndexNow: request indexing in Search Console as before.
 - To change the sitemap/robots/OG image, edit the files in `public/` (the OG image was drawn from an SVG with `rsvg-convert`; regenerate at 1200x630).
 
 ### Download (installer)

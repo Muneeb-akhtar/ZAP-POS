@@ -1,0 +1,47 @@
+# Tells Bing (and the other IndexNow search engines: Yandex, Seznam, Naver) about new or updated pages
+# right after Vercel deploys them, instead of waiting days for a crawl. Bing also feeds ChatGPT search and Copilot.
+# Which pages: those whose sitemap <lastmod> is today or yesterday (Pakistan time), i.e. pages with a fresh
+# `published` or `updated` date. Run it by hand with "all" once to send every page (first setup).
+# The key file lives at src/zappos-web/public/<key>.txt; changing the key means replacing that file too.
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths: ['src/zappos-web/**']
+  workflow_dispatch:
+    inputs:
+      all:
+        description: 'Send every page in the sitemap (not only fresh ones)'
+        type: boolean
+        default: false
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for the Vercel deploy
+        if: github.event_name == 'push'
+        run: sleep 180
+      - name: Send fresh pages to IndexNow
+        env:
+          KEY: bb26471c6824bcb785ba543a29dd6ba1
+          ALL: ${{ inputs.all }}
+        run: |
+          python3 - <<'PY'
+          import os, re, json, urllib.request, datetime
+          site = 'https://zappos.pk'
+          xml = urllib.request.urlopen(site + '/sitemap.xml', timeout=30).read().decode()
+          rows = re.findall(r'<loc>([^<]+)</loc>(?:<lastmod>([^<]+)</lastmod>)?', xml)
+          today = (datetime.datetime.utcnow() + datetime.timedelta(hours=5)).date()
+          fresh = {str(today), str(today - datetime.timedelta(days=1))}
+          urls = [u for u, m in rows if os.environ.get('ALL') == 'true' or m in fresh]
+          if not urls:
+              print('No fresh pages to send.'); raise SystemExit
+          body = json.dumps({'host': 'zappos.pk', 'key': os.environ['KEY'],
+                             'keyLocation': f"{site}/{os.environ['KEY']}.txt", 'urlList': urls}).encode()
+          req = urllib.request.Request('https://api.indexnow.org/indexnow', data=body,
+                                       headers={'Content-Type': 'application/json; charset=utf-8'})
+          with urllib.request.urlopen(req, timeout=30) as r:
+              print(r.status, 'sent', len(urls), 'pages:'); print('\n'.join(urls))
+          PY

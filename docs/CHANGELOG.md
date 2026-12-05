@@ -2,6 +2,10 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-06: IndexNow for Bing
+- New GitHub workflow `.github/workflows/indexnow.yml` sends new or updated pages (sitemap `<lastmod>` today or yesterday, PKT) to IndexNow 3 minutes after each site push, and every page when run by hand with "all". Key file `public/bb26471c6824bcb785ba543a29dd6ba1.txt`. Bing Webmaster Tools set up by importing from Search Console.
+- Files: `.github/workflows/indexnow.yml`, `src/zappos-web/public/bb26471c6824bcb785ba543a29dd6ba1.txt`, `docs/ARCHITECTURE.md`.
+
 ## 2026-12-06: Demo video structured data
 - Home page JSON-LD gets a `VideoObject` for the 1-minute Urdu demo (the self-hosted `/media/zap-pos-demo.mp4` with its poster, 67 s, Urdu) with `embedUrl` pointing to the same video on the YouTube channel (youtu.be/euYGEfZiNrk), so Google can show it as a video result for the site.
 - Files: `index.html`.
