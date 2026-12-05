@@ -2,6 +2,10 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-06: Demo video now has a Pakistani Urdu voiceover
+- `public/media/zap-pos-demo.mp4` replaced with the voiced version of the same 1-minute demo: Pakistani Urdu male voice (Microsoft Edge voice via TTSMaker), the same burned-in Roman Urdu captions, music ducked under the voice, and a 5-second end card (logo, "Free demo book karein", WhatsApp 0339 0035603, zappos.pk). 1280x720, H.264 + AAC mono, faststart, 4.8 MB, 67 s. Same address, so the published `video` content needs no change. The YouTube uploads use the same cut (male and female voices).
+- Files: `public/media/zap-pos-demo.mp4`, `docs/ARCHITECTURE.md`.
+
 ## 2026-12-05: FBR POS ID guide and retail shop page; clothing page udhaar card reworded
 - New guide `fbr-pos-id-registration` (autocomplete: "fbr pos id check", "fbr pos registration", "fbr pos client registration"): sales tax registration on Iris first, then e.fbr.gov.pk → Registration → POS Client Registration for each counter (fields as published), the POS registration number, PCT/HS codes, and how ZAP POS stores the POS ID and keeps the FBR token on the main PC (desktop DATABASE 0027, SECURITY). New product page `retail-pos-software-pakistan` ("pos software for retail shop in pakistan"). Both linked from the footer and related lists.
 - `shoe-store-pos` (not clothing, as first thought): the "Customers and udhaar" card now reads "Customers and their accounts" (balances and payments), because the app refuses new credit bills since desktop migration 0016. Owner says the udhaar option will be added back; restore the wording when it ships.
