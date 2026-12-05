@@ -2938,8 +2938,8 @@
           },
           {
             "icon": "users",
-            "title": "Customers and udhaar",
-            "text": "Keep regular customers' accounts and what they owe, with every payment recorded."
+            "title": "Customers and their accounts",
+            "text": "Keep regular customers with their account balance and every payment they make."
           },
           {
             "icon": "wifiOff",
