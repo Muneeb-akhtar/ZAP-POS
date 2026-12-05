@@ -2,6 +2,10 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-06: Demo video structured data
+- Home page JSON-LD gets a `VideoObject` for the 1-minute Urdu demo (the self-hosted `/media/zap-pos-demo.mp4` with its poster, 67 s, Urdu) with `embedUrl` pointing to the same video on the YouTube channel (youtu.be/euYGEfZiNrk), so Google can show it as a video result for the site.
+- Files: `index.html`.
+
 ## 2026-12-06: YouTube channel linked
 - New YouTube channel `@zappos-PK` (business account): added to the Organization `sameAs` in `index.html`, to `links.social.youtube` (default JSON and the published Supabase content), and as a footer icon (`youtube` in `Icons.jsx`, footer `socials` list in `Sections.jsx`). The published `links.social.facebook` was still `#`; it now holds the real page address, the same as `sameAs`.
 - Files: `index.html`, `content/landing-content.json`, `components/Icons.jsx`, `components/Sections.jsx`.
