@@ -96,7 +96,7 @@ Shared building blocks:
 ## 4. Content schema (`landing-content.json`)
 Top-level keys: `_note, brand, nav, links, hero, ticker, day, video, counters, hardware, pricing, reviewsSection, reviews, faq, whatsappButton, finalCta, demoWhatsApp, footer`.
 - `brand`: `name, phone, email, address, about`
-- `links`: `demo` (`#demo` = open WhatsApp for a free demo; any other URL is followed normally), `portal, windowsInstaller, googlePlay, appStore` (the final section's "Owner app for Android / iPhone" buttons; until store apps exist they go to `/account/?install=android|iphone`, the install steps; text `finalCta.appSmall/android/iphone`), `whatsapp, social{linkedin,facebook,instagram,google (Maps listing)}`
+- `links`: `demo` (`#demo` = open WhatsApp for a free demo; any other URL is followed normally), `portal, windowsInstaller, googlePlay, appStore` (the final section's "Owner app for Android / iPhone" buttons; until store apps exist they go to `/account/?install=android|iphone`, the install steps; text `finalCta.appSmall/android/iphone`), `whatsapp, social{linkedin,facebook,instagram,google (Maps listing),crunchbase,youtube}`
 - `whatsappButton`: `label` (text of the floating WhatsApp button; shown on hover and read by screen readers)
 - `demoWhatsApp`: `message, planMessage` (`{plan}` = the plan name) for the WhatsApp chat every demo button opens
 - `hero` also has `appSmall, android, iphone, whatsappSmall`: the row of Owner app (Android, iPhone) and WhatsApp number badges under the hero buttons (`.hero-stores`, reuses `.store`; number = `brand.phone`, shown as 0339 0035603)
