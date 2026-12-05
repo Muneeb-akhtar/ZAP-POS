@@ -983,6 +983,10 @@
             "href": "/tier-1-retailer-fbr"
           },
           {
+            "label": "Get an FBR POS ID",
+            "href": "/fbr-pos-id-registration"
+          },
+          {
             "label": "Plans",
             "href": "/plans"
           },
@@ -1014,6 +1018,10 @@
           {
             "label": "Billing software",
             "href": "/billing-software-pakistan"
+          },
+          {
+            "label": "Retail shop POS",
+            "href": "/retail-pos-software-pakistan"
           },
           {
             "label": "Bakeries",
@@ -1531,7 +1539,8 @@
           "plans",
           "sales-tax-calculator",
           "tier-1-retailer-fbr",
-          "fbr-invoice-verification"
+          "fbr-invoice-verification",
+          "fbr-pos-id-registration"
         ]
       },
       {
@@ -1811,7 +1820,115 @@
           "fbr-invoicing",
           "fbr-invoice-verification",
           "sales-tax-calculator",
-          "multi-branch-pos"
+          "multi-branch-pos",
+          "fbr-pos-id-registration"
+        ]
+      },
+      {
+        "slug": "fbr-pos-id-registration",
+        "menu": "Get an FBR POS ID",
+        "icon": "receipt",
+        "seoTitle": "FBR POS ID: How to Register Your POS With FBR (2026)",
+        "seoDescription": "How to get an FBR POS ID: register for sales tax on Iris, add each counter under POS Client Registration on e.fbr.gov.pk, then enter the POS ID in your software.",
+        "kicker": "Guide · FBR POS registration",
+        "title": "How to get an FBR POS ID",
+        "titleHighlight": "for every counter.",
+        "description": "Before your receipts can carry an FBR invoice number and QR code, each counter needs a POS registration number from FBR. Here is the order of steps, what FBR asks for, and what to put into your POS software afterwards.",
+        "shortLabel": "Short answer",
+        "shortAnswer": "To get an FBR POS ID, first register for sales tax on Iris and get your STRN. Then log in at e.fbr.gov.pk, open Registration, then POS Client Registration, and enter each POS device with your NTN, business and branch details. FBR then issues a POS registration number for that counter, which you enter in your POS software so every invoice is reported to FBR.",
+        "urdu": {
+          "title": "Mukhtasar jawab",
+          "roman": "FBR POS ID ke liye pehle Iris par sales tax registration karwa kar STRN lein. Phir e.fbr.gov.pk par login kar ke Registration mein POS Client Registration kholein aur har counter ki details dein. FBR har counter ka POS registration number deta hai, jo aap apne POS software mein daalte hain.",
+          "ur": "ایف بی آر پی او ایس آئی ڈی کے لیے پہلے آئرس پر سیلز ٹیکس رجسٹریشن کروا کر ایس ٹی آر این لیں۔ پھر ای ایف بی آر پر لاگ ان کر کے پی او ایس کلائنٹ رجسٹریشن میں ہر کاؤنٹر کی تفصیل دیں۔ ایف بی آر ہر کاؤنٹر کا پی او ایس رجسٹریشن نمبر دیتا ہے۔"
+        },
+        "stepsTitle": "The steps, in order",
+        "steps": [
+          {
+            "title": "Register for sales tax on Iris",
+            "text": "Log in at iris.fbr.gov.pk with your NTN, fill in Form 14 for sales tax registration, and finish the biometric verification. You get a Sales Tax Registration Number (STRN)."
+          },
+          {
+            "title": "Log in at e.fbr.gov.pk",
+            "text": "Use your FBR credentials and open Registration, then POS Client Registration."
+          },
+          {
+            "title": "Register each counter",
+            "text": "Enter each POS device: device number and POS version, your NTN, business name and address, branch, city, IP address, location and mode."
+          },
+          {
+            "title": "Note the POS registration number",
+            "text": "On submission, FBR generates a POS registration number for that counter. Keep it with your other FBR details."
+          },
+          {
+            "title": "Enter it in your POS software",
+            "text": "Put the POS ID (and the access details FBR gives you) into your POS, then add the HS/PCT code of your products so each invoice is reported correctly."
+          }
+        ],
+        "published": "2026-12-05",
+        "article": [
+          {
+            "h": "What FBR asks for when you register a POS",
+            "p": [
+              "The POS Client Registration page asks for the POS device number and version, your National Tax Number, business name and address, branch details, city, the IP address, latitude and longitude, and the mode. Have these ready for every branch before you start.",
+              "A shop with several counters or branches registers each point of sale, so each one gets its own registration number."
+            ]
+          },
+          {
+            "h": "After you have the POS ID",
+            "p": [
+              "Your POS software uses the POS ID with each sale, so the receipt prints FBR's invoice number and QR code and the sale reaches FBR. Customers can then check it in the Tax Asaan app; see [how to verify an FBR invoice](/fbr-invoice-verification).",
+              "Each product also needs its HS or PCT code, the code FBR uses to classify goods. Your accountant can confirm the right codes for your items."
+            ]
+          },
+          {
+            "h": "Who has to do this",
+            "p": [
+              "Tier-1 retailers must integrate with FBR's POS system; see [who counts as a Tier-1 retailer](/tier-1-retailer-fbr). FBR has also notified other sectors over time, so check the latest list on FBR's POS pages or with your tax advisor."
+            ]
+          },
+          {
+            "h": "How ZAP POS uses it",
+            "p": [
+              "In ZAP POS, the owner enters the branch's NTN, STRN, tax office and FBR POS ID once on the main PC, with a default PCT code for products. The FBR access token stays only on the main PC, sealed with Windows' machine key, and is never sent to the counters or the cloud. Every bill then prints FBR's invoice number and QR code, and if the internet drops, bills are queued and sent to FBR when it returns. See [FBR invoicing](/fbr-invoicing)."
+            ]
+          },
+          {
+            "h": "Where to get help",
+            "p": [
+              "FBR's own POS pages (Point of Sale Integration, POS Technical Assistance and the POS FAQs on fbr.gov.pk) are the official source. Steps and screens change from time to time, so follow what FBR's site shows on the day you register. This guide is not tax advice."
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "How do I check my FBR POS ID?",
+            "a": "Log in at e.fbr.gov.pk with your FBR credentials and open the POS registration area, where the POS registration numbers for your counters are listed."
+          },
+          {
+            "q": "Do I need a separate POS ID for each counter?",
+            "a": "Yes. Each point of sale is registered separately, so a shop with three counters registers three POS devices."
+          },
+          {
+            "q": "Do I need a sales tax registration first?",
+            "a": "Yes. POS registration is for sales tax registered persons, so register for sales tax on Iris and get your STRN first."
+          },
+          {
+            "q": "What is a PCT or HS code?",
+            "a": "It is the code FBR uses to classify goods. Each product on an FBR invoice carries one. Ask your accountant which codes apply to your items."
+          },
+          {
+            "q": "Can ZAP POS print the FBR invoice number and QR code?",
+            "a": "Yes. Once your POS ID is entered, ZAP POS prints FBR's invoice number and QR code on every reported bill, and keeps billing when the internet drops."
+          }
+        ],
+        "ctaTitle": "Have your POS ID? We can set up FBR on your counters.",
+        "ctaText": "Book a free demo and we will set up FBR invoicing with you.",
+        "related": [
+          "fbr-pos-integration-guide",
+          "fbr-invoicing",
+          "tier-1-retailer-fbr",
+          "fbr-invoice-verification",
+          "sales-tax-calculator"
         ]
       },
       {
@@ -2756,7 +2873,8 @@
           "multi-branch-pos",
           "pos-software-faisalabad",
           "pos-software-lahore",
-          "zap-pos-vs-candela-rms"
+          "zap-pos-vs-candela-rms",
+          "retail-pos-software-pakistan"
         ]
       },
       {
@@ -3292,6 +3410,123 @@
           "multi-counter-pos",
           "fbr-invoicing",
           "download",
+          "plans",
+          "retail-pos-software-pakistan"
+        ]
+      },
+      {
+        "slug": "retail-pos-software-pakistan",
+        "menu": "Retail shop POS",
+        "icon": "tag",
+        "seoTitle": "POS Software for Retail Shops in Pakistan | ZAP POS",
+        "seoDescription": "POS software for retail shops in Pakistan: barcode billing, stock and purchases, sizes and colours, cashier logins, FBR receipts and billing when the internet drops.",
+        "kicker": "For retail shops",
+        "title": "POS software for your retail shop.",
+        "titleHighlight": "Built for Pakistani counters.",
+        "description": "Clothing, shoes, mobiles, cosmetics, hardware or a general store: ZAP POS bills fast from barcodes, keeps stock right with every sale and purchase, and keeps the counter running when the internet drops.",
+        "stats": [
+          {
+            "value": "Barcode",
+            "label": "billing"
+          },
+          {
+            "value": "Sizes & colours",
+            "label": "each with its own stock"
+          },
+          {
+            "value": "Offline",
+            "label": "billing without internet"
+          },
+          {
+            "value": "Rs 3,499",
+            "label": "a month, 1 counter"
+          }
+        ],
+        "shortLabel": "Short answer",
+        "shortAnswer": "A retail POS in Pakistan should bill from barcodes, track stock and purchases, handle returns, give each cashier a login, print FBR receipts if you need them, and keep billing when the internet drops. ZAP POS does all of this on your own Windows PC, from Rs 3,499 a month for one shop and one counter.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "ZAP POS retail dukaan ke liye hai: barcode se bill, har sale aur khareed ke saath stock theek, har cashier ka apna login, FBR receipt, aur internet band ho tab bhi bill.",
+          "ur": "زیپ پوس ریٹیل دکان کے لیے ہے: بارکوڈ سے بل، ہر سیل اور خریداری کے ساتھ اسٹاک ٹھیک، ہر کیشیئر کا اپنا لاگ ان، ایف بی آر رسید، اور انٹرنیٹ بند ہو تب بھی بل۔"
+        },
+        "problemsTitle": "What goes wrong in a busy retail shop",
+        "problems": [
+          "Prices remembered wrong at the counter.",
+          "Stock on the shelf never matches the register.",
+          "No one knows which cashier gave which discount.",
+          "The internet drops and the queue stops."
+        ],
+        "solvedLine": "ZAP POS is built so the counter keeps moving and the numbers stay right.",
+        "featuresTitle": "What ZAP POS gives a retail shop",
+        "features": [
+          {
+            "icon": "scan",
+            "title": "Barcode billing",
+            "text": "Scan your products' barcodes or print your own labels."
+          },
+          {
+            "icon": "tag",
+            "title": "Sizes and colours",
+            "text": "Each size and colour is its own item with its own barcode and stock, for clothing and shoes."
+          },
+          {
+            "icon": "box",
+            "title": "Stock and purchases",
+            "text": "Stock updates with every sale and every purchase from a supplier."
+          },
+          {
+            "icon": "users",
+            "title": "Cashier logins",
+            "text": "Each cashier signs in; discounts and cancellations can need a manager's approval."
+          },
+          {
+            "icon": "refresh",
+            "title": "Returns as credit notes",
+            "text": "Refunds are recorded properly, never by deleting a bill."
+          },
+          {
+            "icon": "receipt",
+            "title": "FBR receipts",
+            "text": "FBR's invoice number and QR code printed on the bill."
+          },
+          {
+            "icon": "wifiOff",
+            "title": "Billing without internet",
+            "text": "Counters keep billing when the internet drops and sync later."
+          },
+          {
+            "icon": "phone",
+            "title": "Owner app",
+            "text": "See the day's sales on your phone (Brand plan)."
+          }
+        ],
+        "faqTitle": "Retail POS questions",
+        "faq": [
+          {
+            "q": "What is the best POS software for a retail shop in Pakistan?",
+            "a": "Pick one that bills from barcodes, tracks stock and purchases, gives each cashier a login, prints FBR receipts if you need them and keeps billing when the internet drops. See our comparison of POS systems sold in Pakistan before you decide."
+          },
+          {
+            "q": "Does ZAP POS work for a clothing or shoe shop?",
+            "a": "Yes. Each size and colour is its own item with its own barcode and stock."
+          },
+          {
+            "q": "How much does it cost?",
+            "a": "Dukaan is Rs 3,499 a month for one shop and one counter. Brand is Rs 8,999 a month per branch with unlimited counters."
+          },
+          {
+            "q": "Can I use my existing barcode scanner and printer?",
+            "a": "Usually yes: ZAP POS works with standard USB barcode scanners and thermal receipt printers."
+          }
+        ],
+        "ctaTitle": "See ZAP POS on your own products",
+        "ctaText": "Book a free demo and bill a few of your items in minutes.",
+        "related": [
+          "clothing-store-pos",
+          "mobile-accessories-shop-pos",
+          "billing-software-pakistan",
+          "best-pos-software-pakistan",
+          "pos-hardware",
           "plans"
         ]
       },

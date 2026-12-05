@@ -2,6 +2,11 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-05: FBR POS ID guide and retail shop page; clothing page udhaar card reworded
+- New guide `fbr-pos-id-registration` (autocomplete: "fbr pos id check", "fbr pos registration", "fbr pos client registration"): sales tax registration on Iris first, then e.fbr.gov.pk → Registration → POS Client Registration for each counter (fields as published), the POS registration number, PCT/HS codes, and how ZAP POS stores the POS ID and keeps the FBR token on the main PC (desktop DATABASE 0027, SECURITY). New product page `retail-pos-software-pakistan` ("pos software for retail shop in pakistan"). Both linked from the footer and related lists.
+- `clothing-store-pos`: the "Customers and udhaar" card now reads "Customers and their accounts" (balances and payments), because the app refuses new credit bills since desktop migration 0016. Owner says the udhaar option will be added back; restore the wording when it ships.
+- Files: `content/landing-content.json`.
+
 ## 2026-12-05: G2 profile added to sameAs
 - ZAP POS already has a claimed G2 product page (g2.com/products/zap-pos, overview by Muneeb Akhtar, category Retail POS, updated 27 Nov 2026), so it joins the Organization `sameAs` list in `index.html`. G2 shows Dukaan Rs 2,499 and Brand Rs 6,999 a month: the yearly prices per month; the site's monthly prices are Rs 3,499 and Rs 8,999.
 - Files: `index.html`.
