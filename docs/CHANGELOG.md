@@ -2,6 +2,10 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-05: G2 profile added to sameAs
+- ZAP POS already has a claimed G2 product page (g2.com/products/zap-pos, overview by Muneeb Akhtar, category Retail POS, updated 27 Nov 2026), so it joins the Organization `sameAs` list in `index.html`. G2 shows Dukaan Rs 2,499 and Brand Rs 6,999 a month: the yearly prices per month; the site's monthly prices are Rs 3,499 and Rs 8,999.
+- Files: `index.html`.
+
 ## 2026-12-04: Muneeb Khan and Sohaib Awan reviews added to the Google data
 - Owner confirmed the two remaining Google reviews on the page are real, so they join the `Review` list in `index.html` (4 ratings, 5 of 5). A fifth is added only with its exact text and name from a real Google review.
 - Files: `index.html`, `CLAUDE.md`.
