@@ -148,8 +148,10 @@ const offline = (msg) => /failed to fetch|network|load failed/i.test(msg)
 const fill = (text, vals) => text.replace(/\{(\w+)\}/g, (_, k) => vals[k] ?? '')
 
 // Welcome → Log in / Register (and Forgot password) with slide-in screens. `start` is 'login' or 'signup' (from #signup).
-export default function SignInFlow({ t, links, start, install }) {
-  const [screen, setScreen] = useState(start === 'signup' ? 'signup' : 'welcome')
+// `getApp` ('android' / 'iphone'): a computer that came from the home page's app buttons first sees how to get the
+// app on the phone (QR code that opens this page there), with a way on to log in here.
+export default function SignInFlow({ t, links, start, install, getApp }) {
+  const [screen, setScreen] = useState(getApp ? 'getapp' : start === 'signup' ? 'signup' : 'welcome')
   const [dir, setDir] = useState('none') // none / fwd / back: which way the next screen slides in
   const [f, setF] = useState({ name: '', phone: '', shop: '', email: '', password: '', confirm: '' })
   const [show, setShow] = useState({ p: false, c: false })
@@ -206,6 +208,20 @@ export default function SignInFlow({ t, links, start, install }) {
         <button type="button" className="sf-btn sf-up" style={{ animationDelay: '.35s' }} onClick={go('login', 'back')}>{t.backToLogin}</button>
       </div>
     )
+  } else if (screen === 'getapp') {
+    const g = t.getApp
+    panel = (
+      <div className={`sf-getapp ${slide}`} key="getapp">
+        <h1 className="sf-h1 sf-up">{getApp === 'iphone' ? g.iphoneTitle : g.androidTitle}</h1>
+        <p className="sf-p sf-up" style={{ animationDelay: '.15s' }}>{g.text}</p>
+        <div className="sf-qr-row sf-up" style={{ animationDelay: '.3s' }}>
+          <img className="sf-qr" src={`/account/qr-${getApp === 'iphone' ? 'iphone' : 'android'}.svg`} alt={g.qrAlt} width="168" height="168" />
+          <ol className="sf-steps">{(getApp === 'iphone' ? g.iphone : g.android).map((step, i) => <li key={step}><span>{i + 1}</span>{step}</li>)}</ol>
+        </div>
+        <p className="sf-hint sf-up" style={{ animationDelay: '.45s' }}>{g.orType}</p>
+        <button type="button" className="sf-btn sf-btn-line sf-up" style={{ animationDelay: '.6s' }} onClick={go('welcome', 'fwd')}>{g.loginInstead}</button>
+      </div>
+    )
   } else if (screen === 'welcome') {
     panel = (
       <div className={`sf-welcome ${slide}`} key="welcome">
@@ -259,7 +275,7 @@ export default function SignInFlow({ t, links, start, install }) {
   }
 
   return (
-    <div className={`sf ${screen === 'welcome' && !sent ? 'sf-at-welcome' : ''}`} ref={top}>
+    <div className={`sf ${(screen === 'welcome' || screen === 'getapp') && !sent ? 'sf-at-welcome' : ''}`} ref={top}>
       <div className="sf-hero">
         <div className="sf-hero-words">
           <h2>{t.heroTitle}</h2>

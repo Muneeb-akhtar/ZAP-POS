@@ -2,6 +2,10 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-06: Computers get a QR code for the phone app
+- On a computer, the home page's "Owner app for Android / iPhone" buttons (`/account/?install=android|iphone`) now open a "Get ZAP POS on your Android phone / iPhone" screen: a QR code that opens the same page on the phone, three steps (scan, it opens in Chrome / Safari, Install app / Add to Home Screen), the plain address, and "Log in on this computer instead". Before, they landed on the log-in screen with a small note. Phones still get the install card under the log-in.
+- Files: `src/account/SignInFlow.jsx` (`getApp` screen), `src/account/AccountApp.jsx`, `public/account/qr-android.svg`, `public/account/qr-iphone.svg` (new, made with Python `qrcode`; they encode `https://zappos.pk/account/?install=…`), `src/admin/admin.css`, `src/content/landing-content.json` (`account.getApp`).
+
 ## 2026-12-06: Owner app sign-in fits any computer screen
 - On wide screens the sign-in is now exactly one screen high (no page scroll): the picture takes the rest of the left column and scales to fit it (`Scene` measures its box with a ResizeObserver, up to 1.35x), so the monitor and receipt are never cut off; the right side scrolls by itself if its content is taller (e.g. with the install note). Heading size follows the window. Checked at 1903x880, 1366x657, 1280x560 and 390x844.
 - Files: `src/account/SignInFlow.jsx`, `src/admin/admin.css`.

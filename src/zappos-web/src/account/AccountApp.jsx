@@ -10,7 +10,7 @@ import { invoiceNo, invoiceState } from '../invoice/InvoiceDoc.jsx'
 import OwnerConsole from './OwnerConsole.jsx'
 import InstallHint from './InstallHint.jsx'
 import SignInFlow, { Intro, Loading, introDue } from './SignInFlow.jsx'
-import { OWNER_CACHE } from './ownerData.js'
+import { OWNER_CACHE, isPhone } from './ownerData.js'
 
 // Customer account at /account/: the thunder opening, then sign up, log in, reset password (SignInFlow.jsx), and for a linked owner the owner console
 // (OwnerConsole.jsx: all branches' sales, each branch, and the plan, renewal date, invoices and payments). The same email + password works in the ZAP POS app.
@@ -206,8 +206,10 @@ export default function AccountApp() {
   else if (session === undefined) return <Loading title={t.openingApp} text={t.loadingText} />
   else if (recovering) body = <NewPassword t={t} onDone={() => setRecovering(false)} />
   else if (!session) {
-    const install = wantInstall && <InstallHint o={t.owner} want={wantInstall === 'iphone' ? 'iphone' : 'android'} />
-    return <SignInFlow t={t} links={links} start={location.hash === '#signup' ? 'signup' : 'login'} install={install} />
+    const want = wantInstall && (wantInstall === 'iphone' ? 'iphone' : 'android')
+    const phone = isPhone()
+    return <SignInFlow t={t} links={links} start={location.hash === '#signup' ? 'signup' : 'login'}
+      install={want && phone && <InstallHint o={t.owner} want={want} />} getApp={want && !phone ? want : null} />
   } else return <MyAccount key={session.user.id} t={t} ti={content.invoice} links={links} session={session} brand={content.brand} />
   return <Shell brand={content.brand} o={t.owner}>{body}</Shell>
 }

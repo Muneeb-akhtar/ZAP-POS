@@ -957,7 +957,25 @@
       "paid": "Cash",
       "footer": "Prepared by ZAPPOS.pk"
     },
-    "noInternet": "No internet right now. Connect to Wi-Fi or mobile data and try again."
+    "noInternet": "No internet right now. Connect to Wi-Fi or mobile data and try again.",
+    "getApp": {
+      "androidTitle": "Get ZAP POS on your Android phone",
+      "iphoneTitle": "Get ZAP POS on your iPhone",
+      "text": "The owner app runs on your phone: every branch's sales, stock and shifts in your pocket.",
+      "qrAlt": "QR code that opens zappos.pk/account on your phone",
+      "android": [
+        "Scan this code with your phone's camera",
+        "It opens zappos.pk/account in Chrome",
+        "Tap ⋮ → Install app, then log in"
+      ],
+      "iphone": [
+        "Scan this code with your iPhone's camera",
+        "It opens zappos.pk/account in Safari",
+        "Tap Share → Add to Home Screen, then log in"
+      ],
+      "orType": "No camera handy? On your phone, open zappos.pk/account",
+      "loginInstead": "Log in on this computer instead"
+    }
   },
   "footer": {
     "copyright": "ZAP POS. All rights reserved.",
