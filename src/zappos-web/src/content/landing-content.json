@@ -4453,13 +4453,13 @@
           {
             "h": "ZAP POS (ours)",
             "p": [
-              "Installed on your own Windows PCs; one main PC per branch, counters bill over the shop network. Billing never needs the internet, and counters keep billing on their own if the main PC goes off. FBR and PRA invoicing with FBR's number and QR code on the receipt; owner app on Android and iPhone. Dukaan Rs 3,499 a month (1 shop, 1 counter), Brand Rs 8,999 a month per branch with unlimited counters, Enterprise custom. See [our plans](/plans)."
+              "Installed on your own Windows PCs; one main PC per branch, counters bill over the shop network. Billing never needs the internet, and counters keep billing on their own if the main PC goes off. FBR and PRA invoicing with FBR's number and QR code on the receipt; owner app on Android and iPhone. Dukaan Rs 29,988 a year, which is Rs 2,499 a month (1 shop, 1 counter), or Rs 3,499 if you pay monthly. Brand Rs 83,988 a year per branch, which is Rs 6,999 a month, or Rs 8,999 if you pay monthly, with unlimited counters. Enterprise custom. See [our plans](/plans)."
             ]
           },
           {
             "h": "Mint POS",
             "p": [
-              "An offline-first POS for Windows PCs for retail and restaurants, with FBR invoices, many counters and branches, and an owner app on Android and iPhone. From Rs 2,499 a month billed yearly, according to mintpos.pk (read 4 December 2026)."
+              "An offline-first POS for Windows PCs for retail and restaurants, with FBR invoices, many counters and branches, and an owner app on Android and iPhone. Solo (1 shop, 1 counter) is Rs 2,499 a month billed yearly, or Rs 3,499 if paid monthly. Zanjeer (per branch) is Rs 6,999 a month billed yearly, or Rs 8,999 monthly. Enterprise is on quote. According to mintpos.pk (read 7 December 2026)."
             ]
           },
           {
@@ -4665,23 +4665,23 @@
           "zap-pos-vs-hulm",
           "zap-pos-vs-candela-rms"
         ],
-        "updated": "2026-12-06",
+        "updated": "2026-12-07",
         "compare": {
           "title": "Best for, at a glance",
           "columns": [
             "Best for",
-            "Starts at"
+            "Starts at (yearly billing where the company offers it)"
           ],
           "rows": [
             {
               "f": "ZAP POS (ours)",
               "a": "Shops that must keep billing when the internet drops, and owners with several branches.",
-              "b": "Rs 3,499 a month (1 counter). Brand: Rs 8,999 a month per branch."
+              "b": "Rs 2,499 a month, billed yearly (Rs 29,988 a year, or Rs 3,499 if paid monthly). Brand: Rs 6,999 a month per branch, billed yearly."
             },
             {
               "f": "Mint POS",
               "a": "Retail and restaurants billing from Windows PCs, offline-first.",
-              "b": "Rs 2,499 a month, billed yearly."
+              "b": "Rs 2,499 a month, billed yearly (Rs 3,499 if paid monthly)."
             },
             {
               "f": "HisaabPOS",
