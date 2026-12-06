@@ -463,7 +463,7 @@ h2 .hl { display: block; }
 .oa-phone { width: 312px; max-width: 100%; padding: 10px; border-radius: 46px; background: var(--solid); box-shadow: var(--shadow-lg), 0 0 0 1px var(--line); }
 .oa-screen { position: relative; height: 712px; overflow: hidden; border-radius: 36px; background: var(--bg); color: var(--ink); }
 .oa-screen::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 120px; background: linear-gradient(to bottom, transparent, var(--bg) 78%); pointer-events: none; }
-.oa-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 22px 16px 10px; border-bottom: 1px solid var(--line); }
+.oa-head { position: relative; z-index: 1; background: var(--bg); display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 22px 16px 10px; border-bottom: 1px solid var(--line); }
 .oa-head h3 { font-size: 22px; letter-spacing: -.03em; line-height: 1.05; }
 .oa-picker { display: inline-flex; align-items: center; gap: 6px; margin-top: 3px; font: 600 12.5px var(--font); color: var(--brand-600); }
 .oa-live { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #22c55e; }
@@ -506,6 +506,20 @@ h2 .hl { display: block; }
 .oa-pill { position: absolute; top: 5px; bottom: 5px; left: 5px; width: calc((100% - 10px) / 5); border-radius: 17px; background: var(--brand-500); }
 .oa-tabs > span:not(.oa-pill) { position: relative; display: grid; justify-items: center; gap: 2px; padding: 7px 0 5px; font: 600 9px var(--font); color: var(--muted); }
 .oa-tabs > span.on { color: #fff; }
+.oa-scroll { transform: translateY(calc(var(--oa-p, 0) * -78px)); transition: transform .35s ease-out; will-change: transform; }
+.oa-ready .oa-body > *, .oa-ready .oa-tile { opacity: 0; }
+.oa-ready.in .oa-body > * { animation: oaRise .8s cubic-bezier(.2, .7, .2, 1) both; animation-delay: calc(.1s + var(--k, 0) * .11s); }
+.oa-body > :nth-child(2) { --k: 1; } .oa-body > :nth-child(3) { --k: 2; } .oa-body > :nth-child(4) { --k: 3; } .oa-body > :nth-child(5) { --k: 4; } .oa-body > :nth-child(6) { --k: 5; }
+.oa-ready.in .oa-tile { animation: oaRise .8s cubic-bezier(.2, .7, .2, 1) both; animation-delay: calc(.4s + var(--t, 0) * .1s); }
+.oa-tile:nth-child(2) { --t: 1; } .oa-tile:nth-child(3) { --t: 2; } .oa-tile:nth-child(4) { --t: 3; }
+.oa-ready.in .oa-tiles { animation: none; opacity: 1; }
+.oa-ready .oa-week i { animation: none; transform: scaleY(0); }
+.oa-ready.in .oa-week i { animation: oaGrow 1.2s cubic-bezier(.2, .7, .2, 1) both; animation-delay: calc(.9s + var(--i) * .08s); }
+.oa-ready .oa-pill { transform: scaleX(0); transform-origin: left; }
+.oa-ready.in .oa-pill { animation: oaPill .9s cubic-bezier(.3, .8, .25, 1) .3s both; }
+@keyframes oaRise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes oaPill { from { transform: scaleX(0); } to { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .oa-scroll { transform: none; transition: none; } }
 @keyframes oaGrow { from { transform: scaleY(0); } to { transform: none; } }
 @media (prefers-reduced-motion: reduce) { .oa-week i { animation: none; } }
 

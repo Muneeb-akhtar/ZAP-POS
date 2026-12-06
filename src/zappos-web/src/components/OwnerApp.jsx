@@ -1,10 +1,35 @@
+import { useEffect, useRef, useState } from 'react'
 import Icon, { Logo } from './Icons.jsx'
 import { Kicker } from './Bits.jsx'
 
 // "Every branch, in your pocket": the owner app (zappos.pk/account) drawn as its real Home screen on a phone.
 // It is a picture, not the live app: every figure comes from `data.phone` in landing-content.json and is example data.
 // The look copies account/PhoneConsole.jsx (Home tab); styles are the "Owner app on a phone" block of styles.css.
+// Motion, all calm: when the phone scrolls into view its cards rise in one by one and the bars grow; while the page keeps
+// scrolling, the phone's own screen glides up a little (as if the owner were scrolling it). Without JavaScript, or with
+// reduced motion, the screen is simply shown finished.
 export default function OwnerApp({ data, links }) {
+  const phone = useRef(null)
+  const [phase, setPhase] = useState('static')   // static (server HTML) → ready (hidden, waiting) → in (playing)
+
+  useEffect(() => {
+    const el = phone.current
+    if (!el || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    setPhase('ready')
+    const io = new IntersectionObserver(([en]) => { if (en.isIntersecting) { setPhase('in'); io.disconnect() } }, { threshold: 0.3 })
+    io.observe(el)
+    let raf = 0
+    const glide = () => {
+      raf = 0
+      const r = el.getBoundingClientRect(), vh = window.innerHeight
+      el.style.setProperty('--oa-p', Math.min(1, Math.max(0, (vh - r.top) / (vh * 0.95))).toFixed(3))
+    }
+    const onScroll = () => { if (!raf) raf = requestAnimationFrame(glide) }
+    glide()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => { io.disconnect(); window.removeEventListener('scroll', onScroll); if (raf) cancelAnimationFrame(raf) }
+  }, [])
+
   if (!data?.title) return null
   const p = data.phone
   const max = Math.max(1, ...p.week.map((d) => d.v))
@@ -31,7 +56,7 @@ export default function OwnerApp({ data, links }) {
         </div>
 
         <div className="oa-stage">
-          <div className="oa-phone" role="img" aria-label={data.phoneLabel}>
+          <div ref={phone} className={`oa-phone${phase === 'static' ? '' : ' oa-ready'}${phase === 'in' ? ' in' : ''}`} role="img" aria-label={data.phoneLabel}>
             <div className="oa-screen" aria-hidden="true">
               <header className="oa-head">
                 <div>
@@ -41,7 +66,7 @@ export default function OwnerApp({ data, links }) {
                 <span className="oa-logo"><Logo size={24} /></span>
               </header>
 
-              <div className="oa-body">
+              <div className="oa-scroll"><div className="oa-body">
                 <p className="oa-hello">{p.greeting}<span>{p.name}</span></p>
                 <div className="oa-actions">
                   <span className="oa-act green"><Icon name="drawer" size={15} /> {p.cashDrawers}</span>
@@ -75,7 +100,7 @@ export default function OwnerApp({ data, links }) {
                     </div>
                   ))}
                 </div>
-              </div>
+              </div></div>
 
               <nav className="oa-tabs">
                 <span className="oa-pill" />
