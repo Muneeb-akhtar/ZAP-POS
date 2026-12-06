@@ -2,6 +2,10 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-06: Owner app sign-in fits any computer screen
+- On wide screens the sign-in is now exactly one screen high (no page scroll): the picture takes the rest of the left column and scales to fit it (`Scene` measures its box with a ResizeObserver, up to 1.35x), so the monitor and receipt are never cut off; the right side scrolls by itself if its content is taller (e.g. with the install note). Heading size follows the window. Checked at 1903x880, 1366x657, 1280x560 and 390x844.
+- Files: `src/account/SignInFlow.jsx`, `src/admin/admin.css`.
+
 ## 2026-12-06: Owner app installs on phones in "Desktop site" mode
 - A phone browser set to "Desktop site" calls itself a computer, so `/account/` hid the install (no manifest) and showed "use your phone". `isPhone()` now also counts a touch-only screen (coarse pointer, no mouse/touchpad, phone- or tablet-sized side) as a phone; touch laptops still count as computers because they have a touchpad.
 - Files: `src/account/ownerData.js`.

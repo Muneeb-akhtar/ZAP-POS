@@ -93,10 +93,20 @@ export function Loading({ title, text }) {
 }
 
 // The billing screen on a counter, with a printed receipt and the "Works offline" tag (welcome screen picture).
+// Drawn at 390 x 420 and scaled to fit its box (up to 1.35x), so it is never cut off on a short or wide screen.
 function Scene({ t }) {
   const r = t.heroReceipt
+  const box = useRef(null)
+  useEffect(() => {
+    const el = box.current
+    if (!el || typeof ResizeObserver !== 'function') return
+    const fit = () => el.style.setProperty('--s', Math.max(0.5, Math.min(1.35, (el.clientHeight - 8) / 420, (el.clientWidth - 24) / 400)).toFixed(3))
+    const ro = new ResizeObserver(fit)
+    ro.observe(el)
+    return () => ro.disconnect()
+  }, [])
   return (
-    <div className="sf-scene">
+    <div className="sf-scene-box" ref={box}><div className="sf-scene">
       <div className="sf-counter" />
       <div className="sf-monitor"><img src="/media/zap-pos-billing-screen.jpg" alt={t.heroAlt} width="314" height="166" /><i className="sf-shine" /></div>
       <div className="sf-neck" /><div className="sf-base" />
@@ -109,7 +119,7 @@ function Scene({ t }) {
         <span className="c m s">{r.footer}</span>
       </div></div>
       <div className="sf-chip-float"><span className="sf-chip"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h8l-2 8 10-12h-8z" fill="currentColor" /></svg>{t.worksOffline}</span></div>
-    </div>
+    </div></div>
   )
 }
 
@@ -255,7 +265,7 @@ export default function SignInFlow({ t, links, start, install }) {
           <h2>{t.heroTitle}</h2>
           <p>{t.heroText}</p>
         </div>
-        <div className="sf-scene-box"><Scene t={t} /></div>
+        <Scene t={t} />
       </div>
       <div className="sf-panel">
         {panel}

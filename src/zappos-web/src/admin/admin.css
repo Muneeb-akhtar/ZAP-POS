@@ -1186,14 +1186,14 @@ td .adm-kind + .adm-bill { margin-left: 6px; }
 .sf { min-height: 100vh; min-height: 100dvh; background: var(--surface); color: var(--ink); display: flex; flex-direction: column; }
 .sf-hero { background: var(--brand-50); display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; }
 .sf-hero-words { display: none; }
-.sf-scene-box { display: flex; justify-content: center; align-items: flex-end; height: 420px; }
+.sf-scene-box { display: flex; justify-content: center; align-items: flex-end; height: 420px; overflow: hidden; }
 .sf-panel { flex: 1; display: flex; flex-direction: column; padding: 26px 22px 30px; }
 .sf:not(.sf-at-welcome) .sf-hero { display: none; }   /* phone: the picture only on the welcome screen */
 .sf:not(.sf-at-welcome) .sf-panel { padding-top: max(28px, env(safe-area-inset-top)); }
 .sf-install { margin-top: 22px; }
 
 /* The picture: billing screen on a counter, receipt, tag */
-.sf-scene { position: relative; width: 390px; height: 420px; flex: none; transform-origin: bottom center; }
+.sf-scene { position: relative; width: 390px; height: 420px; flex: none; transform-origin: bottom center; transform: scale(var(--s, 1)); }
 .sf-counter { position: absolute; left: -200px; right: -200px; bottom: 0; height: 104px; background: var(--brand-100); border-top: 3px solid var(--brand-200); }
 .sf-monitor { position: absolute; left: 30px; top: 56px; width: 330px; box-sizing: border-box; padding: 8px; background: var(--solid); border-radius: 14px; overflow: hidden;
   box-shadow: 0 24px 40px -22px rgba(11, 18, 32, .55); animation: sf-mon 1.1s .25s cubic-bezier(.2, .8, .2, 1) both; }
@@ -1244,20 +1244,21 @@ td .adm-kind + .adm-bill { margin-left: 6px; }
 .sf-grow { flex: 1; min-height: 24px; }
 .sf-switch { margin: 0; text-align: center; font-size: 15px; color: var(--ink); }
 .sf-switch button { border: 0; background: none; padding: 0; font: 700 15px var(--font); color: var(--brand-600); cursor: pointer; }
-@media (max-width: 380px) { .sf-scene-box { height: 370px; } .sf-scene { transform: scale(.88); } }
+@media (max-width: 380px) { .sf-scene-box { height: 370px; } }
 
 /* Wide screens: the picture stays on the left */
 @media (min-width: 820px) {
-  .sf { flex-direction: row; }
-  .sf .sf-hero, .sf:not(.sf-at-welcome) .sf-hero { display: flex; width: 44%; max-width: 620px; flex: none; }
-  .sf-hero-words { display: block; padding: 56px 56px 0; }
-  .sf-hero-words h2 { margin: 0; font: 700 34px/1.2 var(--font-head); letter-spacing: -.4px; white-space: pre-line; color: var(--ink); }
-  .sf-hero-words p { margin: 12px 0 0; font-size: 16px; line-height: 1.5; color: var(--text); max-width: 420px; }
-  .sf-scene-box { height: 560px; margin-top: auto; }
-  .sf-scene { transform: scale(1.3); }
-  .sf-panel { justify-content: center; padding: 48px; }
+  .sf { flex-direction: row; height: 100vh; height: 100dvh; overflow: hidden; }   /* one screen: nothing below the fold */
+  .sf .sf-hero, .sf:not(.sf-at-welcome) .sf-hero { display: flex; width: 44%; max-width: 680px; flex: none; }
+  .sf-hero-words { display: block; padding: clamp(28px, 6vh, 64px) clamp(28px, 4vw, 64px) 0; }
+  .sf-hero-words h2 { margin: 0; font: 700 clamp(28px, 2.6vw, 40px)/1.18 var(--font-head); letter-spacing: -.4px; white-space: pre-line; color: var(--ink); }
+  .sf-hero-words p { margin: 12px 0 0; font-size: 16px; line-height: 1.5; color: var(--text); max-width: 460px; }
+  .sf-scene-box { flex: 1; min-height: 0; height: auto; padding-top: 12px; }   /* the picture takes the rest of the column and scales to fit */
+  .sf-panel { justify-content: center; padding: 40px 48px; overflow-y: auto; }
+  .sf-panel > * { flex-shrink: 0; }
   .sf-form { flex: 0 1 auto; }
   .sf-grow { flex: 0 0 26px; }
+  .sf-install { width: 100%; max-width: 420px; margin: 22px auto 0; }
 }
 @media (hover: hover) and (pointer: fine) {
   .sf-btn:hover:not(:disabled) { background: var(--text); border-color: var(--text); }
