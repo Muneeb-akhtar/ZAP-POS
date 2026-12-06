@@ -2106,11 +2106,11 @@
         "steps": [
           {
             "title": "A small shop with one counter → Dukaan",
-            "text": "Rs 3,499 a month, or Rs 29,988 a year (about Rs 2,499 a month). One PC does everything: billing that keeps going when the internet drops, barcode scanner and thermal printer, stock, purchases, supplier and customer ledgers, daily reports and a daily cloud backup. Ideal for a kiryana store, pharmacy, bakery or mobile shop run from one counter."
+            "text": "Rs 29,988 a year, about Rs 2,499 a month (Rs 3,499 if you pay monthly). One PC does everything: billing that keeps going when the internet drops, barcode scanner and thermal printer, stock, purchases, supplier and customer ledgers, daily reports and a daily cloud backup. Ideal for a kiryana store, pharmacy, bakery or mobile shop run from one counter."
           },
           {
             "title": "A busy shop with more counters → Brand",
-            "text": "Rs 8,999 a month per branch, or Rs 83,988 a year (about Rs 6,999 a month). As many counters as you need, all sharing live stock. Each cashier has their own login and role, so you know who billed what, and the owner app shows the day's sale on your phone. Counters keep billing on their own even if the main PC goes off."
+            "text": "Rs 83,988 a year per branch, about Rs 6,999 a month (Rs 8,999 if you pay monthly). As many counters as you need, all sharing live stock. Each cashier has their own login and role, so you know who billed what, and the owner app shows the day's sale on your phone. Counters keep billing on their own even if the main PC goes off."
           },
           {
             "title": "Two or three branches → Brand, per branch",
@@ -3379,12 +3379,12 @@
             "label": "billing without internet"
           },
           {
-            "value": "Rs 3,499",
-            "label": "a month, 1 counter"
+            "value": "Rs 2,499",
+            "label": "a month, billed yearly, 1 counter"
           }
         ],
         "shortLabel": "Short answer",
-        "shortAnswer": "Billing software makes the bill at the counter, takes the payment, prints the receipt and updates stock. ZAP POS does this on your own Windows PC, scans barcodes, prints FBR invoices, handles returns as credit notes, and keeps billing when the internet drops. Plans start at Rs 3,499 a month.",
+        "shortAnswer": "Billing software makes the bill at the counter, takes the payment, prints the receipt and updates stock. ZAP POS does this on your own Windows PC, scans barcodes, prints FBR invoices, handles returns as credit notes, and keeps billing when the internet drops. Plans start at Rs 2,499 a month (billed yearly).",
         "urdu": {
           "title": "Urdu mein · اردو میں",
           "roman": "ZAP POS dukaan ka billing software hai: barcode scan karein, paisay lein, FBR receipt print karein, aur stock aur hisab khud theek rahe. Internet band ho tab bhi bill bante hain.",
@@ -3449,7 +3449,7 @@
           },
           {
             "q": "Is there free billing software?",
-            "a": "Some systems offer a free start or trial. ZAP POS has a free trial on every plan, then starts at Rs 3,499 a month."
+            "a": "Some systems offer a free start or trial. ZAP POS has a free trial on every plan, then starts at Rs 2,499 a month (billed yearly)."
           },
           {
             "q": "Can I use billing software on my PC?",
@@ -3496,12 +3496,12 @@
             "label": "billing without internet"
           },
           {
-            "value": "Rs 3,499",
-            "label": "a month, 1 counter"
+            "value": "Rs 2,499",
+            "label": "a month, billed yearly, 1 counter"
           }
         ],
         "shortLabel": "Short answer",
-        "shortAnswer": "A retail POS in Pakistan should bill from barcodes, track stock and purchases, handle returns, give each cashier a login, print FBR receipts if you need them, and keep billing when the internet drops. ZAP POS does all of this on your own Windows PC, from Rs 3,499 a month for one shop and one counter.",
+        "shortAnswer": "A retail POS in Pakistan should bill from barcodes, track stock and purchases, handle returns, give each cashier a login, print FBR receipts if you need them, and keep billing when the internet drops. ZAP POS does all of this on your own Windows PC, from Rs 2,499 a month (billed yearly) for one shop and one counter.",
         "urdu": {
           "title": "Urdu mein · اردو میں",
           "roman": "ZAP POS retail dukaan ke liye hai: barcode se bill, har sale aur khareed ke saath stock theek, har cashier ka apna login, FBR receipt, aur internet band ho tab bhi bill.",
@@ -3570,7 +3570,7 @@
           },
           {
             "q": "How much does it cost?",
-            "a": "Dukaan is Rs 3,499 a month for one shop and one counter. Brand is Rs 8,999 a month per branch with unlimited counters."
+            "a": "Dukaan is Rs 2,499 a month (billed yearly) for one shop and one counter. Brand is Rs 6,999 a month per branch (billed yearly) with unlimited counters."
           },
           {
             "q": "Can I use my existing barcode scanner and printer?",
@@ -3656,7 +3656,7 @@
           {
             "h": "What to check before you choose in Lahore",
             "p": [
-              "Lahore shops often add a second outlet in a mall or a new market. Ask how stock and sales from every outlet reach you, and what a new branch costs. ZAP POS prices the Brand plan per branch, from Rs 8,999 a month.",
+              "Lahore shops often add a second outlet in a mall or a new market. Ask how stock and sales from every outlet reach you, and what a new branch costs. ZAP POS prices the Brand plan per branch, from Rs 6,999 a month (billed yearly).",
               "If you run a restaurant or cafe, PRA's [e-IMS](/fbr-pos-integration-guide) is the rule to check first. Ask the vendor how receipts carry the unique invoice number and PRA QR code, and test a bill yourself.",
               "On a weekend rush in Liberty or Anarkali, the router can fail at the worst time. Switch it off during the demo and make a bill. A PC on a UPS keeps billing; one without a UPS switches off with the power.",
               "We set up every shop with the owner over WhatsApp. For Lahore shops, book a free demo and we will show it on your own products."
@@ -4020,7 +4020,7 @@
           },
           {
             "q": "I have a shop in Multan and one in another city. Can I see both?",
-            "a": "Each branch runs its own main PC, so one shop's problem does not stop the other. The Brand plan adds the multi-branch dashboard, priced per branch from Rs 8,999 a month."
+            "a": "Each branch runs its own main PC, so one shop's problem does not stop the other. The Brand plan adds the multi-branch dashboard, priced per branch from Rs 6,999 a month (billed yearly)."
           },
           {
             "q": "What if my electricity goes off?",
@@ -4065,7 +4065,7 @@
               "Ask how you bring across your items and prices, so you do not type everything again.",
               "Check that the receipt prints your NTN and tax office, and that FBR numbers appear if you need them. If you run a restaurant, ask how receipts carry the PRA e-IMS invoice number and QR code, and test a bill yourself.",
               "A PC on a UPS keeps billing when the power goes; one without a UPS switches off with the power. Switch the router off during the demo and make a bill, so you see it yourself.",
-              "The Dukaan plan is Rs 3,499 a month for one shop and one counter, with a free trial. We set up every shop with the owner over WhatsApp, so no one needs to visit."
+              "The Dukaan plan is Rs 2,499 a month (billed yearly) for one shop and one counter, with a free trial. We set up every shop with the owner over WhatsApp, so no one needs to visit."
             ]
           }
         ],
@@ -4231,7 +4231,7 @@
               "Ask how stock by size and colour works, and have a cashier scan a few items in the demo.",
               "Check that the receipt prints your NTN and tax office, and that FBR numbers appear if you need them. If you run a restaurant, ask how receipts carry the PRA e-IMS invoice number and QR code, and test a bill yourself.",
               "A PC on a UPS keeps billing when the power goes; one without a UPS switches off with the power. Switch the router off during the demo and make a bill, so you see it yourself.",
-              "The Dukaan plan is Rs 3,499 a month for one shop and one counter, with a free trial. We set up every shop with the owner over WhatsApp, so no one needs to visit."
+              "The Dukaan plan is Rs 2,499 a month (billed yearly) for one shop and one counter, with a free trial. We set up every shop with the owner over WhatsApp, so no one needs to visit."
             ]
           }
         ],
@@ -4320,7 +4320,7 @@
               "Ask how orders reach the kitchen, and whether you can print to more than one printer.",
               "Check that the receipt prints your NTN and tax office, and that FBR numbers appear if you need them.",
               "A PC on a UPS keeps billing when the power goes; one without a UPS switches off with the power. Switch the router off during the demo and make a bill, so you see it yourself.",
-              "The Dukaan plan is Rs 3,499 a month for one shop and one counter, with a free trial. We set up every shop with the owner over WhatsApp, so no one needs to visit."
+              "The Dukaan plan is Rs 2,499 a month (billed yearly) for one shop and one counter, with a free trial. We set up every shop with the owner over WhatsApp, so no one needs to visit."
             ]
           }
         ],
@@ -4364,7 +4364,7 @@
           },
           {
             "q": "I have a shop in Quetta and another in a different city. Can I see both?",
-            "a": "Each branch runs its own main PC, so one shop's problem does not stop the other. The Brand plan adds the multi-branch dashboard, priced per branch from Rs 8,999 a month."
+            "a": "Each branch runs its own main PC, so one shop's problem does not stop the other. The Brand plan adds the multi-branch dashboard, priced per branch from Rs 6,999 a month (billed yearly)."
           },
           {
             "q": "What if my electricity goes off?",
@@ -4409,7 +4409,7 @@
               "Because we set up every shop over WhatsApp, nobody has to travel to your shop. Ask how setup works for you, and what a new branch costs.",
               "Check that the receipt prints your NTN and tax office, and that FBR numbers appear if you need them.",
               "A PC on a UPS keeps billing when the power goes; one without a UPS switches off with the power. Switch the router off during the demo and make a bill, so you see it yourself.",
-              "The Dukaan plan is Rs 3,499 a month for one shop and one counter, with a free trial."
+              "The Dukaan plan is Rs 2,499 a month (billed yearly) for one shop and one counter, with a free trial."
             ]
           }
         ],
@@ -4788,7 +4788,7 @@
               "Tier3 POS: Rs 1,000 a month, with setup and FBR integration listed as free (tier3.pk).",
               "Nosh (restaurants): Starter Rs 1,999 a month per branch for up to 5 team members, Growth Rs 4,999 a month per branch for up to 15, Pro on custom pricing. One-time onboarding of Rs 5,000, Rs 10,000 or Rs 15,000 depending on the plan; prices exclude taxes (noshpk.com/pricing).",
               "Mint POS: from Rs 2,499 a month, billed yearly (mintpos.pk).",
-              "ZAP POS: Dukaan Rs 3,499 a month for one shop and one counter (Rs 29,988 a year), Brand Rs 8,999 a month per branch with as many counters as you need (Rs 83,988 a year), Enterprise custom for 4 or more branches. See [our plans](/plans).",
+              "ZAP POS: Dukaan Rs 29,988 a year (Rs 2,499 a month) for one shop and one counter, Brand Rs 83,988 a year per branch (Rs 6,999 a month) with as many counters as you need, Enterprise custom for 4 or more branches. See [our plans](/plans).",
               "Amanat POS: Retail edition Rs 4,999 a month per user, Restaurant edition Rs 5,999 a month per user (as listed on GetApp).",
               "HysabOne: POS from Rs 6,563 a month, billed yearly (hysabone.com).",
               "Moneypex: lists add-on charges on its pharmacy page of Rs 2,500 a month per extra user, Rs 500 per terminal, Rs 18,000 per additional branch and Rs 2,000 for FBR integration (moneypex.com)."
@@ -4833,7 +4833,7 @@
           },
           {
             "q": "How much does ZAP POS cost?",
-            "a": "Dukaan is Rs 3,499 a month for one shop and one counter. Brand is Rs 8,999 a month per branch with unlimited counters. Enterprise is custom for 4 or more branches. Every plan has a free trial."
+            "a": "Dukaan is Rs 2,499 a month (billed yearly) for one shop and one counter. Brand is Rs 6,999 a month per branch (billed yearly) with unlimited counters. Enterprise is custom for 4 or more branches. Every plan has a free trial."
           },
           {
             "q": "Should I pay monthly or yearly?",
@@ -5047,7 +5047,7 @@
         "title": "ZAP POS vs Oscar POS,",
         "titleHighlight": "which fits your shop?",
         "description": "Both are made for Pakistani shops and both report to FBR. They are built differently: ZAP POS runs on your own PCs, Oscar is a cloud platform that is marketed as free to start. Here is the side-by-side.",
-        "shortAnswer": "Oscar POS is a cloud platform marketed as free to start, with FBR reporting and multi-branch control. ZAP POS runs on your own Windows PCs in the shop, so every counter bills from your own network, and it is paid from Rs 3,499 a month. Test both with the router switched off.",
+        "shortAnswer": "Oscar POS is a cloud platform marketed as free to start, with FBR reporting and multi-branch control. ZAP POS runs on your own Windows PCs in the shop, so every counter bills from your own network, and it is paid from Rs 2,499 a month (billed yearly). Test both with the router switched off.",
         "compare": {
           "title": "Side by side",
           "columns": [
@@ -5082,7 +5082,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 3,499 a month. Brand Rs 8,999 a month per branch. Enterprise is custom. Free trial on every plan.",
+              "a": "Dukaan (1 shop, 1 counter) Rs 29,988 a year (Rs 2,499 a month). Brand Rs 83,988 a year per branch (Rs 6,999 a month). Enterprise is custom. Free trial on every plan.",
               "b": "Marketed as free to start, with free POS software on its clothing page. Paid plans are not stated on the pages we read."
             },
             {
@@ -5153,7 +5153,7 @@
         "title": "ZAP POS vs Moneypex,",
         "titleHighlight": "which fits your shop?",
         "description": "Moneypex offers cloud and offline desktop options for retail, pharmacy and restaurants. ZAP POS is a Windows desktop system built offline-first. Here is how they line up.",
-        "shortAnswer": "Moneypex lists offline and online modes, multi-store support, FBR integration and a retail plan from PKR 2,500 a month, plus pre-loaded medicines for pharmacies. ZAP POS runs on your own Windows PCs and is paid from Rs 3,499 a month. Test both with the router switched off.",
+        "shortAnswer": "Moneypex lists offline and online modes, multi-store support, FBR integration and a retail plan from PKR 2,500 a month, plus pre-loaded medicines for pharmacies. ZAP POS runs on your own Windows PCs and is paid from Rs 2,499 a month (billed yearly). Test both with the router switched off.",
         "compare": {
           "title": "Side by side",
           "columns": [
@@ -5183,7 +5183,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 3,499 a month (1 shop, 1 counter). Brand Rs 8,999 a month per branch. Free trial on every plan.",
+              "a": "Dukaan Rs 29,988 a year (Rs 2,499 a month; 1 shop, 1 counter). Brand Rs 83,988 a year per branch (Rs 6,999 a month). Free trial on every plan.",
               "b": "Its site lists a Standard plan at PKR 2,500 a month with a 7-day free trial and 10% off yearly billing. Extra items such as FBR integration are priced separately on some pages."
             },
             {
@@ -5212,7 +5212,7 @@
           },
           {
             "q": "Which is cheaper?",
-            "a": "Moneypex lists a Standard plan from PKR 2,500 a month and ZAP POS starts at Rs 3,499 a month, but they include different things. Compare the all-in price for your counters, branches and FBR."
+            "a": "Moneypex lists a Standard plan from PKR 2,500 a month and ZAP POS starts at Rs 2,499 a month (billed yearly), but they include different things. Compare the all-in price for your counters, branches and FBR."
           },
           {
             "q": "Does Moneypex have more pharmacy features?",
@@ -5259,7 +5259,7 @@
         "title": "ZAP POS vs OneClickPOS,",
         "titleHighlight": "which fits your shop?",
         "description": "Both are made for Pakistani shops and both talk about FBR. OneClickPOS says it has an Urdu interface and has sold POS since 2018; ZAP POS runs on your own PCs and is in English. Here is the side-by-side.",
-        "shortAnswer": "OneClickPOS says it has served shops since 2018, offers FBR integration and an Urdu interface, and its pages describe it both as cloud-based and as offline without cloud dependency. ZAP POS runs on your own Windows PCs, is in English, and is paid from Rs 3,499 a month. Test both with the router switched off.",
+        "shortAnswer": "OneClickPOS says it has served shops since 2018, offers FBR integration and an Urdu interface, and its pages describe it both as cloud-based and as offline without cloud dependency. ZAP POS runs on your own Windows PCs, is in English, and is paid from Rs 2,499 a month (billed yearly). Test both with the router switched off.",
         "compare": {
           "title": "Side by side",
           "columns": [
@@ -5294,7 +5294,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 3,499 a month. Brand Rs 8,999 a month per branch. Enterprise is custom. Free trial on every plan.",
+              "a": "Dukaan (1 shop, 1 counter) Rs 29,988 a year (Rs 2,499 a month). Brand Rs 83,988 a year per branch (Rs 6,999 a month). Enterprise is custom. Free trial on every plan.",
               "b": "Its own plans are not stated on the pages we read. Its blog guides give general market ranges, not its own price list, such as PKR 2,000 to 3,500 a month for small shops."
             },
             {
@@ -5331,7 +5331,7 @@
           },
           {
             "q": "Which is cheaper?",
-            "a": "OneClickPOS does not state its own plans on the pages we read, so ask for a quote that includes FBR and your number of counters. ZAP POS starts at Rs 3,499 a month, with a free trial."
+            "a": "OneClickPOS does not state its own plans on the pages we read, so ask for a quote that includes FBR and your number of counters. ZAP POS starts at Rs 2,499 a month (billed yearly), with a free trial."
           }
         ],
         "article": [
@@ -5370,7 +5370,7 @@
         "title": "ZAP POS vs TransactFlow,",
         "titleHighlight": "which fits your shop?",
         "description": "TransactFlow is an offline-first POS for Pakistani retail and pharmacy, with plans listed in rupees. ZAP POS is a Windows system that runs on your own PCs. Here is how they line up.",
-        "shortAnswer": "TransactFlow says it works 100% offline with FBR compliance, lists plans from PKR 1,500 a month, and offers expiry and batch tracking for pharmacies. ZAP POS runs on your own Windows PCs and is paid from Rs 3,499 a month. Test both with the router switched off.",
+        "shortAnswer": "TransactFlow says it works 100% offline with FBR compliance, lists plans from PKR 1,500 a month, and offers expiry and batch tracking for pharmacies. ZAP POS runs on your own Windows PCs and is paid from Rs 2,499 a month (billed yearly). Test both with the router switched off.",
         "compare": {
           "title": "Side by side",
           "columns": [
@@ -5400,7 +5400,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 3,499 a month. Brand Rs 8,999 a month per branch. Enterprise is custom. Free trial on every plan.",
+              "a": "Dukaan (1 shop, 1 counter) Rs 29,988 a year (Rs 2,499 a month). Brand Rs 83,988 a year per branch (Rs 6,999 a month). Enterprise is custom. Free trial on every plan.",
               "b": "Its city pages say plans start from PKR 1,500 a month, and its pharmacy page lists monthly and yearly billing with 20% off yearly. A blog on its site estimates PKR 4,000 to 6,000 a month plus a one-time setup of PKR 15,000 to 25,000 for a pharmacy."
             },
             {
@@ -5434,7 +5434,7 @@
           },
           {
             "q": "Which is cheaper?",
-            "a": "TransactFlow's city pages say plans start from PKR 1,500 a month and ZAP POS starts at Rs 3,499 a month, but they include different things. Compare the all-in price for your counters, branches and FBR."
+            "a": "TransactFlow's city pages say plans start from PKR 1,500 a month and ZAP POS starts at Rs 2,499 a month (billed yearly), but they include different things. Compare the all-in price for your counters, branches and FBR."
           },
           {
             "q": "Does TransactFlow handle pharmacies?",
@@ -5506,7 +5506,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 3,499 a month or Rs 29,988 a year. Brand Rs 8,999 a month per branch. Free trial on every plan.",
+              "a": "Dukaan (1 shop, 1 counter) Rs 29,988 a year (Rs 2,499 a month). Brand Rs 83,988 a year per branch (Rs 6,999 a month). Free trial on every plan.",
               "b": "Free to use. Optional add-ons per store: employee management and advanced inventory are each US$25 a month or US$250 a year, and unlimited sales history is US$5 a month or US$50 a year."
             },
             {
@@ -5632,7 +5632,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 3,499 a month or Rs 29,988 a year. Brand Rs 8,999 a month per branch. Enterprise is custom. Free trial on every plan.",
+              "a": "Dukaan (1 shop, 1 counter) Rs 29,988 a year (Rs 2,499 a month). Brand Rs 83,988 a year per branch (Rs 6,999 a month). Enterprise is custom. Free trial on every plan.",
               "b": "The POS app is free in most countries. We did not check its other plan prices."
             },
             {
@@ -5713,7 +5713,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 3,499 a month or Rs 29,988 a year. Brand Rs 8,999 a month per branch. Billed in rupees.",
+              "a": "Dukaan (1 shop, 1 counter) Rs 29,988 a year (Rs 2,499 a month). Brand Rs 83,988 a year per branch (Rs 6,999 a month). Billed in rupees.",
               "b": "POS Lite is free with a Shopify plan. POS Pro is US$89 a month per location, billed in US dollars, with a 14-day free trial."
             },
             {
@@ -5829,7 +5829,7 @@
             },
             {
               "f": "Plans and price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 3,499 a month or Rs 29,988 a year. Brand Rs 8,999 a month per branch. Enterprise is custom. Free trial on every plan.",
+              "a": "Dukaan (1 shop, 1 counter) Rs 29,988 a year (Rs 2,499 a month). Brand Rs 83,988 a year per branch (Rs 6,999 a month). Enterprise is custom. Free trial on every plan.",
               "b": "Basic PKR 25,000 a year plus PKR 10,000 setup (one branch, one user). Business Pro PKR 50,000 plus PKR 20,000 setup. Enterprise PKR 80,000 plus PKR 35,000 setup. A minimum one-year contract on all plans."
             },
             {
@@ -5867,7 +5867,7 @@
           },
           {
             "q": "What does ZAP POS cost?",
-            "a": "Dukaan is Rs 3,499 a month or Rs 29,988 a year for one shop and one counter. Brand is Rs 8,999 a month per branch. Enterprise is custom. Every plan has a free trial."
+            "a": "Dukaan is Rs 29,988 a year (Rs 2,499 a month) for one shop and one counter. Brand is Rs 83,988 a year per branch (Rs 6,999 a month). Enterprise is custom. Every plan has a free trial."
           },
           {
             "q": "Can I switch between them?",
@@ -5910,7 +5910,7 @@
         "title": "ZAP POS vs Nosh,",
         "titleHighlight": "which fits your business?",
         "description": "Nosh is a cloud restaurant system with online ordering, a kitchen screen and delivery tools. ZAP POS runs on your own PCs in the shop and is built for shops and restaurants that must keep billing when the internet drops. Here is the side-by-side.",
-        "shortAnswer": "Nosh is a cloud-based restaurant POS with a kitchen display, online ordering website, delivery riders and foodpanda on its Pro plan, from Rs 1,999 a month per branch plus onboarding. ZAP POS runs on your own Windows PCs for shops and restaurants, prints kitchen tickets per station and bills offline, from Rs 3,499 a month. A restaurant that lives on delivery and online orders may prefer Nosh; a shop or restaurant that needs counters on its own network may prefer ZAP POS.",
+        "shortAnswer": "Nosh is a cloud-based restaurant POS with a kitchen display, online ordering website, delivery riders and foodpanda on its Pro plan, from Rs 1,999 a month per branch plus onboarding. ZAP POS runs on your own Windows PCs for shops and restaurants, prints kitchen tickets per station and bills offline, from Rs 2,499 a month (billed yearly). A restaurant that lives on delivery and online orders may prefer Nosh; a shop or restaurant that needs counters on its own network may prefer ZAP POS.",
         "compare": {
           "title": "Side by side",
           "columns": [
@@ -5955,7 +5955,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 3,499 a month (1 shop, 1 counter). Brand Rs 8,999 a month per branch, unlimited counters. Enterprise custom. Free trial.",
+              "a": "Dukaan Rs 29,988 a year (Rs 2,499 a month; 1 shop, 1 counter). Brand Rs 83,988 a year per branch (Rs 6,999 a month), unlimited counters. Enterprise custom. Free trial.",
               "b": "Starter Rs 1,999 and Growth Rs 4,999 a month per branch, Pro custom; plus one-time onboarding of Rs 5,000 to Rs 15,000. Prices exclude taxes."
             }
           ],
@@ -5975,7 +5975,7 @@
         "faq": [
           {
             "q": "Is Nosh cheaper than ZAP POS?",
-            "a": "Nosh Starter is Rs 1,999 a month per branch, which is lower than ZAP POS Dukaan at Rs 3,499, but Nosh adds a one-time onboarding fee of Rs 5,000 to Rs 15,000 and its prices exclude taxes. Compare the yearly total for your setup."
+            "a": "Nosh Starter is Rs 1,999 a month per branch, which is lower than ZAP POS Dukaan at Rs 2,499 a month billed yearly (Rs 3,499 if paid monthly), but Nosh adds a one-time onboarding fee of Rs 5,000 to Rs 15,000 and its prices exclude taxes. Compare the yearly total for your setup."
           },
           {
             "q": "Does Nosh work offline?",
@@ -6013,7 +6013,7 @@
         "title": "ZAP POS vs Candela RMS,",
         "titleHighlight": "which fits your shop?",
         "description": "Candela RMS is one of Pakistan's oldest retail systems, from LumenSoft in Lahore, with strong size and colour features, a manufacturing module and Urdu and Arabic screens. ZAP POS is a newer offline-first POS with FBR invoicing and an owner app. Here is the side-by-side.",
-        "shortAnswer": "Candela RMS, by LumenSoft Technologies of Lahore, is a long-established POS and inventory system for retail, with size-and-colour features for apparel and footwear, a garment manufacturing module and Urdu and Arabic screens; its prices are not published. ZAP POS runs on your own Windows PCs, bills when the internet drops, prints FBR invoices and costs from Rs 3,499 a month. A large apparel group with production may lean to Candela; a shop that wants a simple monthly plan may lean to ZAP POS.",
+        "shortAnswer": "Candela RMS, by LumenSoft Technologies of Lahore, is a long-established POS and inventory system for retail, with size-and-colour features for apparel and footwear, a garment manufacturing module and Urdu and Arabic screens; its prices are not published. ZAP POS runs on your own Windows PCs, bills when the internet drops, prints FBR invoices and costs from Rs 2,499 a month (billed yearly). A large apparel group with production may lean to Candela; a shop that wants a simple plan priced per shop may lean to ZAP POS.",
         "compare": {
           "title": "Side by side",
           "columns": [
@@ -6053,7 +6053,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 3,499 a month (1 shop, 1 counter). Brand Rs 8,999 a month per branch, unlimited counters. Enterprise custom. Free trial.",
+              "a": "Dukaan Rs 29,988 a year (Rs 2,499 a month; 1 shop, 1 counter). Brand Rs 83,988 a year per branch (Rs 6,999 a month), unlimited counters. Enterprise custom. Free trial.",
               "b": "Not published on the pages we read; a free version can be downloaded."
             }
           ],
@@ -6108,7 +6108,7 @@
         "title": "ZAP POS vs Corn POS,",
         "titleHighlight": "which fits your shop?",
         "description": "Corn POS is a cloud-based POS from Pakistan, mostly for restaurants, with tablet order booking, recipes, loyalty and a white-label ordering app. ZAP POS runs on your own PCs and keeps billing when the internet drops. Here is the side-by-side.",
-        "shortAnswer": "Corn POS is a cloud-based point of sale from Pakistan, focused on restaurants and also used by retail, with tablet order booking, recipe management, loyalty points, rider tracking and a white-label app; its prices are not published on the pages we read. ZAP POS runs on your own Windows PCs, bills offline, prints FBR invoices and kitchen tickets per station, from Rs 3,499 a month.",
+        "shortAnswer": "Corn POS is a cloud-based point of sale from Pakistan, focused on restaurants and also used by retail, with tablet order booking, recipe management, loyalty points, rider tracking and a white-label app; its prices are not published on the pages we read. ZAP POS runs on your own Windows PCs, bills offline, prints FBR invoices and kitchen tickets per station, from Rs 2,499 a month (billed yearly).",
         "compare": {
           "title": "Side by side",
           "columns": [
@@ -6148,7 +6148,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 3,499 a month (1 shop, 1 counter). Brand Rs 8,999 a month per branch, unlimited counters. Enterprise custom. Free trial.",
+              "a": "Dukaan Rs 29,988 a year (Rs 2,499 a month; 1 shop, 1 counter). Brand Rs 83,988 a year per branch (Rs 6,999 a month), unlimited counters. Enterprise custom. Free trial.",
               "b": "Not published on the pages we read. A directory listing shows a 7-day trial."
             }
           ],
@@ -6175,7 +6175,7 @@
           },
           {
             "q": "Which costs less?",
-            "a": "Corn POS does not publish prices on the pages we read. ZAP POS starts at Rs 3,499 a month. Ask both for a yearly total."
+            "a": "Corn POS does not publish prices on the pages we read. ZAP POS starts at Rs 2,499 a month (billed yearly). Ask both for a yearly total."
           },
           {
             "q": "Can I try both?",
@@ -6203,7 +6203,7 @@
         "title": "ZAP POS vs Hulm POS,",
         "titleHighlight": "which fits your shop?",
         "description": "Hulm POS is a cloud POS from Pakistan with retail, pharmacy and restaurant editions, priced per user. ZAP POS runs on your own PCs with plans priced per shop or per branch. Here is the side-by-side.",
-        "shortAnswer": "Hulm POS is cloud-based POS software from Pakistan with editions for retail, pharmacies and restaurants, FBR-integrated invoices, multi-branch and offline billing with cloud sync, from PKR 2,500 a month per user with a 14-day trial. ZAP POS runs on your own Windows PCs and is priced per shop or branch, not per user: Rs 3,499 a month for one shop and one counter, or Rs 8,999 a month per branch with unlimited counters.",
+        "shortAnswer": "Hulm POS is cloud-based POS software from Pakistan with editions for retail, pharmacies and restaurants, FBR-integrated invoices, multi-branch and offline billing with cloud sync, from PKR 2,500 a month per user with a 14-day trial. ZAP POS runs on your own Windows PCs and is priced per shop or branch, not per user: Rs 2,499 a month (billed yearly) for one shop and one counter, or Rs 6,999 a month per branch (billed yearly) with unlimited counters.",
         "compare": {
           "title": "Side by side",
           "columns": [
@@ -6238,7 +6238,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 3,499 a month (1 shop, 1 counter). Brand Rs 8,999 a month per branch, unlimited counters. Enterprise custom. Free trial.",
+              "a": "Dukaan Rs 29,988 a year (Rs 2,499 a month; 1 shop, 1 counter). Brand Rs 83,988 a year per branch (Rs 6,999 a month), unlimited counters. Enterprise custom. Free trial.",
               "b": "From PKR 2,500 a month per user, 14-day free trial. A directory listing says optional data migration is PKR 10,000 and training PKR 5,000."
             }
           ],
@@ -6293,7 +6293,7 @@
         "title": "ZAP POS vs Foodnerd,",
         "titleHighlight": "which fits your shop?",
         "description": "Foodnerd is a cloud restaurant POS for Pakistan and Saudi Arabia with online order management and FBR integration. ZAP POS runs on your own PCs and keeps billing when the internet drops. Here is the side-by-side.",
-        "shortAnswer": "Foodnerd (POS Orderdock) is a cloud-based restaurant POS for Pakistan and Saudi Arabia with online order management, multi-language support and FBR integration, according to its App Store listing; prices are not published there. ZAP POS runs on your own Windows PCs for shops and restaurants, bills offline, prints FBR invoices and kitchen tickets per station, from Rs 3,499 a month.",
+        "shortAnswer": "Foodnerd (POS Orderdock) is a cloud-based restaurant POS for Pakistan and Saudi Arabia with online order management, multi-language support and FBR integration, according to its App Store listing; prices are not published there. ZAP POS runs on your own Windows PCs for shops and restaurants, bills offline, prints FBR invoices and kitchen tickets per station, from Rs 2,499 a month (billed yearly).",
         "compare": {
           "title": "Side by side",
           "columns": [
@@ -6333,7 +6333,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 3,499 a month (1 shop, 1 counter). Brand Rs 8,999 a month per branch, unlimited counters. Enterprise custom. Free trial.",
+              "a": "Dukaan Rs 29,988 a year (Rs 2,499 a month; 1 shop, 1 counter). Brand Rs 83,988 a year per branch (Rs 6,999 a month), unlimited counters. Enterprise custom. Free trial.",
               "b": "Not published on the listing we read; directory listings show a free trial."
             }
           ],
@@ -6388,7 +6388,7 @@
         "title": "ZAP POS vs CISePOS,",
         "titleHighlight": "which fits your shop?",
         "description": "CISePOS is a cloud POS for single and multi-store businesses, with a dashboard app on iPhone and iPad. ZAP POS runs on your own PCs and keeps billing when the internet drops. Here is the side-by-side.",
-        "shortAnswer": "CISePOS is a cloud-based POS for single and multi-store retail and restaurants, with a CISePOS Dashboard app for iPhone and iPad; a directory lists it from $79 a month. ZAP POS runs on your own Windows PCs, bills when the internet drops, prints FBR invoices and costs from Rs 3,499 a month, with an owner app on Android and iPhone.",
+        "shortAnswer": "CISePOS is a cloud-based POS for single and multi-store retail and restaurants, with a CISePOS Dashboard app for iPhone and iPad; a directory lists it from $79 a month. ZAP POS runs on your own Windows PCs, bills when the internet drops, prints FBR invoices and costs from Rs 2,499 a month (billed yearly), with an owner app on Android and iPhone.",
         "compare": {
           "title": "Side by side",
           "columns": [
@@ -6423,7 +6423,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 3,499 a month (1 shop, 1 counter). Brand Rs 8,999 a month per branch, unlimited counters. Enterprise custom. Free trial.",
+              "a": "Dukaan Rs 29,988 a year (Rs 2,499 a month; 1 shop, 1 counter). Brand Rs 83,988 a year per branch (Rs 6,999 a month), unlimited counters. Enterprise custom. Free trial.",
               "b": "From $79 a month according to a SoftwareSuggest listing; not checked on its own site."
             }
           ],
@@ -8089,7 +8089,7 @@
           },
           {
             "q": "What does the Brand plan cost?",
-            "a": "Rs 8,999 a month per branch. See the plans page for the yearly price."
+            "a": "Rs 83,988 a year per branch, which is Rs 6,999 a month when billed yearly (Rs 8,999 if paid monthly)."
           }
         ],
         "ctaTitle": "Run more than one branch?",

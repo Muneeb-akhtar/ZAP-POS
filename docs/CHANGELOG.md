@@ -5,7 +5,7 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 ## 2026-12-07: Best POS page shows ZAP POS's yearly price (owner correction)
 - The "Best for" table and the ZAP POS section showed ZAP POS at the monthly price (Rs 3,499) next to Mint POS's yearly price (Rs 2,499), which made ZAP look dearer. Owner: ZAP's price is shown yearly. Now ZAP POS reads Rs 2,499 a month billed yearly (Rs 29,988 a year, Rs 3,499 if paid monthly); Brand Rs 6,999 a month per branch billed yearly (Rs 83,988 a year, Rs 8,999 monthly).
 - Mint POS's entry re-read on mintpos.pk (7 December 2026): Solo Rs 2,499 yearly / Rs 3,499 monthly; Zanjeer Rs 6,999 yearly / Rs 8,999 monthly per branch; Enterprise on quote. Table column is now "Starts at (yearly billing where the company offers it)".
-- Still monthly-first elsewhere (not changed here): the comparison pages' "Price" rows and answers (e.g. "starts at Rs 3,499 a month"), `plans`/FAQ text.
+- Same fix on every other page (owner: "yes"): 46 texts across the 16 comparison pages, the city pages, billing/retail pages, price guide, customers and `plans` page now lead with the yearly price (Dukaan Rs 29,988 a year = Rs 2,499 a month billed yearly; Brand Rs 83,988 a year per branch = Rs 6,999 a month) and keep the monthly price (Rs 3,499 / Rs 8,999) only as "if paid monthly". The two stat tiles read "Rs 2,499 a month, billed yearly, 1 counter". Not touched on purpose: the pricing section's monthly/yearly toggle and the structured-data offers.
 - Files: `src/zappos-web/src/content/landing-content.json` (`best-pos-software-pakistan`). `updated` 2026-12-07.
 
 ## 2026-12-06: "Best POS software in Pakistan" page gets HisaabPOS and a "Best for" table
