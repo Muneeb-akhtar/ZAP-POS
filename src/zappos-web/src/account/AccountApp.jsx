@@ -5,13 +5,14 @@ import { defaultContent } from '../lib/defaults.js'
 import { CONTENT_ID, mergeContent } from '../lib/content.js'
 import { installerLink, useLatestRelease } from '../lib/release.js'
 import DownloadLink from '../components/DownloadLink.jsx'
-import { BILLING, METHODS, dateFmt, phoneKey, rs, supabase } from '../admin/biz.js'
+import { BILLING, METHODS, dateFmt, rs, supabase } from '../admin/biz.js'
 import { invoiceNo, invoiceState } from '../invoice/InvoiceDoc.jsx'
 import OwnerConsole from './OwnerConsole.jsx'
 import InstallHint from './InstallHint.jsx'
+import SignInFlow, { Intro, Loading, introDue } from './SignInFlow.jsx'
 import { OWNER_CACHE } from './ownerData.js'
 
-// Customer account at /account/: sign up, log in, reset password, and for a linked owner the owner console
+// Customer account at /account/: the thunder opening, then sign up, log in, reset password (SignInFlow.jsx), and for a linked owner the owner console
 // (OwnerConsole.jsx: all branches' sales, each branch, and the plan, renewal date, invoices and payments). The same email + password works in the ZAP POS app.
 // Sign-up details go into the user's metadata; a database trigger links the account to the
 // shop's lead (same email, else same mobile number). Customers read only their own data,
@@ -32,91 +33,6 @@ function Shell({ brand, o, children }) {
       {children}
       {wantInstall && <div className="acc-install"><InstallHint o={o} want={wantInstall === 'iphone' ? 'iphone' : 'android'} /></div>}
     </div>
-  )
-}
-
-function Auth({ t, mode, setMode }) {
-  const [f, setF] = useState({ name: '', phone: '', shop: '', city: '', email: '', password: '' })
-  const [busy, setBusy] = useState(false)
-  const [error, setError] = useState('')
-  const [sent, setSent] = useState('') // email the confirmation / reset link went to
-  const set = (k) => (e) => setF({ ...f, [k]: e.target.value })
-  const email = f.email.trim().toLowerCase()
-
-  const submit = async (e) => {
-    e.preventDefault()
-    setError('')
-    if (mode === 'signup' && (phoneKey(f.phone).length < 10 || phoneKey(f.phone).length > 13)) { setError(t.phoneError); return }
-    setBusy(true)
-    const back = `${location.origin}/account/`
-    if (mode === 'login') {
-      const { error } = await supabase.auth.signInWithPassword({ email, password: f.password })
-      if (error) setError(/confirm/i.test(error.message) ? t.notConfirmed : error.message === 'Invalid login credentials' ? t.wrongLogin : error.message)
-    } else if (mode === 'signup') {
-      const { data, error } = await supabase.auth.signUp({
-        email, password: f.password,
-        options: { emailRedirectTo: back, data: { name: f.name.trim(), phone: f.phone.trim(), shop: f.shop.trim(), city: f.city.trim() } },
-      })
-      if (error) setError(/already registered/i.test(error.message) ? t.emailTaken : /database error/i.test(error.message) ? t.shopTaken : error.message)
-      else if (data.user && !data.user.identities?.length) setError(t.emailTaken) // existing email (Supabase hides it)
-      else if (!data.session) setSent(email) // email confirmation is on
-    } else {
-      const { error } = await supabase.auth.resetPasswordForEmail(email, { redirectTo: back })
-      if (error) setError(error.message); else setSent(email)
-    }
-    setBusy(false)
-  }
-
-  if (sent) {
-    return (
-      <div className="adm-box">
-        <span className="adm-lock"><Icon name="mail" size={20} /></span>
-        <h1>{mode === 'forgot' ? t.forgotTitle : t.checkEmailTitle}</h1>
-        <p>{mode === 'forgot' ? t.forgotSent : fill(t.checkEmailText, { email: sent })}</p>
-        <button className="btn btn-outline btn-block" onClick={() => { setSent(''); setMode('login') }}>{t.backToLogin}</button>
-      </div>
-    )
-  }
-
-  return (
-    <form className="adm-box" onSubmit={submit}>
-      {mode !== 'forgot' && (
-        <div className="adm-tabs acc-tabs" role="tablist">
-          <button type="button" role="tab" aria-selected={mode === 'login'} className={mode === 'login' ? 'on' : ''} onClick={() => setMode('login')}>{t.loginTab}</button>
-          <button type="button" role="tab" aria-selected={mode === 'signup'} className={mode === 'signup' ? 'on' : ''} onClick={() => setMode('signup')}>{t.signupTab}</button>
-        </div>
-      )}
-      <h1>{mode === 'login' ? t.loginTitle : mode === 'signup' ? t.signupTitle : t.forgotTitle}</h1>
-      <p>{mode === 'login' ? t.loginText : mode === 'signup' ? t.signupText : t.forgotText}</p>
-      {mode === 'signup' && (
-        <>
-          <label className="adm-field"><span className="adm-label">{t.nameLabel}</span>
-            <input required minLength={2} maxLength={80} autoComplete="name" value={f.name} onChange={set('name')} /></label>
-          <label className="adm-field"><span className="adm-label">{t.phoneLabel}</span>
-            <input required type="tel" inputMode="tel" maxLength={20} autoComplete="tel" placeholder={t.phonePlaceholder} value={f.phone} onChange={set('phone')} /></label>
-          <div className="acc-pair">
-            <label className="adm-field"><span className="adm-label">{t.shopLabel}</span>
-              <input maxLength={100} autoComplete="organization" value={f.shop} onChange={set('shop')} /></label>
-            <label className="adm-field"><span className="adm-label">{t.cityLabel}</span>
-              <input maxLength={60} autoComplete="address-level2" value={f.city} onChange={set('city')} /></label>
-          </div>
-        </>
-      )}
-      <label className="adm-field"><span className="adm-label">{t.emailLabel}</span>
-        <input type="email" required maxLength={120} autoComplete="email" value={f.email} onChange={set('email')} /></label>
-      {mode !== 'forgot' && (
-        <label className="adm-field"><span className="adm-label">{t.passwordLabel}</span>
-          <input type="password" required minLength={mode === 'signup' ? 8 : undefined} autoComplete={mode === 'signup' ? 'new-password' : 'current-password'} value={f.password} onChange={set('password')} />
-          {mode === 'signup' && <small className="adm-muted">{t.passwordHint}</small>}
-        </label>
-      )}
-      {error && <p className="adm-error" role="alert">{error}</p>}
-      <button className="btn btn-primary btn-block" disabled={busy}>
-        {busy ? '…' : mode === 'login' ? t.loginButton : mode === 'signup' ? t.signupButton : t.forgotButton}
-      </button>
-      {mode === 'login' && <button type="button" className="adm-link" onClick={() => setMode('forgot')}>{t.forgotLink}</button>}
-      {mode === 'forgot' && <button type="button" className="adm-link" onClick={() => setMode('login')}>{t.backToLogin}</button>}
-    </form>
   )
 }
 
@@ -265,7 +181,7 @@ function MyAccount({ t, ti, links, session, brand }) {
 export default function AccountApp() {
   const [content, setContent] = useState(defaultContent)
   const [session, setSession] = useState(undefined) // undefined = loading
-  const [mode, setMode] = useState(() => (location.hash === '#signup' ? 'signup' : 'login'))
+  const [intro, setIntro] = useState(introDue)   // the lightning opening, once each time the app is opened
   const [recovering, setRecovering] = useState(false)
 
   useEffect(() => {
@@ -284,11 +200,14 @@ export default function AccountApp() {
   const release = useLatestRelease(content.links.githubRepo)
   const links = { ...content.links, windowsInstaller: installerLink(content.links, release) }
   const t = content.account
+  if (intro && supabase) return <Intro t={t} onDone={() => setIntro(false)} />
   let body
   if (!supabase) body = <div className="adm-box"><p>{t.error}</p></div>
-  else if (session === undefined) body = <div className="adm-box"><p className="adm-muted">…</p></div>
+  else if (session === undefined) return <Loading title={t.openingApp} text={t.loadingText} />
   else if (recovering) body = <NewPassword t={t} onDone={() => setRecovering(false)} />
-  else if (!session) body = <Auth t={t} mode={mode} setMode={setMode} />
-  else return <MyAccount key={session.user.id} t={t} ti={content.invoice} links={links} session={session} brand={content.brand} />
+  else if (!session) {
+    const install = wantInstall && <InstallHint o={t.owner} want={wantInstall === 'iphone' ? 'iphone' : 'android'} />
+    return <SignInFlow t={t} links={links} start={location.hash === '#signup' ? 'signup' : 'login'} install={install} />
+  } else return <MyAccount key={session.user.id} t={t} ti={content.invoice} links={links} session={session} brand={content.brand} />
   return <Shell brand={content.brand} o={t.owner}>{body}</Shell>
 }

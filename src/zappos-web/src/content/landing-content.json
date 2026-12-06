@@ -564,18 +564,8 @@
     "planMessage": "Assalam o Alaikum, I'd like a free demo of ZAP POS ({plan} plan)."
   },
   "account": {
-    "loginTab": "Log in",
-    "signupTab": "Sign up",
-    "loginTitle": "Welcome back",
-    "loginText": "See your plan, renewal date and payments. Same login as the ZAP POS app.",
-    "signupTitle": "Create your ZAP POS account",
-    "signupText": "One account for this page and the ZAP POS app. Your plan turns active as soon as we record your payment.",
-    "nameLabel": "Your name",
     "phoneLabel": "Mobile number",
-    "phonePlaceholder": "03XX XXXXXXX",
     "phoneError": "Please enter a valid mobile number.",
-    "shopLabel": "Shop name",
-    "cityLabel": "City",
     "emailLabel": "Email",
     "passwordLabel": "Password",
     "passwordHint": "At least 8 characters.",
@@ -918,7 +908,56 @@
         "cmdSlow": "Still waiting. The main PC may be offline; it will do it if it comes online within 10 minutes. Check Shifts & cash later.",
         "cmdError": "Couldn't send:"
       }
-    }
+    },
+    "introName": "ZAP POS",
+    "introTagline": "Billing that never stops",
+    "welcomeText": "Every branch, in your pocket",
+    "welcomeLogin": "Log in",
+    "welcomeRegister": "Register",
+    "demoLink": "Book a free demo on WhatsApp",
+    "loginHeading": "Welcome back! Glad to see you, again!",
+    "signupHeading": "Hello! Register to get started",
+    "emailPlaceholder": "Enter your email",
+    "passwordPlaceholder": "Enter your password",
+    "namePlaceholder": "Your name",
+    "shopPlaceholder": "Shop name",
+    "confirmLabel": "Confirm password",
+    "passwordMismatch": "The two passwords don't match.",
+    "noAccount": "Don't have an account?",
+    "registerNow": "Register now",
+    "haveAccount": "Already have an account?",
+    "loginNow": "Log in now",
+    "back": "Back",
+    "showPassword": "Show or hide password",
+    "loggingIn": "Logging you in...",
+    "creatingAccount": "Creating your account...",
+    "sendingLink": "Sending the link...",
+    "openingApp": "Opening ZAP POS...",
+    "loadingText": "Getting your branches ready",
+    "heroTitle": "Sell at every counter.\nSee every branch.",
+    "heroText": "Keeps billing when the internet drops, and syncs on its own when it is back.",
+    "heroAlt": "The ZAP POS billing screen on a shop counter",
+    "worksOffline": "Works offline",
+    "heroReceipt": {
+      "title": "ZAP POS",
+      "sub": "Demo Store · Bill #2",
+      "lines": [
+        [
+          "Palau 2 x 400",
+          "800"
+        ],
+        [
+          "Daal Mash 1 x 550",
+          "550"
+        ]
+      ],
+      "totalLabel": "TOTAL",
+      "total": "Rs 1,350",
+      "paidLabel": "Paid",
+      "paid": "Cash",
+      "footer": "Prepared by ZAPPOS.pk"
+    },
+    "noInternet": "No internet right now. Connect to Wi-Fi or mobile data and try again."
   },
   "footer": {
     "copyright": "ZAP POS. All rights reserved.",

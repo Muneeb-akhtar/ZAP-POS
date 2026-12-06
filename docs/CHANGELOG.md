@@ -2,6 +2,11 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-06: Owner app opening and sign-in redesign (thunder intro)
+- `/account/` now opens with a lightning strike that turns into the ZAP logo (once per app open), then a welcome screen with the real billing screen on a counter, and Log in / Register screens that slide in; while signing in, the form blurs and a small bolt strikes the logo. Same Supabase sign-in, sign-up and reset as before; Register adds a confirm-password field and no longer asks for the city; "Failed to fetch" now reads as a plain no-internet message. Design approved by the owner on the "ZAP POS sign-in screens preview" canvas. Light and dark, phone and wide screens, reduce-motion respected.
+- Old `Auth` form and its unused texts (`loginTab`, `signupTab`, `loginTitle`, `loginText`, `signupTitle`, `signupText`, `nameLabel`, `shopLabel`, `cityLabel`, `phonePlaceholder`) removed.
+- Files: `src/account/SignInFlow.jsx` (new), `src/account/bolts.js` (new), `src/account/AccountApp.jsx`, `src/admin/admin.css`, `src/content/landing-content.json`, `docs/ARCHITECTURE.md`.
+
 ## 2026-12-06: IndexNow for Bing
 - New GitHub workflow `.github/workflows/indexnow.yml` sends new or updated pages (sitemap `<lastmod>` today or yesterday, PKT) to IndexNow 3 minutes after each site push, and every page when run by hand with "all". Key file `public/bb26471c6824bcb785ba543a29dd6ba1.txt`. Bing Webmaster Tools set up by importing from Search Console.
 - Files: `.github/workflows/indexnow.yml`, `src/zappos-web/public/bb26471c6824bcb785ba543a29dd6ba1.txt`, `docs/ARCHITECTURE.md`.
