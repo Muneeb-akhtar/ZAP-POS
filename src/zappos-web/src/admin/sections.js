@@ -10,6 +10,7 @@ export const SECTIONS = [
   { id: 'day', label: 'Day timeline', icon: 'sun', keys: ['day'], hint: '"A day at your counter". Times are 12-hour, e.g. 9:00 AM.' },
   { id: 'video', label: 'Demo video', icon: 'video', keys: ['video'], hint: 'The "See ZAP POS at work" video section. To change the video, put the new file in the website\'s public/media folder and change "Video file" here. Leave "Video file" empty to hide the section.' },
   { id: 'counters', label: 'Counter demo', icon: 'monitor', keys: ['counters'], hint: 'The interactive "Sell one" demo with three counters.' },
+  { id: 'ownerApp', label: 'Owner app', icon: 'phone', keys: ['ownerApp'], hint: 'The "Every branch, in your pocket" section: text on the left and the owner app\'s Home screen on a phone. All figures on the phone are example data (they are not real sales); change them here if you like. The button opens the owner app (Links → Portal login link).' },
   { id: 'hardware', label: 'Hardware', icon: 'printer', keys: ['hardware'], hint: 'The hardware stickers.' },
   { id: 'pricing', label: 'Pricing', icon: 'card', keys: ['pricing'], hint: 'Plans printed as receipts, prices and the comparison table. Prices are in PKR.' },
   { id: 'reviews', label: 'Reviews', icon: 'star', keys: ['reviewsSection', 'reviews'], hint: 'Only use real customer reviews. Remove all reviews to hide the section.' },
@@ -91,6 +92,10 @@ const LABELS = {
   searches: 'Popular searches',
   seoColumns: 'Extra link columns',
   business: 'Shop name & city',
+  phone: 'Phone screen (example figures)',
+  phoneLabel: 'Phone picture description (for screen readers)',
+  ctaNote: 'Small line next to the button',
+  week: 'Last 7 days (bar heights, 0 to 100; the last one is today)',
 }
 
 // Extra help under specific fields.

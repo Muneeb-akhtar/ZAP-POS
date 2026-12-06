@@ -5,6 +5,7 @@ import Hero from './components/Hero.jsx'
 import Day from './components/Day.jsx'
 import DemoVideo from './components/DemoVideo.jsx'
 import Counters from './components/Counters.jsx'
+import OwnerApp from './components/OwnerApp.jsx'
 import Pricing from './components/Pricing.jsx'
 import Reviews from './components/Reviews.jsx'
 import Faq from './components/Faq.jsx'
@@ -100,6 +101,7 @@ export default function App({ initialContent, path = '/' }) {
         <Day data={c.day} />
         <DemoVideo data={c.video} links={links} />
         <Counters data={c.counters} />
+        <OwnerApp data={c.ownerApp} links={links} />
         <Hardware data={c.hardware} />
         <Pricing data={c.pricing} links={links} />
         <Reviews section={c.reviewsSection} reviews={c.reviews} />

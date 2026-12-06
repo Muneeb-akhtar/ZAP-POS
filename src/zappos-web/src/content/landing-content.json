@@ -167,6 +167,140 @@
       "Add a new counter in minutes"
     ]
   },
+  "ownerApp": {
+    "kicker": "Owner app",
+    "title": "Every branch,",
+    "titleHighlight": "in your pocket.",
+    "description": "Open zappos.pk/account on your phone and see today's sales for each branch. Log in with the same email and password as the POS app. Add it to your home screen and it opens like an app.",
+    "points": [
+      {
+        "icon": "chart",
+        "title": "Sales by branch",
+        "text": "Today's total, every bill, and the last 7 days, as each branch syncs."
+      },
+      {
+        "icon": "box",
+        "title": "Products and stock",
+        "text": "See what is low or out, and add or fix items from your phone."
+      },
+      {
+        "icon": "drawer",
+        "title": "Cash drawers",
+        "text": "Open or close a shift on any counter, without going to the shop."
+      }
+    ],
+    "cta": "Open the owner app",
+    "ctaNote": "Same login as the POS app",
+    "phoneLabel": "The ZAP POS owner app on a phone, showing today's sales, branches, stock and recent bills. Example figures.",
+    "phone": {
+      "title": "Home",
+      "branchLabel": "All branches",
+      "greeting": "Good morning",
+      "name": "Ahmed",
+      "cashDrawers": "Cash drawers",
+      "openShift": "Open shift",
+      "tiles": [
+        {
+          "icon": "server",
+          "tone": "green",
+          "label": "Branches",
+          "value": "3",
+          "sub": "3 online"
+        },
+        {
+          "icon": "card",
+          "tone": "teal",
+          "label": "Today",
+          "value": "Rs 86,400",
+          "sub": "112 bills"
+        },
+        {
+          "icon": "box",
+          "tone": "blue",
+          "label": "Products",
+          "value": "1,240",
+          "sub": "2 out · 7 low"
+        },
+        {
+          "icon": "drawer",
+          "tone": "pink",
+          "label": "Cash drawers",
+          "value": "4",
+          "sub": "open now"
+        }
+      ],
+      "weekTitle": "Last 7 days",
+      "today": "Today",
+      "week": [
+        {
+          "d": "Th",
+          "v": 54
+        },
+        {
+          "d": "Fr",
+          "v": 71
+        },
+        {
+          "d": "Sa",
+          "v": 88
+        },
+        {
+          "d": "Su",
+          "v": 62
+        },
+        {
+          "d": "Mo",
+          "v": 66
+        },
+        {
+          "d": "Tu",
+          "v": 58
+        },
+        {
+          "d": "",
+          "v": 79
+        }
+      ],
+      "recentTitle": "Recent bills",
+      "seeAll": "See all",
+      "bills": [
+        {
+          "no": "M-0412",
+          "meta": "6:42 PM · Main road",
+          "amount": "Rs 2,450",
+          "pay": "Cash"
+        },
+        {
+          "no": "M-0411",
+          "meta": "6:38 PM · Model town",
+          "amount": "Rs 980",
+          "pay": "Card"
+        }
+      ],
+      "tabs": [
+        {
+          "icon": "home",
+          "label": "Home"
+        },
+        {
+          "icon": "server",
+          "label": "Branches"
+        },
+        {
+          "icon": "receipt",
+          "label": "Sales"
+        },
+        {
+          "icon": "box",
+          "label": "Products"
+        },
+        {
+          "icon": "user",
+          "label": "Me"
+        }
+      ]
+    }
+  },
   "hardware": {
     "title": "Plugs into what's already on your counter.",
     "note": "no new hardware needed",

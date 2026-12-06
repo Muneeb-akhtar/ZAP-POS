@@ -446,6 +446,69 @@ h2 .hl { display: block; }
 .counters-points li { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; color: var(--ink); }
 .counters-points svg { color: var(--brand-500); }
 
+/* ---------- Owner app on a phone (components/OwnerApp.jsx) ----------
+   Text on the left, the owner app's real Home screen (account/PhoneConsole.jsx) on a phone on the right, with example figures.
+   Colors come from the theme tokens, so it follows light and dark. The bars grow once, slowly (off with reduced motion). */
+.oa-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 64px; align-items: center; }
+.oa-copy h2 { margin: 20px 0 16px; }
+.oa-lead { font-size: 17px; max-width: 540px; }
+.oa-points { list-style: none; margin: 30px 0 34px; padding: 0; display: grid; gap: 20px; }
+.oa-points li { display: flex; gap: 14px; align-items: flex-start; }
+.oa-pi { flex: none; width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; background: var(--tint); border: 1px solid var(--line); color: var(--brand-600); }
+.oa-points b { display: block; font-family: var(--font-head); font-size: 17px; color: var(--ink); margin-bottom: 2px; }
+.oa-pt { display: block; font-size: 15px; line-height: 1.5; color: var(--text); }
+.oa-cta { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.oa-cta small { font-size: 14px; color: var(--muted); }
+.oa-stage { display: flex; justify-content: center; }
+.oa-phone { width: 312px; max-width: 100%; padding: 10px; border-radius: 46px; background: var(--solid); box-shadow: var(--shadow-lg), 0 0 0 1px var(--line); }
+.oa-screen { position: relative; height: 712px; overflow: hidden; border-radius: 36px; background: var(--bg); color: var(--ink); }
+.oa-screen::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 120px; background: linear-gradient(to bottom, transparent, var(--bg) 78%); pointer-events: none; }
+.oa-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 22px 16px 10px; border-bottom: 1px solid var(--line); }
+.oa-head h3 { font-size: 22px; letter-spacing: -.03em; line-height: 1.05; }
+.oa-picker { display: inline-flex; align-items: center; gap: 6px; margin-top: 3px; font: 600 12.5px var(--font); color: var(--brand-600); }
+.oa-live { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #22c55e; }
+.oa-logo { padding: 5px; border-radius: 13px; background: var(--tint); border: 1px solid var(--line); display: grid; place-items: center; }
+.oa-body { padding: 12px 14px 0; display: grid; gap: 10px; }
+.oa-hello { margin: 0; font: 700 23px var(--font-head); letter-spacing: -.035em; line-height: 1.08; color: var(--ink); }
+.oa-hello span { display: block; color: var(--brand-600); }
+.oa-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.oa-act { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 40px; border-radius: 14px; font: 700 12.5px var(--font); border: 1px solid; }
+.oa-act.green { --c: #15803d; color: var(--c); background: color-mix(in srgb, var(--c) 10%, var(--surface)); border-color: color-mix(in srgb, var(--c) 28%, var(--line)); }
+.oa-act.blue { color: var(--brand-700); background: var(--tint); border-color: var(--brand-200); }
+.oa-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.oa-tile { display: grid; align-content: start; gap: 1px; padding: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
+.oa-tile-top { display: flex; align-items: center; gap: 7px; margin-bottom: 8px; }
+.oa-tile-top > small { font-size: 11px; font-weight: 600; color: var(--muted); }
+.oa-tile b { font-family: var(--font-head); font-size: 17px; letter-spacing: -.03em; line-height: 1.1; color: var(--ink); white-space: nowrap; }
+.oa-tile > small { font-size: 10.5px; color: var(--muted); }
+.oa-ico { flex: none; width: 26px; height: 26px; border-radius: 9px; display: grid; place-items: center; color: var(--c); background: color-mix(in srgb, var(--c) 14%, var(--surface)); }
+.oa-ico.green { --c: #15803d; } .oa-ico.teal { --c: #0f766e; } .oa-ico.blue { --c: var(--brand-600); } .oa-ico.pink { --c: #be185d; }
+.oa-card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 10px 12px; }
+.oa-card h4, .oa-row-h h4 { margin: 0 0 8px; font-size: 13px; letter-spacing: -.01em; color: var(--ink); }
+.oa-week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; height: 74px; align-items: end; }
+.oa-week span { display: grid; grid-template-rows: 1fr auto; height: 100%; gap: 4px; text-align: center; }
+.oa-week i { align-self: end; height: var(--h); border-radius: 5px 5px 2px 2px; background: var(--brand-200); transform-origin: bottom; animation: oaGrow 1.1s cubic-bezier(.2, .7, .2, 1) both; animation-delay: calc(.2s + var(--i) * .07s); }
+.oa-week .today i { background: var(--yellow); }
+.oa-week small { font-size: 9.5px; color: var(--muted); }
+.oa-week .today small { color: var(--ink); font-weight: 700; }
+.oa-row-h { display: flex; align-items: baseline; justify-content: space-between; margin: 2px 2px -4px; }
+.oa-row-h h4 { margin: 0; }
+.oa-row-h span { font: 600 11.5px var(--font); color: var(--brand-600); }
+.oa-list { padding: 2px 12px; }
+.oa-bill { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.oa-bill:last-child { border-bottom: 0; }
+.oa-bill > span:first-child { display: grid; gap: 1px; min-width: 0; }
+.oa-bill b { font-size: 12.5px; font-weight: 600; color: var(--ink); }
+.oa-bill small { font-size: 10.5px; color: var(--muted); }
+.oa-amt { display: grid; justify-items: end; gap: 1px; }
+.oa-amt em { font-style: normal; font: 700 12.5px var(--font-mono); color: var(--ink); }
+.oa-tabs { position: absolute; z-index: 2; left: 9px; right: 9px; bottom: 9px; display: grid; grid-template-columns: repeat(5, 1fr); padding: 5px; border-radius: 22px; background: color-mix(in srgb, var(--surface) 94%, transparent); border: 1px solid var(--line); box-shadow: 0 14px 30px -16px rgba(11, 20, 36, .45); }
+.oa-pill { position: absolute; top: 5px; bottom: 5px; left: 5px; width: calc((100% - 10px) / 5); border-radius: 17px; background: var(--brand-500); }
+.oa-tabs > span:not(.oa-pill) { position: relative; display: grid; justify-items: center; gap: 2px; padding: 7px 0 5px; font: 600 9px var(--font); color: var(--muted); }
+.oa-tabs > span.on { color: #fff; }
+@keyframes oaGrow { from { transform: scaleY(0); } to { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .oa-week i { animation: none; } }
+
 /* ---------- Hardware stickers ---------- */
 .hardware { padding: 30px 0 110px; }
 .hw-inner { display: grid; grid-template-columns: .9fr 1.1fr; gap: 48px; align-items: center; }
@@ -1237,4 +1300,14 @@ h2 .hl { display: block; }
 @media (hover: hover) and (pointer: fine) {
   .nf-links a:hover { border-color: var(--brand-400); color: var(--brand-600); }
   :root[data-theme="dark"] .nf-links a:hover { color: var(--brand-400); }
+}
+
+/* Owner app section: icon colors that stay readable on the dark phone */
+:root[data-theme="dark"] .oa-ico.green, :root[data-theme="dark"] .oa-act.green { --c: #4ade80; }
+:root[data-theme="dark"] .oa-ico.teal { --c: #5eead4; } :root[data-theme="dark"] .oa-ico.pink { --c: #f9a8d4; }
+:root[data-theme="dark"] .oa-week i { background: #23406b; } :root[data-theme="dark"] .oa-week .today i { background: var(--yellow); }
+:root[data-theme="dark"] .oa-act.blue { color: #8fc9ff; border-color: #23406b; }
+@media (max-width: 900px) {
+  .oa-grid { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+  .oa-lead { max-width: none; }
 }

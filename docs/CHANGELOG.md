@@ -2,6 +2,12 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-07: "Every branch, in your pocket" section (owner app on a phone)
+- New home-page section after the counter demo: text and three points on the left, the owner app's real Home screen on a phone on the right (greeting, Cash drawers / Open shift, four tiles, last-7-days bars with today in yellow, recent bills, bottom tab bar). Owner asked for a section like a competitor's portal section, in our own theme and with the real ZAP screen. Words and design are ours, not copied
+- All figures on the phone are example data (`ownerApp.phone` in the content file); the page says it in the picture's description. Text only claims what the app does today (sales by branch, 7 days, bills, stock, open/close shifts, same login, add to home screen). No claim about plans (the competitor says "free with every licence"; we do not)
+- Button opens the owner app (`links.portal`), tracked as `owner-app` ("Opened the owner app" in Analytics). Light and dark checked at 1366 and 390 px, no sideways scroll
+- Files: `components/OwnerApp.jsx` (new), `App.jsx`, `content/landing-content.json` (`ownerApp`), `styles.css` (`.oa-*` block + dark twins), `admin/sections.js` (new "Owner app" tab), `admin/Analytics.jsx`, `docs/ARCHITECTURE.md`
+
 ## 2026-12-07: Best POS page shows ZAP POS's yearly price (owner correction)
 - The "Best for" table and the ZAP POS section showed ZAP POS at the monthly price (Rs 3,499) next to Mint POS's yearly price (Rs 2,499), which made ZAP look dearer. Owner: ZAP's price is shown yearly. Now ZAP POS reads Rs 2,499 a month billed yearly (Rs 29,988 a year, Rs 3,499 if paid monthly); Brand Rs 6,999 a month per branch billed yearly (Rs 83,988 a year, Rs 8,999 monthly).
 - Mint POS's entry re-read on mintpos.pk (7 December 2026): Solo Rs 2,499 yearly / Rs 3,499 monthly; Zanjeer Rs 6,999 yearly / Rs 8,999 monthly per branch; Enterprise on quote. Table column is now "Starts at (yearly billing where the company offers it)".
