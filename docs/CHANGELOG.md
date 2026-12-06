@@ -2,6 +2,10 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-06: /account always opens inside the installed owner app
+- `zappos.pk/account` (no slash) now redirects to `/account/`. The installed app's scope is `/account/`, so the old address opened outside it and Android showed a browser bar on top (title, share, menu), making the app look like a website.
+- Files: `vercel.json` (`redirects`; the `/account` rewrite is gone).
+
 ## 2026-12-06: Lightning on the website (owner-approved)
 - The thunder look from the owner app, kept light for the public site (no intro, nothing waits for it, background only): each time the home page loads (refresh included, owner request) one big white forked bolt with a blue glow strikes down on the right, behind the POS scene, flickers and fades; on phones (720px and narrower) a thin one lands on the N of "Pakistan" in the hero kicker. The final section's bolt is struck by lightning with a yellow flash when tapped (still tap only, never hover), then spins; pressing a main button (`.btn-primary`, `.btn-glass`) sends a bolt-shaped flash across it. Off with reduce-motion; white bolt in both themes (owner request). The hero layout and scene are unchanged.
 - Files: `src/components/Hero.jsx` (bolts), `src/components/Sections.jsx` (`Strike`, FinalCta), `src/lib/zapPress.js` (new), `src/main.jsx`, `src/styles.css` ("Lightning" block before the hover block).

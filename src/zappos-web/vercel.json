@@ -4,14 +4,17 @@
   "installCommand": "npm install",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/account",
+      "destination": "/account/",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/admin",
       "destination": "/admin/index.html"
-    },
-    {
-      "source": "/account",
-      "destination": "/account/index.html"
     },
     {
       "source": "/invoice",

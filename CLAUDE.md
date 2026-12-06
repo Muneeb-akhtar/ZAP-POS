@@ -23,7 +23,7 @@ Env: copy `src/zappos-web/.env.example` to `.env.local` and fill `VITE_SUPABASE_
 ## Deployment (Vercel)
 - The landing page is hosted on **Vercel** as a static site, auto-deployed on every push to `main`.
 - Vercel project **Root Directory = `src/zappos-web`**; build settings come from `src/zappos-web/vercel.json` (`npm run build` → `dist/`).
-- Domain: `zappos.pk` (PKNIC, to 2028-11-23, nameservers at Vercel, so DNS is edited in Vercel). Vercel env vars: `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY` (redeploy after changing). `/admin` is rewritten to `/admin/index.html` and sent with `noindex`.
+- Domain: `zappos.pk` (PKNIC, to 2028-11-23, nameservers at Vercel, so DNS is edited in Vercel). Vercel env vars: `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY` (redeploy after changing). `/admin` is rewritten to `/admin/index.html` and sent with `noindex`; `/account` redirects to `/account/` (the owner app's scope, so it opens inside the installed app).
 
 ## Where things are
 | Need to change… | Edit |
