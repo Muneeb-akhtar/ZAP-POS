@@ -449,6 +449,7 @@ h2 .hl { display: block; }
 /* ---------- Owner app on a phone (components/OwnerApp.jsx) ----------
    Text on the left, the owner app's real Home screen (account/PhoneConsole.jsx) on a phone on the right, with example figures.
    Colors come from the theme tokens, so it follows light and dark. The bars grow once, slowly (off with reduced motion). */
+.oa-sec { padding-top: 24px; }
 .oa-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 64px; align-items: center; }
 .oa-copy h2 { margin: 20px 0 16px; }
 .oa-lead { font-size: 17px; max-width: 540px; }
