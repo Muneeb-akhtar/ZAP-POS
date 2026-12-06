@@ -12,4 +12,9 @@ export const greet = (o) => { const h = Number(new Date().toLocaleString('en-GB'
 export const clock = (ms) => new Date(ms).toLocaleTimeString('en-GB', { hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Karachi' }).replace(' ', ' ')
 export const OWNER_CACHE = 'zap-owner-cache'   // last figures loaded on this phone (OwnerConsole), removed on sign-out (AccountApp)
 // Phones and tablets only: the owner app is for the owner's phone, so computers (Windows, Mac) are never offered it.
-export const isPhone = () => navigator.userAgentData?.mobile === true || /android|iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
+// A phone browser in "Desktop site" mode pretends to be a computer (Linux/Windows in its name), so a touch-only screen
+// with no mouse or touchpad and a phone-sized side also counts as a phone; touch laptops have a touchpad, so they don't.
+const touchOnly = () => typeof matchMedia === 'function' && matchMedia('(pointer: coarse)').matches && !matchMedia('(any-pointer: fine)').matches
+  && Math.min(screen.width, screen.height) <= 1024
+export const isPhone = () => navigator.userAgentData?.mobile === true || /android|iphone|ipad|ipod/i.test(navigator.userAgent)
+  || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) || touchOnly()

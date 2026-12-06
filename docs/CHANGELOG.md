@@ -2,6 +2,10 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-06: Owner app installs on phones in "Desktop site" mode
+- A phone browser set to "Desktop site" calls itself a computer, so `/account/` hid the install (no manifest) and showed "use your phone". `isPhone()` now also counts a touch-only screen (coarse pointer, no mouse/touchpad, phone- or tablet-sized side) as a phone; touch laptops still count as computers because they have a touchpad.
+- Files: `src/account/ownerData.js`.
+
 ## 2026-12-06: /account always opens inside the installed owner app
 - `zappos.pk/account` (no slash) now redirects to `/account/`. The installed app's scope is `/account/`, so the old address opened outside it and Android showed a browser bar on top (title, share, menu), making the app look like a website.
 - Files: `vercel.json` (`redirects`; the `/account` rewrite is gone).
