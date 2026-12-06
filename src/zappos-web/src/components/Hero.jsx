@@ -65,12 +65,11 @@ export default function Hero({ hero, brand, links, release }) {
     stage.current?.style.setProperty('--py', 0)
   }
 
-  // First visit of the session: one big lightning bolt strikes down on the right, behind the POS scene (phones: a small one landing on "Pakistan" in the kicker) (the owner app's thunder look),
+  // Every time the home page loads (refresh too, owner request): one big lightning bolt strikes down on the right, behind the POS scene (phones: a small one landing on "Pakistan" in the kicker) (the owner app's thunder look),
   // background only: nothing else moves and the page is readable throughout. Not with reduce motion.
   const [storm, setStorm] = useState(false)
   useEffect(() => {
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    try { if (sessionStorage.getItem('zap-storm') === '1') return; sessionStorage.setItem('zap-storm', '1') } catch { /* private mode: every visit */ }
     setStorm(true)
     const t = setTimeout(() => setStorm(false), 3000)
     return () => clearTimeout(t)
