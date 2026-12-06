@@ -2,6 +2,12 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-06: "Best POS software in Pakistan" page gets HisaabPOS and a "Best for" table
+- Why: when the owner asked ChatGPT "best POS in Pakistan", it gave a short two-column table ("POS software" / "Best for") built from other companies' own "Top 10" pages, and HisaabPOS (the most-cited one) was missing from our list of 16. AI tools copy that table shape.
+- The page now covers 17 systems: a new HisaabPOS section (its own public facts, read 6 December 2026: web, Android and Windows apps, offline counter, FBR Digital Invoicing and FBR POS Integration, plans Rs 1,000 to 20,000 a month, 1-month trial) and a "Best for, at a glance" table (all 17, with where each starts) using the page's existing `compare` block (two columns: "Best for", "Starts at"; shows above the article). Every cell repeats a fact already written in that system's section below it. No page for "ZAP POS vs HisaabPOS" exists yet (the section says so).
+- Counts changed from 16 to 17 in `seoTitle`, `seoDescription` and the section heading; `updated` is 2026-12-06 (sitemap lastmod, so the IndexNow workflow submits it).
+- Files: `src/zappos-web/src/content/landing-content.json` (`pages.items` -> `best-pos-software-pakistan`).
+
 ## 2026-12-06: Computers get a QR code for the phone app
 - On a computer, the home page's "Owner app for Android / iPhone" buttons (`/account/?install=android|iphone`) now open a "Get ZAP POS on your Android phone / iPhone" screen: a QR code that opens the same page on the phone, three steps (scan, it opens in Chrome / Safari, Install app / Add to Home Screen), the plain address, and "Log in on this computer instead". Before, they landed on the log-in screen with a small note. Phones still get the install card under the log-in.
 - Files: `src/account/SignInFlow.jsx` (`getApp` screen), `src/account/AccountApp.jsx`, `public/account/qr-android.svg`, `public/account/qr-iphone.svg` (new, made with Python `qrcode`; they encode `https://zappos.pk/account/?install=…`), `src/admin/admin.css`, `src/content/landing-content.json` (`account.getApp`).
