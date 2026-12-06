@@ -11,6 +11,7 @@ import '@fontsource/jetbrains-mono/latin-400.css'
 import '@fontsource/jetbrains-mono/latin-700.css'
 import '@fontsource/caveat/latin-700.css'
 import './styles.css'
+import { zapButtons } from './lib/zapPress.js'
 
 // The built page already holds the landing page as plain HTML (scripts/prerender.mjs), plus the content it was made
 // from. When both are there, React reuses that HTML (hydrates); in `npm run dev` there is neither, so it draws the page.
@@ -31,3 +32,4 @@ async function start() {
   else ReactDOM.createRoot(root).render(app)
 }
 start()
+zapButtons()

@@ -4,6 +4,19 @@ import { Scribble } from './Bits.jsx'
 import DownloadLink from './DownloadLink.jsx'
 
 // "ZAP POS" → "ZAP" in the heading color, "POS" in brand blue (never all-white on a light bar).
+// A small forked lightning bolt that draws itself downwards (the final section's bolt, on tap).
+// Same lightning as the owner app's opening (account/SignInFlow.jsx); styles in the "Lightning" block of styles.css.
+function Strike({ className }) {
+  return (
+    <svg className={`strike ${className}`} viewBox="0 0 40 70" aria-hidden="true">
+      <defs><filter id={`${className}-blur`} x="-50%" y="-20%" width="200%" height="140%"><feGaussianBlur stdDeviation="2.5" /></filter></defs>
+      <path className="strike-glow" filter={`url(#${className}-blur)`} d="M27 0 L22 14 L28 19 L18 33 L24 37 L14 52 L19 55 L12 70" />
+      <path className="strike-core" d="M27 0 L22 14 L28 19 L18 33 L24 37 L14 52 L19 55 L12 70" />
+      <path className="strike-core thin" d="M28 19 L36 27 L33 34 M24 37 L31 44" />
+    </svg>
+  )
+}
+
 function BrandName({ name }) {
   const [first, ...rest] = name.split(' ')
   return <span>{first}{rest.length > 0 && <> <span className="brand-accent">{rest.join(' ')}</span></>}</span>
@@ -134,7 +147,7 @@ function StarField() {
 }
 
 export function FinalCta({ data, links, brand }) {
-  // Tap or click the bolt to spin it.
+  // Tap or click the bolt: lightning strikes it and it spins (tap only, never on hover: owner request).
   const [spin, setSpin] = useState(false)
   // Start the sky (shooting stars) the moment the section comes into view.
   const ref = useRef(null)
@@ -154,9 +167,11 @@ export function FinalCta({ data, links, brand }) {
           className={`final-bolt ${spin ? 'spin' : ''}`}
           onClick={() => setSpin(true)}
           onAnimationEnd={(e) => e.animationName === 'boltTap' && setSpin(false)}
-          aria-label="Spin the lightning bolt"
+          aria-label="Strike the lightning bolt"
         >
           <Icon name="zap" size={44} fill />
+          <Strike className="final-strike" />
+          <i className="final-flash" aria-hidden="true" />
         </button>
         <h2>{data.title} <span className="hl">{data.titleHighlight}</span></h2>
         <p>{data.description}</p>

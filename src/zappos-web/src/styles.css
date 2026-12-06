@@ -605,7 +605,7 @@ h2 .hl { display: block; }
 @keyframes shoot2 { 0% { opacity: 0; translate: 0 0; } 3% { opacity: 1; } 12% { opacity: 0; translate: 380px 170px; } 100% { opacity: 0; translate: 380px 170px; } }
 .final-inner { position: relative; display: grid; justify-items: center; }
 .final-bolt { width: 92px; height: 92px; border-radius: 26px; display: grid; place-items: center; color: var(--yellow); background: linear-gradient(160deg, #11284d, #0a1730); border: 1px solid rgba(255,255,255,.1); box-shadow: 0 0 60px rgba(255,214,10,.25); animation: flicker 4s infinite; cursor: pointer; -webkit-tap-highlight-color: transparent; }
-.final-bolt.spin { animation: boltTap .8s cubic-bezier(.3,1.3,.5,1); box-shadow: 0 0 90px rgba(255,214,10,.55); }
+.final-bolt.spin { box-shadow: 0 0 90px rgba(255,214,10,.55); }   /* the spin itself: "Lightning" block */
 @keyframes boltTap { 0% { transform: rotate(0) scale(1); } 50% { transform: rotate(200deg) scale(1.15); } 100% { transform: rotate(360deg) scale(1); } }
 @keyframes flicker { 0%, 92%, 100% { opacity: 1; } 93% { opacity: .3; } 94% { opacity: 1; } 96% { opacity: .5; } 97% { opacity: 1; } }
 .final h2 { color: #fff; font-size: clamp(42px, 7vw, 96px); letter-spacing: -.05em; margin: 34px 0 20px; }
@@ -1196,6 +1196,44 @@ h2 .hl { display: block; }
 .nf-text { max-width: 440px; margin-bottom: 6px; }
 .nf-links { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 620px; margin-top: 18px; padding: 0; }
 .nf-links a { display: inline-block; padding: 8px 14px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); color: var(--ink); font-size: 14px; font-weight: 500; }
+/* ===== Lightning (6 Dec 2026, owner-approved thunder look; same lightning as the owner app's opening) =====
+   Hero: one big lightning bolt on the right, behind the POS scene, on the first visit of the session (background only, no other effect).
+   Final bolt: struck on tap. Main buttons: a flash of light when pressed. */
+.strike { position: absolute; overflow: visible; pointer-events: none; opacity: 0; }
+.strike path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 90; stroke-dashoffset: 90; }
+.strike-glow { stroke: #7cc4ff; stroke-width: 6; }
+.strike-core { stroke: #fff; stroke-width: 2; }
+.strike-core.thin { stroke-width: 1.2; }
+.hero-bolt { position: absolute; right: max(4%, calc(50% - 560px)); top: 0; width: 300px; height: 427px; overflow: visible; pointer-events: none; animation: strikeFade 1.8s .35s ease-out both; }
+.hero-bolt path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 900; stroke-dashoffset: 900; vector-effect: non-scaling-stroke; animation: strikeDraw .32s .35s ease-out both; }
+.hb-glow { stroke: #4aa6ff; stroke-width: 22; }   /* the blue glow lets the white bolt show on the light page too */
+.hb-core { stroke: #fff; stroke-width: 5; }   /* white in both themes (owner request) */
+.hb-branch { stroke-width: 2.6; }
+.kicker-wrap { position: relative; display: inline-block; }
+.hero-bolt-sm { display: none; position: absolute; right: -38px; bottom: 50%; width: 76px; height: 64px; overflow: visible; pointer-events: none; animation: strikeFade 1.8s .35s ease-out both; }   /* ends on the last letter, the N of "Pakistan" */
+.hero-bolt-sm path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 600; stroke-dashoffset: 600; vector-effect: non-scaling-stroke; animation: strikeDraw .32s .35s ease-out both; }
+.hero-bolt-sm .hb-glow { stroke-width: 6; }
+.hero-bolt-sm .hb-core { stroke-width: 1.6; }
+@media (max-width: 720px) { .hero-bolt { display: none; } .hero-bolt-sm { display: block; } }
+.final-bolt { position: relative; }
+.final-strike { width: 64px; height: 112px; left: 18px; top: -96px; }
+.final-strike .strike-glow { stroke-width: 9; }
+.final-strike .strike-core { stroke-width: 3; }
+.final-flash { position: absolute; inset: -40px; border-radius: 50%; background: radial-gradient(circle, rgba(255,214,10,.55), rgba(255,214,10,0) 65%); opacity: 0; pointer-events: none; }
+.final-bolt.spin .final-strike { animation: strikeFade .8s ease-out both; }
+.final-bolt.spin .final-strike path { animation: strikeDraw .25s ease-out both; }
+.final-bolt.spin .final-flash { animation: strikeFlash .8s .2s ease-out both; }
+.final-bolt.spin > svg:first-child { animation: boltTap .8s .2s cubic-bezier(.3,1.3,.5,1); }
+@keyframes strikeDraw { to { stroke-dashoffset: 0; } }
+@keyframes strikeFade { 0% { opacity: 1; } 45% { opacity: 1; } 55% { opacity: .2; } 62% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes strikeFlash { 0% { opacity: 0; } 15% { opacity: 1; } 100% { opacity: 0; } }
+.btn.zapped { position: relative; overflow: hidden; }
+.btn.zapped::after { content: ''; position: absolute; top: -20%; bottom: -20%; left: 0; width: 46px; pointer-events: none;
+  background: linear-gradient(100deg, transparent 0 38%, rgba(255,255,255,.85) 46%, #fff6c2 50%, rgba(255,255,255,.85) 54%, transparent 62% 100%);
+  clip-path: polygon(55% 0, 20% 52%, 48% 52%, 30% 100%, 85% 40%, 56% 40%, 75% 0); animation: btnZap .7s ease-out both; }
+@keyframes btnZap { from { transform: translateX(-60px) skewX(-12deg); opacity: 1; } 70% { opacity: 1; } to { transform: translateX(var(--zap-run, 340px)) skewX(-12deg); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .strike, .hero-bolt, .hero-bolt-sm, .final-flash, .btn.zapped::after { display: none; } .final-bolt.spin > svg:first-child { animation: none; } }
+
 @media (hover: hover) and (pointer: fine) {
   .nf-links a:hover { border-color: var(--brand-400); color: var(--brand-600); }
   :root[data-theme="dark"] .nf-links a:hover { color: var(--brand-400); }

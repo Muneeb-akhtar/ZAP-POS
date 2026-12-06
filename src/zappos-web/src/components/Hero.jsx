@@ -65,6 +65,17 @@ export default function Hero({ hero, brand, links, release }) {
     stage.current?.style.setProperty('--py', 0)
   }
 
+  // First visit of the session: one big lightning bolt strikes down on the right, behind the POS scene (phones: a small one landing on "Pakistan" in the kicker) (the owner app's thunder look),
+  // background only: nothing else moves and the page is readable throughout. Not with reduce motion.
+  const [storm, setStorm] = useState(false)
+  useEffect(() => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    try { if (sessionStorage.getItem('zap-storm') === '1') return; sessionStorage.setItem('zap-storm', '1') } catch { /* private mode: every visit */ }
+    setStorm(true)
+    const t = setTimeout(() => setStorm(false), 3000)
+    return () => clearTimeout(t)
+  }, [])
+
   // Offline: the counter keeps billing locally, one bill every 1.6s.
   useEffect(() => {
     if (!offline) return
@@ -115,9 +126,27 @@ export default function Hero({ hero, brand, links, release }) {
 
   return (
     <section id="home" className={`hero is-${phase}`}>
+      {storm && (
+        <svg className="hero-bolt" viewBox="0 230 260 370" aria-hidden="true">
+          <defs><filter id="hb-blur" x="-50%" y="-10%" width="200%" height="120%"><feGaussianBlur stdDeviation="7" /></filter></defs>
+          <path className="hb-glow" filter="url(#hb-blur)" d="M200 0L197 10L200 20L198 29L194 39L194 48L195 58L193 68L189 77L190 87L191 97L189 107L182 116L180 126L173 134L172 144L176 154L180 164L180 174L183 184L189 192L189 202L185 212L184 223L190 232L189 242L192 252L193 263L197 272L194 283L194 293L187 301L181 310L175 318L173 328L169 338L161 344L155 352L149 360L141 366L137 375L138 386L135 396L127 403L124 413L117 420L114 431L116 441L116 451L115 462L113 471L110 481L107 491L103 501L97 509L87 513L80 522L76 531L71 540L73 550L68 560L74 569L74 580L70 590L70 600" />
+          <path className="hb-core" d="M200 0L197 10L200 20L198 29L194 39L194 48L195 58L193 68L189 77L190 87L191 97L189 107L182 116L180 126L173 134L172 144L176 154L180 164L180 174L183 184L189 192L189 202L185 212L184 223L190 232L189 242L192 252L193 263L197 272L194 283L194 293L187 301L181 310L175 318L173 328L169 338L161 344L155 352L149 360L141 366L137 375L138 386L135 396L127 403L124 413L117 420L114 431L116 441L116 451L115 462L113 471L110 481L107 491L103 501L97 509L87 513L80 522L76 531L71 540L73 550L68 560L74 569L74 580L70 590L70 600" />
+          <path className="hb-core hb-branch" d="M189 192L191 200L195 207L203 211L207 219L214 223L219 231L222 238L224 247L225 255L231 261L237 267L241 275L244 282L249 289L255 294L259 302" />
+          <path className="hb-core hb-branch" d="M173 328L168 334L170 342L167 348L163 354L160 361L164 368L163 376L169 381L162 383L156 386L148 388L145 395L139 399L133 404L132 411L130 418" />
+          <path className="hb-core hb-branch" d="M116 451L120 457L119 464L125 466L129 472L128 478L124 483L125 489L126 496L132 494L138 497L145 496L150 500L153 506L153 513L156 519L163 521" />
+        </svg>
+      )}
       <div className="container hero-grid">
         <div className="hero-copy">
-          <Kicker live>{hero.kicker}</Kicker>
+          <span className="kicker-wrap">
+            <Kicker live>{hero.kicker}</Kicker>
+            {storm && (
+              <svg className="hero-bolt-sm" viewBox="0 380 260 220" aria-hidden="true">
+                <path className="hb-glow" d="M200 0L197 10L200 20L198 29L194 39L194 48L195 58L193 68L189 77L190 87L191 97L189 107L182 116L180 126L173 134L172 144L176 154L180 164L180 174L183 184L189 192L189 202L185 212L184 223L190 232L189 242L192 252L193 263L197 272L194 283L194 293L187 301L181 310L175 318L173 328L169 338L161 344L155 352L149 360L141 366L137 375L138 386L135 396L127 403L124 413L117 420L114 431L116 441L116 451L115 462L113 471L110 481L107 491L103 501L97 509L87 513L80 522L76 531L71 540L73 550L68 560L74 569L74 580L70 590L70 600" />
+                <path className="hb-core" d="M200 0L197 10L200 20L198 29L194 39L194 48L195 58L193 68L189 77L190 87L191 97L189 107L182 116L180 126L173 134L172 144L176 154L180 164L180 174L183 184L189 192L189 202L185 212L184 223L190 232L189 242L192 252L193 263L197 272L194 283L194 293L187 301L181 310L175 318L173 328L169 338L161 344L155 352L149 360L141 366L137 375L138 386L135 396L127 403L124 413L117 420L114 431L116 441L116 451L115 462L113 471L110 481L107 491L103 501L97 509L87 513L80 522L76 531L71 540L73 550L68 560L74 569L74 580L70 590L70 600" />
+              </svg>
+            )}
+          </span>
 
           {/* Headline: what the POS does; the yellow line draws under the last row */}
           <h1 className="h-rows">

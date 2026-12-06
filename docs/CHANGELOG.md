@@ -2,6 +2,10 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-06: Lightning on the website (owner-approved)
+- The thunder look from the owner app, kept light for the public site (no intro, nothing waits for it, background only): on the first visit of a session (sessionStorage `zap-storm`) one big white forked bolt with a blue glow strikes down on the right, behind the POS scene, flickers and fades; on phones (720px and narrower) a thin one lands on the N of "Pakistan" in the hero kicker. The final section's bolt is struck by lightning with a yellow flash when tapped (still tap only, never hover), then spins; pressing a main button (`.btn-primary`, `.btn-glass`) sends a bolt-shaped flash across it. Off with reduce-motion; white bolt in both themes (owner request). The hero layout and scene are unchanged.
+- Files: `src/components/Hero.jsx` (bolts), `src/components/Sections.jsx` (`Strike`, FinalCta), `src/lib/zapPress.js` (new), `src/main.jsx`, `src/styles.css` ("Lightning" block before the hover block).
+
 ## 2026-12-06: Owner app opening and sign-in redesign (thunder intro)
 - `/account/` now opens with a lightning strike that turns into the ZAP logo (once per app open), then a welcome screen with the real billing screen on a counter, and Log in / Register screens that slide in; while signing in, the form blurs and a small bolt strikes the logo. Same Supabase sign-in, sign-up and reset as before; Register adds a confirm-password field and no longer asks for the city; "Failed to fetch" now reads as a plain no-internet message. Design approved by the owner on the "ZAP POS sign-in screens preview" canvas. Light and dark, phone and wide screens, reduce-motion respected.
 - Old `Auth` form and its unused texts (`loginTab`, `signupTab`, `loginTitle`, `loginText`, `signupTitle`, `signupText`, `nameLabel`, `shopLabel`, `cityLabel`, `phonePlaceholder`) removed.
