@@ -15,6 +15,8 @@
         try { t = localStorage.getItem('zap-theme') } catch (e) {}
         if (t !== 'light' && t !== 'dark') t = 'light'
         document.documentElement.dataset.theme = t
+        // Opening animation: once per visit (tab session). Later pages skip it.
+        try { if (sessionStorage.getItem('zap-splash') === '1') document.documentElement.className += ' no-splash'; else sessionStorage.setItem('zap-splash', '1') } catch (e) {}
       })()
     </script>
     <title>ZAP POS | Best POS Software in Pakistan, Offline Billing</title>
@@ -107,6 +109,13 @@
     </script>
   </head>
   <body>
+    <div class="splash" aria-hidden="true">
+      <div class="splash-mark">
+        <svg class="splash-strike" width="60" height="70" viewBox="0 0 60 70"><path d="M40 0 L30 26 L40 32 L24 52 L30 56 L20 70" fill="none" stroke="#ffd60a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        <svg class="splash-logo" width="64" height="64" viewBox="0 0 32 32"><defs><linearGradient id="splash-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3AA0F5" /><stop offset="1" stop-color="#0A5FC0" /></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#splash-g)" /><path d="M18 4 8 18h7l-2 10 10-14h-7z" fill="#fff" stroke-linejoin="round" /></svg>
+      </div>
+      <b>ZAP <span>POS</span></b>
+    </div>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

@@ -535,6 +535,21 @@ h2 .hl { display: block; }
 @keyframes oaGrow { from { transform: scaleY(0); } to { transform: none; } }
 @media (prefers-reduced-motion: reduce) { .oa-week i { animation: none; } }
 
+/* ---------- Opening loader (markup in index.html; plays once per visit, CSS only so it can never get stuck) ---------- */
+.splash { position: fixed; inset: 0; z-index: 9999; display: grid; place-content: center; justify-items: center; gap: 10px; background: var(--bg); animation: splashOut .35s ease .85s forwards; }
+.no-splash .splash { display: none; }
+.splash-mark { position: relative; width: 84px; height: 112px; display: flex; align-items: flex-end; justify-content: center; }
+.splash-logo { animation: splashPop .45s cubic-bezier(.3,1.5,.5,1) both, splashGlow 1.2s ease-in-out .3s infinite; }
+.splash-strike { position: absolute; left: 50%; top: 0; margin-left: -30px; stroke-dasharray: 260; animation: splashStrike .5s ease-out .1s both; }
+.splash b { font-family: var(--font-head); font-size: 20px; letter-spacing: -.01em; color: var(--ink); animation: splashRise .45s ease .25s both; }
+.splash b span { color: var(--brand-500); }
+@keyframes splashOut { to { opacity: 0; visibility: hidden; } }
+@keyframes splashPop { from { opacity: 0; transform: scale(.4) rotate(-12deg); } to { opacity: 1; transform: none; } }
+@keyframes splashGlow { 0%, 100% { filter: drop-shadow(0 0 6px rgba(255, 214, 10, .45)); } 50% { filter: drop-shadow(0 0 22px rgba(255, 214, 10, .95)); } }
+@keyframes splashStrike { 0% { stroke-dashoffset: 260; opacity: 0; } 30% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 1; } }
+@keyframes splashRise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .splash { display: none; } }
+
 /* ---------- Hardware stickers ---------- */
 .hardware { padding: 30px 0 110px; }
 .hw-inner { display: grid; grid-template-columns: .9fr 1.1fr; gap: 48px; align-items: center; }

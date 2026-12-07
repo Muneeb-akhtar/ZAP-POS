@@ -14,7 +14,7 @@ ZAP POS/
 ├─ supabase/schema.sql           tables, RLS, grants, functions, sign-up trigger (run in Supabase SQL editor; safe to re-run)
 └─ src/
    └─ zappos-web/                React 18 + Vite 5 landing page + admin + customer account
-      ├─ index.html              title/description, canonical (see §7 SEO for the address), Open Graph + Twitter tags, icon links, JSON-LD (Organization, WebSite, SoftwareApplication); mounts #root
+      ├─ index.html              title/description, canonical (see §7 SEO for the address), Open Graph + Twitter tags, icon links, JSON-LD (Organization, WebSite, SoftwareApplication); the opening loader (`.splash`, once per visit; see CHANGELOG 2026-12-08); mounts #root
       ├─ admin/index.html        admin entry (noindex, same theme script), loads src/admin/main.jsx
       ├─ account/index.html      customer account entry (noindex, same theme script, Apple tags; manifest added on phones by main.jsx), loads src/account/main.jsx
       ├─ public/account/         PWA files: manifest.webmanifest, sw.js (scope /account/), icons
