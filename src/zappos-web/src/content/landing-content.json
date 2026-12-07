@@ -2550,7 +2550,7 @@
         "menu": "Restaurants & cafes",
         "icon": "receipt",
         "seoTitle": "Restaurant POS Software in Pakistan | ZAP POS",
-        "seoDescription": "Restaurant and cafe POS for Pakistan: tables, takeaway, delivery, kitchen printers, tax by payment method, FBR/PRA invoicing, offline billing.",
+        "seoDescription": "Restaurant and cafe POS for Pakistan: tables, takeaway, kitchen printers, Punjab tax 16% cash and 8% card, FBR invoicing, and billing that keeps going when the internet drops.",
         "kicker": "For restaurants & cafes",
         "title": "Orders to the kitchen.",
         "titleHighlight": "Bills at the counter.",
@@ -2618,6 +2618,14 @@
         "faqTitle": "Restaurant questions",
         "faq": [
           {
+            "q": "What is the restaurant sales tax in Punjab in 2026?",
+            "a": "From 1 July 2026, Punjab charges 8% on restaurant bills paid by debit card, credit card, mobile wallet or QR code, and 16% on cash and other methods. The card rate was 5% before. Check the current rate for your city with your tax advisor."
+          },
+          {
+            "q": "Do restaurants have to connect their POS to FBR?",
+            "a": "Restaurants are part of the POS integration drive: FBR's list shows 1,212 integrated restaurants up to 31 October 2026. Which authority applies and what you must do depends on your province and registration, so confirm with your tax advisor."
+          },
+          {
             "q": "Does ZAP POS print kitchen tickets?",
             "a": "Yes. Each product belongs to a kitchen station with its own printer, and tickets go there directly from the counter. A backup station can take over if a printer stops answering."
           },
@@ -2657,7 +2665,47 @@
           "alt": "ZAP POS billing screen for a restaurant: dishes with prices, an open bill, and a Pay and print button",
           "width": 840,
           "height": 442
-        }
+        },
+        "article": [
+          {
+            "h": "What a restaurant bill needs in Punjab now",
+            "p": [
+              "From 1 July 2026, restaurants in Punjab charge Punjab sales tax at two rates: 8% when the customer pays by debit card, credit card, mobile wallet or QR code, and 16% for cash and every other method. The card rate used to be 5%. The Punjab Revenue Authority has confirmed the change.",
+              "Take a food bill of Rs 10,000 before tax. Paid in cash it carries Rs 1,600 tax, so the customer pays Rs 11,600. Paid by card it carries Rs 800 tax, so the customer pays Rs 10,800. The same table can end up with two different totals, which is why the cashier must pick the payment method before the bill is final.",
+              "Rates and rules differ between provinces and can change with each budget. Check the current rate for your city with your tax advisor or your provincial revenue authority. This page is not tax advice."
+            ]
+          },
+          {
+            "h": "Why the payment method has to come first",
+            "p": [
+              "If the tax rate depends on how the customer pays, a cashier who guesses will get some bills wrong, and a wrong bill is a wrong tax record. In ZAP POS you set one rate for cash and another for card and wallets. The counter shows the total for the payment method chosen, so the customer sees the right amount before paying.",
+              "When the rules change, as they did in Punjab this July, the owner changes the rate once on the main PC. The counters use the new rate from the next bill."
+            ]
+          },
+          {
+            "h": "Restaurants and POS integration",
+            "p": [
+              "Restaurants are part of the tax authorities' POS drive. FBR's own list of integrated retailers shows 1,212 restaurants with 1,908 branches up to 31 October 2026, next to Tier-1 retailers and textile and leather retailers.",
+              "Which authority a restaurant reports to, and what it must print on the bill, depends on the province and on how your business is registered. Our [FBR POS integration guide](/fbr-pos-integration-guide) explains the national rules and the provincial difference, and [how to get an FBR POS ID](/fbr-pos-id-registration) covers the registration steps.",
+              "ZAP POS reports each bill in FBR's format and prints the FBR invoice number and QR code on the receipt, so customers can check it with the Tax Asaan app. See [FBR invoicing](/fbr-invoicing)."
+            ]
+          },
+          {
+            "h": "One flow from the table to the kitchen to the till",
+            "p": [
+              "A waiter opens a bill on a table, as takeaway or for delivery. Each item goes to its own kitchen station and printer, so the tandoor sees tandoor orders and the kitchen sees kitchen orders. If a printer stops answering, a backup station prints the ticket instead.",
+              "When an order is cancelled or an item is removed, ZAP POS keeps a record of who did it and why. Nothing is deleted, so the end-of-day report adds up to the cash in the drawer."
+            ]
+          },
+          {
+            "h": "When the internet drops on a busy night",
+            "p": [
+              "Billing, kitchen tickets and receipts run on your shop network, not on the internet. If the router goes off during dinner, counters keep billing and the bills are sent to FBR and to the cloud when the connection returns. If the whole PC loses power, nothing can bill, so keep the main PC on a UPS.",
+              "A restaurant that stays open past midnight also gets one simple rule: sales after 12 AM count for the next calendar day, so the late night does not land in the previous day's report."
+            ]
+          }
+        ],
+        "updated": "2026-12-07"
       },
       {
         "slug": "supermarket-pos",

@@ -2,6 +2,10 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-07: restaurant-pos gets a real article
+- `restaurant-pos` was a 200-word feature page and not yet indexed. Added five sections: Punjab restaurant tax from 1 July 2026 (8% for card, wallet and QR; 16% for cash and other methods, PRA confirmed; worked example on a Rs 10,000 bill), why the payment method comes first, FBR's integrated-restaurant count (1,212 restaurants, 1,908 branches up to 31 Oct 2026), kitchen flow, offline billing. Two new FAQs, new description, `updated` 2026-12-07. Not tax advice line kept; no claim about which authority a restaurant reports to
+- Left alone on purpose: `billing-software-pakistan` and `retail-pos-software-pakistan` (same size as shop-type pages that were already indexed; broad searches; check again on 10 Dec)
+
 ## 2026-12-07: FBR pages strengthened (from Search Console searches)
 - Reason: first real searches were "fbr pos invoice verification", "pos number kya hota hai", "fbr pos integration"; the verification and POS ID pages were not indexed yet. Facts checked against FBR's own POS pages the same day
 - `fbr-invoice-verification`: title now "FBR POS Invoice Verification: Tax Asaan App and SMS 9966"; exact SMS format (INV, CNIC, FBR invoice number to 9966, with a made-up example number); new section on verified/unverified (FBR does not say more, so the page says so); new FAQs (unverified, roman Urdu how-to)
