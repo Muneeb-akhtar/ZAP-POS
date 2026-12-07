@@ -8,6 +8,8 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 - Skipped from the topic list as already covered: FBR POS ID (`fbr-pos-id-registration`), retail POS (`retail-pos-software-pakistan`), offline POS for PC (`offline-billing` + `download`)
 - Linked from: `how-to-count-stock-in-a-shop`, `kiryana-store-pos` (inventory), `restaurant-pos`, `pos-hardware` (KOT); footer: Guides gets "Inventory software", ZAP POS gets "Kitchen tickets (KOT)". Sitemap 70 → 72
 - File: `src/zappos-web/src/content/landing-content.json`
+## 2026-12-07: counters demo, phone chain animation
+- Phone only (the stacked layout): a dashed line now links the Master PC to the three counters (`.lan-row::before`, dashes always flowing). On "Sell one" a packet (`.spine-pulse.up`) runs from the sold counter up to the master, then another (`.spine-pulse.down`) runs down; the other counters' "Synced" stock number ticks in after .9 s (`animation-delay` + backwards fill). Gaps between counters 14px to 30px. Dark twin of the line; none of it plays with reduced motion. Desktop wires unchanged. Files: `components/Counters.jsx`, `styles.css`
 
 ## 2026-12-07: restaurant-pos gets a real article
 - `restaurant-pos` was a 200-word feature page and not yet indexed. Added five sections: Punjab restaurant tax from 1 July 2026 (8% for card, wallet and QR; 16% for cash and other methods, PRA confirmed; worked example on a Rs 10,000 bill), why the payment method comes first, FBR's integrated-restaurant count (1,212 restaurants, 1,908 branches up to 31 Oct 2026), kitchen flow, offline billing. Two new FAQs, new description, `updated` 2026-12-07. Not tax advice line kept; no claim about which authority a restaurant reports to

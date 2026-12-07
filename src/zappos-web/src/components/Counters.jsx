@@ -48,6 +48,8 @@ export default function Counters({ data }) {
           </svg>
 
           <div className="lan-row">
+            {/* Phone only: a chain line joins the master to every counter; on a sale a packet runs up to the master, then down to the others */}
+            {last && <><span className="spine-pulse up" key={`u${last.n}`} style={{ '--i': last.i }} aria-hidden="true" /><span className="spine-pulse down" key={`d${last.n}`} style={{ '--i': last.i }} aria-hidden="true" /></>}
             {[0, 1, 2].map((i) => {
               const sold = last?.i === i
               const synced = last && !sold
