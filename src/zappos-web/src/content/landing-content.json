@@ -1148,6 +1148,10 @@
             "href": "/branch-stock-transfer"
           },
           {
+            "label": "Kitchen tickets (KOT)",
+            "href": "/kitchen-order-ticket-kot"
+          },
+          {
             "label": "Owner app",
             "href": "/pos-mobile-app"
           },
@@ -1395,6 +1399,10 @@
           {
             "label": "Counting stock",
             "href": "/how-to-count-stock-in-a-shop"
+          },
+          {
+            "label": "Inventory software",
+            "href": "/inventory-software-pakistan"
           },
           {
             "label": "Closing the day",
@@ -2650,6 +2658,7 @@
           "ur": "ٹیبل، ٹیک اوے اور ڈیلیوری آرڈرز لیں، ہر آئٹم صحیح کچن پرنٹر پر بھیجیں، اور صحیح ٹیکس لگائیں۔"
         },
         "related": [
+          "kitchen-order-ticket-kot",
           "fbr-pos-integration-guide",
           "offline-billing",
           "pos-hardware",
@@ -2915,6 +2924,7 @@
           "ur": "اسکین، سرچ یا ٹیپ کر کے چند سیکنڈ میں بل بنائیں۔ کھلا سامان کوئیک سیل سے بیچیں اور دیکھیں کہ کیا ختم ہو رہا ہے۔"
         },
         "related": [
+          "inventory-software-pakistan",
           "supermarket-pos",
           "pharmacy-pos",
           "barcode-system-for-your-shop",
@@ -7011,12 +7021,117 @@
           "ur": "اکثر دکانیں وہ اسٹاک کھو دیتی ہیں جو نظر نہیں آتا۔ یہ گائیڈ دکان میں اسٹاک گننے کا سادہ طریقہ بتاتی ہے۔"
         },
         "related": [
+          "inventory-software-pakistan",
           "barcode-system-for-your-shop",
           "supermarket-pos",
           "pharmacy-pos",
           "branch-stock-transfer",
           "what-is-pos-software",
           "plans"
+        ]
+      },
+      {
+        "slug": "inventory-software-pakistan",
+        "menu": "Inventory software",
+        "icon": "box",
+        "seoTitle": "Inventory Software for Small Business in Pakistan",
+        "seoDescription": "What inventory software should do for a small shop in Pakistan: purchases, barcodes, low stock, expiry, packs, stock counts and offline billing. A plain guide.",
+        "kicker": "Guide",
+        "title": "Inventory software for a small business:",
+        "titleHighlight": "what it should really do.",
+        "description": "Most small shops in Pakistan keep stock in a register, an Excel sheet or in the owner's head. Here is what inventory software should do instead, what to check before you pay for one, and how to start without stopping the shop for a week.",
+        "faqTitle": "Quick answers",
+        "faq": [
+          {
+            "q": "Do I need separate inventory software and billing software?",
+            "a": "For a small shop, no. Stock only stays right when every sale takes it off at the moment of billing. If billing and stock are two programs, someone has to copy sales across, and that is where the numbers drift. Pick one program that bills and keeps stock together."
+          },
+          {
+            "q": "Can I keep stock in Excel instead?",
+            "a": "Excel works for a few dozen items and one person. It cannot take stock off when a cashier sells, it does not stop two people saving different copies, and it does not warn you when an item runs low. Once you have a counter and staff, a sheet is always behind."
+          },
+          {
+            "q": "How long does it take to start?",
+            "a": "Adding products is the slow part. Start with the items that sell most, count them and enter that count as opening stock, then add the rest section by section over the next days. ZAP POS can also import a product list from a file, so an existing Excel list is a good starting point."
+          },
+          {
+            "q": "What happens to stock when the internet is down?",
+            "a": "In ZAP POS nothing stops. Stock is kept on the main PC in your shop, not on a website, so billing and stock work on your shop network. If the main PC itself is off, counters keep billing and the stock is taken off when they sync."
+          },
+          {
+            "q": "Can I see my stock from my phone?",
+            "a": "Yes. The ZAP POS owner app on Android and iPhone shows each branch's products with stock, the items that are low or out, today's top sellers, suppliers and purchases."
+          }
+        ],
+        "ctaTitle": "Want to see your stock in ZAP POS?",
+        "ctaText": "Book a free demo and we'll add a few of your products, enter a purchase and show the stock change as you bill.",
+        "published": "2026-12-07",
+        "shortAnswer": "Good inventory software for a small business in Pakistan takes stock off at the moment of every sale, adds it when you enter a supplier's bill, warns you before an item runs out, records counts and breakage instead of overwriting them, and keeps working when the internet drops. Billing and stock should be one program, not two.",
+        "article": [
+          {
+            "h": "Why stock never matches in a small shop",
+            "p": [
+              "Stock goes wrong in a few predictable ways: goods arrive and nobody writes them down, a sale is made without a bill, broken or expired items are thrown away without a note, and the count is corrected by simply writing a new number over the old one. After a few months the register and the shelf are two different shops.",
+              "Software does not fix this by itself. It fixes it because every movement has to go through it: a sale takes stock off, a purchase adds it, a count or breakage is recorded as its own entry. If one of these doors stays open, the numbers drift again. Our guide on [counting and controlling stock](/how-to-count-stock-in-a-shop) covers the routine side."
+            ]
+          },
+          {
+            "h": "What inventory software must do",
+            "p": [
+              "Take stock off at billing. The cashier scans or picks the item and the stock goes down on that bill, on every counter, at once. In ZAP POS every counter sees the new stock within about two seconds, and a counted product cannot be sold below zero on a normal bill.",
+              "Add stock from the supplier's bill. Enter the purchase once, with the supplier and the bill number, and the stock goes up, the cost price is updated and the amount is added to that supplier's account. In ZAP POS a purchase entered by mistake is voided, not deleted, so the stock comes back off and the record stays.",
+              "Record every other change with a reason. Opening stock, a recount and breakage are separate entries in ZAP POS, each kept, so you can see later why a number changed and who changed it.",
+              "Warn before you run out. Set a low-stock level per product, or once for a whole category, and the items at or below it show up for you, including on the owner app."
+            ]
+          },
+          {
+            "h": "Things Pakistani shops need that simple apps miss",
+            "p": [
+              "Cartons and pieces. A wholesaler sells you a carton of 12 and you sell single pieces, sometimes the full carton too. ZAP POS lets a pack be its own sellable item with its own barcode, while the stock is kept in pieces on the product, so selling a carton takes 12 off.",
+              "Expiry dates. Pharmacies and grocery shops need to stop expired items at the counter, not find them at the next count. ZAP POS refuses to bill a product after its expiry date.",
+              "Sizes and colours. Clothing and shoe shops need stock per size and colour, each with its own barcode, while still seeing the product as one line. ZAP POS keeps each size and colour as its own stock under one product.",
+              "More than one price. A wholesale price, a lowest allowed price, and a bulk price that applies from a set quantity are all fields on a ZAP POS product, so a cashier cannot quietly sell below the floor you set.",
+              "Profit that uses the real cost. When a line is billed, ZAP POS keeps that day's cost price on the line, so a later price rise does not rewrite last month's profit. If you do not want staff to see costs, a setting hides cost prices on their screens."
+            ]
+          },
+          {
+            "h": "Questions to ask before you buy",
+            "p": [
+              "Does billing stop when the internet goes? Many cloud apps need the internet for every sale. In ZAP POS the shop's data lives on the main PC on your own network, so a router that goes off during load shedding does not stop billing or stock, as long as the PC is on a UPS. See [offline billing](/offline-billing).",
+              "Can I import my current list? Typing 2,000 products by hand is where most shops give up. Ask for import from a file.",
+              "Can I print barcode labels? Loose and unbranded items need a label before they can be scanned. ZAP POS has a label designer for common label sizes; see our [barcode guide](/barcode-system-for-your-shop).",
+              "What happens with a second branch? If you may open another shop, check that stock can move between branches with a record on both sides. ZAP POS does this with a numbered [stock transfer](/branch-stock-transfer) slip.",
+              "Is anything ever deleted? A system that lets someone delete a sale or a stock entry lets stock disappear without a trace. In ZAP POS sales, purchases and stock movements are voided or reversed, never removed."
+            ]
+          },
+          {
+            "h": "How to start in one week",
+            "p": [
+              "Day 1: add the 50 to 100 items that sell most, with barcodes and prices, count them and enter the count as opening stock. Start billing those through the software straight away.",
+              "Days 2 to 5: add one section a day, count it and enter its opening stock. From now on, every supplier bill goes into the software on the day it arrives, before the goods go on the shelf.",
+              "Day 6: set low-stock levels, starting with the fast sellers. Day 7: recount one section and compare. A small difference is normal in the first week; a large one usually means a purchase was not entered or items were sold without a bill.",
+              "After that, count one section a week instead of the whole shop once a year. It takes less time and finds mistakes while people still remember them."
+            ]
+          },
+          {
+            "h": "What it costs",
+            "p": [
+              "ZAP POS is one program for billing and stock, installed on your own Windows PC. The Dukaan plan for one shop and one counter is Rs 29,988 a year, which is Rs 2,499 a month billed yearly (Rs 3,499 if paid monthly). Full details are on the [plans page](/plans), and our [price guide](/pos-software-price-pakistan) explains what other POS systems charge for."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Achha inventory software har bill par stock kam kare, supplier ka bill darj karne par stock barhaye, kam stock par khabar de, aur internet band ho to bhi chalta rahe.",
+          "ur": "اچھا انوینٹری سافٹ ویئر ہر بل پر اسٹاک کم کرے، سپلائر کا بل درج کرنے پر اسٹاک بڑھائے، کم اسٹاک پر خبر دے، اور انٹرنیٹ بند ہو تو بھی چلتا رہے۔"
+        },
+        "related": [
+          "how-to-count-stock-in-a-shop",
+          "barcode-system-for-your-shop",
+          "kiryana-store-pos",
+          "pharmacy-pos",
+          "retail-pos-software-pakistan",
+          "pos-vs-register-excel"
         ]
       },
       {
@@ -7973,6 +8088,149 @@
         ]
       },
       {
+        "slug": "kitchen-order-ticket-kot",
+        "menu": "Kitchen tickets (KOT)",
+        "icon": "printer",
+        "seoTitle": "KOT Printing: Kitchen Order Tickets per Station | ZAP POS",
+        "seoDescription": "Kitchen order tickets that go to the right printer: one KOT per station, add-on tickets for extra items, a backup printer, and printing when the main PC is off.",
+        "kicker": "For restaurants, cafes and bakeries",
+        "title": "Kitchen order tickets,",
+        "titleHighlight": "each to its own station.",
+        "description": "When an order is sent, ZAP POS prints one kitchen order ticket (KOT) per station, with only that station's items. The tandoor gets the naan, the kitchen gets the karahi, and drinks served at the counter don't print at all. If a printer stops, the ticket goes to a backup station instead of getting lost.",
+        "stats": [
+          {
+            "value": "1 KOT",
+            "label": "per station, only its own items"
+          },
+          {
+            "value": "ADD-ON",
+            "label": "ticket for items added later"
+          },
+          {
+            "value": "Backup",
+            "label": "printer if a station's printer stops"
+          },
+          {
+            "value": "Offline",
+            "label": "tickets still print when the main PC is off"
+          }
+        ],
+        "problemsTitle": "What goes wrong without proper kitchen tickets",
+        "problems": [
+          "The waiter's handwritten slip is lost and the table waits for food that was never ordered.",
+          "The tandoor and the kitchen get one long ticket and each has to find its own items.",
+          "Two extra rotis ordered later look like a whole new order.",
+          "The kitchen printer runs out of paper and nobody notices the order did not print.",
+          "A dish is removed from the bill after it was cooked and nobody knows who did it."
+        ],
+        "solvedLine": "ZAP POS sends each item to the station that makes it, and keeps a record of every change.",
+        "featuresTitle": "How kitchen tickets work in ZAP POS",
+        "features": [
+          {
+            "icon": "layers",
+            "title": "Stations",
+            "text": "Make a station for each place food is made (kitchen, tandoor, BBQ, juice bar) and give it a network printer. Set a station on a category once and new products in it get that station."
+          },
+          {
+            "icon": "printer",
+            "title": "One ticket per station",
+            "text": "Sending an order prints a separate ticket at each station with only its items. Products with no station, like bottled drinks, are not sent to the kitchen."
+          },
+          {
+            "icon": "receipt",
+            "title": "What the ticket shows",
+            "text": "Order number, station name, table number or TAKEAWAY or DELIVERY, the counter and time, then each item with its quantity, options and the waiter's note."
+          },
+          {
+            "icon": "plus",
+            "title": "Add-on tickets",
+            "text": "Items added to an order that was already sent print as ADD-ON to the same order number, so the kitchen knows it is the same table."
+          },
+          {
+            "icon": "refresh",
+            "title": "Printer trouble",
+            "text": "If a station's printer does not answer, ZAP POS tries once more, then prints on the backup station's printer. If both fail, the ticket waits and the counter shows Reprint kitchen."
+          },
+          {
+            "icon": "wifiOff",
+            "title": "Main PC off",
+            "text": "Counters send tickets straight to the kitchen printers, so tickets still print when the main PC is off. The order gets a counter number like C2-07 that stays the same on the slip, the ticket and the record."
+          }
+        ],
+        "faqTitle": "Kitchen ticket questions",
+        "faq": [
+          {
+            "q": "What is a KOT?",
+            "a": "KOT stands for kitchen order ticket: a small printed slip that tells the kitchen what to make for which table or order. In ZAP POS it prints on a thermal printer at the station that makes the food, as soon as the order is sent."
+          },
+          {
+            "q": "Which printers work for kitchen tickets?",
+            "a": "Network (LAN) thermal printers, 80 mm or 58 mm, that the counters can reach on the shop network. Settings › General has a Devices card that checks whether each kitchen printer answers, without printing anything. See [POS hardware](/pos-hardware)."
+          },
+          {
+            "q": "Can one order go to two kitchens?",
+            "a": "Yes. That is the normal case. An order with karahi, naan and a fresh lime prints one ticket at the kitchen, one at the tandoor and one at the juice counter, each with only its own items and the same order number."
+          },
+          {
+            "q": "Can a cashier remove an item after the kitchen has it?",
+            "a": "Not alone. Removing an item or cancelling an order after it went to the kitchen needs a manager's PIN and a reason, and it is kept on record with who did it. The owner sees it in the daily control report."
+          },
+          {
+            "q": "Does it need the internet?",
+            "a": "No. Kitchen tickets, bills and receipts run on your shop network. If the internet drops, nothing changes in the kitchen; the cloud catches up later."
+          }
+        ],
+        "ctaTitle": "Want to see a ticket print?",
+        "ctaText": "Book a free demo and we'll set up your stations and send a test order to each kitchen printer.",
+        "published": "2026-12-07",
+        "shortAnswer": "In ZAP POS each product belongs to a kitchen station, and each station has its own network printer. When an order is sent, every station gets its own kitchen order ticket (KOT) with only its items; items added later print as an ADD-ON ticket; a stopped printer hands the ticket to a backup station; and counters print tickets directly, so the kitchen keeps working when the main PC is off.",
+        "article": [
+          {
+            "h": "Setting up stations",
+            "p": [
+              "A station is any place in your restaurant that makes something: the main kitchen, the tandoor, the BBQ grill, the tea and juice counter. In ZAP POS you add each station once and give it the address of its printer.",
+              "Then tell each product where it is made. The quick way is the category: set the Tandoor station on the Bread category and the products you tick in it, and new products you add to it, are set to the tandoor. A product with no station, like a sealed water bottle handed over at the counter, never prints a kitchen ticket.",
+              "Give each station a backup station too. If the tandoor printer is out of paper in the middle of dinner, its tickets print at the kitchen instead, with a note on the counter saying where they went."
+            ]
+          },
+          {
+            "h": "From the table to the kitchen",
+            "p": [
+              "The waiter or cashier opens a bill on a table, as takeaway or for delivery, adds the items with any options and a note such as \"less spicy\", and sends it. ZAP POS splits the order by station and prints one ticket at each. The ticket header carries the order number, so when the food comes out it is matched to the right table.",
+              "When the table asks for more, the new items are added to the same bill and sent again. Only the new items print, under the heading ADD-ON to the same order number, so the kitchen does not cook the first round twice.",
+              "The bill stays open on the table until the customer pays. Other counters see the table as taken."
+            ]
+          },
+          {
+            "h": "When something goes wrong",
+            "p": [
+              "Printers run out of paper, get switched off and lose their network cable. ZAP POS saves the order first and prints second, so a printer problem never loses an order. It tries the printer once more, then the backup station, and if both fail the ticket waits in a queue. The counter shows which station could not print, and Reprint kitchen sends the waiting tickets once the printer is fixed.",
+              "If the main PC goes off, for example its UPS runs out, the counters keep taking orders and printing kitchen tickets on their own, because they talk to the kitchen printers directly. Each such order gets a counter number like C2-07 that never changes, and the counters send the finished bills to the main PC when it is back. Read more in [offline billing](/offline-billing)."
+            ]
+          },
+          {
+            "h": "Stopping kitchen losses",
+            "p": [
+              "Food that was cooked and then taken off the bill is one of the common ways money leaves a restaurant. In ZAP POS a cashier cannot do it alone: removing an item or cancelling an order after it went to the kitchen needs a manager's PIN and a reason. Nothing is deleted; the cancelled order or removed item stays on record with who did it, who approved it and the amount.",
+              "The owner's daily control report lists cancelled bills, removed items, discounts and reprints for the day, so a pattern on one shift or one cashier shows up quickly."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Order bhejne par har station ko sirf apne items ki kitchen slip (KOT) milti hai. Printer band ho to slip backup printer par chhapti hai.",
+          "ur": "آرڈر بھیجنے پر ہر اسٹیشن کو صرف اپنے آئٹمز کی کچن سلپ (KOT) ملتی ہے۔ پرنٹر بند ہو تو سلپ بیک اپ پرنٹر پر چھپتی ہے۔"
+        },
+        "related": [
+          "restaurant-pos",
+          "bakery-pos",
+          "pos-hardware",
+          "offline-billing",
+          "multi-counter-pos",
+          "daily-cash-closing-shop"
+        ]
+      },
+      {
         "slug": "pos-mobile-app",
         "menu": "Owner app",
         "icon": "phone",
@@ -8207,6 +8465,7 @@
           "ur": "زیپ پوس اسٹینڈرڈ تھرمل پرنٹر، یو ایس بی بارکوڈ اسکینر، کیش ڈرانر اور لیبل پرنٹر کے ساتھ چلتا ہے۔"
         },
         "related": [
+          "kitchen-order-ticket-kot",
           "barcode-system-for-your-shop",
           "restaurant-pos",
           "supermarket-pos",

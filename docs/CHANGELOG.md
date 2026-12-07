@@ -2,6 +2,13 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-07: Two new pages (weekly SEO): inventory software guide and kitchen tickets (KOT)
+- `/inventory-software-pakistan` (guide, targets "inventory software for small business in Pakistan"): what the software must do, needs of Pakistani shops (cartons and pieces, expiry, sizes and colours, wholesale/lowest/bulk price, day's cost on each line, hide costs), questions to ask before buying, a one-week start plan, Dukaan price. Every ZAP POS claim checked against the desktop repo docs (migrations 0010, 0012, 0020, 0026, 0029, 0030, 0031, 0036, 0037, 0038). No udhaar claim
+- `/kitchen-order-ticket-kot` (feature page, targets "KOT printing" / kitchen order tickets): one ticket per station with only its items, what the ticket shows, ADD-ON tickets, retry then backup station then waiting queue and Reprint kitchen, printing when the main PC is off (counter numbers like C2-07), manager PIN + reason for removing cooked items. Checked against `Zap.Core/Tickets.cs`, `Zap.Counter.Core/Printing.cs` and the desktop docs (no cancel/reprint kitchen-ticket header is claimed, since the app does not print one)
+- Skipped from the topic list as already covered: FBR POS ID (`fbr-pos-id-registration`), retail POS (`retail-pos-software-pakistan`), offline POS for PC (`offline-billing` + `download`)
+- Linked from: `how-to-count-stock-in-a-shop`, `kiryana-store-pos` (inventory), `restaurant-pos`, `pos-hardware` (KOT); footer: Guides gets "Inventory software", ZAP POS gets "Kitchen tickets (KOT)". Sitemap 70 → 72
+- File: `src/zappos-web/src/content/landing-content.json`
+
 ## 2026-12-07: restaurant-pos gets a real article
 - `restaurant-pos` was a 200-word feature page and not yet indexed. Added five sections: Punjab restaurant tax from 1 July 2026 (8% for card, wallet and QR; 16% for cash and other methods, PRA confirmed; worked example on a Rs 10,000 bill), why the payment method comes first, FBR's integrated-restaurant count (1,212 restaurants, 1,908 branches up to 31 Oct 2026), kitchen flow, offline billing. Two new FAQs, new description, `updated` 2026-12-07. Not tax advice line kept; no claim about which authority a restaurant reports to
 - Left alone on purpose: `billing-software-pakistan` and `retail-pos-software-pakistan` (same size as shop-type pages that were already indexed; broad searches; check again on 10 Dec)
