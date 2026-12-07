@@ -2,6 +2,9 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-07: hero bill shows product pictures
+- The Active Bill rows in the hero monitor (`PosBillingScreen`, `Mockups.jsx`) now show a small coloured picture per product instead of the blue placeholder square: `public/media/products/{denim-jacket,cotton-shirt,leather-shoes,sports-cap,summer-kurta}.svg` (drawn illustrations, not photos; swap in real shop photos when the owner sends them). `lines[].img` names the file; `.bill-thumb` is now an `<img>` (`object-fit: cover`). Nothing else in the locked hero scene changed
+
 ## 2026-12-07: Two new pages (weekly SEO): inventory software guide and kitchen tickets (KOT)
 - `/inventory-software-pakistan` (guide, targets "inventory software for small business in Pakistan"): what the software must do, needs of Pakistani shops (cartons and pieces, expiry, sizes and colours, wholesale/lowest/bulk price, day's cost on each line, hide costs), questions to ask before buying, a one-week start plan, Dukaan price. Every ZAP POS claim checked against the desktop repo docs (migrations 0010, 0012, 0020, 0026, 0029, 0030, 0031, 0036, 0037, 0038). No udhaar claim
 - `/kitchen-order-ticket-kot` (feature page, targets "KOT printing" / kitchen order tickets): one ticket per station with only its items, what the ticket shows, ADD-ON tickets, retry then backup station then waiting queue and Reprint kitchen, printing when the main PC is off (counter numbers like C2-07), manager PIN + reason for removing cooked items. Checked against `Zap.Core/Tickets.cs`, `Zap.Counter.Core/Printing.cs` and the desktop docs (no cancel/reprint kitchen-ticket header is claimed, since the app does not print one)

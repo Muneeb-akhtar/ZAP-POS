@@ -26,11 +26,11 @@ function AppSidebar() {
 // Billing screen: cart lines + totals + pay button.
 export function PosBillingScreen({ status }) {
   const lines = [
-    { name: 'Denim Jacket', meta: 'Size M · Blue', qty: 1, total: '3,450' },
-    { name: 'Cotton Shirt', meta: 'Size L · White', qty: 2, total: '2,980' },
-    { name: 'Leather Shoes', meta: 'Size 42 · Brown', qty: 1, total: '5,990' },
-    { name: 'Sports Cap', meta: 'One size', qty: 1, total: '890' },
-    { name: 'Summer Kurta', meta: 'Size M · Green', qty: 1, total: '2,250' },
+    { name: 'Denim Jacket', img: 'denim-jacket', meta: 'Size M · Blue', qty: 1, total: '3,450' },
+    { name: 'Cotton Shirt', img: 'cotton-shirt', meta: 'Size L · White', qty: 2, total: '2,980' },
+    { name: 'Leather Shoes', img: 'leather-shoes', meta: 'Size 42 · Brown', qty: 1, total: '5,990' },
+    { name: 'Sports Cap', img: 'sports-cap', meta: 'One size', qty: 1, total: '890' },
+    { name: 'Summer Kurta', img: 'summer-kurta', meta: 'Size M · Green', qty: 1, total: '2,250' },
   ]
   return (
     <div className="app">
@@ -44,7 +44,7 @@ export function PosBillingScreen({ status }) {
           <div className="bill-lines" style={{ display: 'flex', flexDirection: 'column' }}>
             {lines.map((l) => (
               <div className="bill-line" key={l.name}>
-                <span className="bill-thumb" />
+                <img className="bill-thumb" src={`/media/products/${l.img}.svg`} alt="" width="28" height="28" decoding="async" />
                 <div><b>{l.name}</b><small>{l.meta}</small></div>
                 <span className="bill-qty">×{l.qty}</span>
                 <b className="bill-amt">Rs. {l.total}</b>
