@@ -1851,14 +1851,14 @@
         "slug": "fbr-invoice-verification",
         "menu": "Verify an FBR invoice",
         "icon": "scan",
-        "seoTitle": "FBR Invoice Verification: Check a POS Receipt Online",
-        "seoDescription": "How to verify an FBR POS invoice: scan the QR code or enter the FBR invoice number in the Tax Asaan app, or SMS the number to 9966. Steps for shoppers and shops.",
+        "seoTitle": "FBR POS Invoice Verification: Tax Asaan App and SMS 9966",
+        "seoDescription": "How to verify an FBR POS invoice: scan the QR code in the Tax Asaan app, or SMS INV, your CNIC and the FBR invoice number to 9966. Steps for shoppers and shop owners.",
         "kicker": "Guide · for shoppers and shop owners",
         "title": "How to verify an FBR invoice,",
         "titleHighlight": "in under a minute.",
         "description": "Every receipt from an FBR-integrated shop carries an FBR invoice number and a QR code. You can check that the sale really reached FBR with the Tax Asaan app or by SMS. Here are the steps, and what a shop owner should do if a customer's check fails.",
         "shortLabel": "Short answer",
-        "shortAnswer": "To verify an FBR POS invoice, open FBR's Tax Asaan app, go to the FBR POS menu, tap Verify Invoice, then scan the QR code on the receipt or type the FBR invoice number. You can also send the FBR invoice number by SMS to 9966. The app tells you whether the invoice is verified.",
+        "shortAnswer": "To verify an FBR POS invoice, open FBR's Tax Asaan app, go to the FBR POS menu, tap Verify Invoice, then scan the QR code on the receipt or type the FBR invoice number. Or send an SMS to 9966 in this form: INV, a space, your CNIC number, a space, the FBR invoice number. The app tells you whether the invoice is verified or unverified.",
         "urdu": {
           "title": "Mukhtasar jawab",
           "roman": "FBR invoice check karne ke liye Tax Asaan app kholein, FBR POS menu mein Verify Invoice dabayein, aur receipt ka QR code scan karein ya FBR invoice number likhein. Aap invoice number SMS kar ke 9966 par bhi bhej sakte hain.",
@@ -1893,9 +1893,18 @@
             ]
           },
           {
-            "h": "Verify by SMS",
+            "h": "Verify by SMS to 9966",
             "p": [
-              "If you do not have the app, send the FBR invoice number by SMS to 9966. FBR's own POS invoice verification page lists both ways: the Tax Asaan app and SMS to 9966."
+              "If you do not have the app, send an SMS to 9966. FBR's own POS invoice verification page gives the format: the letters INV, a space, your CNIC number, a space, then the FBR invoice number from the receipt.",
+              "For example, the message looks like this: INV 1234567890123 followed by the FBR invoice number printed on your receipt. The 13 digits here are a made-up example; use your own CNIC number, and copy the invoice number exactly as printed.",
+              "FBR's page says the reply tells you whether the invoice is verified or unverified."
+            ]
+          },
+          {
+            "h": "What \"verified\" and \"unverified\" mean",
+            "p": [
+              "Verified means FBR has this invoice number on record for that sale. Unverified means FBR could not match it. FBR's page only says that the app reports one or the other; it does not list the reasons or say what the customer should do next.",
+              "If a bill comes back unverified, the simplest step is to go back to the shop with the receipt and ask them to check that bill in their POS. A bill can fail to reach FBR for reasons on the shop's side, such as no internet at that moment. Keep the receipt until it is sorted out."
             ]
           },
           {
@@ -1918,8 +1927,8 @@
             "a": "Scan its QR code or enter its FBR invoice number in the Tax Asaan app under FBR POS, Verify Invoice. You can also SMS the FBR invoice number to 9966."
           },
           {
-            "q": "What is the SMS number for FBR invoice verification?",
-            "a": "9966. Send the FBR invoice number printed on the receipt."
+            "q": "What is the SMS number and format for FBR invoice verification?",
+            "a": "The number is 9966. Send: INV, a space, your CNIC number, a space, the FBR invoice number printed on the receipt."
           },
           {
             "q": "Can I verify an FBR invoice online without the app?",
@@ -1932,6 +1941,14 @@
           {
             "q": "Does ZAP POS print the FBR QR code?",
             "a": "Yes. ZAP POS prints FBR's invoice number and QR code on every reported bill, so customers can verify it."
+          },
+          {
+            "q": "My FBR invoice shows unverified. What now?",
+            "a": "FBR's page does not explain what to do. Take the receipt back to the shop and ask them to check that bill in their POS system. A bill that has not reached FBR yet, for example because the internet was down, can be sent later by the shop's software."
+          },
+          {
+            "q": "FBR POS invoice verification kaise karein?",
+            "a": "Tax Asaan app kholein, FBR POS menu mein Verify Invoice dabayein, aur receipt ka QR code scan karein ya FBR invoice number likhein. SMS se bhi ho sakta hai: 9966 par INV, space, CNIC number, space, FBR invoice number likh kar bhejein."
           }
         ],
         "ctaTitle": "Want FBR receipts your customers can verify?",
@@ -1942,7 +1959,8 @@
           "tier-1-retailer-fbr",
           "sales-tax-calculator",
           "pos-software-price-pakistan"
-        ]
+        ],
+        "updated": "2026-12-07"
       },
       {
         "slug": "tier-1-retailer-fbr",
@@ -1983,6 +2001,14 @@
             ]
           },
           {
+            "h": "How many shops are already integrated",
+            "p": [
+              "FBR publishes a list of integrated retailers. In its table for 31 October 2026, FBR shows 14,078 integrations with 38,259 branches in total.",
+              "Of these, 12,302 are Tier-1 retailers (25,580 branches), 564 are textile and leather retailers (10,771 branches) and 1,212 are restaurants (1,908 branches). So the integration drive covers restaurants and textile and leather retailers as well as Tier-1 shops.",
+              "These numbers come from FBR's \"POS Integrated Retailers with FBR System\" page and change as FBR updates it. If you run a restaurant, check whether FBR has notified your sector; see our page on [restaurant POS](/restaurant-pos)."
+            ]
+          },
+          {
             "h": "If you are not sure",
             "p": [
               "The tests and the thresholds change with each Finance Act and FBR notification, so confirm your own position with your tax advisor or your Regional Tax Office before you decide. This page explains the law in plain words; it is not tax advice."
@@ -2020,7 +2046,8 @@
           "sales-tax-calculator",
           "multi-branch-pos",
           "fbr-pos-id-registration"
-        ]
+        ],
+        "updated": "2026-12-07"
       },
       {
         "slug": "fbr-pos-id-registration",
@@ -2065,6 +2092,14 @@
         "published": "2026-12-05",
         "article": [
           {
+            "h": "POS ID, POS number, NTN, STRN: what is the difference?",
+            "p": [
+              "People say POS number, POS ID or POS registration number for the same thing: the number FBR gives to one counter (one point of sale) when you register it under POS Client Registration. Roman Urdu mein: POS number woh number hai jo FBR har counter ko deta hai, taake us counter ke bills FBR tak pohanch sakein.",
+              "It is not the same as your NTN, which is your National Tax Number. It is also not your STRN, which is your Sales Tax Registration Number, given when you register for sales tax. And it is not the FBR invoice number, which is a new number FBR returns for every single bill.",
+              "So a shop has one NTN and one STRN, one POS ID for each counter, and an FBR invoice number for each sale."
+            ]
+          },
+          {
             "h": "What FBR asks for when you register a POS",
             "p": [
               "The POS Client Registration page asks for the POS device number and version, your National Tax Number, business name and address, branch details, city, the IP address, latitude and longitude, and the mode. Have these ready for every branch before you start.",
@@ -2099,6 +2134,14 @@
         ],
         "faq": [
           {
+            "q": "POS number kya hota hai?",
+            "a": "POS number (POS ID) woh number hai jo FBR har counter ko deta hai jab aap POS Client Registration karte hain. Ek shop ke teen counter hon to teen POS number. Yeh NTN, STRN ya bill ke FBR invoice number se alag hai."
+          },
+          {
+            "q": "What is the difference between a POS ID and an FBR invoice number?",
+            "a": "The POS ID identifies one counter and is issued once, when you register it. The FBR invoice number is issued for every bill that counter reports, and is printed on the receipt with the QR code."
+          },
+          {
             "q": "How do I check my FBR POS ID?",
             "a": "Log in at e.fbr.gov.pk with your FBR credentials and open the POS registration area, where the POS registration numbers for your counters are listed."
           },
@@ -2127,7 +2170,8 @@
           "tier-1-retailer-fbr",
           "fbr-invoice-verification",
           "sales-tax-calculator"
-        ]
+        ],
+        "updated": "2026-12-07"
       },
       {
         "slug": "plans",

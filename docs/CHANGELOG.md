@@ -2,6 +2,13 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-07: FBR pages strengthened (from Search Console searches)
+- Reason: first real searches were "fbr pos invoice verification", "pos number kya hota hai", "fbr pos integration"; the verification and POS ID pages were not indexed yet. Facts checked against FBR's own POS pages the same day
+- `fbr-invoice-verification`: title now "FBR POS Invoice Verification: Tax Asaan App and SMS 9966"; exact SMS format (INV, CNIC, FBR invoice number to 9966, with a made-up example number); new section on verified/unverified (FBR does not say more, so the page says so); new FAQs (unverified, roman Urdu how-to)
+- `fbr-pos-id-registration`: new first section "POS ID, POS number, NTN, STRN: what is the difference?" with roman Urdu; two new FAQs (POS number kya hota hai, POS ID vs FBR invoice number)
+- `tier-1-retailer-fbr`: new section with FBR's integrated-retailer table up to 31 Oct 2026 (14,078 integrations, 38,259 branches; Tier-1 12,302; textile and leather 564; restaurants 1,212); links to restaurant-pos
+- `updated` set to 2026-12-07 on the three pages (sitemap lastmod, so IndexNow sends them). File: `content/landing-content.json`
+
 ## 2026-12-07: "Every branch, in your pocket" section (owner app on a phone)
 - New home-page section after the counter demo: text and three points on the left, the owner app's real Home screen on a phone on the right (greeting, Cash drawers / Open shift, four tiles, last-7-days bars with today in yellow, recent bills, bottom tab bar). Owner asked for a section like a competitor's portal section, in our own theme and with the real ZAP screen. Words and design are ours, not copied
 - All figures on the phone are example data (`ownerApp.phone` in the content file); the page says it in the picture's description. Text only claims what the app does today (sales by branch, 7 days, bills, stock, open/close shifts, same login, add to home screen). No claim about plans (the competitor says "free with every licence"; we do not)
