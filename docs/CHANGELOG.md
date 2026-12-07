@@ -2,6 +2,9 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-07: counters demo shows a jeans picture
+- The three counter cards (`Counters.jsx`) now show a coloured jeans picture (`public/media/products/denim-jeans.svg`, drawn, not a photo) instead of the white jeans icon on a blue square. `.till-thumb` is an `<img>` now; its old gradient and the dark-mode twin were removed. The `jeans` icon stays (used on a page's feature list)
+
 ## 2026-12-07: hero bill shows product pictures
 - The Active Bill rows in the hero monitor (`PosBillingScreen`, `Mockups.jsx`) now show a small coloured picture per product instead of the blue placeholder square: `public/media/products/{denim-jacket,cotton-shirt,leather-shoes,sports-cap,summer-kurta}.svg` (drawn illustrations, not photos; swap in real shop photos when the owner sends them). `lines[].img` names the file; `.bill-thumb` is now an `<img>` (`object-fit: cover`). Nothing else in the locked hero scene changed
 
