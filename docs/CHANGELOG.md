@@ -2,6 +2,9 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-08: hero kicker text
+- Hero kicker (the small pill above the headline) changed from "Made for shops in Pakistan" to "Offline-first POS for Pakistan" (`hero.kicker` in `landing-content.json`; owner request). If the live site still shows the old text, the old value is published in Supabase `site_content`: change it in Admin → Hero
+
 ## 2026-12-08: opening loader on the website
 - A short opening loader like the owner app's: the ZAP logo pops in, a yellow bolt strikes, the logo glows, "ZAP POS" under it (about 1.2 s, then fades). Markup is in `index.html` before `#root` (so every prerendered page has it; `aria-hidden`), styles `.splash*` in `styles.css` (before the hardware stickers block). CSS only: it fades itself out (`splashOut`, `visibility: hidden`), so it can't get stuck and the page text stays in the HTML for Google. Once per visit: the inline head script sets `sessionStorage 'zap-splash'` and adds `no-splash` to `<html>` on later pages. Hidden with `prefers-reduced-motion`. Not on `/admin/`, `/account/`, `/invoice/` (own html); the 404 page is built from the same template, so it has it too
 
