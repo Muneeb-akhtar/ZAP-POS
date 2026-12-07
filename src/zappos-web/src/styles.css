@@ -869,6 +869,14 @@ h2 .hl { display: block; }
 
 /* ---------- WhatsApp floating button ---------- */
 .wa-float { position: fixed; right: 18px; bottom: 22px; z-index: 40; display: inline-flex; align-items: center; justify-content: center; height: 58px; min-width: 58px; padding: 0 14px; border-radius: 999px; background: #25d366; color: #fff; box-shadow: 0 14px 30px -10px rgba(37, 211, 102, .7), 0 4px 10px rgba(0, 0, 0, .18); }
+/* Blink: a green ring spreads out and fades every 2 s, and the button brightens with it (off for reduced motion) */
+.wa-float { animation: waBlink 2s ease-out infinite; }
+@keyframes waBlink {
+  0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, .65), 0 14px 30px -10px rgba(37, 211, 102, .7), 0 4px 10px rgba(0, 0, 0, .18); filter: brightness(1); }
+  35% { filter: brightness(1.18); }
+  70%, 100% { box-shadow: 0 0 0 22px rgba(37, 211, 102, 0), 0 14px 30px -10px rgba(37, 211, 102, .7), 0 4px 10px rgba(0, 0, 0, .18); filter: brightness(1); }
+}
+@media (prefers-reduced-motion: reduce) { .wa-float { animation: none; } }
 .wa-float-label { max-width: 0; margin-left: 0; overflow: hidden; opacity: 0; white-space: nowrap; font-weight: 700; font-size: 15px; transition: max-width .3s, margin .3s, opacity .2s; }
 .wa-float:focus-visible { outline: 3px solid var(--brand-500); outline-offset: 3px; }
 

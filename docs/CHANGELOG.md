@@ -2,6 +2,9 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-08: floating WhatsApp button blinks
+- `.wa-float` now blinks (owner request): every 2 s a green ring spreads out from the button and fades while the button brightens a little (`waBlink`, CSS only, in `styles.css` before `.wa-float-label`). Off for `prefers-reduced-motion`. Hover label and position unchanged
+
 ## 2026-12-08: hero kicker text
 - Hero kicker (the small pill above the headline) changed from "Made for shops in Pakistan" to "Offline-first POS for Pakistan", then (owner request, same day) to "Built for clothing brands, cafes & shops across Pakistan", then (owner: it must cover all businesses) to "Built for every kind of business in Pakistan". Deliberately "Built for", not "Used by": switch to "Used by" only when the owner confirms paying customers of those types (`hero.kicker` in `landing-content.json`; owner request). If the live site still shows the old text, the old value is published in Supabase `site_content`: change it in Admin → Hero
 
