@@ -2,6 +2,10 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-09: Loyverse title, "POS kya hota hai" page strengthened
+- Search Console: "posloyverse" had 31 impressions at position 10 and no clicks. `zap-pos-vs-loyverse` now has title "Loyverse POS vs ZAP POS in Pakistan: FBR, Offline, Price" and a description that names both products and what is compared (the page text is unchanged)
+- `pos-software-kya-hai` (about 370 words) grew to about 900: "POS ke teen matlab: software, machine aur FBR number" (answers "pos number kya hota hai"), a worked bill example, which shops need POS (links to kiryana, restaurant, pharmacy, retail pages and the FBR guide), "5 sawal before you buy". Three new FAQs first (POS ka matlab, POS machine vs software, POS number). Related links added. `updated` 2026-12-09. Correction noted: this page already existed; an earlier reply wrongly said there was none
+
 ## 2026-12-09: FBR POS integration guide strengthened
 - Search Console showed "fbr pos integration" at position 88.6 and "fbr pos invoice" at 68.6, so `fbr-pos-integration-guide` was the weak spot of the FBR group. Added three article sections: "How FBR POS integration works, step by step" (7 steps; Circular No. 1 of 2025 names PRAL, Haball, EY, WebDNAworks and says to choose an integrator on the digital invoicing portal; signboard rule 150R), "What does integration cost?" (PRAL free under rule 150XF, others may charge), "What if the internet goes down?" (rule 150XC: offline invoices marked and uploaded within 24 hours of restoration; PC needs a UPS). Four new FAQs (how to integrate, is it free, what is an FBR POS invoice, internet down), new seoTitle/description/shortAnswer, `updated` 2026-12-09, Circular and Rule 150XC added to the sources paragraph. Facts from Dawn (Circular, April 2025) and KPMG's brief on the integration rules. No penalty amounts or deadlines added (not confirmed)
 
