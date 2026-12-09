@@ -1491,8 +1491,8 @@
         "slug": "fbr-invoicing",
         "menu": "FBR invoicing",
         "icon": "receipt",
-        "seoTitle": "FBR POS Invoicing System | FBR Invoice | ZAP POS",
-        "seoDescription": "FBR-integrated POS invoicing: every bill goes to FBR, the receipt prints the FBR invoice number and QR code, and billing continues when the internet drops.",
+        "seoTitle": "FBR POS Invoice System: Number, QR Code, Offline Bills | ZAP POS",
+        "seoDescription": "What an FBR POS invoice is, what it must show (FBR invoice number and QR code), how offline bills are sent to FBR, and how ZAP POS prints and reports every bill.",
         "kicker": "FBR & PRA invoicing",
         "title": "Every bill reported.",
         "titleHighlight": "The queue keeps moving.",
@@ -1635,7 +1635,31 @@
           "width": 840,
           "height": 442
         },
-        "shortAnswer": "An FBR POS invoice is a sales receipt that carries an invoice number issued by FBR and a QR code. ZAP POS sends each bill to FBR in its fiscal format and prints that number and QR code on the receipt. If the internet drops, billing continues and the bills are sent later."
+        "shortAnswer": "An FBR POS invoice is a sales receipt that carries an invoice number issued by FBR and a QR code. ZAP POS sends each bill to FBR in its fiscal format and prints that number and QR code on the receipt. If the internet drops, billing continues and the bills are sent later.",
+        "article": [
+          {
+            "h": "What is an FBR POS invoice?",
+            "p": [
+              "An FBR POS invoice is the receipt a shop prints from a POS that is connected to FBR. The bill is reported to FBR as the sale happens, FBR sends back a unique invoice number, and the receipt prints that number with a QR code. Anyone can scan the QR code, or use the SMS service on 9966, to check that the sale reached FBR. The steps are in [how to verify an FBR invoice](/fbr-invoice-verification).",
+              "Shops that FBR has notified, such as Tier-1 retailers, must issue these invoices. See [who has to integrate](/fbr-pos-integration-guide) and the steps to [get a POS ID](/fbr-pos-id-registration)."
+            ]
+          },
+          {
+            "h": "How the FBR POS invoicing system works in ZAP POS",
+            "p": [
+              "You add your own POS ID, token and tax rates once, as the owner on the main PC. After that every sale and refund is sent to FBR in its fiscal format. The receipt waits a few seconds for FBR's invoice number, then prints it with the QR code.",
+              "Each payment method has its own sales tax rate, so cashiers do not work out cash and card tax by hand. Refunds go to FBR as credit notes against the original bill, and FBR's Rs 1 service fee is added to each bill while sending is switched on."
+            ]
+          },
+          {
+            "h": "What happens when the internet drops",
+            "p": [
+              "FBR's rules let an integrated shop keep issuing invoices offline, mark them as offline invoices and upload them within 24 hours of the connection coming back (Rule 150XC). ZAP POS does this by itself: the counter keeps billing, the receipt says the bill will be sent, and the bill goes to FBR once the internet returns. Pending bills show in Notifications with a Send again button.",
+              "A bill that got no answer is marked unsure and is sent again only when you choose, so one sale is never reported twice. A power cut also turns off the PC, so keep the main PC on a UPS. Read more on [offline billing](/offline-billing)."
+            ]
+          }
+        ],
+        "updated": "2026-12-09"
       },
       {
         "slug": "fbr-pos-integration-guide",

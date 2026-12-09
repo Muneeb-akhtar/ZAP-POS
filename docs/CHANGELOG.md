@@ -4,6 +4,11 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+
+## 2026-12-09: FBR invoicing page gets an article and a new title
+- `fbr-invoicing` (target "fbr pos invoice" and "fbr pos invoicing system", positions 68 and below) had only features and FAQs. Added a 3-section article (what an FBR POS invoice is, how it works in ZAP POS, offline bills with Rule 150XC) linking to the verification, integration, POS ID and offline pages. New seoTitle and seoDescription. Facts from the page's own text and the integration guide.
+- Files: `src/content/landing-content.json` (pages).
+
 ## 2026-12-09: FBR invoice verification page strengthened
 - `fbr-invoice-verification` (ranks about 7 for "fbr pos invoice verification"): new sections "Why a brand-new invoice can show as unverified" (offline invoices uploaded within 24 hours, rule 150XC) and a Roman Urdu how-to, 2 new FAQs, link to the POS ID page, updated date. Facts only from the page's existing sources.
 - Files: `src/content/landing-content.json` (pages).
