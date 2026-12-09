@@ -2,6 +2,11 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+
+## 2026-12-09: yearly totals removed from page text
+- Owner: yearly totals (Rs 29,988 / Rs 83,988 a year) looked bad. Page text on /plans, comparison tables, FAQs and articles now says "Rs 2,499 a month billed yearly" and "Rs 6,999 a month per branch billed yearly" (monthly Rs 3,499 / Rs 8,999 unchanged). The plan cards already hid the totals.
+- Files: `src/content/landing-content.json` (pages). JSON-LD offers unchanged (they never held yearly totals).
+
 ## 2026-12-09: Loyverse title, "POS kya hota hai" page strengthened
 - Search Console: "posloyverse" had 31 impressions at position 10 and no clicks. `zap-pos-vs-loyverse` now has title "Loyverse POS vs ZAP POS in Pakistan: FBR, Offline, Price" and a description that names both products and what is compared (the page text is unchanged)
 - `pos-software-kya-hai` (about 370 words) grew to about 900: "POS ke teen matlab: software, machine aur FBR number" (answers "pos number kya hota hai"), a worked bill example, which shops need POS (links to kiryana, restaurant, pharmacy, retail pages and the FBR guide), "5 sawal before you buy". Three new FAQs first (POS ka matlab, POS machine vs software, POS number). Related links added. `updated` 2026-12-09. Correction noted: this page already existed; an earlier reply wrongly said there was none

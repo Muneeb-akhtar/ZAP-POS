@@ -2341,11 +2341,11 @@
         "steps": [
           {
             "title": "A small shop with one counter → Dukaan",
-            "text": "Rs 29,988 a year, about Rs 2,499 a month (Rs 3,499 if you pay monthly). One PC does everything: billing that keeps going when the internet drops, barcode scanner and thermal printer, stock, purchases, supplier and customer ledgers, daily reports and a daily cloud backup. Ideal for a kiryana store, pharmacy, bakery or mobile shop run from one counter."
+            "text": "Rs 2,499 a month billed yearly (Rs 3,499 if you pay monthly). One PC does everything: billing that keeps going when the internet drops, barcode scanner and thermal printer, stock, purchases, supplier and customer ledgers, daily reports and a daily cloud backup. Ideal for a kiryana store, pharmacy, bakery or mobile shop run from one counter."
           },
           {
             "title": "A busy shop with more counters → Brand",
-            "text": "Rs 83,988 a year per branch, about Rs 6,999 a month (Rs 8,999 if you pay monthly). As many counters as you need, all sharing live stock. Each cashier has their own login and role, so you know who billed what, and the owner app shows the day's sale on your phone. Counters keep billing on their own even if the main PC goes off."
+            "text": "Rs 6,999 a month per branch billed yearly (Rs 8,999 if you pay monthly). As many counters as you need, all sharing live stock. Each cashier has their own login and role, so you know who billed what, and the owner app shows the day's sale on your phone. Counters keep billing on their own even if the main PC goes off."
           },
           {
             "title": "Two or three branches → Brand, per branch",
@@ -4738,7 +4738,7 @@
           {
             "h": "ZAP POS (ours)",
             "p": [
-              "Installed on your own Windows PCs; one main PC per branch, counters bill over the shop network. Billing never needs the internet, and counters keep billing on their own if the main PC goes off. FBR and PRA invoicing with FBR's number and QR code on the receipt; owner app on Android and iPhone. Dukaan Rs 29,988 a year, which is Rs 2,499 a month (1 shop, 1 counter), or Rs 3,499 if you pay monthly. Brand Rs 83,988 a year per branch, which is Rs 6,999 a month, or Rs 8,999 if you pay monthly, with unlimited counters. Enterprise custom. See [our plans](/plans)."
+              "Installed on your own Windows PCs; one main PC per branch, counters bill over the shop network. Billing never needs the internet, and counters keep billing on their own if the main PC goes off. FBR and PRA invoicing with FBR's number and QR code on the receipt; owner app on Android and iPhone. Dukaan Rs 2,499 a month billed yearly (1 shop, 1 counter), or Rs 3,499 if you pay monthly. Brand Rs 6,999 a month per branch billed yearly, or Rs 8,999 if you pay monthly, with unlimited counters. Enterprise custom. See [our plans](/plans)."
             ]
           },
           {
@@ -4961,7 +4961,7 @@
             {
               "f": "ZAP POS (ours)",
               "a": "Shops that must keep billing when the internet drops, and owners with several branches.",
-              "b": "Rs 2,499 a month, billed yearly (Rs 29,988 a year, or Rs 3,499 if paid monthly). Brand: Rs 6,999 a month per branch, billed yearly."
+              "b": "Rs 2,499 a month, billed yearly (or Rs 3,499 if paid monthly). Brand: Rs 6,999 a month per branch, billed yearly."
             },
             {
               "f": "Mint POS",
@@ -5073,7 +5073,7 @@
               "Tier3 POS: Rs 1,000 a month, with setup and FBR integration listed as free (tier3.pk).",
               "Nosh (restaurants): Starter Rs 1,999 a month per branch for up to 5 team members, Growth Rs 4,999 a month per branch for up to 15, Pro on custom pricing. One-time onboarding of Rs 5,000, Rs 10,000 or Rs 15,000 depending on the plan; prices exclude taxes (noshpk.com/pricing).",
               "Mint POS: from Rs 2,499 a month, billed yearly (mintpos.pk).",
-              "ZAP POS: Dukaan Rs 29,988 a year (Rs 2,499 a month) for one shop and one counter, Brand Rs 83,988 a year per branch (Rs 6,999 a month) with as many counters as you need, Enterprise custom for 4 or more branches. See [our plans](/plans).",
+              "ZAP POS: Dukaan Rs 2,499 a month for one shop and one counter, Brand Rs 6,999 a month per branch (both billed yearly) with as many counters as you need, Enterprise custom for 4 or more branches. See [our plans](/plans).",
               "Amanat POS: Retail edition Rs 4,999 a month per user, Restaurant edition Rs 5,999 a month per user (as listed on GetApp).",
               "HysabOne: POS from Rs 6,563 a month, billed yearly (hysabone.com).",
               "Moneypex: lists add-on charges on its pharmacy page of Rs 2,500 a month per extra user, Rs 500 per terminal, Rs 18,000 per additional branch and Rs 2,000 for FBR integration (moneypex.com)."
@@ -5367,7 +5367,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 29,988 a year (Rs 2,499 a month). Brand Rs 83,988 a year per branch (Rs 6,999 a month). Enterprise is custom. Free trial on every plan.",
+              "a": "Dukaan (1 shop, 1 counter) Rs 2,499 a month. Brand Rs 6,999 a month per branch. Both billed yearly. Enterprise is custom. Free trial on every plan.",
               "b": "Marketed as free to start, with free POS software on its clothing page. Paid plans are not stated on the pages we read."
             },
             {
@@ -5468,7 +5468,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 29,988 a year (Rs 2,499 a month; 1 shop, 1 counter). Brand Rs 83,988 a year per branch (Rs 6,999 a month). Free trial on every plan.",
+              "a": "Dukaan Rs 2,499 a month (1 shop, 1 counter). Brand Rs 6,999 a month per branch. Both billed yearly. Free trial on every plan.",
               "b": "Its site lists a Standard plan at PKR 2,500 a month with a 7-day free trial and 10% off yearly billing. Extra items such as FBR integration are priced separately on some pages."
             },
             {
@@ -5579,7 +5579,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 29,988 a year (Rs 2,499 a month). Brand Rs 83,988 a year per branch (Rs 6,999 a month). Enterprise is custom. Free trial on every plan.",
+              "a": "Dukaan (1 shop, 1 counter) Rs 2,499 a month. Brand Rs 6,999 a month per branch. Both billed yearly. Enterprise is custom. Free trial on every plan.",
               "b": "Its own plans are not stated on the pages we read. Its blog guides give general market ranges, not its own price list, such as PKR 2,000 to 3,500 a month for small shops."
             },
             {
@@ -5685,7 +5685,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 29,988 a year (Rs 2,499 a month). Brand Rs 83,988 a year per branch (Rs 6,999 a month). Enterprise is custom. Free trial on every plan.",
+              "a": "Dukaan (1 shop, 1 counter) Rs 2,499 a month. Brand Rs 6,999 a month per branch. Both billed yearly. Enterprise is custom. Free trial on every plan.",
               "b": "Its city pages say plans start from PKR 1,500 a month, and its pharmacy page lists monthly and yearly billing with 20% off yearly. A blog on its site estimates PKR 4,000 to 6,000 a month plus a one-time setup of PKR 15,000 to 25,000 for a pharmacy."
             },
             {
@@ -5791,7 +5791,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 29,988 a year (Rs 2,499 a month). Brand Rs 83,988 a year per branch (Rs 6,999 a month). Free trial on every plan.",
+              "a": "Dukaan (1 shop, 1 counter) Rs 2,499 a month. Brand Rs 6,999 a month per branch. Both billed yearly. Free trial on every plan.",
               "b": "Free to use. Optional add-ons per store: employee management and advanced inventory are each US$25 a month or US$250 a year, and unlimited sales history is US$5 a month or US$50 a year."
             },
             {
@@ -5918,7 +5918,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 29,988 a year (Rs 2,499 a month). Brand Rs 83,988 a year per branch (Rs 6,999 a month). Enterprise is custom. Free trial on every plan.",
+              "a": "Dukaan (1 shop, 1 counter) Rs 2,499 a month. Brand Rs 6,999 a month per branch. Both billed yearly. Enterprise is custom. Free trial on every plan.",
               "b": "The POS app is free in most countries. We did not check its other plan prices."
             },
             {
@@ -5999,7 +5999,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 29,988 a year (Rs 2,499 a month). Brand Rs 83,988 a year per branch (Rs 6,999 a month). Billed in rupees.",
+              "a": "Dukaan (1 shop, 1 counter) Rs 2,499 a month. Brand Rs 6,999 a month per branch. Both billed yearly, in rupees.",
               "b": "POS Lite is free with a Shopify plan. POS Pro is US$89 a month per location, billed in US dollars, with a 14-day free trial."
             },
             {
@@ -6115,7 +6115,7 @@
             },
             {
               "f": "Plans and price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 29,988 a year (Rs 2,499 a month). Brand Rs 83,988 a year per branch (Rs 6,999 a month). Enterprise is custom. Free trial on every plan.",
+              "a": "Dukaan (1 shop, 1 counter) Rs 2,499 a month. Brand Rs 6,999 a month per branch. Both billed yearly. Enterprise is custom. Free trial on every plan.",
               "b": "Basic PKR 25,000 a year plus PKR 10,000 setup (one branch, one user). Business Pro PKR 50,000 plus PKR 20,000 setup. Enterprise PKR 80,000 plus PKR 35,000 setup. A minimum one-year contract on all plans."
             },
             {
@@ -6153,7 +6153,7 @@
           },
           {
             "q": "What does ZAP POS cost?",
-            "a": "Dukaan is Rs 29,988 a year (Rs 2,499 a month) for one shop and one counter. Brand is Rs 83,988 a year per branch (Rs 6,999 a month). Enterprise is custom. Every plan has a free trial."
+            "a": "Dukaan is Rs 2,499 a month for one shop and one counter. Brand is Rs 6,999 a month per branch. Both are billed yearly. Enterprise is custom. Every plan has a free trial."
           },
           {
             "q": "Can I switch between them?",
@@ -6241,7 +6241,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 29,988 a year (Rs 2,499 a month; 1 shop, 1 counter). Brand Rs 83,988 a year per branch (Rs 6,999 a month), unlimited counters. Enterprise custom. Free trial.",
+              "a": "Dukaan Rs 2,499 a month (1 shop, 1 counter). Brand Rs 6,999 a month per branch. Both billed yearly, unlimited counters. Enterprise custom. Free trial.",
               "b": "Starter Rs 1,999 and Growth Rs 4,999 a month per branch, Pro custom; plus one-time onboarding of Rs 5,000 to Rs 15,000. Prices exclude taxes."
             }
           ],
@@ -6339,7 +6339,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 29,988 a year (Rs 2,499 a month; 1 shop, 1 counter). Brand Rs 83,988 a year per branch (Rs 6,999 a month), unlimited counters. Enterprise custom. Free trial.",
+              "a": "Dukaan Rs 2,499 a month (1 shop, 1 counter). Brand Rs 6,999 a month per branch. Both billed yearly, unlimited counters. Enterprise custom. Free trial.",
               "b": "Not published on the pages we read; a free version can be downloaded."
             }
           ],
@@ -6434,7 +6434,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 29,988 a year (Rs 2,499 a month; 1 shop, 1 counter). Brand Rs 83,988 a year per branch (Rs 6,999 a month), unlimited counters. Enterprise custom. Free trial.",
+              "a": "Dukaan Rs 2,499 a month (1 shop, 1 counter). Brand Rs 6,999 a month per branch. Both billed yearly, unlimited counters. Enterprise custom. Free trial.",
               "b": "Not published on the pages we read. A directory listing shows a 7-day trial."
             }
           ],
@@ -6524,7 +6524,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 29,988 a year (Rs 2,499 a month; 1 shop, 1 counter). Brand Rs 83,988 a year per branch (Rs 6,999 a month), unlimited counters. Enterprise custom. Free trial.",
+              "a": "Dukaan Rs 2,499 a month (1 shop, 1 counter). Brand Rs 6,999 a month per branch. Both billed yearly, unlimited counters. Enterprise custom. Free trial.",
               "b": "From PKR 2,500 a month per user, 14-day free trial. A directory listing says optional data migration is PKR 10,000 and training PKR 5,000."
             }
           ],
@@ -6619,7 +6619,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 29,988 a year (Rs 2,499 a month; 1 shop, 1 counter). Brand Rs 83,988 a year per branch (Rs 6,999 a month), unlimited counters. Enterprise custom. Free trial.",
+              "a": "Dukaan Rs 2,499 a month (1 shop, 1 counter). Brand Rs 6,999 a month per branch. Both billed yearly, unlimited counters. Enterprise custom. Free trial.",
               "b": "Not published on the listing we read; directory listings show a free trial."
             }
           ],
@@ -6709,7 +6709,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 29,988 a year (Rs 2,499 a month; 1 shop, 1 counter). Brand Rs 83,988 a year per branch (Rs 6,999 a month), unlimited counters. Enterprise custom. Free trial.",
+              "a": "Dukaan Rs 2,499 a month (1 shop, 1 counter). Brand Rs 6,999 a month per branch. Both billed yearly, unlimited counters. Enterprise custom. Free trial.",
               "b": "From $79 a month according to a SoftwareSuggest listing; not checked on its own site."
             }
           ],
@@ -7160,7 +7160,7 @@
           {
             "h": "What it costs",
             "p": [
-              "ZAP POS is one program for billing and stock, installed on your own Windows PC. The Dukaan plan for one shop and one counter is Rs 29,988 a year, which is Rs 2,499 a month billed yearly (Rs 3,499 if paid monthly). Full details are on the [plans page](/plans), and our [price guide](/pos-software-price-pakistan) explains what other POS systems charge for."
+              "ZAP POS is one program for billing and stock, installed on your own Windows PC. The Dukaan plan for one shop and one counter is Rs 2,499 a month billed yearly (Rs 3,499 if paid monthly). Full details are on the [plans page](/plans), and our [price guide](/pos-software-price-pakistan) explains what other POS systems charge for."
             ]
           }
         ],
@@ -8674,7 +8674,7 @@
           },
           {
             "q": "What does the Brand plan cost?",
-            "a": "Rs 83,988 a year per branch, which is Rs 6,999 a month when billed yearly (Rs 8,999 if paid monthly)."
+            "a": "Rs 6,999 a month per branch when billed yearly (Rs 8,999 if paid monthly)."
           }
         ],
         "ctaTitle": "Run more than one branch?",
