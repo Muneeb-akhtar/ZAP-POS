@@ -1965,6 +1965,20 @@
             ]
           },
           {
+            "h": "Why a brand-new invoice can show as unverified",
+            "p": [
+              "If the shop's internet was down when you paid, the POS keeps billing and sends the invoice to FBR later. FBR's rules (rule 150XC) say such offline invoices must be marked as offline and uploaded within 24 hours of the connection coming back. So an invoice that fails the check right after purchase is not always a fake: check again after a few hours, and if it is still unverified, ask the shop to show the bill's FBR status.",
+              "The reverse also holds: a receipt with no FBR invoice number and no QR code cannot be verified at all. Ask the shop why."
+            ]
+          },
+          {
+            "h": "FBR invoice verify karne ka aasan tareeqa (Roman Urdu)",
+            "p": [
+              "Receipt par FBR invoice number aur QR code dekhein. Tax Asaan app mein FBR POS menu kholein, Verify Invoice dabayein aur QR scan karein. App batayegi ke invoice verified hai ya unverified.",
+              "App na ho to SMS karein: 9966 par INV, space, apna CNIC number, space, FBR invoice number likh kar bhejein. Agar invoice unverified aaye to dukandar se bill ka FBR status poochein, kyunke internet band hone par bill baad mein FBR ko jata hai."
+            ]
+          },
+          {
             "h": "For shop owners: when a customer's check fails",
             "p": [
               "A failed check usually means the bill did not reach FBR, for example because the POS was not connected to FBR or the bill was printed without an FBR number. Your POS should show which bills were sent to FBR, which are still waiting and which failed, so you can resend them.",
@@ -1976,6 +1990,14 @@
           {
             "q": "How do I check if an FBR invoice is real?",
             "a": "Scan its QR code or enter its FBR invoice number in the Tax Asaan app under FBR POS, Verify Invoice. You can also SMS the FBR invoice number to 9966."
+          },
+          {
+            "q": "Why does my new FBR invoice show unverified?",
+            "a": "The shop may have billed while its internet was down. Offline invoices are uploaded to FBR later, within 24 hours of the connection returning, so check again after a few hours. If it still shows unverified, ask the shop for the bill's FBR status. A receipt with no FBR invoice number or QR code cannot be verified."
+          },
+          {
+            "q": "Kya SMS se FBR invoice verify ho sakta hai?",
+            "a": "Ji haan. 9966 par INV, space, CNIC number, space, FBR invoice number likh kar SMS karein."
           },
           {
             "q": "What is the SMS number and format for FBR invoice verification?",
@@ -2009,9 +2031,10 @@
           "fbr-pos-integration-guide",
           "tier-1-retailer-fbr",
           "sales-tax-calculator",
-          "pos-software-price-pakistan"
+          "pos-software-price-pakistan",
+          "fbr-pos-id-registration"
         ],
-        "updated": "2026-12-07"
+        "updated": "2026-12-09"
       },
       {
         "slug": "tier-1-retailer-fbr",

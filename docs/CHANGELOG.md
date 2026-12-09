@@ -3,6 +3,11 @@
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
 
+
+## 2026-12-09: FBR invoice verification page strengthened
+- `fbr-invoice-verification` (ranks about 7 for "fbr pos invoice verification"): new sections "Why a brand-new invoice can show as unverified" (offline invoices uploaded within 24 hours, rule 150XC) and a Roman Urdu how-to, 2 new FAQs, link to the POS ID page, updated date. Facts only from the page's existing sources.
+- Files: `src/content/landing-content.json` (pages).
+
 ## 2026-12-09: yearly totals removed from page text
 - Owner: yearly totals (Rs 29,988 / Rs 83,988 a year) looked bad. Page text on /plans, comparison tables, FAQs and articles now says "Rs 2,499 a month billed yearly" and "Rs 6,999 a month per branch billed yearly" (monthly Rs 3,499 / Rs 8,999 unchanged). The plan cards already hid the totals.
 - Files: `src/content/landing-content.json` (pages). JSON-LD offers unchanged (they never held yearly totals).
