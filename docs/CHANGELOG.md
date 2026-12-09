@@ -5,6 +5,11 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+
+## 2026-12-09: billing-software-pakistan gets an article
+- Page had features and 4 FAQs but no article. Added 5 sections (what billing software does, what to check, FBR, by shop type, Roman Urdu), 3 FAQs, new seoTitle. Links to POS kya hai, offline billing, FBR pages, shop-type pages and plans. Facts only from existing site text (no competitor prices).
+- Files: `src/zappos-web/src/content/landing-content.json` (pages).
+
 ## 2026-12-09: FBR invoicing page gets an article and a new title
 - `fbr-invoicing` (target "fbr pos invoice" and "fbr pos invoicing system", positions 68 and below) had only features and FAQs. Added a 3-section article (what an FBR POS invoice is, how it works in ZAP POS, offline bills with Rule 150XC) linking to the verification, integration, POS ID and offline pages. New seoTitle and seoDescription. Facts from the page's own text and the integration guide.
 - Files: `src/content/landing-content.json` (pages).
