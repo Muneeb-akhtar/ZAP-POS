@@ -1641,14 +1641,30 @@
         "slug": "fbr-pos-integration-guide",
         "menu": "FBR POS guide",
         "icon": "receipt",
-        "seoTitle": "FBR POS Invoice and Integration in Pakistan: 2026 Guide",
-        "seoDescription": "Who must integrate their POS with FBR, what the invoice must carry, why a licensed integrator matters, and the penalties for not integrating.",
+        "seoTitle": "FBR POS Integration in Pakistan: Steps, Cost and Rules (2026)",
+        "seoDescription": "How to integrate your POS with FBR step by step: who must do it, the free PRAL option and licensed integrators, the FBR invoice number and QR code, offline bills and penalties.",
         "kicker": "Guide",
         "title": "FBR POS integration,",
         "titleHighlight": "explained for shop owners.",
         "description": "Not every shop has to connect its POS to FBR, but the ones that do face real penalties if they do not. Here is who is affected, what the law asks for on the invoice, and what to check before you choose software.",
         "faqTitle": "Quick answers",
         "faq": [
+          {
+            "q": "How do I integrate my POS with FBR?",
+            "a": "Register each point of sale with FBR, choose a licensed integrator (PRAL provides integration free of charge), connect your POS software, test a few bills, and go live so that each bill gets an FBR invoice number and QR code. Integrated persons must also display an Integrated with FBR sign. The steps are on this page."
+          },
+          {
+            "q": "Is FBR POS integration free?",
+            "a": "PRAL, which FBR has authorised to act as a licensed integrator, must provide integration services free of charge on request. Private licensed integrators and POS vendors may charge, so ask what the price covers before you sign."
+          },
+          {
+            "q": "What is an FBR POS invoice?",
+            "a": "It is the bill your integrated POS creates for a sale and reports to FBR in real time. FBR sends back a unique invoice number, and the receipt prints it with a QR code, so the customer can verify the bill with the Tax Asaan app or by SMS to 9966."
+          },
+          {
+            "q": "What if my internet is down when I make a sale?",
+            "a": "FBR's rules let integrated persons issue offline invoices, marked as offline, and upload them within 24 hours of the system coming back. Ask your vendor how its POS saves bills offline and when it sends them. A power cut also stops the PC, so use a UPS."
+          },
           {
             "q": "Does every shop have to integrate its POS with FBR?",
             "a": "No. The law requires it of Tier-1 retailers and of other registered persons the FBR notifies. The Tier-1 definition lists several categories, such as units of national or international chains. Ask your tax consultant or check the Sales Tax Act definition to see whether you are covered."
@@ -1669,7 +1685,7 @@
         "ctaTitle": "Want to see FBR-ready billing?",
         "ctaText": "Book a free demo and we'll show you how ZAP POS prints FBR invoice numbers and QR codes.",
         "published": "2026-11-24",
-        "shortAnswer": "Tier-1 retailers and other persons notified by FBR must connect their POS to FBR through a licensed integrator, issue invoices with an FBR invoice number and QR code, and risk penalties and sealing of premises if they do not. Punjab has a separate system, PRA's e-IMS, for restaurants and similar businesses.",
+        "shortAnswer": "Tier-1 retailers and other persons notified by FBR must connect their POS to FBR through a licensed integrator. You register each POS, pick an integrator (PRAL does it free of charge), and every bill then gets an FBR invoice number and QR code. Not integrating risks penalties and sealing of premises. Punjab has a separate system, PRA's e-IMS, for restaurants and similar businesses.",
         "article": [
           {
             "h": "Who has to integrate",
@@ -1686,6 +1702,18 @@
             ]
           },
           {
+            "h": "How FBR POS integration works, step by step",
+            "p": [
+              "1. Find out whether you must integrate. This depends on your category and on FBR notifications. See [who is a Tier-1 retailer](/tier-1-retailer-fbr) and ask your tax consultant if you are unsure.",
+              "2. Have your tax numbers in order. You need your NTN and, if you are sales tax registered, your STRN. The POS ID is a different number, given for each counter. See [how to get an FBR POS ID](/fbr-pos-id-registration).",
+              "3. Register each point of sale with FBR. A shop with three counters registers three, and each one gets its own number.",
+              "4. Choose a licensed integrator. In Sales Tax Circular No. 1 of 2025, reported in April 2025, FBR directed businesses to use the digital invoicing portal, select a licensed integrator and start integration there, and named PRAL, Haball, EY and WebDNAworks. Other integrators may have been licensed since, so check FBR's current list.",
+              "5. Connect your POS software. The integrator or your POS vendor links your software to FBR's system. Make a few test bills and check each one before you go live.",
+              "6. Go live. For every sale, your POS sends the invoice data to FBR, gets back a unique FBR invoice number, and prints it on the receipt with a QR code. You can check a bill any time, see [how to verify an FBR invoice](/fbr-invoice-verification).",
+              "7. Put up the signboard. The rules ask integrated persons to display an Integrated with FBR sign with the FBR logo and the POS software registration number."
+            ]
+          },
+          {
             "h": "Why a licensed integrator matters",
             "p": [
               "Since the rules were changed in December 2023, nobody may carry out integration of registered persons through software unless FBR has licensed them as an integrator. FBR's FAQs repeat that notified persons must integrate through a licensed integrator. PRAL, FBR's technology arm, can act as a licensed integrator and may provide integration and downloadable software free of cost when asked.",
@@ -1693,9 +1721,23 @@
             ]
           },
           {
+            "h": "What does integration cost?",
+            "p": [
+              "PRAL, FBR's technology arm, is allowed to act as a licensed integrator and must provide integration services free of charge when a registered person asks. Private licensed integrators and POS vendors can charge for their service, so ask before you sign: the price, what it covers, and who pays if you change software later.",
+              "Remember that integration is only one part of the cost. You also need POS software that prints the invoice number and QR code on every receipt, handles returns, and keeps selling when the internet drops."
+            ]
+          },
+          {
             "h": "What happens if you do not integrate",
             "p": [
               "For a Tier-1 retailer that is not integrated, the rules allow the Commissioner to take action that includes a penalty under the Sales Tax Act and sealing the business premises until the penalty is paid and every POS in every branch is integrated. Issuing invoices without the prescribed number or QR code, or with a duplicate number, can also lead to proceedings. Read the rules or ask a consultant for the current penalty amounts, because they are set in the law and can change."
+            ]
+          },
+          {
+            "h": "What if the internet goes down?",
+            "p": [
+              "FBR's rules deal with this directly. If the internet or power fails, an integrated person may keep issuing invoices in offline mode, must mark them as offline invoices, and must upload them to FBR within 24 hours of the system coming back (Rule 150XC).",
+              "This is why offline billing matters. A POS that stops when the router goes off puts you in a corner at the busiest time. Ask any vendor how it saves bills while offline and when it sends them. A power cut also turns off the PC itself, so keep your main PC on a UPS."
             ]
           },
           {
@@ -1727,7 +1769,7 @@
           {
             "h": "Sources and checking",
             "p": [
-              "This guide is a summary, not legal or tax advice, and the rules change. Check them at the source: the FBR POS Integration pages and POS Booklet at fbr.gov.pk, FBR's frequently asked questions on electronic invoicing, SRO 69(I)/2025 on electronic invoicing, and Punjab Revenue Authority notices on e-IMS. Business Recorder, Dawn and Express Tribune have reported the integration numbers and enforcement actions mentioned here."
+              "This guide is a summary, not legal or tax advice, and the rules change. Check them at the source: the FBR POS Integration pages and POS Booklet at fbr.gov.pk, FBR's frequently asked questions on electronic invoicing, SRO 69(I)/2025 on electronic invoicing, Sales Tax Circular No. 1 of 2025 on licensed integrators, Rule 150XC on offline invoices, and Punjab Revenue Authority notices on e-IMS. Business Recorder, Dawn and Express Tribune have reported the integration numbers and enforcement actions mentioned here."
             ]
           }
         ],
@@ -1747,7 +1789,8 @@
           "tier-1-retailer-fbr",
           "fbr-invoice-verification",
           "fbr-pos-id-registration"
-        ]
+        ],
+        "updated": "2026-12-09"
       },
       {
         "slug": "sales-tax-calculator",

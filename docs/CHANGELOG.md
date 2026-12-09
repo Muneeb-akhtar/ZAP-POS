@@ -2,6 +2,9 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-09: FBR POS integration guide strengthened
+- Search Console showed "fbr pos integration" at position 88.6 and "fbr pos invoice" at 68.6, so `fbr-pos-integration-guide` was the weak spot of the FBR group. Added three article sections: "How FBR POS integration works, step by step" (7 steps; Circular No. 1 of 2025 names PRAL, Haball, EY, WebDNAworks and says to choose an integrator on the digital invoicing portal; signboard rule 150R), "What does integration cost?" (PRAL free under rule 150XF, others may charge), "What if the internet goes down?" (rule 150XC: offline invoices marked and uploaded within 24 hours of restoration; PC needs a UPS). Four new FAQs (how to integrate, is it free, what is an FBR POS invoice, internet down), new seoTitle/description/shortAnswer, `updated` 2026-12-09, Circular and Rule 150XC added to the sources paragraph. Facts from Dawn (Circular, April 2025) and KPMG's brief on the integration rules. No penalty amounts or deadlines added (not confirmed)
+
 ## 2026-12-08: floating WhatsApp button blinks
 - `.wa-float` now blinks (owner request): every 2 s a green ring spreads out from the button and fades while the button brightens a little (`waBlink`, CSS only, in `styles.css` before `.wa-float-label`). Off for `prefers-reduced-motion`. Hover label and position unchanged
 
