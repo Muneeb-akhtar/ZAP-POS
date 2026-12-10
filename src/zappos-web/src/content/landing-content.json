@@ -5191,13 +5191,56 @@
         "title": "What POS software costs in Pakistan,",
         "titleHighlight": "in real rupees.",
         "description": "Most POS software in Pakistan costs somewhere between Rs 1,000 and Rs 9,000 a month for a single shop or branch, but the number on the price page is rarely the whole bill. Here are published prices from seven systems and the extra fees to ask about.",
+        "stats": [
+          {
+            "value": "Rs 2,499",
+            "label": "Dukaan a month, billed yearly (Rs 3,499 monthly)"
+          },
+          {
+            "value": "Rs 6,999",
+            "label": "Brand a month per branch, billed yearly (Rs 8,999 monthly)"
+          },
+          {
+            "value": "Unlimited",
+            "label": "counters per branch on Brand, no per-user fee"
+          },
+          {
+            "value": "7 days",
+            "label": "free trial, no card"
+          }
+        ],
         "shortLabel": "Short answer",
-        "shortAnswer": "Published monthly prices for POS software in Pakistan start at about Rs 1,000 and go up to around Rs 9,000 per shop or branch, with custom pricing for big chains. The real cost also depends on one-time setup fees, charges per user or counter, extra branches, FBR integration and hardware. Always ask for the full yearly total for your number of counters and branches.",
+        "shortAnswer": "Published monthly prices for POS software in Pakistan start at about Rs 1,000 and go up to around Rs 9,000 per shop or branch, with custom pricing for big chains. The real cost also depends on one-time setup fees, charges per user or counter, extra branches, FBR integration and hardware. Always ask for the full yearly total for your number of counters and branches. ZAP POS costs Rs 2,499 a month billed yearly (Rs 3,499 month to month) for one shop and one counter, or Rs 6,999 a month per branch billed yearly (Rs 8,999 month to month) with unlimited counters.",
         "urdu": {
           "title": "Mukhtasar jawab",
           "roman": "Pakistan mein POS software ki qeemat aam tor par Rs 1,000 se Rs 9,000 mahana fi dukaan ya branch hai. Lekin setup fee, har user ya counter ki fee, FBR aur hardware alag ho sakte hain, is liye poore saal ka total zaroor poochein.",
           "ur": "پاکستان میں پی او ایس سافٹ ویئر کی قیمت عام طور پر ایک ہزار سے نو ہزار روپے ماہانہ فی دکان یا برانچ ہے۔ لیکن سیٹ اپ فیس، ہر یوزر یا کاؤنٹر کی فیس، ایف بی آر اور ہارڈویئر الگ ہو سکتے ہیں، اس لیے پورے سال کا ٹوٹل ضرور پوچھیں۔"
         },
+        "featuresTitle": "Price ranges in Pakistan, from published prices",
+        "featuresText": "Grouped from the prices each company publishes (read 4 December 2026). Find your shop's step, then compare the yearly total.",
+        "features": [
+          {
+            "icon": "tag",
+            "title": "About Rs 1,000 a month",
+            "text": "The lowest published price we found: Tier3 POS at Rs 1,000 a month. Check what it covers for your counters and branches."
+          },
+          {
+            "icon": "box",
+            "title": "About Rs 2,000 to 5,000: one shop",
+            "text": "Nosh Starter Rs 1,999 per branch, Mint POS and ZAP POS Dukaan from Rs 2,499 (billed yearly), Amanat POS Rs 4,999 per user. ZAP POS Dukaan sits here, with offline billing, inventory, purchases, reports and daily cloud backup."
+          },
+          {
+            "icon": "layers",
+            "title": "About Rs 6,000 to 9,000 per branch: several counters and branches",
+            "text": "HysabOne from Rs 6,563 (billed yearly) and ZAP POS Brand at Rs 6,999 a month per branch billed yearly, with unlimited counters, the owner app, every branch on one dashboard and stock transfers."
+          },
+          {
+            "icon": "star",
+            "title": "Custom: 4 or more branches",
+            "text": "Large chains get a quote: ZAP POS Enterprise and Nosh Pro are priced on request, based on the branches you have."
+          }
+        ],
+        "showPricing": true,
         "published": "2026-12-04",
         "article": [
           {
@@ -5214,9 +5257,17 @@
             ]
           },
           {
-            "h": "Why the cheapest price is often not the cheapest",
+            "h": "Hidden costs to ask about",
             "p": [
-              "A low headline price can grow quickly. Some systems charge per user, so five cashiers cost five times the price. Some charge per terminal, per extra branch, or a monthly fee for FBR integration. Others add a one-time onboarding or setup fee before you bill a single customer.",
+              "The headline price is rarely the whole bill. These are the extra charges companies publish, and how ZAP POS handles each one.",
+              "Per user: some systems charge for each login (Amanat POS lists its prices per user; Moneypex lists Rs 2,500 a month per extra user). ZAP POS is not priced per user: a Brand branch has unlimited counters and cashier logins.",
+              "Per counter or terminal: Moneypex lists Rs 500 per terminal. ZAP POS Dukaan is one counter; when you need more, Brand covers as many counters as the branch needs for one price.",
+              "Per extra branch: Moneypex lists Rs 18,000 per additional branch. ZAP POS Brand is priced per branch, at the same Rs 6,999 a month billed yearly for each.",
+              "Onboarding or setup: Nosh lists a one-time Rs 5,000 to Rs 15,000 depending on the plan. Ask every company whether setup is charged.",
+              "FBR integration: Moneypex lists Rs 2,000 for it. Ask each company whether FBR is included; FBR's own Rs 1 service fee per bill is separate from any vendor charge.",
+              "Backup: ask whether your data is backed up and where. ZAP POS Dukaan includes a daily cloud backup.",
+              "Dollar prices: international systems often charge in US dollars, so the rupee cost moves with the exchange rate. ZAP POS is priced in rupees.",
+              "Hardware lock-in: some systems want their own printers. ZAP POS works with standard thermal receipt printers, USB barcode scanners, cash drawers and label printers you can buy anywhere; see [POS hardware](/pos-hardware).",
               "The fair way to compare is one number: the total for a full year, for your real number of counters, users and branches, with FBR switched on and setup included. Ask every company for that number in writing."
             ]
           },
@@ -5291,7 +5342,7 @@
           "zap-pos-vs-nosh",
           "fbr-invoicing"
         ],
-        "updated": "2026-12-10"
+        "updated": "2026-12-11"
       },
       {
         "slug": "pos-vs-register-excel",
