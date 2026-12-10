@@ -1152,6 +1152,14 @@
             "href": "/kitchen-order-ticket-kot"
           },
           {
+            "label": "Table map",
+            "href": "/restaurant-table-management"
+          },
+          {
+            "label": "Staff roles & approvals",
+            "href": "/cashier-roles-manager-approval"
+          },
+          {
             "label": "Owner app",
             "href": "/pos-mobile-app"
           },
@@ -2748,6 +2756,7 @@
           "ur": "ٹیبل، ٹیک اوے اور ڈیلیوری آرڈرز لیں، ہر آئٹم صحیح کچن پرنٹر پر بھیجیں، اور صحیح ٹیکس لگائیں۔"
         },
         "related": [
+          "restaurant-table-management",
           "kitchen-order-ticket-kot",
           "fbr-pos-integration-guide",
           "offline-billing",
@@ -7366,6 +7375,7 @@
           "ur": "ہر رات شفٹ بند کریں، دراز کا کیش گنیں، رپورٹ سے ملائیں اور کینسل بل اور ڈسکاؤنٹ دیکھیں۔ فرق ہو تو اسی دن لکھ لیں۔"
         },
         "related": [
+          "cashier-roles-manager-approval",
           "how-to-count-stock-in-a-shop",
           "best-pos-software-pakistan",
           "multi-counter-pos",
@@ -8049,6 +8059,7 @@
           "ur": "اپنے پلان کے مطابق جتنے چاہیں کاؤنٹر جوڑیں۔ سب ایک ہی پروڈکٹ، قیمت اور اسٹاک شیئر کرتے ہیں۔"
         },
         "related": [
+          "cashier-roles-manager-approval",
           "supermarket-pos",
           "multi-branch-pos",
           "offline-billing",
@@ -8410,12 +8421,296 @@
           "ur": "آرڈر بھیجنے پر ہر اسٹیشن کو صرف اپنے آئٹمز کی کچن سلپ (KOT) ملتی ہے۔ پرنٹر بند ہو تو سلپ بیک اپ پرنٹر پر چھپتی ہے۔"
         },
         "related": [
+          "restaurant-table-management",
           "restaurant-pos",
           "bakery-pos",
           "pos-hardware",
           "offline-billing",
           "multi-counter-pos",
           "daily-cash-closing-shop"
+        ]
+      },
+      {
+        "slug": "restaurant-table-management",
+        "menu": "Table map",
+        "icon": "grid",
+        "seoTitle": "Restaurant Table Management POS: Table Map | ZAP POS",
+        "seoDescription": "See which tables are free and which have a running bill, open a table's bill from any counter, and keep dine-in going when the internet drops.",
+        "kicker": "For restaurants, cafes and dhabas",
+        "title": "Every table on one screen,",
+        "titleHighlight": "free or eating.",
+        "description": "The table map in ZAP POS shows each table as a button: green when it is free, amber when it has a running bill, with the order number and the counter that opened it. Tap a free table to start its bill, tap a busy one to add items or take payment.",
+        "stats": [
+          {
+            "value": "Green",
+            "label": "table is free"
+          },
+          {
+            "value": "Amber",
+            "label": "running bill, with its order number"
+          },
+          {
+            "value": "1 bill",
+            "label": "per table, so no table is billed twice"
+          },
+          {
+            "value": "3 types",
+            "label": "dine-in, takeaway and delivery"
+          }
+        ],
+        "problemsTitle": "What goes wrong without a table map",
+        "problems": [
+          "Two waiters open separate bills for the same table and one round of food is never charged.",
+          "A table leaves and nobody can find its bill, because it was written on a slip in someone's pocket.",
+          "The cashier has to walk to the floor to check which tables are still eating.",
+          "An unpaid bill is cleared by mistake when the cashier starts a new order."
+        ],
+        "solvedLine": "ZAP POS keeps one running bill per table and shows every table's state on every counter.",
+        "featuresTitle": "How the table map works",
+        "features": [
+          {
+            "icon": "grid",
+            "title": "Your tables, as buttons",
+            "text": "A manager adds each table once with its name, like T1, T2 or Family 3. The table map shows them all in order, green for free and amber for busy."
+          },
+          {
+            "icon": "receipt",
+            "title": "Tap to open",
+            "text": "A free table starts a new dine-in bill for it. A busy table opens its running bill, so the waiter can add the next round or the cashier can take payment."
+          },
+          {
+            "icon": "monitor",
+            "title": "Seen on every counter",
+            "text": "A busy table shows its order number and which counter opened it, on every counter in the restaurant, so nobody starts a second bill for it."
+          },
+          {
+            "icon": "lock",
+            "title": "One bill per table",
+            "text": "The main PC allows only one open bill per table. If a second counter tries, it gets the table's existing bill instead."
+          },
+          {
+            "icon": "printer",
+            "title": "Kitchen tickets",
+            "text": "Send the order and each kitchen station prints only its own items. Items added later print as ADD-ON to the same order number."
+          },
+          {
+            "icon": "wifiOff",
+            "title": "Internet down",
+            "text": "Tables, bills and kitchen tickets run on your shop network, so the table map keeps working when the internet drops. The cloud catches up later."
+          }
+        ],
+        "faqTitle": "Table map questions",
+        "faq": [
+          {
+            "q": "Do shops without tables see the table map?",
+            "a": "No. The Tables and Delivery buttons appear on the counter only after you add tables. A kiryana store or pharmacy keeps the simple billing screen."
+          },
+          {
+            "q": "Can two counters open the same table?",
+            "a": "Not while the main PC is on: it keeps one open bill per table, and every counter shows the table as busy with its order number. If the main PC is off and two counters still open the same table, both bills are kept, nothing is lost, and the clash is recorded for the manager to check."
+          },
+          {
+            "q": "What happens to a table's bill if the cashier goes to another screen?",
+            "a": "Nothing. Leaving an unpaid bill never cancels it, because the table may still be eating. It stays open and comes back through the table map or the Held list. Cancelling is a separate step, and after the kitchen has the order it needs a manager's PIN and a reason."
+          },
+          {
+            "q": "Does the table map work when the main PC is off?",
+            "a": "Yes, for new tables. A counter can open a table and bill it on its own, with a counter number like C2-07, and sends it to the main PC when it is back. A table bill that was opened on the main PC before it went off waits for the main PC to come back. Keep the main PC on a UPS."
+          },
+          {
+            "q": "Can a table bill be paid by card at a lower tax?",
+            "a": "Yes, if your province charges less tax for card, wallet or QR payments. Turn on tax by payment method in Settings, and the cashier picks the payment method before the bill is final. See [restaurant POS](/restaurant-pos) for the Punjab rates."
+          }
+        ],
+        "ctaTitle": "Want to see your tables on the map?",
+        "ctaText": "Book a free demo and we'll add your tables and kitchen stations and run a test order from table to kitchen to bill.",
+        "published": "2026-12-10",
+        "shortAnswer": "ZAP POS shows a restaurant's tables as a map of buttons: green for free, amber for a table with a running bill, showing its order number and the counter that opened it. A free table starts a dine-in bill, a busy one opens its bill. The main PC keeps one open bill per table, unpaid bills are never cancelled by leaving the screen, and it all runs on the shop network, so it keeps working when the internet drops.",
+        "article": [
+          {
+            "h": "Setting up your tables",
+            "p": [
+              "A manager or the owner opens Manage staff, items and tables on the counter and adds each table by its name. Use the names your staff already say out loud: T1 to T20, Family 1, Roof 4, Cabin 2. You add them once; every counter gets the list by itself.",
+              "As soon as the restaurant has tables, the counter shows the Tables and Delivery buttons and the Send button for kitchen tickets. A shop with no tables never sees them, so the same software stays simple for a bakery counter or a takeaway-only shop."
+            ]
+          },
+          {
+            "h": "A table from start to finish",
+            "p": [
+              "A customer sits at T7. The waiter taps Tables, sees T7 in green and taps it. A new dine-in bill opens for T7. The waiter adds the karahi, naan and drinks and presses Send: each kitchen station prints its own ticket with the table number and order number on it. On every counter, T7 now shows in amber with that order number.",
+              "Twenty minutes later the table asks for two more naan. The waiter taps T7 again, the same bill opens, the naan is added and sent, and the tandoor gets an ADD-ON ticket for the same order. When the family asks for the bill, the cashier taps T7, picks how they are paying, takes the money and prints the receipt. T7 turns green again.",
+              "Takeaway and delivery orders use the same screen without a table. A delivery bill needs the customer's phone number, so the rider and the shop can call back."
+            ]
+          },
+          {
+            "h": "No table billed twice, no bill lost",
+            "p": [
+              "The two most common table mistakes are a second bill for a table that already has one, and a bill that disappears. ZAP POS stops both. The main PC keeps one open bill per table: when a second counter taps a busy table, it opens the existing bill instead of a new one.",
+              "A running bill is never cancelled because someone moved to another screen. It stays open until it is paid or cancelled on purpose, and cancelling food the kitchen already has needs a manager's PIN and a reason. The bill, the cancel and who approved it stay on record, and the owner sees them in the daily control report."
+            ]
+          },
+          {
+            "h": "When the internet or the main PC goes off",
+            "p": [
+              "The table map, bills, receipts and kitchen tickets all run on the restaurant's own network. When the internet drops during load shedding, the floor keeps working exactly as before; the owner's phone app and the cloud catch up when it is back.",
+              "If the main PC itself goes off, for example its UPS runs out, each counter can still open tables and bill them on its own with counter numbers like C2-07. A table bill that was already open on the main PC waits for it, so keep the main PC on a UPS. Read more in [offline billing](/offline-billing)."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Table map par har table nazar aati hai: hari matlab khali, peeli matlab bill chal raha hai. Har table ka ek hi bill hota hai, aur internet band ho to bhi kaam chalta rehta hai.",
+          "ur": "ٹیبل میپ پر ہر ٹیبل نظر آتی ہے: ہری مطلب خالی، پیلی مطلب بل چل رہا ہے۔ ہر ٹیبل کا ایک ہی بل ہوتا ہے، اور انٹرنیٹ بند ہو تو بھی کام چلتا رہتا ہے۔"
+        },
+        "related": [
+          "restaurant-pos",
+          "kitchen-order-ticket-kot",
+          "multi-counter-pos",
+          "offline-billing",
+          "bakery-pos",
+          "pos-hardware"
+        ]
+      },
+      {
+        "slug": "cashier-roles-manager-approval",
+        "menu": "Staff roles & approvals",
+        "icon": "key",
+        "seoTitle": "Cashier Roles and Manager PIN Approvals | ZAP POS",
+        "seoDescription": "Owner, manager, cashier and waiter roles in ZAP POS, and the actions that need a manager's PIN: refunds, big discounts, voids after the kitchen, pay-outs.",
+        "kicker": "For owners who can't watch every counter",
+        "title": "Every staff member has a PIN,",
+        "titleHighlight": "risky steps need a manager.",
+        "description": "In ZAP POS everyone logs in with their own 4-digit PIN as owner, manager, cashier or waiter. A cashier bills freely, but refunds, big discounts, removing food the kitchen has, cash taken out of the drawer and a large cash difference need a manager's PIN, and every one is kept on record.",
+        "stats": [
+          {
+            "value": "4 roles",
+            "label": "owner, manager, cashier, waiter"
+          },
+          {
+            "value": "5%",
+            "label": "default discount limit for a cashier alone"
+          },
+          {
+            "value": "Rs 500",
+            "label": "default cash difference before a manager must close the shift"
+          },
+          {
+            "value": "Once",
+            "label": "each approval is used for one action only"
+          }
+        ],
+        "problemsTitle": "Where money leaks at the counter",
+        "problems": [
+          "Everyone uses one shared login, so nobody knows who gave that discount.",
+          "A cooked dish is taken off a paid table's bill and the cash goes into a pocket.",
+          "A refund is made on an old bill that the customer never brought back.",
+          "Cash is taken from the drawer \"for the supplier\" with no record.",
+          "A price is typed as 8500 instead of 850, or 85 instead of 850, and nobody notices."
+        ],
+        "solvedLine": "ZAP POS ties every action to a person, and puts a manager's PIN in front of the risky ones.",
+        "featuresTitle": "Roles and approvals in ZAP POS",
+        "features": [
+          {
+            "icon": "user",
+            "title": "Own PIN for everyone",
+            "text": "Each person logs in with their own 4-digit PIN. Every bill, discount, reprint and drawer opening records who did it."
+          },
+          {
+            "icon": "users",
+            "title": "Four roles",
+            "text": "Owner, manager, cashier and waiter. Owners and managers manage staff, items and tables; the shop's rules, like the discount limit, are the owner's alone."
+          },
+          {
+            "icon": "key",
+            "title": "Manager PIN for risky steps",
+            "text": "Refunds, discounts above the limit, removing food the kitchen already has, cancelling such an order, cash pay-outs and big price changes ask for a manager's PIN."
+          },
+          {
+            "icon": "lock",
+            "title": "Can't be faked",
+            "text": "The approval is made by the main PC only after it checks the manager's PIN. It is good for one action, once, and expires in 2 minutes."
+          },
+          {
+            "icon": "drawer",
+            "title": "Cash drawer",
+            "text": "Opening the drawer without a sale needs a reason and is logged per cashier. Taking cash out needs a manager and a reason, and is counted in the shift's expected cash."
+          },
+          {
+            "icon": "chart",
+            "title": "Daily control report",
+            "text": "Each morning the owner sees voids, cancels, reprints, no-sale openings, discounts, price changes, refunds and cash differences, with names."
+          }
+        ],
+        "faqTitle": "Roles and approval questions",
+        "faq": [
+          {
+            "q": "Which actions need a manager's PIN in ZAP POS?",
+            "a": "A refund on a bill, a discount above the cashier's limit (5% by default, set by the owner), removing an item or cancelling an order after the kitchen has it, taking cash out of the drawer (pay-out), a price change of more than 50%, and closing a shift whose cash is off by more than the limit (Rs 500 by default, set by the owner). Each needs a reason or is logged with one."
+          },
+          {
+            "q": "Can a cashier approve their own refund?",
+            "a": "No. The approval is made by the main PC only after a manager's or owner's PIN is checked, and it works for that one refund only. The refund, the reason, the cashier and the approving manager all stay on record, and the original bill is never edited."
+          },
+          {
+            "q": "Are manager PINs saved on the counters?",
+            "a": "No. Counters keep only cashier and waiter logins, so those staff can still log in and bill when the main PC is off. Manager and owner PINs are checked by the main PC only, so steps that need a manager wait for it."
+          },
+          {
+            "q": "What happens when a staff member leaves?",
+            "a": "Switch their login off once and it stops working on every counter at once. Their old bills and actions stay on record under their name."
+          },
+          {
+            "q": "Can I hide costs and profit from staff?",
+            "a": "Yes. The owner can hide cost prices from everyone except the owner, and can keep the earnings screens on the main PC only, so counters don't show the day's takings."
+          }
+        ],
+        "ctaTitle": "Want to see an approval in action?",
+        "ctaText": "Book a free demo and we'll set up your staff and show a refund and a big discount asking for the manager's PIN.",
+        "published": "2026-12-10",
+        "shortAnswer": "ZAP POS has four roles: owner, manager, cashier and waiter, each logging in with their own 4-digit PIN. Cashiers bill on their own, but refunds, discounts above the owner's limit (5% by default), removing food the kitchen already has, cash pay-outs, price changes over 50% and a shift that is short or over by more than the limit (Rs 500 by default) need a manager's PIN. The main PC makes each approval only after checking the PIN, for one action, once, and the owner sees all of it in the daily control report.",
+        "article": [
+          {
+            "h": "Why every person needs their own login",
+            "p": [
+              "Many shops run the POS on one shared password, often the owner's. Then every discount, cancelled bill and reprint looks like it was done by the same person, and when cash is short at night nobody can say what happened.",
+              "In ZAP POS each person has their own 4-digit PIN. The counter records who made each bill, who gave each discount, who opened the drawer and who reprinted a receipt. A reprinted receipt is counted, so an old bill can't quietly be used again. When someone leaves, the owner switches their login off and it stops on every counter at once."
+            ]
+          },
+          {
+            "h": "What each role can do",
+            "p": [
+              "Cashiers and waiters take orders and bill customers. They can give a small discount on their own, up to the limit the owner sets (5% unless you change it), and remove an item that was scanned by mistake before the kitchen has it.",
+              "Managers can do everything a cashier can, and also add staff, items, prices and tables, and approve the risky steps below with their PIN. The owner has a manager's powers plus the shop's rules: tax settings, rounding, the discount limit, the cash difference limit, hiding cost prices from staff and keeping earnings on the main PC only. The owner and managers can also sign in with an email and password; cashiers and waiters use their PIN only."
+            ]
+          },
+          {
+            "h": "The steps that need a manager's PIN",
+            "p": [
+              "ZAP POS asks for a manager's PIN, on the spot, at the points where money usually leaks: a refund on a bill (it gets its own credit note number and the bill is never edited), a discount above the cashier's limit, removing food or cancelling an order after the kitchen has it, taking cash out of the drawer, a price change of more than 50% (usually a typing mistake like 8500 for 850), and closing a shift whose counted cash is off by more than the limit.",
+              "Most of these also need a reason, like \"wrong size\" or \"paid the milk supplier\". The manager doesn't have to share their PIN with the cashier: they type it on the counter's PIN pad themselves.",
+              "The approval itself is made by the main PC, after it checks the manager's PIN. It is tied to that one action, can be used once and expires in 2 minutes. A counter can't claim \"the manager said yes\" on its own, and manager PINs are never saved on the counters."
+            ]
+          },
+          {
+            "h": "Checking it every morning",
+            "p": [
+              "Rules only help if someone looks. The daily control report puts yesterday's voids, cancelled bills, reprints, drawer openings without a sale, discounts, price changes, refunds and each shift's cash difference on one screen, with the cashier's and the approving manager's names.",
+              "Read it with your morning tea. One cashier with many cancels, or the same manager approving every refund on one shift, stands out within a few days. For the counting side, see [closing the day](/daily-cash-closing-shop)."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Har bande ka apna PIN hota hai. Refund, bari discount, kitchen ke baad item hatana aur drawer se paisa nikalna manager ke PIN ke baghair nahi hota, aur sab record mein rehta hai.",
+          "ur": "ہر بندے کا اپنا PIN ہوتا ہے۔ ریفنڈ، بڑی ڈسکاؤنٹ، کچن کے بعد آئٹم ہٹانا اور دراز سے پیسہ نکالنا منیجر کے PIN کے بغیر نہیں ہوتا، اور سب ریکارڈ میں رہتا ہے۔"
+        },
+        "related": [
+          "daily-cash-closing-shop",
+          "multi-counter-pos",
+          "kitchen-order-ticket-kot",
+          "restaurant-pos",
+          "supermarket-pos",
+          "offline-billing"
         ]
       },
       {

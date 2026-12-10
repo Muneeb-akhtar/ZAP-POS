@@ -6,6 +6,13 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-10: Two new pages (weekly SEO): table map and staff roles & approvals
+- `/restaurant-table-management` (feature page, targets "restaurant table management" / table map POS): green free / amber busy tables with order number and counter, one open bill per table, unpaid bills never cancelled by leaving the screen, takeaway and delivery, kitchen ADD-ON tickets, what happens when the internet or the main PC is off (a table bill opened on the main PC waits for it). Checked against desktop `Dialogs.cs` (TableMap, Add table), `MainWindow.xaml.cs` (NewDineIn_Click), migrations 0001 (`orders_one_open_per_table`), 0005 (`table_conflicts`) and ARCHITECTURE. No floor-plan drawing, bill split or table move claimed (the app has none)
+- `/cashier-roles-manager-approval` (feature page, targets "POS user roles" / manager approval): owner, manager, cashier, waiter with own 4-digit PIN (0035); manager PIN for refunds, discounts above the owner's limit (default 5%), voids/cancels after the kitchen, pay-outs, price changes over 50%, shift difference over the limit (default Rs 500); approvals made by the main PC, once, 2-minute expiry; manager PINs never cached; daily control report; hide costs / earnings (0028, 0029). Checked against migrations 0001, 0002, 0004, 0024, 0035, SECURITY.md, real-world-problems.md and `SettingsView.cs`
+- Skipped from the topic list: sizes and colours (already covered in depth by `clothing-store-pos` and `shoe-store-pos`); restaurant tax (PRA/SRB/KPRA) settings, because current Sindh and KP restaurant rates could not be confirmed from an official page this run (news reports conflict on Sindh's card rate); Punjab is already on `restaurant-pos`
+- Linked from: `restaurant-pos`, `kitchen-order-ticket-kot` (table map), `daily-cash-closing-shop`, `multi-counter-pos` (roles); footer ZAP POS group gets "Table map" and "Staff roles & approvals". Sitemap 72 → 74
+- File: `src/zappos-web/src/content/landing-content.json`
+
 ## 2026-12-09: billing-software-pakistan gets an article
 - Page had features and 4 FAQs but no article. Added 5 sections (what billing software does, what to check, FBR, by shop type, Roman Urdu), 3 FAQs, new seoTitle. Links to POS kya hai, offline billing, FBR pages, shop-type pages and plans. Facts only from existing site text (no competitor prices).
 - Files: `src/zappos-web/src/content/landing-content.json` (pages).
