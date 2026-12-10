@@ -1160,6 +1160,18 @@
             "href": "/cashier-roles-manager-approval"
           },
           {
+            "label": "Purchases & suppliers",
+            "href": "/purchase-management-software"
+          },
+          {
+            "label": "Shop expenses",
+            "href": "/expense-tracking-software"
+          },
+          {
+            "label": "Sales reports",
+            "href": "/pos-sales-reports"
+          },
+          {
             "label": "Owner app",
             "href": "/pos-mobile-app"
           },
@@ -1372,6 +1384,10 @@
       {
         "title": "Guides",
         "links": [
+          {
+            "label": "All guides",
+            "href": "/pos-guides"
+          },
           {
             "label": "Choosing a POS",
             "href": "/best-pos-software-pakistan"
@@ -5057,6 +5073,7 @@
           "ur": "پوس خریدنے سے پہلے دس سوال پوچھیں: انٹرنیٹ بند ہو تو کیا ہوتا ہے، ایف بی آر کے لیے تیار ہے یا نہیں، اور مدد کون دیتا ہے۔"
         },
         "related": [
+          "pos-guides",
           "cloud-pos-vs-offline-pos",
           "zap-pos-vs-oscar-pos",
           "zap-pos-vs-moneypex",
@@ -7100,6 +7117,7 @@
           "ur": "پوس کا مطلب پوائنٹ آف سیل ہے، یعنی جہاں گاہک پیسے دیتا ہے۔ پوس سافٹ ویئر کاؤنٹر پر بل بناتا ہے اور اسٹاک کا حساب رکھتا ہے۔"
         },
         "related": [
+          "pos-guides",
           "best-pos-software-pakistan",
           "pos-vs-register-excel",
           "pos-hardware",
@@ -7257,6 +7275,7 @@
           "ur": "اکثر دکانیں وہ اسٹاک کھو دیتی ہیں جو نظر نہیں آتا۔ یہ گائیڈ دکان میں اسٹاک گننے کا سادہ طریقہ بتاتی ہے۔"
         },
         "related": [
+          "purchase-management-software",
           "inventory-software-pakistan",
           "barcode-system-for-your-shop",
           "supermarket-pos",
@@ -7362,6 +7381,7 @@
           "ur": "اچھا انوینٹری سافٹ ویئر ہر بل پر اسٹاک کم کرے، سپلائر کا بل درج کرنے پر اسٹاک بڑھائے، کم اسٹاک پر خبر دے، اور انٹرنیٹ بند ہو تو بھی چلتا رہے۔"
         },
         "related": [
+          "purchase-management-software",
           "how-to-count-stock-in-a-shop",
           "barcode-system-for-your-shop",
           "kiryana-store-pos",
@@ -7464,6 +7484,7 @@
           "ur": "ہر رات شفٹ بند کریں، دراز کا کیش گنیں، رپورٹ سے ملائیں اور کینسل بل اور ڈسکاؤنٹ دیکھیں۔ فرق ہو تو اسی دن لکھ لیں۔"
         },
         "related": [
+          "expense-tracking-software",
           "cashier-roles-manager-approval",
           "how-to-count-stock-in-a-shop",
           "best-pos-software-pakistan",
@@ -7690,11 +7711,142 @@
         "ctaTitle": "Hisab khud likhwana chahte hain?",
         "ctaText": "Free demo book karein, hum aap ke products ke saath ZAP POS dikhayenge.",
         "related": [
+          "expense-tracking-software",
           "pos-software-kya-hai",
           "pos-software-sawal-jawab",
           "daily-cash-closing-shop",
           "how-to-count-stock-in-a-shop",
           "kiryana-store-pos"
+        ]
+      },
+      {
+        "slug": "pos-guides",
+        "menu": "All guides",
+        "icon": "layers",
+        "seoTitle": "POS Guides for Pakistani Shops: FBR, Stock, Cash | ZAP POS",
+        "seoDescription": "All ZAP POS guides in one place: FBR POS rules, choosing and pricing a POS, stock counting, cash closing, features, Roman Urdu guides and comparisons.",
+        "kicker": "Guides",
+        "title": "Every guide in one place,",
+        "titleHighlight": "for Pakistani shops.",
+        "description": "Plain-language guides on FBR's POS rules, choosing a POS, running the counter and the stock, and how ZAP POS works, plus Roman Urdu guides and side-by-side comparisons.",
+        "faqTitle": "About these guides",
+        "faq": [
+          {
+            "q": "Who writes these guides?",
+            "a": "The ZAP POS team in Lahore. Tax and FBR guides name their sources, official pages wherever possible; comparison pages use each company's own public pages and say when something is not stated."
+          },
+          {
+            "q": "Are the FBR guides legal advice?",
+            "a": "No. They explain the published rules in plain words. For your own case, check with FBR or a tax adviser."
+          },
+          {
+            "q": "How often are they updated?",
+            "a": "When a rule, a price or a feature changes. Guides show the date they were published and, when changed, the date they were updated."
+          },
+          {
+            "q": "Is there a guide in Urdu?",
+            "a": "Yes. Every page has a short Urdu summary, and the Roman Urdu guides cover POS basics, keeping the shop's accounts, and common questions."
+          }
+        ],
+        "ctaTitle": "Rather see it than read it?",
+        "ctaText": "Book a free demo and we'll show ZAP POS on your own items.",
+        "published": "2026-12-11",
+        "shortAnswer": "This page lists every ZAP POS guide: FBR and tax rules, choosing a POS and what it costs, running the counter, stock and cash, how each ZAP POS feature works, Roman Urdu guides, and comparisons with other POS software.",
+        "article": [
+          {
+            "h": "FBR and tax",
+            "p": [
+              "How FBR's POS rules work, step by step, with sources named on each page.",
+              "[FBR POS guide](/fbr-pos-integration-guide): Tier-1 retailers and other persons notified by FBR must connect their POS to FBR through a licensed integrator.",
+              "[Get an FBR POS ID](/fbr-pos-id-registration): To get an FBR POS ID, first register for sales tax on Iris and get your STRN.",
+              "[Verify an FBR invoice](/fbr-invoice-verification): To verify an FBR POS invoice, open FBR's Tax Asaan app, go to the FBR POS menu, tap Verify Invoice, then scan the QR code on the receipt or type the…",
+              "[Tier-1 retailers](/tier-1-retailer-fbr): Under section 2(43A) of the Sales Tax Act 1990, as amended by the Finance Act 2026, a Tier-1 retailer is one that is part of a national or…",
+              "[Sales tax calculator](/sales-tax-calculator): The standard federal sales tax rate on goods in Pakistan is 18%.",
+              "[FBR invoicing](/fbr-invoicing): An FBR POS invoice is a sales receipt that carries an invoice number issued by FBR and a QR code."
+            ]
+          },
+          {
+            "h": "Choosing a POS",
+            "p": [
+              "What POS software is, what it costs in Pakistan, and how to compare.",
+              "[What is a POS?](/what-is-pos-software): POS software is the program at your counter that bills customers, records payments and updates stock in one step.",
+              "[Choosing a POS](/best-pos-software-pakistan): The best POS for a Pakistani shop keeps billing when the internet drops, reports to FBR or PRA if you are required to, works with standard printers…",
+              "[POS software price](/pos-software-price-pakistan): Published monthly prices for POS software in Pakistan start at about Rs 1,000 and go up to around Rs 9,000 per shop or branch, with custom pricing…",
+              "[POS vs register & Excel](/pos-vs-register-excel): A register is cheap but gets slow and error-prone as a shop grows.",
+              "[Cloud vs offline POS](/cloud-pos-vs-offline-pos): A cloud-only POS keeps your data online and is easy to reach from anywhere, but billing depends on the internet.",
+              "[Billing software](/billing-software-pakistan): Billing software makes the bill at the counter, takes the payment, prints the receipt and updates stock.",
+              "[Retail shop POS](/retail-pos-software-pakistan): A retail POS in Pakistan should bill from barcodes, track stock and purchases, handle returns, give each cashier a login, print FBR receipts if you…",
+              "[Inventory software](/inventory-software-pakistan): Good inventory software for a small business in Pakistan takes stock off at the moment of every sale, adds it when you enter a supplier's bill, warns…"
+            ]
+          },
+          {
+            "h": "Running the shop",
+            "p": [
+              "Day-to-day guides for counters, stock and cash.",
+              "[Closing the day](/daily-cash-closing-shop): At closing, count the cash in the drawer, compare it with what the sales report says it should be, then check cancelled bills, returns and discounts,…",
+              "[Stock counting guide](/how-to-count-stock-in-a-shop): Record every purchase and return, count one section of the shop at a time instead of everything at once, compare the count with the system, and…",
+              "[Barcode set-up guide](/barcode-system-for-your-shop): Use the manufacturer's barcode where a product has one.",
+              "[Billing in load shedding](/billing-during-load-shedding): Load shedding causes two problems that need two fixes.",
+              "[Printers & scanners](/pos-hardware): ZAP POS works with standard thermal receipt printers, USB barcode scanners, cash drawers and label printers sold across Pakistan."
+            ]
+          },
+          {
+            "h": "ZAP POS features",
+            "p": [
+              "How each part of ZAP POS works.",
+              "[Purchases & suppliers](/purchase-management-software): In ZAP POS a supplier bill is entered once: pick the supplier, add the items with quantity, cost, discount and an optional expiry date, and save.",
+              "[Shop expenses](/expense-tracking-software): ZAP POS records every shop expense in one list: rent, bills, salaries, transport, repairs and supplier payments, each with a category, payment…",
+              "[Sales reports & profit](/pos-sales-reports): ZAP POS reports are made from every bill: sales after returns, cost of goods sold (from the cost on the day of each sale), gross profit, expenses and…",
+              "[Staff roles & approvals](/cashier-roles-manager-approval): ZAP POS has four roles: owner, manager, cashier and waiter, each logging in with their own 4-digit PIN.",
+              "[Table map](/restaurant-table-management): ZAP POS shows a restaurant's tables as a map of buttons: green for free, amber for a table with a running bill, showing its order number and the…",
+              "[Kitchen tickets (KOT)](/kitchen-order-ticket-kot): In ZAP POS each product belongs to a kitchen station, and each station has its own network printer.",
+              "[Offline billing](/offline-billing): ZAP POS never needs the internet to make a bill.",
+              "[Branches](/multi-branch-pos): Each branch runs ZAP POS on its own main PC, so a problem in one branch, or a dead internet line, never stops the others.",
+              "[Stock transfer](/branch-stock-transfer): A manager picks the other branch and the products, and ZAP POS takes the stock off the shelf at once and prints a numbered slip that travels with the…"
+            ]
+          },
+          {
+            "h": "Roman Urdu guides",
+            "p": [
+              "Wohi baatein, Roman Urdu mein.",
+              "[POS software kya hai?](/pos-software-kya-hai): POS software counter par bill banata hai, paisay darj karta hai aur stock apne aap update karta hai.",
+              "[Dukan ka hisab](/dukan-ka-hisab-kaise-rakhein): Dukan ka hisab rakhne ke liye roz chhe cheezein likhein: har bill ki sale, din ke aakhir mein cash ka hisab, udhaar (khata), maal ki khareed aur…",
+              "[Sawal jawab (Roman Urdu)](/pos-software-sawal-jawab): ZAP POS Pakistan ki dukaanon ke liye POS software hai."
+            ]
+          },
+          {
+            "h": "ZAP POS compared",
+            "p": [
+              "Side-by-side comparisons with other POS software, from each company's own public pages, dated and with sources.",
+              "[ZAP POS vs Oscar POS](/zap-pos-vs-oscar-pos): Oscar POS is a cloud platform marketed as free to start, with FBR reporting and multi-branch control.",
+              "[ZAP POS vs Moneypex](/zap-pos-vs-moneypex): Moneypex lists offline and online modes, multi-store support, FBR integration and a retail plan from PKR 2,500 a month, plus pre-loaded medicines for…",
+              "[ZAP POS vs OneClickPOS](/zap-pos-vs-oneclickpos): OneClickPOS says it has served shops since 2018, offers FBR integration and an Urdu interface, and its pages describe it both as cloud-based and as…",
+              "[ZAP POS vs TransactFlow](/zap-pos-vs-transactflow): TransactFlow says it works 100% offline with FBR compliance, lists plans from PKR 1,500 a month, and offers expiry and batch tracking for pharmacies.",
+              "[ZAP POS vs Loyverse](/zap-pos-vs-loyverse): Loyverse is a free-to-start POS app for phones and tablets, with paid add-ons for staff management and advanced inventory.",
+              "[ZAP POS vs Square POS](/zap-pos-vs-square): Square's POS app is free in most countries, but its card payments work only in a short list of countries that does not include Pakistan.",
+              "[ZAP POS vs Shopify POS](/zap-pos-vs-shopify-pos): Shopify POS comes with a Shopify plan: POS Lite is included, and POS Pro costs US$89 a month per location, billed in US dollars.",
+              "[ZAP POS vs CloudPOS](/zap-pos-vs-cloudpos): CloudPOS (cloudpos.pk) sells yearly plans from PKR 25,000 plus a setup fee, and lists offline billing, FBR integration and the mobile app as add-ons…",
+              "[ZAP POS vs Nosh](/zap-pos-vs-nosh): Nosh is a cloud-based restaurant POS with a kitchen display, online ordering website, delivery riders and foodpanda on its Pro plan, from Rs 1,999 a…",
+              "[ZAP POS vs Candela RMS](/zap-pos-vs-candela-rms): Candela RMS, by LumenSoft Technologies of Lahore, is a long-established POS and inventory system for retail, with size-and-colour features for…",
+              "[ZAP POS vs Corn POS](/zap-pos-vs-corn-pos): Corn POS is a cloud-based point of sale from Pakistan, focused on restaurants and also used by retail, with tablet order booking, recipe management,…",
+              "[ZAP POS vs Hulm POS](/zap-pos-vs-hulm): Hulm POS is cloud-based POS software from Pakistan with editions for retail, pharmacies and restaurants, FBR-integrated invoices, multi-branch and…",
+              "[ZAP POS vs Foodnerd](/zap-pos-vs-foodnerd): Foodnerd (POS Orderdock) is a cloud-based restaurant POS for Pakistan and Saudi Arabia with online order management, multi-language support and FBR…",
+              "[ZAP POS vs CISePOS](/zap-pos-vs-cisepos): CISePOS is a cloud-based POS for single and multi-store retail and restaurants, with a CISePOS Dashboard app for iPhone and iPad; a directory lists…"
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "ZAP POS ki sari guides ek jagah: FBR ke qanoon, POS kaise chunein, stock aur cash ka hisab, aur Roman Urdu guides.",
+          "ur": "زیپ پی او ایس کی ساری گائیڈز ایک جگہ: ایف بی آر کے قانون، پی او ایس کیسے چنیں، اسٹاک اور کیش کا حساب، اور رومن اردو گائیڈز۔"
+        },
+        "related": [
+          "best-pos-software-pakistan",
+          "fbr-pos-integration-guide",
+          "what-is-pos-software",
+          "daily-cash-closing-shop",
+          "pos-software-kya-hai",
+          "pos-software-price-pakistan"
         ]
       },
       {
@@ -8263,6 +8415,7 @@
           "ur": "ہر برانچ اپنے مین پی سی پر چلتی ہے، اس لیے ایک برانچ کا مسئلہ یا انٹرنیٹ بند ہونا باقی برانچوں کو نہیں روکتا۔ مالک سب برانچیں ایک جگہ دیکھتا ہے۔"
         },
         "related": [
+          "pos-sales-reports",
           "branch-stock-transfer",
           "multi-counter-pos",
           "clothing-store-pos",
@@ -8661,6 +8814,427 @@
         ]
       },
       {
+        "slug": "purchase-management-software",
+        "menu": "Purchases & suppliers",
+        "icon": "cart",
+        "seoTitle": "Purchase and Supplier Management Software | ZAP POS",
+        "seoDescription": "Enter supplier bills in ZAP POS: stock goes up, cost prices update, and each supplier's book shows what you owe and what you paid. Made for Pakistani shops.",
+        "kicker": "For shops that buy from many suppliers",
+        "title": "Every supplier bill entered once,",
+        "titleHighlight": "stock and accounts right.",
+        "description": "Type or scan the items on a supplier's bill into ZAP POS. Stock goes up, cost prices update, and the bill and what you paid go into that supplier's book, so you always know how much you owe and to whom.",
+        "stats": [
+          {
+            "value": "1 entry",
+            "label": "adds stock, updates cost and the supplier's book"
+          },
+          {
+            "value": "Expiry",
+            "label": "date on each line, kept with the bill"
+          },
+          {
+            "value": "Balance",
+            "label": "what you owe each supplier, always up to date"
+          },
+          {
+            "value": "Void",
+            "label": "a wrong bill is reversed, never deleted"
+          }
+        ],
+        "problemsTitle": "What goes wrong with supplier bills on paper",
+        "problems": [
+          "Stock arrives but nobody updates the register, so the shelf and the records never match.",
+          "The supplier says you owe Rs 85,000 and your diary says Rs 60,000.",
+          "Cost prices are from last year, so you can't tell which products still make money.",
+          "A bill is entered twice and the stock jumps by double."
+        ],
+        "solvedLine": "In ZAP POS one supplier bill updates the stock, the cost price and the supplier's book together.",
+        "featuresTitle": "What you can do in Purchases",
+        "features": [
+          {
+            "icon": "receipt",
+            "title": "Enter a supplier bill",
+            "text": "Pick the supplier, type the bill number and date, then scan or search each item and enter the quantity, cost and any discount."
+          },
+          {
+            "icon": "box",
+            "title": "Stock goes up at once",
+            "text": "Saving the bill adds the items to stock and sets their cost price, so the next sale already uses the new cost."
+          },
+          {
+            "icon": "calendar",
+            "title": "Expiry on each line",
+            "text": "Each line can carry the expiry date printed on the stock, so the bill shows which batch expires when."
+          },
+          {
+            "icon": "tag",
+            "title": "New sale price",
+            "text": "If the new stock needs a new selling price, enter it on the same line. A very big jump is refused there and changed in Inventory with a manager's OK, which catches typing mistakes."
+          },
+          {
+            "icon": "users",
+            "title": "Supplier books",
+            "text": "Every bill and every payment goes into that supplier's book. The balance shows \"You owe\" or \"Settled\" at a glance."
+          },
+          {
+            "icon": "phone",
+            "title": "On the owner app",
+            "text": "The owner sees suppliers with their balances, their books and recent purchases on the phone, for every branch."
+          }
+        ],
+        "faqTitle": "Purchase and supplier questions",
+        "faq": [
+          {
+            "q": "Can I add a product that isn't in ZAP POS yet while entering a bill?",
+            "a": "Yes. Press New product on the purchase screen, give it a name, unit and price, and it is added to Inventory and to the bill together."
+          },
+          {
+            "q": "How do I pay a supplier part of the bill?",
+            "a": "Type the amount paid now when you save the bill, and how you paid: cash, bank transfer or cheque, JazzCash or EasyPaisa. The rest stays in the supplier's book as what you owe. Later payments are recorded against the same book."
+          },
+          {
+            "q": "What if I enter a supplier bill by mistake?",
+            "a": "Void it with a reason. The stock comes back off, the bill comes off the supplier's book, and the bill stays in the list marked as voided, with who did it. Nothing is deleted."
+          },
+          {
+            "q": "Does it work for items sold by weight?",
+            "a": "Yes. Items can be bought in kilograms, grams, litres or millilitres, for example a sack of sugar or rice sold loose."
+          },
+          {
+            "q": "Can staff see cost prices?",
+            "a": "Only if the owner allows it. With Hide costs switched on, only the owner sees cost prices and profit."
+          }
+        ],
+        "ctaTitle": "Want to enter your next supplier bill in ZAP POS?",
+        "ctaText": "Book a free demo and bring a real supplier bill. We'll enter it with you and show the stock and the supplier's book update.",
+        "published": "2026-12-11",
+        "shortAnswer": "In ZAP POS a supplier bill is entered once: pick the supplier, add the items with quantity, cost, discount and an optional expiry date, and save. Stock goes up, cost prices update, and the bill and the amount paid go into that supplier's book, which always shows how much you owe. A wrong bill is voided with a reason, never deleted.",
+        "article": [
+          {
+            "h": "Entering a supplier bill, step by step",
+            "p": [
+              "Open Purchases and press new purchase. Pick the supplier from the list, or press New supplier if this is the first bill from them. Type the supplier's bill or invoice number and the date the goods arrived.",
+              "Then add the items. Scan the barcode on each carton or search by name, and enter the quantity and the cost per unit. A line can carry a discount percentage, a new selling price and an expiry date. Under the lines, add any discount on the whole bill and the tax, and ZAP POS works out the grand total.",
+              "Finally, type what you paid now and how: cash, bank transfer or cheque, JazzCash or EasyPaisa. Save, and the stock, cost prices and the supplier's book all change together."
+            ]
+          },
+          {
+            "h": "Why the cost price matters",
+            "p": [
+              "Every sale line in ZAP POS records the product's cost on the day it was sold. When you enter a supplier bill, the cost price updates, so profit in the reports follows what you really paid, not an old guess. That is how the [sales reports](/pos-sales-reports) can show gross and net profit you can trust.",
+              "If the new stock should sell at a new price, change it on the purchase line. A change of more than half (like 8500 typed for 850) is refused on the purchase; it is made in Inventory, where it needs a manager's approval, so a typing mistake doesn't reach the counter."
+            ]
+          },
+          {
+            "h": "Supplier books: what you owe, at a glance",
+            "p": [
+              "Each supplier has a book (ledger) in ZAP POS. A supplier bill adds to what you owe; a payment takes it down. The balance shows \"You owe\" or \"Settled\", and the book lists each bill and payment with the date, method, reference and who entered it. Entries are never changed: a mistake is corrected with a new entry, so the history stays honest.",
+              "When you pay a supplier later, record it from their book or from Expenses as a payment to a supplier. If the cash comes from a counter's drawer, the shift's expected cash goes down by the same amount, so the day's [cash closing](/daily-cash-closing-shop) still matches."
+            ]
+          },
+          {
+            "h": "Mistakes and returns",
+            "p": [
+              "A bill entered by mistake is voided with a reason. ZAP POS takes the stock back off and the bill off the supplier's book, and keeps the bill in the list marked voided, with the name of the person who did it. Nothing is ever deleted, so the owner can always see what happened.",
+              "Suppliers and their balances can be saved as an Excel file, and the owner sees suppliers, their books and the last year of purchases in the [owner app](/pos-mobile-app)."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Supplier ka bill ek dafa ZAP POS mein darj karein: stock barh jata hai, cost price update hoti hai, aur supplier ke khaate mein likha jata hai ke aap ne kitna dena hai.",
+          "ur": "سپلائر کا بل ایک دفعہ زیپ پی او ایس میں درج کریں: اسٹاک بڑھ جاتا ہے، کاسٹ پرائس اپڈیٹ ہوتی ہے، اور سپلائر کے کھاتے میں لکھا جاتا ہے کہ آپ نے کتنا دینا ہے۔"
+        },
+        "related": [
+          "inventory-software-pakistan",
+          "expense-tracking-software",
+          "pos-sales-reports",
+          "how-to-count-stock-in-a-shop",
+          "pharmacy-pos",
+          "pos-mobile-app"
+        ]
+      },
+      {
+        "slug": "expense-tracking-software",
+        "menu": "Shop expenses",
+        "icon": "drawer",
+        "seoTitle": "Shop Expense Tracking: Rent, Bills, Salaries | ZAP POS",
+        "seoDescription": "Record shop expenses in ZAP POS: rent, electricity, salaries and supplier payments, with receipt photos and monthly repeats, and see them against your sales.",
+        "kicker": "For owners who want to know where the money went",
+        "title": "Every rupee that goes out,",
+        "titleHighlight": "written down once.",
+        "description": "Rent, electricity, salaries, transport, repairs and supplier payments all go into Expenses in ZAP POS. Add a photo of the receipt, set the rent to repeat every month, and see expenses next to sales and profit.",
+        "stats": [
+          {
+            "value": "Photo",
+            "label": "of the receipt on each expense"
+          },
+          {
+            "value": "Monthly",
+            "label": "repeats for rent and fixed bills"
+          },
+          {
+            "value": "Salary",
+            "label": "recorded on the employee's own book"
+          },
+          {
+            "value": "Voided",
+            "label": "mistakes stay on record, never deleted"
+          }
+        ],
+        "problemsTitle": "Why shop expenses get lost",
+        "problems": [
+          "Cash is taken from the drawer for the electricity bill and nobody writes it down.",
+          "At month end the profit looks good, but the rent and salaries were never counted.",
+          "Receipts are kept in a drawer and can't be found when the owner asks.",
+          "An expense is quietly removed from the register."
+        ],
+        "solvedLine": "ZAP POS puts every expense in one list, with who recorded it, and shows it next to the sales.",
+        "featuresTitle": "What you can do in Expenses",
+        "features": [
+          {
+            "icon": "receipt",
+            "title": "Record an expense",
+            "text": "Pick a category such as Rent, Bills, Salary, Transport, Shop supplies, Cleaning, Staff food or Repairs, then the amount, how it was paid and a note."
+          },
+          {
+            "icon": "scan",
+            "title": "Receipt photo",
+            "text": "Attach a photo of the bill or receipt, so the owner can check it later without searching paper."
+          },
+          {
+            "icon": "calendar",
+            "title": "Monthly repeats",
+            "text": "Set rent or a fixed bill to repeat on a day of the month, then record it with one press. It is never recorded twice for the same month."
+          },
+          {
+            "icon": "users",
+            "title": "Salaries",
+            "text": "Pay an employee as a payroll expense. The salary owed and the amount paid go on that employee's own book."
+          },
+          {
+            "icon": "drawer",
+            "title": "Cash from the drawer",
+            "text": "An expense paid from a counter's drawer lowers that shift's expected cash, so the day-end count still matches."
+          },
+          {
+            "icon": "chart",
+            "title": "Against your sales",
+            "text": "Expenses appear in the reports next to sales and gross profit, so you see the net profit for any period."
+          }
+        ],
+        "faqTitle": "Expense questions",
+        "faq": [
+          {
+            "q": "Which payment methods can I record an expense with?",
+            "a": "Cash, bank transfer or cheque, JazzCash and EasyPaisa. Cash can come from a counter's drawer, and then it is counted in that shift's expected cash."
+          },
+          {
+            "q": "Can someone delete an expense?",
+            "a": "No. A wrong expense is voided with a reason. It stays in the list marked VOIDED with the person's name, and if the cash had come from a drawer whose shift is still open, a matching amount is put back in that shift's count."
+          },
+          {
+            "q": "How do recurring expenses work?",
+            "a": "Add a recurring expense with its amount, category and the day of the month (1 to 28). Each month press Record, and it is entered once for that month. Pressing it again does not enter it twice."
+          },
+          {
+            "q": "Can I see where the money went in a month?",
+            "a": "Yes. The reports show expenses by category for any dates you pick, next to sales, gross profit and net profit, and you can save them as an Excel file."
+          },
+          {
+            "q": "Are supplier payments part of expenses?",
+            "a": "Expenses shows every rupee going out: shop costs, salaries and supplier payments. A supplier payment also comes off what you owe in that supplier's book."
+          }
+        ],
+        "ctaTitle": "Want to see your real profit after expenses?",
+        "ctaText": "Book a free demo and we'll enter your rent and bills once, then show your sales, expenses and net profit on one screen.",
+        "published": "2026-12-11",
+        "shortAnswer": "ZAP POS records every shop expense in one list: rent, bills, salaries, transport, repairs and supplier payments, each with a category, payment method, an optional receipt photo and who entered it. Rent and fixed bills can repeat monthly, salaries go on the employee's book, cash paid from a drawer is counted in that shift, and the reports show expenses against sales and profit. Mistakes are voided, never deleted.",
+        "article": [
+          {
+            "h": "Recording an expense",
+            "p": [
+              "Open Expenses and press Add expense. Pick a category (Bills, Rent, Salary, Transport, Shop supplies, Cleaning, Staff food, Repairs or Other), type the amount and the details, for example \"K-Electric bill November\", and choose how it was paid: cash, bank transfer or cheque, JazzCash or EasyPaisa. A bill or receipt number can go in the note.",
+              "Take a photo of the receipt and attach it. Months later, when the owner asks what a Rs 14,000 repair was, the photo is right there with the expense."
+            ]
+          },
+          {
+            "h": "Rent, bills and salaries every month",
+            "p": [
+              "Fixed costs come back every month, so set them up once as recurring expenses: the amount, the category and the day of the month. When the day comes, press Record this month. ZAP POS enters it once for that month and never twice, even if someone presses it again.",
+              "Salaries are paid as payroll. Pick the employee (added once under Parties), and the salary owed and the amount paid go on that employee's own book, so advances and pending pay are clear."
+            ]
+          },
+          {
+            "h": "Cash from the drawer stays counted",
+            "p": [
+              "In many shops the electricity bill or the delivery boy's fuel is paid from the counter's cash. In ZAP POS, an expense paid from a counter's drawer lowers that shift's expected cash by the same amount. At day end the cashier's count still matches, and the owner sees exactly where the cash went. Read more in [closing the day](/daily-cash-closing-shop).",
+              "A wrong expense is voided with a reason, not deleted. It stays in the list marked VOIDED with the name of the person who did it. If the cash had come from a drawer whose shift is still open, the same amount is added back to that shift."
+            ]
+          },
+          {
+            "h": "Expenses next to sales and profit",
+            "p": [
+              "Profit without expenses is only half the story. The [sales reports](/pos-sales-reports) in ZAP POS show sales, the cost of goods sold, gross profit, expenses and net profit for any dates you pick, plus a breakdown of where the money went by category and a day-by-day chart of sales against expenses.",
+              "Save the figures as an Excel file for your accountant, or keep the [dukan ka hisab](/dukan-ka-hisab-kaise-rakhein) in one place instead of a diary and a calculator."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Kiraya, bijli ka bill, tankhwah aur supplier ki payment: har kharcha ZAP POS mein ek jagah likha jata hai, receipt ki photo ke saath, aur sales ke saath nazar aata hai.",
+          "ur": "کرایہ، بجلی کا بل، تنخواہ اور سپلائر کی ادائیگی: ہر خرچہ زیپ پی او ایس میں ایک جگہ لکھا جاتا ہے، رسید کی تصویر کے ساتھ، اور سیلز کے ساتھ نظر آتا ہے۔"
+        },
+        "related": [
+          "pos-sales-reports",
+          "purchase-management-software",
+          "daily-cash-closing-shop",
+          "dukan-ka-hisab-kaise-rakhein",
+          "cashier-roles-manager-approval",
+          "pos-vs-register-excel"
+        ]
+      },
+      {
+        "slug": "pos-sales-reports",
+        "menu": "Sales reports & profit",
+        "icon": "chart",
+        "seoTitle": "POS Sales Reports and Profit for Shops | ZAP POS",
+        "seoDescription": "ZAP POS reports: sales after returns, cost of goods, gross and net profit, best sellers, busiest hours, payment methods and shift reports, saved to Excel.",
+        "kicker": "For owners who want numbers, not guesses",
+        "title": "Know what you sold,",
+        "titleHighlight": "and what you kept.",
+        "description": "ZAP POS turns every bill into reports: sales after returns, cost of goods, gross and net profit, best sellers, busiest hours, how customers paid, and each cashier's shift. Pick any dates and save them as an Excel file.",
+        "stats": [
+          {
+            "value": "Net profit",
+            "label": "after cost of goods and expenses"
+          },
+          {
+            "value": "Best sellers",
+            "label": "and sales by category"
+          },
+          {
+            "value": "Per hour",
+            "label": "busiest hours of the day"
+          },
+          {
+            "value": "Excel",
+            "label": "save any report for your accountant"
+          }
+        ],
+        "problemsTitle": "What owners can't answer without reports",
+        "problems": [
+          "Sales were good this month, but was there any profit after rent and salaries?",
+          "Which 10 products bring most of the money, and which just sit on the shelf?",
+          "How much came by card, JazzCash and EasyPaisa, and how much in cash?",
+          "Why was the drawer short on Tuesday evening?"
+        ],
+        "solvedLine": "ZAP POS answers each of these from the bills themselves, for any dates you pick.",
+        "featuresTitle": "The reports in ZAP POS",
+        "features": [
+          {
+            "icon": "chart",
+            "title": "Business analytics",
+            "text": "Sales, returns, gross revenue, cost of goods sold, gross profit, expenses and net profit, with \"out of every Rs 100 you sold\" how much you kept."
+          },
+          {
+            "icon": "star",
+            "title": "Best sellers",
+            "text": "Your top products by amount and quantity, and sales by category, for any period."
+          },
+          {
+            "icon": "card",
+            "title": "How customers paid",
+            "text": "Sales split by cash, card, bank transfer, JazzCash and EasyPaisa."
+          },
+          {
+            "icon": "calendar",
+            "title": "Busiest hours",
+            "text": "Bills per hour of the day, so you know when to put more staff on the counter."
+          },
+          {
+            "icon": "drawer",
+            "title": "Shift reports",
+            "text": "Each cashier's shift: sales by payment method, refunds, cash put in and taken out, drawer openings, expected and counted cash."
+          },
+          {
+            "icon": "download",
+            "title": "Save as Excel",
+            "text": "Save the business figures, the bills list or the parties list as an Excel file in one press."
+          }
+        ],
+        "faqTitle": "Report questions",
+        "faq": [
+          {
+            "q": "How does ZAP POS work out profit?",
+            "a": "Each sale line keeps the product's cost price on the day it was sold, so gross profit is sales after returns minus the real cost of what was sold. Net profit then takes off the expenses you recorded for the same dates."
+          },
+          {
+            "q": "Can cashiers see the profit?",
+            "a": "Not if you don't want them to. The owner can hide cost prices and profit from everyone else, and can lock the business figures so they open only on the main PC."
+          },
+          {
+            "q": "Can I see the reports on my phone?",
+            "a": "Yes. The owner app shows each branch's sales today, top items and low stock, and opens and closes shifts. The full analytics screen is on the shop's PC."
+          },
+          {
+            "q": "Can I find one old bill?",
+            "a": "Yes. The sales list searches by bill number, cashier, customer or counter, and filters by date, payment method, status and shift. A bill printed again is marked DUPLICATE."
+          },
+          {
+            "q": "Do the reports need the internet?",
+            "a": "No. Reports are made from the bills on your own main PC, so they work when the internet is down. The owner app updates when the internet is back."
+          }
+        ],
+        "ctaTitle": "Want to see your shop's numbers?",
+        "ctaText": "Book a free demo and we'll show the reports on demo bills, then on your own items once you start.",
+        "published": "2026-12-11",
+        "shortAnswer": "ZAP POS reports are made from every bill: sales after returns, cost of goods sold (from the cost on the day of each sale), gross profit, expenses and net profit, plus best sellers, sales by category and payment method, bills per hour and each cashier's shift report with expected and counted cash. Pick any dates, save to Excel, and hide costs and profit from staff if you want.",
+        "article": [
+          {
+            "h": "Profit you can trust",
+            "p": [
+              "Many shops see sales but guess profit. ZAP POS records the product's cost price on every sale line at the moment it is sold. When the cost changes with a new [supplier bill](/purchase-management-software), old sales keep their old cost and new sales use the new one. So the cost of goods sold, and the gross profit, follow what you really paid.",
+              "Take away the [expenses](/expense-tracking-software) you recorded for the same dates (rent, bills, salaries) and you get net profit. The analytics screen also says, in plain words, how much you kept out of every Rs 100 you sold."
+            ]
+          },
+          {
+            "h": "What sells, and when",
+            "p": [
+              "Best sellers lists your top products by amount and quantity for any period, and sales by category shows which part of the shop earns most. Use it to reorder the right stock and to drop what doesn't move.",
+              "Bills per hour shows your busiest hours. If most bills come between 7 and 10 in the evening, that's when a second counter and a second cashier pay for themselves. How customers paid splits sales by cash, card, bank transfer, JazzCash and EasyPaisa, which also matters where the [tax depends on the payment method](/restaurant-pos)."
+            ]
+          },
+          {
+            "h": "Shift reports and the cash drawer",
+            "p": [
+              "Every cashier works in a shift. The shift report shows sales by payment method, refunds, cash put in and taken out, drawer openings without a sale, the cash that should be in the drawer and the cash counted. A difference above the owner's limit needs a manager to close the shift. See [closing the day](/daily-cash-closing-shop).",
+              "The sales list finds any bill by number, cashier, customer or counter, filters by status (completed, partly refunded, refunded, cancelled, open), and saves the bills shown as an Excel file. Cancelled bills, removed items and refunds have their own list with who did it and who approved it."
+            ]
+          },
+          {
+            "h": "Keeping the numbers private",
+            "p": [
+              "Not everyone at the counter needs to know your margins. The owner can switch on Hide costs, so only the owner sees cost prices and profit, and can lock the business figures so they open only on the main PC.",
+              "On the phone, the [owner app](/pos-mobile-app) shows every branch's sales today, the top items and low stock, so you can check the shop without calling it."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "ZAP POS har bill se report banata hai: kitni sale hui, maal ki cost, kharche nikal kar asal munafa, sab se zyada bikne wali cheezein, aur har cashier ki shift ka hisab.",
+          "ur": "زیپ پی او ایس ہر بل سے رپورٹ بناتا ہے: کتنی سیل ہوئی، مال کی لاگت، خرچے نکال کر اصل منافع، سب سے زیادہ بکنے والی چیزیں، اور ہر کیشیئر کی شفٹ کا حساب۔"
+        },
+        "related": [
+          "expense-tracking-software",
+          "purchase-management-software",
+          "daily-cash-closing-shop",
+          "pos-mobile-app",
+          "cashier-roles-manager-approval",
+          "multi-branch-pos"
+        ]
+      },
+      {
         "slug": "cashier-roles-manager-approval",
         "menu": "Staff roles & approvals",
         "icon": "key",
@@ -8919,6 +9493,7 @@
         "ctaTitle": "Want to see your shop from your phone?",
         "ctaText": "Book a free demo and we will set up ZAP POS and the owner app with you.",
         "related": [
+          "pos-sales-reports",
           "multi-branch-pos",
           "how-it-works",
           "branch-stock-transfer",
