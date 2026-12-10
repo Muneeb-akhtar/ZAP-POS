@@ -5205,12 +5205,12 @@
             "label": "counters per branch on Brand, no per-user fee"
           },
           {
-            "value": "7 days",
-            "label": "free trial, no card"
+            "value": "Rs 0",
+            "label": "setup fee, FBR integration included, 7-day free trial"
           }
         ],
         "shortLabel": "Short answer",
-        "shortAnswer": "Published monthly prices for POS software in Pakistan start at about Rs 1,000 and go up to around Rs 9,000 per shop or branch, with custom pricing for big chains. The real cost also depends on one-time setup fees, charges per user or counter, extra branches, FBR integration and hardware. Always ask for the full yearly total for your number of counters and branches. ZAP POS costs Rs 2,499 a month billed yearly (Rs 3,499 month to month) for one shop and one counter, or Rs 6,999 a month per branch billed yearly (Rs 8,999 month to month) with unlimited counters.",
+        "shortAnswer": "Published monthly prices for POS software in Pakistan start at about Rs 1,000 and go up to around Rs 9,000 per shop or branch, with custom pricing for big chains. The real cost also depends on one-time setup fees, charges per user or counter, extra branches, FBR integration and hardware. Always ask for the full yearly total for your number of counters and branches. ZAP POS costs Rs 2,499 a month billed yearly (Rs 3,499 month to month) for one shop and one counter, or Rs 6,999 a month per branch billed yearly (Rs 8,999 month to month) with unlimited counters, no setup fee and FBR integration included.",
         "urdu": {
           "title": "Mukhtasar jawab",
           "roman": "Pakistan mein POS software ki qeemat aam tor par Rs 1,000 se Rs 9,000 mahana fi dukaan ya branch hai. Lekin setup fee, har user ya counter ki fee, FBR aur hardware alag ho sakte hain, is liye poore saal ka total zaroor poochein.",
@@ -5263,8 +5263,8 @@
               "Per user: some systems charge for each login (Amanat POS lists its prices per user; Moneypex lists Rs 2,500 a month per extra user). ZAP POS is not priced per user: a Brand branch has unlimited counters and cashier logins.",
               "Per counter or terminal: Moneypex lists Rs 500 per terminal. ZAP POS Dukaan is one counter; when you need more, Brand covers as many counters as the branch needs for one price.",
               "Per extra branch: Moneypex lists Rs 18,000 per additional branch. ZAP POS Brand is priced per branch, at the same Rs 6,999 a month billed yearly for each.",
-              "Onboarding or setup: Nosh lists a one-time Rs 5,000 to Rs 15,000 depending on the plan. Ask every company whether setup is charged.",
-              "FBR integration: Moneypex lists Rs 2,000 for it. Ask each company whether FBR is included; FBR's own Rs 1 service fee per bill is separate from any vendor charge.",
+              "Onboarding or setup: Nosh lists a one-time Rs 5,000 to Rs 15,000 depending on the plan. ZAP POS charges no setup fee; we set up the shop with you over WhatsApp.",
+              "FBR integration: Moneypex lists Rs 2,000 for it. In ZAP POS, FBR integration is included in the price. FBR's own Rs 1 service fee per bill is separate and goes on the bill, as with any system.",
               "Backup: ask whether your data is backed up and where. ZAP POS Dukaan includes a daily cloud backup.",
               "Dollar prices: international systems often charge in US dollars, so the rupee cost moves with the exchange rate. ZAP POS is priced in rupees.",
               "Hardware lock-in: some systems want their own printers. ZAP POS works with standard thermal receipt printers, USB barcode scanners, cash drawers and label printers you can buy anywhere; see [POS hardware](/pos-hardware).",
@@ -5312,11 +5312,11 @@
           },
           {
             "q": "Is FBR integration included in the price?",
-            "a": "It depends on the company. Some include it and some charge a monthly add-on for it. Ask before you buy."
+            "a": "It depends on the company. Some include it and some charge a monthly add-on for it. Ask before you buy. In ZAP POS it is included, with no extra charge."
           },
           {
             "q": "How much does ZAP POS cost?",
-            "a": "Dukaan is Rs 2,499 a month (billed yearly) for one shop and one counter. Brand is Rs 6,999 a month per branch (billed yearly) with unlimited counters. Enterprise is custom for 4 or more branches. Every plan has a free trial."
+            "a": "Dukaan is Rs 2,499 a month (billed yearly) for one shop and one counter. Brand is Rs 6,999 a month per branch (billed yearly) with unlimited counters. Enterprise is custom for 4 or more branches. There is no setup fee, FBR integration is included, and every plan has a 7-day free trial."
           },
           {
             "q": "Should I pay monthly or yearly?",
@@ -6733,7 +6733,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 2,499 a month (1 shop, 1 counter). Brand Rs 6,999 a month per branch. Both billed yearly, unlimited counters. Enterprise custom. Free trial.",
+              "a": "Dukaan Rs 2,499 a month (1 shop, 1 counter). Brand Rs 6,999 a month per branch. Both billed yearly, unlimited counters. Enterprise custom. No setup fee, FBR integration included.",
               "b": "From PKR 2,500 a month per user (1 user, 1 branch) on its Starter plan. Its home page says no setup fee; a directory listing says optional data migration is PKR 10,000 and training PKR 5,000."
             },
             {
