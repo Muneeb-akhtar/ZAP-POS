@@ -16,6 +16,11 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 - `pos-software-price-pakistan` (position 27.5 for "pos software price in pakistan"; also "pos charges in pakistan", "pos fee"): new title "POS Software Price & Charges...", new section separating software price, FBR's Rs 1 service fee and bank card-machine commission, a Roman Urdu compare section, 2 FAQs, link from the Nosh line to the Nosh comparison.
 - Files: `src/zappos-web/src/content/landing-content.json` (pages).
 
+## 2026-12-11: Hulm page aims at "Hulm POS alternative", trial facts fixed
+- Owner: win the searches where shops compare with Hulm POS. `zap-pos-vs-hulm` gets seoTitle "Hulm POS Alternative: ZAP POS vs Hulm, Price and Offline", a new description and a first FAQ "What is a good alternative to Hulm POS in Pakistan?" (only real ZAP POS features). Hulm's trial is now 90 days everywhere (its home page, read again 11 Dec, stored copy of 10 Dec); the old "14-day" in the short answer and on `best-pos-software-pakistan` is gone. ZAP POS trial stays 7 days (owner confirmed). Nothing negative or unconfirmed is said about Hulm.
+- Linked from 4 more pages: `pos-software-price-pakistan`, `cloud-pos-vs-offline-pos`, `retail-pos-software-pakistan`, `pos-software-karachi` (Hulm is Karachi-based and has a Karachi page).
+- File: `src/zappos-web/src/content/landing-content.json`.
+
 ## 2026-12-11: review markup on the home page only
 - The home page's JSON-LD (with the four customer reviews and the 5-star `aggregateRating`) was copied into every inner page, but the reviews are shown only on the home page. Google wants review markup only where visitors can read the reviews. The pre-render now gives inner pages the same block with `aggregateRating` and `review` removed; Organization, WebSite, SoftwareApplication (with prices) and VideoObject stay, and each page's own WebPage/BreadcrumbList/Article/FAQPage is unchanged. Checked after build: home has the reviews, 0 of 73 inner pages do.
 - Files: `src/zappos-web/scripts/prerender.mjs`, `docs/ARCHITECTURE.md` (§7 SEO: the old "no prices, ratings or reviews" line was out of date), `CLAUDE.md`.
