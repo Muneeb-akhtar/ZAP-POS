@@ -6608,8 +6608,8 @@
         "slug": "zap-pos-vs-hulm",
         "menu": "ZAP POS vs Hulm POS",
         "icon": "receipt",
-        "seoTitle": "ZAP POS vs Hulm POS: Honest Comparison (2026)",
-        "seoDescription": "ZAP POS and Hulm POS compared on how they run, offline billing, FBR, branches and price, from public pages checked on 4 Dec 2026.",
+        "seoTitle": "ZAP POS vs Hulm POS: Price, Offline Billing, FBR (2026)",
+        "seoDescription": "Hulm POS vs ZAP POS compared on price per user vs per shop, cloud vs installed, offline billing, FBR invoicing, branches and free trial, from public pages.",
         "kicker": "Comparison",
         "title": "ZAP POS vs Hulm POS,",
         "titleHighlight": "which fits your shop?",
@@ -6650,25 +6650,64 @@
             {
               "f": "Price",
               "a": "Dukaan Rs 2,499 a month (1 shop, 1 counter). Brand Rs 6,999 a month per branch. Both billed yearly, unlimited counters. Enterprise custom. Free trial.",
-              "b": "From PKR 2,500 a month per user, 14-day free trial. A directory listing says optional data migration is PKR 10,000 and training PKR 5,000."
+              "b": "From PKR 2,500 a month per user (1 user, 1 branch) on its Starter plan. Its home page says no setup fee; a directory listing says optional data migration is PKR 10,000 and training PKR 5,000."
+            },
+            {
+              "f": "Free trial",
+              "a": "7 days on every plan, no card.",
+              "b": "Its home page says 90 days with no credit card. Earlier we saw 14 days on a listing, so confirm the current length with Hulm."
+            },
+            {
+              "f": "Where the data lives",
+              "a": "On your own main PC in the shop, with a daily cloud backup and branch sync.",
+              "b": "In the cloud, according to its site."
             }
           ],
-          "note": "Checked on 4 December 2026 from hulmsolutions.com (home page) and its Slashdot listing. Where a page does not say, we write that it is not stated, not that it is missing. Confirm with each company before you decide."
+          "note": "Checked on 4 and 10 December 2026 from hulmsolutions.com (home page) and its Slashdot listing. Where a page does not say, we write that it is not stated, not that it is missing. Trials and prices change, so confirm with each company before you decide."
         },
         "published": "2026-12-04",
         "article": [
           {
             "h": "Per user or per shop?",
             "p": [
-              "The biggest difference is how the price grows. Hulm is priced per user, so a shop with four cashiers pays four times the starting price. ZAP POS is priced per shop on Dukaan and per branch on Brand, with unlimited counters on Brand, so adding cashiers does not change the bill.",
-              "Work out the yearly total for your real number of cashiers, counters and branches before you choose."
+              "The biggest difference is how the price grows. Hulm is priced per user, so a shop with four cashiers pays four times the starting price. ZAP POS is priced per shop on Dukaan and per branch on Brand, with unlimited counters and cashier logins on Brand, so adding cashiers does not change the bill.",
+              "With one cashier the two start at almost the same monthly price. The gap appears as you add cashiers, counters or branches. Count your real users before you compare. Prices are on our [plans page](/plans)."
+            ]
+          },
+          {
+            "h": "Cloud or installed on your PC?",
+            "p": [
+              "Hulm is a cloud system: your data lives online and you can open it from anywhere. Its site also lists offline billing with automatic sync when the internet returns.",
+              "ZAP POS is installed on your own Windows PCs. One main PC per branch holds the data and counters bill through it over the shop network, so the internet is never needed to make a bill. A power cut also turns off the PC, so keep it on a UPS. On the Brand plan the owner app shows each branch's sales on your phone. Read [cloud POS vs offline POS](/cloud-pos-vs-offline-pos) for the trade-offs."
+            ]
+          },
+          {
+            "h": "Free trial: Hulm is longer",
+            "p": [
+              "Hulm's home page offers a longer free trial than ours: 90 days, where ZAP POS gives 7 days. If you want a long, no-pressure test, that favours Hulm. If you want a quick answer, book a free demo and we will bill your own items with the router switched off."
+            ]
+          },
+          {
+            "h": "Who should pick which",
+            "p": [
+              "Hulm suits a business that wants a cloud system with separate retail, pharmacy and restaurant editions and a long trial. ZAP POS suits a shop, pharmacy, supermarket or restaurant that wants every counter billing from its own computers, FBR and PRA invoicing built in, and one price per shop or branch instead of per user. See [FBR invoicing](/fbr-invoicing) and [offline billing](/offline-billing)."
+            ]
+          },
+          {
+            "h": "ZAP POS aur Hulm POS mein farq (Roman Urdu)",
+            "p": [
+              "Hulm cloud POS hai aur qeemat per user hai. ZAP POS aapke apne PC par chalta hai aur qeemat per dukaan ya per branch hai, is liye cashier barhne se bill nahi barhta. Hulm ka free trial lamba hai, ZAP POS ka 7 din. Dono ko router band kar ke demo mein dekhein, phir faisla karein."
             ]
           }
         ],
         "faq": [
           {
             "q": "How much does Hulm POS cost?",
-            "a": "Its site says plans start from PKR 2,500 a month per user, with a 14-day free trial."
+            "a": "Its site says plans start from PKR 2,500 a month per user for 1 user and 1 branch, with no setup fee on its home page. ZAP POS Dukaan is Rs 2,499 a month billed yearly for one shop and one counter."
+          },
+          {
+            "q": "How long is Hulm POS's free trial?",
+            "a": "Its home page says 90 days with no credit card. A listing we saw earlier said 14 days, so confirm the current length with Hulm. ZAP POS has a 7-day free trial."
           },
           {
             "q": "Does Hulm POS work offline?",
@@ -6679,20 +6718,27 @@
             "a": "No. Dukaan is per shop (one counter) and Brand is per branch with unlimited counters and cashier logins."
           },
           {
+            "q": "Is Hulm POS cheaper than ZAP POS?",
+            "a": "For one user the starting prices are almost the same. Hulm is per user, so the price rises with each cashier; ZAP POS is per shop or branch. Count your cashiers, counters and branches and ask each company for its price."
+          },
+          {
             "q": "Which is better for a pharmacy?",
-            "a": "Both cover pharmacies. Compare expiry and batch handling in a demo, and the yearly total for your cashiers."
+            "a": "Both cover pharmacies. Compare expiry and batch handling in a demo, and the price for your number of cashiers."
           }
         ],
         "ctaTitle": "See ZAP POS with the router off",
         "ctaText": "Book a free demo and compare it with whatever you are using now.",
         "related": [
+          "cloud-pos-vs-offline-pos",
+          "fbr-invoicing",
+          "offline-billing",
           "pharmacy-pos",
           "zap-pos-vs-moneypex",
           "zap-pos-vs-oscar-pos",
           "pos-software-price-pakistan",
-          "multi-counter-pos",
           "plans"
-        ]
+        ],
+        "updated": "2026-12-11"
       },
       {
         "slug": "zap-pos-vs-foodnerd",

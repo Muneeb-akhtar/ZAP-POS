@@ -7,6 +7,11 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+
+## 2026-12-11: ZAP POS vs Hulm POS rewritten
+- Owner asked for a page that goes after Hulm POS. `zap-pos-vs-hulm` had a 75-word article and an out-of-date trial (14 days; Hulm's home page now says 90 days, kept as "confirm with Hulm"). New seoTitle/description, rows for free trial and where data lives, 4 article sections (per user vs per shop, cloud vs installed, trial length honestly, who should pick which), Roman Urdu, 6 FAQs, more links. Only Hulm's own published facts; no yearly totals.
+- Files: `src/zappos-web/src/content/landing-content.json` (pages).
+
 ## 2026-12-10: POS price guide targets "pos charges / pos fee / pos software price"
 - `pos-software-price-pakistan` (position 27.5 for "pos software price in pakistan"; also "pos charges in pakistan", "pos fee"): new title "POS Software Price & Charges...", new section separating software price, FBR's Rs 1 service fee and bank card-machine commission, a Roman Urdu compare section, 2 FAQs, link from the Nosh line to the Nosh comparison.
 - Files: `src/zappos-web/src/content/landing-content.json` (pages).
