@@ -2615,6 +2615,7 @@
             "text": "Each bill can go to FBR with its invoice number and QR code on the receipt."
           }
         ],
+        "showVideo": true,
         "faqTitle": "Pharmacy questions",
         "faq": [
           {
@@ -2721,6 +2722,7 @@
             "text": "Sales after 12 AM count for the next calendar day, so a late night stays out of the day before's report."
           }
         ],
+        "showVideo": true,
         "faqTitle": "Restaurant questions",
         "faq": [
           {
@@ -2885,6 +2887,7 @@
             "text": "If the main PC is off, counters keep billing and tell each other what they sold, so stock stays right."
           }
         ],
+        "showVideo": true,
         "faqTitle": "Supermarket questions",
         "faq": [
           {
@@ -2996,6 +2999,7 @@
             "text": "See today's sales, top products and profit in one place."
           }
         ],
+        "showVideo": true,
         "faqTitle": "Kiryana store questions",
         "faq": [
           {
@@ -3108,6 +3112,7 @@
             "text": "Billing works on your shop network and syncs later."
           }
         ],
+        "showVideo": true,
         "faqTitle": "Bakery questions",
         "faq": [
           {
@@ -3235,6 +3240,7 @@
             "text": "Scan a tag, or tap the product and pick the size and colour."
           }
         ],
+        "showVideo": true,
         "faqTitle": "Clothing shop questions",
         "faq": [
           {
@@ -3346,6 +3352,7 @@
             "text": "If the router goes off during load shedding (PC on UPS), the counter keeps billing and syncs later."
           }
         ],
+        "showVideo": true,
         "faqTitle": "Shoe shop questions",
         "faq": [
           {
@@ -3451,6 +3458,7 @@
             "text": "The counter keeps billing when the internet drops and syncs afterwards. A power cut still turns the PC off, so keep it on a UPS."
           }
         ],
+        "showVideo": true,
         "faqTitle": "Cosmetics shop questions",
         "faq": [
           {
@@ -3556,6 +3564,7 @@
             "text": "Sell something not in your list by typing a name and price."
           }
         ],
+        "showVideo": true,
         "faqTitle": "Mobile accessories shop questions",
         "faq": [
           {
@@ -3661,6 +3670,7 @@
             "text": "Each bill can go to FBR with its invoice number and QR code on the receipt."
           }
         ],
+        "showVideo": true,
         "faqTitle": "Hardware store questions",
         "faq": [
           {
@@ -3782,6 +3792,7 @@
             "text": "Sales, top products and cash drawer totals for every day."
           }
         ],
+        "showVideo": true,
         "faqTitle": "Billing questions",
         "faq": [
           {
@@ -3946,6 +3957,7 @@
             "text": "See the day's sales on your phone (Brand plan)."
           }
         ],
+        "showVideo": true,
         "faqTitle": "Retail POS questions",
         "faq": [
           {
@@ -6746,7 +6758,8 @@
           "pos-software-price-pakistan",
           "plans"
         ],
-        "updated": "2026-12-11"
+        "updated": "2026-12-11",
+        "showVideo": true
       },
       {
         "slug": "zap-pos-vs-foodnerd",

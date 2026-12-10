@@ -3,6 +3,7 @@ import { Kicker, Scribble, Squiggle, Barcode } from './Bits.jsx'
 import Pricing from './Pricing.jsx'
 import DownloadLink from './DownloadLink.jsx'
 import TaxCalculator from './TaxCalculator.jsx'
+import DemoVideo from './DemoVideo.jsx'
 import { FinalCta } from './Sections.jsx'
 import { sizeLabel } from '../lib/release.js'
 
@@ -79,7 +80,7 @@ const Head = ({ title, text }) => (
   <div className="ip-head"><h2>{title}</h2>{text && <p>{text}</p>}</div>
 )
 
-export default function InfoPage({ page, pages, pricing, finalCta, brand, links, release }) {
+export default function InfoPage({ page, pages, pricing, video, finalCta, brand, links, release }) {
   // Up to 6 other pages, starting after this one, so links are spread across the whole site.
   const at = pages.items.findIndex((p) => p.slug === page.slug)
   const pick = page.related?.map((slug) => pages.items.find((p) => p.slug === slug)).filter(Boolean)
@@ -185,6 +186,9 @@ export default function InfoPage({ page, pages, pricing, finalCta, brand, links,
           </div>
         </section>
       )}
+
+      {/* the same one-minute demo as the home page: the real app running, downloaded only when played */}
+      {page.showVideo && video && <DemoVideo data={video} links={links} />}
 
       {page.steps?.length > 0 && (
         <section className="ip-block">

@@ -67,6 +67,7 @@ const LABELS = {
   seoDescription: 'Google description (about 155 letters)',
   showPricing: 'Show the plans (Pricing section)',
   showDownload: 'Show the download box',
+  showVideo: 'Show the one-minute demo video (from Demo video)',
   solvedLine: 'Line under the problems',
   author: 'Name and role shown in the byline of guide pages and in Google structured data',
   calculator: 'Sales tax calculator (words, rates and the extra-tax percent; only on /sales-tax-calculator)',

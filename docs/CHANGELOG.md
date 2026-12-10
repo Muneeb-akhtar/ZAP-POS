@@ -16,6 +16,11 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 - `pos-software-price-pakistan` (position 27.5 for "pos software price in pakistan"; also "pos charges in pakistan", "pos fee"): new title "POS Software Price & Charges...", new section separating software price, FBR's Rs 1 service fee and bank card-machine commission, a Roman Urdu compare section, 2 FAQs, link from the Nosh line to the Nosh comparison.
 - Files: `src/zappos-web/src/content/landing-content.json` (pages).
 
+## 2026-12-11: demo video on shop-type pages
+- Owner: Hulm's retail page shows its software running (hero video, 8-screen slider, YouTube walkthrough); ours showed no real screens. New page switch `showVideo` puts the same one-minute demo as the home page (real ZAP POS screens; the mp4 downloads only when played, so pages stay light) after the features. On for 13 pages: retail, pharmacy, restaurant, supermarket, kiryana, bakery, clothing, shoe, cosmetics, mobile accessories, hardware, billing software and `zap-pos-vs-hulm`. The site-wide VideoObject now also matches what these pages show. Checked at 1366px and 390px, no sideways scroll.
+- Next (needs the owner): real screenshots of more screens for a screens slider; the one screenshot we have is a crop of the demo with food items.
+- Files: `src/components/InfoPage.jsx`, `src/App.jsx`, `src/admin/sections.js` (label), `src/content/landing-content.json`, `docs/ARCHITECTURE.md`.
+
 ## 2026-12-11: Hulm page aims at "Hulm POS alternative", trial facts fixed
 - Owner: win the searches where shops compare with Hulm POS. `zap-pos-vs-hulm` gets seoTitle "Hulm POS Alternative: ZAP POS vs Hulm, Price and Offline", a new description and a first FAQ "What is a good alternative to Hulm POS in Pakistan?" (only real ZAP POS features). Hulm's trial is now 90 days everywhere (its home page, read again 11 Dec, stored copy of 10 Dec); the old "14-day" in the short answer and on `best-pos-software-pakistan` is gone. ZAP POS trial stays 7 days (owner confirmed). Nothing negative or unconfirmed is said about Hulm.
 - Linked from 4 more pages: `pos-software-price-pakistan`, `cloud-pos-vs-offline-pos`, `retail-pos-software-pakistan`, `pos-software-karachi` (Hulm is Karachi-based and has a Karachi page).
