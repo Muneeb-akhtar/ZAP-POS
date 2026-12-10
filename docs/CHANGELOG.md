@@ -16,6 +16,10 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 - `pos-software-price-pakistan` (position 27.5 for "pos software price in pakistan"; also "pos charges in pakistan", "pos fee"): new title "POS Software Price & Charges...", new section separating software price, FBR's Rs 1 service fee and bank card-machine commission, a Roman Urdu compare section, 2 FAQs, link from the Nosh line to the Nosh comparison.
 - Files: `src/zappos-web/src/content/landing-content.json` (pages).
 
+## 2026-12-11: no setup fee, FBR included (owner confirmed)
+- Owner confirmed: ZAP POS charges no setup fee and FBR integration is included in the price. Added to `pos-software-price-pakistan` (hero receipt "Rs 0 setup fee", short answer, the onboarding and FBR lines of "Hidden costs to ask about", the two FAQs) and to the Price row of `zap-pos-vs-hulm`. FBR's own Rs 1 service fee per bill is still named as separate.
+- File: `src/zappos-web/src/content/landing-content.json`.
+
 ## 2026-12-11: price page shows our prices up front
 - Owner pointed at Mint POS's price guide (own price in the first box, a price ladder with its plan on the "best value" step, each hidden cost answered by its own product). Same ideas on `pos-software-price-pakistan`, honestly: hero receipt with Dukaan Rs 2,499 / Brand Rs 6,999 per branch (billed yearly, monthly prices beside them), unlimited counters on Brand, 7-day trial; ZAP prices added to the short answer; the plan cards (`showPricing`); four price-range cards built only from the published prices already on the page (read 4 Dec); "Why the cheapest price is often not the cheapest" became "Hidden costs to ask about", each published charge (per user, per terminal, per branch, onboarding, FBR, backup, dollar prices, hardware) with ZAP POS's answer where we know it. No ZAP claim on setup or FBR fees (not confirmed). Not copied: Mint's unverified "90% of shops" and estimated competitor prices. `updated` 2026-12-11.
 - File: `src/zappos-web/src/content/landing-content.json`.
