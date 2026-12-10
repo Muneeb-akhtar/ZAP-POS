@@ -5154,7 +5154,7 @@
         "slug": "pos-software-price-pakistan",
         "menu": "POS software price",
         "icon": "card",
-        "seoTitle": "POS Software Price in Pakistan (2026): Real PKR Prices",
+        "seoTitle": "POS Software Price & Charges in Pakistan (2026): Real PKR Prices",
         "seoDescription": "What POS software costs in Pakistan in 2026: real monthly prices from 7 systems, the extra fees to ask about (setup, users, branches, FBR) and how to compare.",
         "kicker": "Price guide · checked 4 Dec 2026",
         "title": "What POS software costs in Pakistan,",
@@ -5174,7 +5174,7 @@
             "p": [
               "These are the prices each company publishes, as we read them on 4 December 2026. Prices change often, so treat this as a starting point and confirm with the company.",
               "Tier3 POS: Rs 1,000 a month, with setup and FBR integration listed as free (tier3.pk).",
-              "Nosh (restaurants): Starter Rs 1,999 a month per branch for up to 5 team members, Growth Rs 4,999 a month per branch for up to 15, Pro on custom pricing. One-time onboarding of Rs 5,000, Rs 10,000 or Rs 15,000 depending on the plan; prices exclude taxes (noshpk.com/pricing).",
+              "Nosh (restaurants): Starter Rs 1,999 a month per branch for up to 5 team members, Growth Rs 4,999 a month per branch for up to 15, Pro on custom pricing. One-time onboarding of Rs 5,000, Rs 10,000 or Rs 15,000 depending on the plan; prices exclude taxes (noshpk.com/pricing). See the full [ZAP POS vs Nosh comparison](/zap-pos-vs-nosh).",
               "Mint POS: from Rs 2,499 a month, billed yearly (mintpos.pk).",
               "ZAP POS: Dukaan Rs 2,499 a month for one shop and one counter, Brand Rs 6,999 a month per branch (both billed yearly) with as many counters as you need, Enterprise custom for 4 or more branches. See [our plans](/plans).",
               "Amanat POS: Retail edition Rs 4,999 a month per user, Restaurant edition Rs 5,999 a month per user (as listed on GetApp).",
@@ -5197,12 +5197,25 @@
             ]
           },
           {
+            "h": "POS fee and POS charges: what people mean",
+            "p": [
+              "People search \"POS charges\" or \"POS fee\" for three different costs, and it helps to keep them apart. First, the software price: the monthly or yearly amount you pay the POS company, covered above. Second, the FBR service fee: while a bill is sent to FBR, FBR's Rs 1 service fee is added to the invoice; see [FBR invoicing](/fbr-invoicing). Third, your bank's card machine: a bank POS terminal for card payments has its own commission on each card sale, set by the bank, so ask your bank for it.",
+              "PRAL, FBR's technology arm, must provide FBR integration free of charge when a registered person asks. Private integrators and POS vendors may charge, which is why integration is on the list of questions to ask. Read [FBR POS integration](/fbr-pos-integration-guide) for the steps."
+            ]
+          },
+          {
             "h": "Questions to ask before you pay",
             "p": [
               "Does billing continue when the internet drops? Ask for a demo with the router switched off.",
               "What is the yearly total for my counters, users and branches, including setup and FBR?",
               "Is there a free trial, and what happens to my data if I stop paying?",
               "Who sets it up, and how do I reach support at 9 PM on a Saturday?"
+            ]
+          },
+          {
+            "h": "POS software ki qeemat kaise compare karein (Roman Urdu)",
+            "p": [
+              "Sirf mahana price na dekhein. Poochein: kitne counter aur user ke liye, setup fee kitni, FBR integration free hai ya nahi, aur extra branch ka kitna. Phir poore saal ka total likhwa kar lein. ZAP POS ki qeemat [plans page](/plans) par hai, aur har plan par free trial hai."
             ]
           }
         ],
@@ -5226,6 +5239,14 @@
           {
             "q": "Should I pay monthly or yearly?",
             "a": "Yearly is usually cheaper. ZAP POS Dukaan works out to about Rs 2,499 a month when paid yearly, and Brand to about Rs 6,999 a month per branch."
+          },
+          {
+            "q": "POS fee aur POS charges kya hote hain?",
+            "a": "Teen alag cheezein hain: POS software ki fee jo company ko jati hai, FBR ki Rs 1 service fee jo FBR se bill bhejte waqt lagti hai, aur bank ki card machine ka commission jo har card sale par bank leta hai. Har ek ko alag poochein."
+          },
+          {
+            "q": "Is the FBR POS integration fee extra?",
+            "a": "PRAL must provide FBR integration free of charge when asked. Private integrators and POS vendors may charge, so ask your vendor what is included. FBR's Rs 1 service fee per bill is separate from any vendor charge."
           }
         ],
         "ctaTitle": "Want the full yearly price for your shop?",
@@ -5237,7 +5258,8 @@
           "zap-pos-vs-moneypex",
           "zap-pos-vs-nosh",
           "fbr-invoicing"
-        ]
+        ],
+        "updated": "2026-12-10"
       },
       {
         "slug": "pos-vs-register-excel",

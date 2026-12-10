@@ -6,6 +6,11 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+
+## 2026-12-10: POS price guide targets "pos charges / pos fee / pos software price"
+- `pos-software-price-pakistan` (position 27.5 for "pos software price in pakistan"; also "pos charges in pakistan", "pos fee"): new title "POS Software Price & Charges...", new section separating software price, FBR's Rs 1 service fee and bank card-machine commission, a Roman Urdu compare section, 2 FAQs, link from the Nosh line to the Nosh comparison.
+- Files: `src/zappos-web/src/content/landing-content.json` (pages).
+
 ## 2026-12-10: Two new pages (weekly SEO): table map and staff roles & approvals
 - `/restaurant-table-management` (feature page, targets "restaurant table management" / table map POS): green free / amber busy tables with order number and counter, one open bill per table, unpaid bills never cancelled by leaving the screen, takeaway and delivery, kitchen ADD-ON tickets, what happens when the internet or the main PC is off (a table bill opened on the main PC waits for it). Checked against desktop `Dialogs.cs` (TableMap, Add table), `MainWindow.xaml.cs` (NewDineIn_Click), migrations 0001 (`orders_one_open_per_table`), 0005 (`table_conflicts`) and ARCHITECTURE. No floor-plan drawing, bill split or table move claimed (the app has none)
 - `/cashier-roles-manager-approval` (feature page, targets "POS user roles" / manager approval): owner, manager, cashier, waiter with own 4-digit PIN (0035); manager PIN for refunds, discounts above the owner's limit (default 5%), voids/cancels after the kitchen, pay-outs, price changes over 50%, shift difference over the limit (default Rs 500); approvals made by the main PC, once, 2-minute expiry; manager PINs never cached; daily control report; hide costs / earnings (0028, 0029). Checked against migrations 0001, 0002, 0004, 0024, 0035, SECURITY.md, real-world-problems.md and `SettingsView.cs`
