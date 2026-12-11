@@ -8,6 +8,10 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-12: one clear job for each FBR page
+- Search Console (Pakistan only, 28 days to 9 Dec): "fbr pos integration" 88.6, "fbr pos invoice" 68.9, "fbr pos invoicing system" 92.7; the two FBR pages were competing for the same words. `fbr-invoicing` is now the product page for "FBR integrated POS software" (the search Hulm targets with /fbr-integrated-pos-pakistan): new seoTitle/description, kicker and H1, short answer opens with "made by a licensed FBR integrator, integration included in the price" (owner confirmed 24 Nov and 11 Dec), new first FAQ on what is included. `fbr-pos-integration-guide` answers "how do I integrate": title shortened to 48 characters, short answer is now the steps in order, new FAQ "Which companies are licensed FBR integrators?" (PRAL, Haball, EY, WebDNAworks from the Circular already cited, plus ZAP POS; check FBR's current list), answering the autocomplete "fbr pos integration vendor list". Both `updated` 2026-12-12. The 9 Dec article additions were not yet in that export.
+- File: `src/zappos-web/src/content/landing-content.json`.
+
 ## 2026-12-11: shorter titles for 7 pages close to page 1
 - Search Console (22 Nov to 9 Dec 2026: 16 clicks, 953 impressions) showed 7 pages at average position 7 to 12 with 30 to 158 impressions and 0 or 1 click, and phone searches clicking far less than desktop (5 of 621 impressions vs 11 of 329). New seoTitle (all 55 characters or less, the search words first, so they show whole on phones) and seoDescription for `sales-tax-calculator`, `fbr-invoice-verification`, `pos-software-kya-hai`, `pos-software-price-pakistan`, `zap-pos-vs-loyverse` ("posloyverse" 40 impressions), `zap-pos-vs-square` ("is square available in pakistan"), `fbr-pos-id-registration`. Page text unchanged. Compare clicks with a fresh export in 3 to 4 weeks.
 - File: `src/zappos-web/src/content/landing-content.json`.

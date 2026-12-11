@@ -1515,11 +1515,11 @@
         "slug": "fbr-invoicing",
         "menu": "FBR invoicing",
         "icon": "receipt",
-        "seoTitle": "FBR POS Invoice System: Number, QR Code, Offline Bills | ZAP POS",
-        "seoDescription": "What an FBR POS invoice is, what it must show (FBR invoice number and QR code), how offline bills are sent to FBR, and how ZAP POS prints and reports every bill.",
-        "kicker": "FBR & PRA invoicing",
-        "title": "Every bill reported.",
-        "titleHighlight": "The queue keeps moving.",
+        "seoTitle": "FBR Integrated POS Software in Pakistan | ZAP POS",
+        "seoDescription": "ZAP POS is FBR integrated POS software from a licensed FBR integrator: FBR invoice number and QR code on every bill, offline bills sent later, no extra fee.",
+        "kicker": "FBR integrated POS",
+        "title": "FBR integrated POS software,",
+        "titleHighlight": "every bill reported.",
         "description": "ZAP POS sends each sale to FBR in its fiscal format, prints FBR's invoice number and QR code on the receipt, and charges the right sales tax for how the customer paid. If the internet drops, billing carries on and the bills are sent later.",
         "stats": [
           {
@@ -1603,6 +1603,10 @@
         "faqTitle": "FBR questions",
         "faq": [
           {
+            "q": "Is FBR integration included in the ZAP POS price?",
+            "a": "Yes. ZAP POS is an FBR-licensed integrator, the integration is included in the price and there is no setup fee. FBR's own Rs 1 service fee per bill is separate and is added to the bill while sending to FBR is on."
+          },
+          {
             "q": "What is an FBR POS invoice?",
             "a": "It is the customer receipt from a POS that is connected to FBR. The bill is reported to FBR, and the receipt shows FBR's invoice number and a QR code. ZAP POS prints both on every bill."
           },
@@ -1659,7 +1663,7 @@
           "width": 840,
           "height": 442
         },
-        "shortAnswer": "An FBR POS invoice is a sales receipt that carries an invoice number issued by FBR and a QR code. ZAP POS sends each bill to FBR in its fiscal format and prints that number and QR code on the receipt. If the internet drops, billing continues and the bills are sent later.",
+        "shortAnswer": "ZAP POS is FBR integrated POS software, made by a licensed FBR integrator, with the integration included in the price. An FBR POS invoice is a sales receipt that carries an invoice number issued by FBR and a QR code. ZAP POS sends each bill to FBR in its fiscal format and prints that number and QR code on the receipt. If the internet drops, billing continues and the bills are sent later.",
         "article": [
           {
             "h": "What is an FBR POS invoice?",
@@ -1683,13 +1687,13 @@
             ]
           }
         ],
-        "updated": "2026-12-09"
+        "updated": "2026-12-12"
       },
       {
         "slug": "fbr-pos-integration-guide",
         "menu": "FBR POS guide",
         "icon": "receipt",
-        "seoTitle": "FBR POS Integration in Pakistan: Steps, Cost and Rules (2026)",
+        "seoTitle": "FBR POS Integration: Steps, Cost and Rules (2026)",
         "seoDescription": "How to integrate your POS with FBR step by step: who must do it, the free PRAL option and licensed integrators, the FBR invoice number and QR code, offline bills and penalties.",
         "kicker": "Guide",
         "title": "FBR POS integration,",
@@ -1700,6 +1704,10 @@
           {
             "q": "How do I integrate my POS with FBR?",
             "a": "Register each point of sale with FBR, choose a licensed integrator (PRAL provides integration free of charge), connect your POS software, test a few bills, and go live so that each bill gets an FBR invoice number and QR code. Integrated persons must also display an Integrated with FBR sign. The steps are on this page."
+          },
+          {
+            "q": "Which companies are licensed FBR integrators?",
+            "a": "In Sales Tax Circular No. 1 of 2025, reported in April 2025, FBR named PRAL, Haball, EY and WebDNAworks and told businesses to pick an integrator on its digital invoicing portal. ZAP POS is also an FBR-licensed integrator. Others may have been licensed since, so check FBR's current list on the portal."
           },
           {
             "q": "Is FBR POS integration free?",
@@ -1733,7 +1741,7 @@
         "ctaTitle": "Want to see FBR-ready billing?",
         "ctaText": "Book a free demo and we'll show you how ZAP POS prints FBR invoice numbers and QR codes.",
         "published": "2026-11-24",
-        "shortAnswer": "Tier-1 retailers and other persons notified by FBR must connect their POS to FBR through a licensed integrator. You register each POS, pick an integrator (PRAL does it free of charge), and every bill then gets an FBR invoice number and QR code. Not integrating risks penalties and sealing of premises. Punjab has a separate system, PRA's e-IMS, for restaurants and similar businesses.",
+        "shortAnswer": "To integrate your POS with FBR: check whether you must (Tier-1 retailers and others FBR notifies), keep your NTN and STRN ready, register each counter for a POS ID, choose a licensed integrator (PRAL does it free of charge), connect your POS software and test a few bills. From then on every bill gets an FBR invoice number and QR code. Not integrating risks penalties and sealing of premises. Punjab has a separate system, PRA's e-IMS, for restaurants and similar businesses.",
         "article": [
           {
             "h": "Who has to integrate",
@@ -1838,7 +1846,7 @@
           "fbr-invoice-verification",
           "fbr-pos-id-registration"
         ],
-        "updated": "2026-12-09"
+        "updated": "2026-12-12"
       },
       {
         "slug": "sales-tax-calculator",
