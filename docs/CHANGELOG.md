@@ -8,6 +8,10 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-11: shorter titles for 7 pages close to page 1
+- Search Console (22 Nov to 9 Dec 2026: 16 clicks, 953 impressions) showed 7 pages at average position 7 to 12 with 30 to 158 impressions and 0 or 1 click, and phone searches clicking far less than desktop (5 of 621 impressions vs 11 of 329). New seoTitle (all 55 characters or less, the search words first, so they show whole on phones) and seoDescription for `sales-tax-calculator`, `fbr-invoice-verification`, `pos-software-kya-hai`, `pos-software-price-pakistan`, `zap-pos-vs-loyverse` ("posloyverse" 40 impressions), `zap-pos-vs-square` ("is square available in pakistan"), `fbr-pos-id-registration`. Page text unchanged. Compare clicks with a fresh export in 3 to 4 weeks.
+- File: `src/zappos-web/src/content/landing-content.json`.
+
 ## 2026-12-11: ZAP POS vs Hulm POS rewritten
 - Owner asked for a page that goes after Hulm POS. `zap-pos-vs-hulm` had a 75-word article and an out-of-date trial (14 days; Hulm's home page now says 90 days, kept as "confirm with Hulm"). New seoTitle/description, rows for free trial and where data lives, 4 article sections (per user vs per shop, cloud vs installed, trial length honestly, who should pick which), Roman Urdu, 6 FAQs, more links. Only Hulm's own published facts; no yearly totals.
 - Files: `src/zappos-web/src/content/landing-content.json` (pages).
