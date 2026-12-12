@@ -10,7 +10,7 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 ## 2026-12-13: coloured icons on the Master PC card
-Owner asked for coloured icons on the "Master PC" card in the counters section. "Stock · Prices · Bills" is now three tags with small coloured icon chips (green box, amber tag, pink receipt; `.lan-tags` in `styles.css`). Files: `components/Counters.jsx`, `styles.css`.
+Owner asked for coloured icons on the "Master PC" card in the counters section. "Stock · Prices · Bills" is now three tags with small coloured icon chips (green box, amber tag, pink receipt; `.lan-tags` in `styles.css`). Spacing tuned after the owner saw the tags cramped: 7px gap under the title, tags 13px and vertically centred, more card padding. Files: `components/Counters.jsx`, `styles.css`.
 
 ## 2026-12-13: "Shops" tab in the top menu
 Owner asked for a navbar tab for the new Shop types page, with a different name. Added `nav` item `{href:"/industries", label:"Shops", icon:"cart"}` after "How it works" (repo JSON and the published Supabase `nav`, since published arrays replace the bundled ones).
