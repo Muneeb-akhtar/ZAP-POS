@@ -281,6 +281,8 @@ h2 .hl { display: block; }
 .fc5 { left: 80%; }
 @media (min-width: 1101px) {
   .hero-grid .hero-stage { align-self: start; }
+  /* the receipt hangs below the monitor's bottom border, so it no longer covers the bill */
+  .hero-receipt { bottom: -122px; }
   /* two-column hero: two tiles on top, three in a column at the right edge */
   .fcard { width: 104px; padding: 10px 6px 9px; }
   .fcard img { width: 54px; }

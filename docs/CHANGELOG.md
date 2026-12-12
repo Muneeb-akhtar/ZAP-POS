@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-12: hero receipt lowered below the screen border
+Owner asked to lower the receipt to the border of the screen. From 1101px `.hero-receipt` is `bottom: -122px`, so it hangs from the monitor's bottom border and no longer covers the bill (all five items show). Phones and tablets unchanged. File: `src/styles.css`.
+
 ## 2026-12-12: stand has no hard lines
 Owner still saw lines on the stand. Removed the two hard ones: the seam where the neck met the foot (the neck now fades into the foot's top colour) and the hard step between the foot's top and its front edge (one smooth gradient). Both themes. File: `src/styles.css`.
 
