@@ -8,6 +8,10 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-12: share images for every page
+- 29 indexed pages had no `public/og/<slug>.jpg`, so WhatsApp and Facebook previews fell back to the site-wide image: the new feature pages, the guides hub, the editorial policy, the price page, FBR verification / POS ID / Tier-1, several comparisons and cities. Ran `scripts/make-og-images.py` (with Playwright's own Chromium instead of `/usr/bin/google-chrome`) for all 78 pages; 11 existing images changed because their titles changed (11 to 12 Dec). Prerender picks them up by itself.
+- Files: `src/zappos-web/public/og/*.jpg`.
+
 ## 2026-12-12: claims checked against the counter app's screens
 - After the kitchen-notes find, every ZAP POS feature claim was checked against what a person can actually do in the app (src/Zap.Counter.App), not only what the database supports. Fixed in the page text:
   - Owner phone app: it shows sales, stock, products, customers, suppliers, ledgers and purchases, and can only open or close shifts (`cloud/0008` allows just `open_shift`/`close_shift`; `PhoneConsole.jsx` reads only). Removed "add or edit products", "record purchases", "manage products" from `pos-mobile-app` (description, seoDescription, shortAnswer, two features) and the home `ownerApp` card.
