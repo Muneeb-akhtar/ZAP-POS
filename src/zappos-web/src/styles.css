@@ -281,7 +281,7 @@ h2 .hl { display: block; }
 .fc3 { left: 40%; }
 .fc4 { left: 60%; }
 .fc5 { left: 80%; }
-.fc6, .fc7, .fc8 { display: none; } /* shown from 1101px and on phones only (the tablet row holds five) */
+.fc6, .fc7, .fc8, .fc9 { display: none; } /* shown from 1101px and on phones only (the tablet row holds five) */
 @media (min-width: 1101px) {
   .hero-grid .hero-stage { align-self: start; }
   /* the receipt hangs below the monitor's bottom border, so it no longer covers the bill */
@@ -294,9 +294,11 @@ h2 .hl { display: block; }
   .fc3 { bottom: 0; }
   .fc5 { bottom: 134px; }
   .fc4 { bottom: 268px; }
-  .hero-chip { top: 88px; right: -14px; bottom: auto; }
+  .hero-chip { top: 108px; right: -14px; bottom: auto; }
   /* two more tiles under the monitor, to the right of the receipt */
   .fc6, .fc7, .fc8 { display: grid; top: auto; right: auto; bottom: -126px; }
+  /* third tile on the top row; the sync chip sits a little lower so the two never meet */
+  .fc9 { display: grid; top: 0; left: 284px; }
   .fc6 { left: 236px; }
   .fc7 { left: 354px; }
   .fc8 { left: 472px; }
@@ -1486,7 +1488,8 @@ h2 .hl { display: block; }
   .hero .fc6 { left: 236px; }
   .hero .fc7 { left: 354px; }
   .hero .fc8 { left: 472px; }
-  .hero .hero-chip { top: 88px; right: 118px; bottom: auto; }
+  .hero .fc9 { top: 0; left: 284px; }
+  .hero .hero-chip { top: 108px; right: 118px; bottom: auto; }
   .hero .hero-receipt { display: block; width: 210px; left: -18px; bottom: -122px; }
   .monitor-screen.fit { padding: 10px; border-radius: 16px; aspect-ratio: 16 / 10; height: auto; }
   .monitor-screen.fit .app { grid-template-columns: 44px 1fr; }

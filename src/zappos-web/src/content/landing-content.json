@@ -119,6 +119,11 @@
         "icon": "printer",
         "title": "Printer support",
         "sub": "Thermal receipts"
+      },
+      {
+        "icon": "switch",
+        "title": "Easy switch",
+        "sub": "to ZAP POS"
       }
     ]
   },

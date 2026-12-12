@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-13: "Easy switch to ZAP POS" tile on the top row
+Owner asked for one more card in the empty top-right area. Added `switch.svg` and the tile (`.fc9`, top row, left 284px; repo JSON and published Supabase `hero`, now 9 tiles) from 1101px up and in the scaled phone stage. The sync chip moved down from `top: 88px` to `108px` so the new tile and the chip never meet (tiles only float upward from their resting spot). Sampled all tiles and the chip for 4.5s at 1920, 1440, 1319, 1280, 1101, 720, 600, 390 and 360px: no overlaps, no sideways scroll. Files: `landing-content.json`, `switch.svg`, `styles.css`, `admin/sections.js`, docs.
+
 ## 2026-12-13: Printer support tile shown on laptops too
 Owner could not see the third lower tile (a laptop or scaled Windows screen is 1101 to 1319px wide, where it was hidden). With the lower tiles now at -126px it no longer meets the Owner app tile, so the hide rule is gone and all eight tiles show at every width from 1101px up and on phones. Sampled 4.5s at 1920, 1440, 1319, 1280, 1200 and 1101px: no overlaps, no sideways scroll. File: `styles.css`.
 
