@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-12: phone sticker removed, hero POS screen shows the whole bill at every width
+Owner request: remove the yellow phone number under the monitor and fix the POS screen layout (on laptops the bill was cut off and "Total Rs." wrapped). The hero monitor now draws the POS at a fixed size (`FIT` 540x334) and scales it to the real screen (`Monitor` `fit` prop, `ResizeObserver`, CSS vars `--k --aw --ah`, desktop only; the 720px phone layout is untouched). Spacing inside the screen is a little tighter so it can stay large. The right-hand tiles now hang as far out as the page edge allows (up to clear of the monitor). Removed: `.hero-phone-tag` markup and CSS. Checked 1920/1366/1280/1120/900/390px, light and dark, no sideways scroll. Files: `components/Hero.jsx`, `components/Mockups.jsx`, `styles.css`, `docs/ARCHITECTURE.md`.
+
 ## 2026-12-12: hero tiles keep the owner's design on laptops
 Owner asked to keep the two-on-top + column-of-three design on PC and laptop (mobile stays as is). From 1101px the hero uses that design; on laptops (1101-1319px) the left column and headline get a little smaller and the stage keeps 118px on the right for the column, so nothing is cut off. The one-row version now only serves the stacked hero (600-1100px). Checked at 1920, 1536, 1280, 1200, 1120px, light and dark, no sideways scroll. Files: `src/styles.css`, `docs/ARCHITECTURE.md`.
 

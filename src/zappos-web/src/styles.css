@@ -264,7 +264,6 @@ h2 .hl { display: block; }
 .plane { position: absolute; width: 40px; height: 40px; margin: -20px 0 0 -20px; display: grid; place-items: center; color: #fff; opacity: 0; filter: drop-shadow(0 8px 12px rgba(11,132,240,.55)); animation: planeFly 1.3s cubic-bezier(.45,0,.3,1) forwards; }
 .plane svg { width: 32px; height: 32px; fill: var(--brand-500); stroke-width: 1.6; }
 @keyframes planeFly { 0% { left: 62%; top: 86%; opacity: 0; transform: rotate(-20deg) scale(.4); } 12% { opacity: 1; transform: rotate(-25deg) scale(1); } 45% { left: 70%; top: 44%; transform: rotate(-12deg) scale(1.15); } 80% { opacity: 1; } 100% { left: 86%; top: 7%; opacity: 0; transform: rotate(5deg) scale(.5); } }
-.hero-phone-tag { position: absolute; right: 8px; bottom: 6px; z-index: 3; display: inline-flex; align-items: center; gap: 7px; font-family: var(--font-mono); font-size: 12px; font-weight: 700; color: var(--on-paper); background: var(--yellow); padding: 6px 12px; border-radius: 999px; transform: rotate(3deg); box-shadow: var(--shadow); }
 
 /* Feature tiles around the hero monitor: drawn pictures in /media/features, calm bob.
    Two-column hero (900px and up): one row of five tiles across the top of the stage, level with the top of the headline column,
@@ -291,7 +290,6 @@ h2 .hl { display: block; }
   .fc5 { bottom: 134px; }
   .fc4 { bottom: 268px; }
   .hero-chip { top: 0; right: -14px; bottom: auto; }
-  .hero-phone-tag { right: 50px; }
 }
 /* laptops (1101 to 1319px): a little less room for the headline, the column sits inside the stage so nothing is cut off */
 @media (min-width: 1101px) and (max-width: 1319px) {
@@ -299,10 +297,10 @@ h2 .hl { display: block; }
   .h-rows { font-size: 3.7vw; }
   .hero .hero-stage { padding-right: 118px; }
   .hero-chip { right: 118px; }
-  .hero-phone-tag { right: 130px; }
 }
 @media (min-width: 1320px) {
-  .fc3, .fc4, .fc5 { right: -70px; }
+  /* as far out as the page edge allows, up to clear of the monitor */
+  .fc3, .fc4, .fc5 { right: max(-104px, calc(584px - 50vw)); }
 }
 @keyframes fcardBob { 50% { transform: translateY(-6px); } }
 @media (prefers-reduced-motion: reduce) { .fcard { animation: none; } }
@@ -316,6 +314,19 @@ h2 .hl { display: block; }
 .monitor-screen { background: var(--solid); padding: 10px; border-radius: 16px; box-shadow: var(--shadow-lg); aspect-ratio: 16 / 10; }
 .monitor-neck { width: 16%; height: 40px; margin: 0 auto; background: linear-gradient(90deg, #cbd5e1, #e2e8f0, #cbd5e1); }
 .monitor-base { width: 34%; height: 10px; margin: 0 auto; border-radius: 6px 6px 10px 10px; background: linear-gradient(180deg, #e2e8f0, #94a3b8); box-shadow: 0 16px 30px -10px rgba(15,23,42,.35); }
+
+/* A screen with `fit`: the UI is drawn at a fixed width and scaled down/up to the screen, so every part of the POS stays visible (phones use their own layout below) */
+@media (min-width: 721px) {
+  .monitor-screen.fit { position: relative; overflow: hidden; }
+  /* out of the flow, so its drawn size never changes the monitor's size */
+  /* a little tighter inside, so the scaled screen can stay large */
+  .monitor-screen.fit .app-body { padding: 10px 12px; }
+  .monitor-screen.fit .app-top { margin-bottom: 8px; }
+  .monitor-screen.fit .bill-lines { gap: 5px; }
+  .monitor-screen.fit .bill-line { padding: 4px 9px 4px 5px; }
+  .monitor-screen.fit .bill-cust { padding: 6px 10px; }
+  .monitor-screen.fit > .app { position: absolute; left: 10px; top: 10px; width: var(--aw); height: var(--ah); transform: scale(var(--k)); transform-origin: 0 0; }
+}
 
 /* App UI inside screens */
 .app { display: grid; grid-template-columns: 44px 1fr; height: 100%; background: var(--surface); border-radius: 8px; overflow: hidden; font-size: 11px; }
@@ -1028,7 +1039,6 @@ h2 .hl { display: block; }
   .bill-line:nth-child(n+3), .bill-cust, .bill-pay, .bill-row { display: none; }
   .hero-receipt { width: 170px; left: -6px; bottom: 0; }
   .hero-chip { right: -4px; top: 0; }
-  .hero-phone-tag { display: none; }
   .ticker-track span { font-size: 19px; }
   .day { padding: 110px 0 100px; border-radius: 0 0 36px 36px; }
   .day-head { margin-bottom: 52px; }
@@ -1116,10 +1126,8 @@ h2 .hl { display: block; }
   .hero-receipt { transition: transform .5s cubic-bezier(.2,.8,.2,1); }
   .hero-stage:hover .hero-receipt { transform: rotate(-5deg) translate(calc(var(--px) * -22px), calc(var(--py) * -16px)); }
   .hero-receipt:hover { transform: rotate(-1deg) translateY(-10px) scale(1.04) !important; cursor: default; }
-  .hero-chip, .hero-phone-tag { transition: transform .5s cubic-bezier(.2,.8,.2,1), background .5s; }
+  .hero-chip { transition: transform .5s cubic-bezier(.2,.8,.2,1), background .5s; }
   .hero-stage:hover .hero-chip { transform: translate(calc(var(--px) * 26px), calc(var(--py) * 20px)); }
-  .hero-stage:hover .hero-phone-tag { transform: rotate(3deg) translate(calc(var(--px) * 18px), calc(var(--py) * 14px)); }
-  .hero-phone-tag:hover { animation: wiggle .5s ease; }
 
   /* Internet switch lifts and the handwritten arrow points at it */
   .net-toggle { transition: transform .2s, box-shadow .2s, border-color .3s, background .3s; }

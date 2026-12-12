@@ -1,10 +1,31 @@
+import { useLayoutEffect, useRef } from 'react'
 import Icon, { Logo } from './Icons.jsx'
 
 // Desktop monitor frame with a stand. Children render on the screen.
-export function Monitor({ children, className = '' }) {
+// fit = { w, h }: the size (px) the screen UI is drawn at; it is scaled to the real screen so the whole POS always shows.
+export function Monitor({ children, className = '', fit }) {
+  const screen = useRef(null)
+  useLayoutEffect(() => {
+    const el = screen.current
+    if (!fit || !el) return undefined
+    const set = () => {
+      const cs = getComputedStyle(el)
+      const w = el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)
+      const h = el.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom)
+      if (w <= 0) return
+      const k = Math.min(w / fit.w, h / fit.h)
+      el.style.setProperty('--k', k)
+      el.style.setProperty('--aw', `${w / k}px`)
+      el.style.setProperty('--ah', `${h / k}px`)
+    }
+    set()
+    const ro = new ResizeObserver(set)
+    ro.observe(el)
+    return () => ro.disconnect()
+  }, [fit?.w, fit?.h])
   return (
     <div className={`monitor ${className}`}>
-      <div className="monitor-screen">{children}</div>
+      <div className={`monitor-screen${fit ? ' fit' : ''}`} ref={screen}>{children}</div>
       <div className="monitor-neck" />
       <div className="monitor-base" />
     </div>

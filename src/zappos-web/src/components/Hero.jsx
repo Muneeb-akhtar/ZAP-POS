@@ -2,6 +2,9 @@ import { useEffect, useRef, useState } from 'react'
 import Icon from './Icons.jsx'
 import DownloadLink from './DownloadLink.jsx'
 import { Monitor, PosBillingScreen } from './Mockups.jsx'
+
+// the POS screen is drawn at this size, then scaled to the monitor (see Monitor)
+const FIT = { w: 540, h: 334 }
 import { Kicker, Scribble, Squiggle } from './Bits.jsx'
 import { sizeLabel } from '../lib/release.js'
 
@@ -195,7 +198,7 @@ export default function Hero({ hero, brand, links, release }) {
         </div>
 
         <div className="hero-stage" ref={stage} onPointerMove={onMove} onPointerLeave={onLeave}>
-          <Monitor className="hero-monitor"><PosBillingScreen status={status} /></Monitor>
+          <Monitor className="hero-monitor" fit={FIT}><PosBillingScreen status={status} /></Monitor>
           <Receipt phase={phase} bills={bills} />
           <div className={`hero-chip ${phase}`}>
             <span className="chip-ic"><Icon name={chip.icon} size={15} /></span>
@@ -228,7 +231,6 @@ export default function Hero({ hero, brand, links, release }) {
               ))}
             </div>
           )}
-          <div className="hero-phone-tag"><Icon name="call" size={14} /> {brand.phone}</div>
           {/* Feature cards float around the monitor (calm bob; hidden on small screens) */}
           {hero.floatCards?.map((c, i) => (
             <div className={`fcard fc${i + 1}`} key={c.title} style={{ '--d': `${i * -1.4}s` }} aria-hidden="true">
