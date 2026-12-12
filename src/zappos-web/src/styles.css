@@ -271,7 +271,7 @@ h2 .hl { display: block; }
    Two-column hero (900px and up): one row of five tiles across the top of the stage, level with the top of the headline column,
    each tile a fifth of the stage width, so it fits any screen. From 1320px the last three move to a column at the right edge.
    Under 900px (stacked hero) the row stays down to 600px; phones skip it. */
-.fcard { position: absolute; z-index: 2; top: 0; width: calc(20% - 8px); min-width: 0; padding: 10px 4px 9px; display: grid; justify-items: center; gap: 4px; text-align: center; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 18px 36px -14px rgba(15,23,42,.28), 0 2px 6px rgba(15,23,42,.06); animation: fcardBob 6s ease-in-out var(--d, 0s) infinite; pointer-events: none; }
+.fcard { position: absolute; z-index: 2; top: 0; width: calc(20% - 8px); min-width: 0; padding: 10px 4px 9px; display: grid; justify-items: center; gap: 4px; text-align: center; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 18px 36px -14px rgba(15,23,42,.28), 0 2px 6px rgba(15,23,42,.06); transition: translate .22s cubic-bezier(.2,.7,.3,1), box-shadow .22s ease, border-color .22s ease; }
 .fcard img { width: min(54px, 58%); height: auto; aspect-ratio: 1; }
 .fcard > div { display: grid; line-height: 1.25; }
 .fcard b { font-size: clamp(10.5px, 1.05vw, 12px); color: var(--ink); }
@@ -324,8 +324,6 @@ h2 .hl { display: block; }
   /* as far out as the page edge allows, up to clear of the monitor */
   .fc3, .fc4, .fc5 { right: max(-104px, calc(584px - 50vw)); }
 }
-@keyframes fcardBob { 50% { transform: translateY(-6px); } }
-@media (prefers-reduced-motion: reduce) { .fcard { animation: none; } }
 @media (min-width: 600px) { .hero .hero-stage { padding-top: 124px; } }
 /* the one-row tiles use the top edge, so the sync chip drops to the bottom-right corner of the stage */
 @media (min-width: 600px) and (max-width: 1100px) { .hero-chip { top: auto; bottom: 52px; } }
@@ -1485,4 +1483,9 @@ h2 .hl { display: block; }
   .monitor-screen.fit .bill-line:nth-child(n+3) { display: grid; }
   .monitor-screen.fit .bill-cust, .monitor-screen.fit .bill-row { display: flex; }
   .monitor-screen.fit .bill-pay { display: grid; }
+}
+
+/* feature tiles: still at rest; on hover (mouse only) a quick, small lift with a firmer shadow and a blue edge */
+@media (hover: hover) and (pointer: fine) {
+  .fcard:hover { translate: 0 -4px; border-color: var(--brand-300, var(--brand-200)); box-shadow: 0 22px 40px -14px rgba(15, 23, 42, .34), 0 2px 6px rgba(15, 23, 42, .08); }
 }
