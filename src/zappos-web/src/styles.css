@@ -168,7 +168,7 @@ h2 .hl { display: block; }
 .menu-btn { display: none; }
 
 /* ---------- Hero ---------- */
-.hero { position: relative; padding: 150px 0 110px; overflow: hidden; background: radial-gradient(900px 600px at 82% 30%, #dcefff 0%, transparent 65%), radial-gradient(600px 400px at 0% 100%, #fff7d1 0%, transparent 70%), var(--bg); transition: background .7s ease; }
+.hero { position: relative; padding: 150px 0 64px; overflow: hidden; background: radial-gradient(900px 600px at 82% 30%, #dcefff 0%, transparent 65%), radial-gradient(600px 400px at 0% 100%, #fff7d1 0%, transparent 70%), var(--bg); transition: background .7s ease; }
 
 /* Headline = two "switch rows": Power [toggle] / Billing [toggle] */
 /* Left column: headline rows ("Sell at every counter." …) + Internet switch. Right column: the POS scene. */
@@ -297,6 +297,24 @@ h2 .hl { display: block; }
   .h-rows { font-size: 3.7vw; }
   .hero .hero-stage { padding-right: 118px; }
   .hero-chip { right: 118px; }
+}
+/* desktop and laptop: a tighter left column, so there is less empty space under the monitor */
+@media (min-width: 1101px) {
+  .h-rows { margin: 20px 0 28px; }
+  .hero-actions { margin-top: 26px; }
+  .hero-stores { margin-top: 16px; }
+  .net-toggle-row { margin-top: 20px; }
+  .trust { margin-top: 18px; }
+}
+@media (min-width: 1101px) and (max-width: 1319px) {
+  .hero-stores { flex-wrap: nowrap; gap: 8px; }
+  .hero-stores .store { min-height: 46px; gap: 8px; padding: 5px 11px 5px 9px; }
+  .hero-stores .store svg { width: 24px; height: 24px; }
+  .hero-stores .store span { font-size: 16px; }
+  .hero-stores .store small { font-size: 9.5px; }
+  .hero-stores .store.wa span { font-size: 14.5px; }
+  .net-toggle-row { flex-wrap: nowrap; }
+  .lead { font-size: 16.5px; }
 }
 @media (min-width: 1320px) {
   /* as far out as the page edge allows, up to clear of the monitor */
