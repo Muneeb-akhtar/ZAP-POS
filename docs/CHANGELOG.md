@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-12: stand stripes removed
+Owner disliked the vertical stripes on the stand's neck (a "brushed" texture). Removed them in both themes; the neck is now a plain smooth metal gradient like a real stand. File: `src/styles.css`.
+
 ## 2026-12-12: smoother stand outline
 Owner asked for more smoothness. The stand's neck and foot no longer use straight polygon cuts: both are masked with smooth SVG curves (`--stand-neck`, `--stand-foot` on `.hero-monitor`), so the neck curves out into the foot and the foot has rounded ends. File: `src/styles.css`.
 
