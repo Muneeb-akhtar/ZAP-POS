@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-12: glowing network also on phones
+Owner noticed phones did not get the network. Removed the `max-width: 720px` hide rule on `.hero-waves`; it now shows on every screen (checked 390px, light and dark, no sideways scroll). Files: `styles.css`, docs.
+
 ## 2026-12-12: soft glowing network behind the hero monitor
 Owner asked for a rich background like a reference (a glowing point network, soft, with a little glow), only around the monitor. New `HeroWaves.jsx` (canvas, 64 points joined by thin lines, far points larger and blurrier, slow drift, ~30 fps, paused off screen, one still frame with reduced motion) is the first child of `.hero-stage`; `.hero-waves` in `styles.css` fades its edges with a mask and hides it up to 720px (phones unchanged). Colours follow the theme (light, dark). Files: `Hero.jsx`, `HeroWaves.jsx`, `styles.css`, docs.
 

@@ -181,9 +181,8 @@ h2 .hl { display: block; }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 
 /* Internet OFF: warm "offline" glow over the hero, screen glitches as the connection drops */
-/* the animated dot landscape behind the monitor only (desktop and tablet; phones keep the plain hero); its edges fade out softly */
+/* the animated dot landscape behind the monitor only (all screens); its edges fade out softly */
 .hero-waves { position: absolute; inset: -20px -40px -30px -60px; width: calc(100% + 100px); height: calc(100% + 50px); pointer-events: none; -webkit-mask-image: radial-gradient(ellipse 64% 62% at 50% 52%, #000 50%, transparent 100%); mask-image: radial-gradient(ellipse 64% 62% at 50% 52%, #000 50%, transparent 100%); }
-@media (max-width: 720px) { .hero-waves { display: none; } }
 .hero::before { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .8s; background: radial-gradient(900px 600px at 82% 30%, #ffe1bf 0%, transparent 65%), radial-gradient(500px 360px at 10% 90%, #ffedd5 0%, transparent 70%); }
 .hero.is-offline::before { opacity: 1; }
 .hero.is-offline .hero-monitor .monitor-screen { animation: glitch .6s steps(1) 1; box-shadow: 0 0 0 1px rgba(234,88,12,.3), 0 30px 70px -24px rgba(234,88,12,.55), var(--shadow-lg); }
