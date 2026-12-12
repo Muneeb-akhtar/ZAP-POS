@@ -8,6 +8,10 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-12: plan cards say what the app does (owner OK)
+- Owner agreed. In the published content (Supabase `site_content`, what the live site uses) and in the built-in JSON: Dukaan "Daily cloud backup" → "Nightly backup"; Brand "Real-time inter-branch stock" → "Every branch's stock in the owner app"; Brand "Fraud alerts & access control" → "Manager approvals & activity log"; the same three rows in the plan comparison table; home FAQ "Import your product list from Excel" → "Save your product list from Excel as a CSV file and import it". Why: no cloud backup upload yet, counters don't see other branches' stock live, and no alerts are sent (see the 12 Dec claims check). Enterprise "Central warehouse" and "Custom reports" are unchanged: waiting for the owner to say whether they are delivered for Enterprise customers.
+- Files: `src/zappos-web/src/content/landing-content.json`; Supabase `site_content` (id `landing`).
+
 ## 2026-12-12: share images for every page
 - 29 indexed pages had no `public/og/<slug>.jpg`, so WhatsApp and Facebook previews fell back to the site-wide image: the new feature pages, the guides hub, the editorial policy, the price page, FBR verification / POS ID / Tier-1, several comparisons and cities. Ran `scripts/make-og-images.py` (with Playwright's own Chromium instead of `/usr/bin/google-chrome`) for all 78 pages; 11 existing images changed because their titles changed (11 to 12 Dec). Prerender picks them up by itself.
 - Files: `src/zappos-web/public/og/*.jpg`.

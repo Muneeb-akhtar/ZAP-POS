@@ -375,7 +375,7 @@
           ],
           [
             "✓",
-            "Daily cloud backup"
+            "Nightly backup"
           ]
         ]
       },
@@ -423,11 +423,11 @@
           ],
           [
             "✓",
-            "Real-time inter-branch stock"
+            "Every branch's stock in the owner app"
           ],
           [
             "✓",
-            "Fraud alerts & access control"
+            "Manager approvals & activity log"
           ],
           [
             "✓",
@@ -549,7 +549,7 @@
         ]
       },
       {
-        "label": "Real-time stock across branches",
+        "label": "Every branch's stock in the owner app",
         "values": [
           false,
           true,
@@ -557,7 +557,7 @@
         ]
       },
       {
-        "label": "Fraud alerts & access control",
+        "label": "Manager approvals & activity log",
         "values": [
           false,
           true,
@@ -584,7 +584,7 @@
         "group": "Cloud & support"
       },
       {
-        "label": "Daily cloud backup",
+        "label": "Nightly backup",
         "values": [
           true,
           true,
@@ -670,7 +670,7 @@
       },
       {
         "q": "Can I import my existing products?",
-        "a": "Yes. Import your product list from Excel, or scan barcodes to add products one by one."
+        "a": "Yes. Save your product list from Excel as a CSV file and import it, or scan barcodes to add products one by one."
       },
       {
         "q": "Can I run more than one counter in a shop?",
