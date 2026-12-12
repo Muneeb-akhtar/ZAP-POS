@@ -29,6 +29,7 @@ const LABELS = {
   reviews: 'Customer reviews',
   titleHighlight: 'Highlighted part (blue)',
   kicker: 'Small label above the title',
+  floatCards: 'Feature tiles around the monitor (icon = a picture name in /media/features: barcode-scan, receipt-qr, owner-app, branches, reports)',
   lead: 'Start of line',
   accent: 'Blue part of line',
   monthly: 'Monthly price (Rs per month)',

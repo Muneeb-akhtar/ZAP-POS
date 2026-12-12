@@ -8,6 +8,11 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+
+## 2026-12-12: floating feature tiles around the hero monitor
+- Owner request (inspired by competitor hero, own artwork): five clean tiles with drawn SVG pictures (`public/media/features/barcode-scan, receipt-qr, owner-app, branches, reports`). Two sit in a row above the monitor; on screens 1320px and wider a column of three (Multi-branch, Daily reports, Owner app at the bottom border) sits at the right edge and the yellow phone tag moves left. Hidden under 900px; no horizontal scroll at 1366/1280/1200. Text is `hero.floatCards` in the JSON and **also published in Supabase `site_content` (hero)**, since published hero content overrides the file.
+- Light and dark checked at 1366px. Files: `landing-content.json`, `Hero.jsx`, `styles.css` (`.fcard` block before "Monitor frame"), `admin/sections.js` (label), `public/media/features/*.svg`, `CLAUDE.md` (hero rule), `ARCHITECTURE.md`.
+
 ## 2026-12-12: plan cards say what the app does (owner OK)
 - Owner agreed. In the published content (Supabase `site_content`, what the live site uses) and in the built-in JSON: Dukaan "Daily cloud backup" → "Nightly backup"; Brand "Real-time inter-branch stock" → "Every branch's stock in the owner app"; Brand "Fraud alerts & access control" → "Manager approvals & activity log"; the same three rows in the plan comparison table; home FAQ "Import your product list from Excel" → "Save your product list from Excel as a CSV file and import it". Why: no cloud backup upload yet, counters don't see other branches' stock live, and no alerts are sent (see the 12 Dec claims check). Enterprise "Central warehouse" and "Custom reports" stay: the owner confirmed (12 Dec) they are delivered for Enterprise customers (built for that customer, not a standard screen in the app), so don't flag them in future checks.
 - Files: `src/zappos-web/src/content/landing-content.json`; Supabase `site_content` (id `landing`).

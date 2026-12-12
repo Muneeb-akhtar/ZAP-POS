@@ -266,6 +266,27 @@ h2 .hl { display: block; }
 @keyframes planeFly { 0% { left: 62%; top: 86%; opacity: 0; transform: rotate(-20deg) scale(.4); } 12% { opacity: 1; transform: rotate(-25deg) scale(1); } 45% { left: 70%; top: 44%; transform: rotate(-12deg) scale(1.15); } 80% { opacity: 1; } 100% { left: 86%; top: 7%; opacity: 0; transform: rotate(5deg) scale(.5); } }
 .hero-phone-tag { position: absolute; right: 8px; bottom: 6px; z-index: 3; display: inline-flex; align-items: center; gap: 7px; font-family: var(--font-mono); font-size: 12px; font-weight: 700; color: var(--on-paper); background: var(--yellow); padding: 6px 12px; border-radius: 999px; transform: rotate(3deg); box-shadow: var(--shadow); }
 
+/* Feature tiles that float around the hero monitor: drawn pictures in /media/features, calm bob, hidden on small screens */
+.hero-stage { padding-top: 88px; }
+.fcard { position: absolute; z-index: 2; width: 104px; padding: 10px 6px 9px; display: grid; justify-items: center; gap: 4px; text-align: center; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 18px 36px -14px rgba(15,23,42,.28), 0 2px 6px rgba(15,23,42,.06); animation: fcardBob 6s ease-in-out var(--d, 0s) infinite; pointer-events: none; }
+.fcard img { width: 54px; height: 54px; }
+.fcard > div { display: grid; line-height: 1.25; }
+.fcard b { font-size: 12px; color: var(--ink); }
+.fcard small { font-size: 10px; color: var(--muted); }
+.fc1 { left: 0; top: 0; }
+.fc2 { left: 142px; top: 0; }
+.fc3, .fc4, .fc5 { display: none; }
+@media (min-width: 1320px) {
+  .fc3, .fc4, .fc5 { display: grid; right: -70px; }
+  .fc4 { top: 140px; }
+  .fc5 { top: 281px; }
+  .fc3 { bottom: 0; }
+  .hero-phone-tag { right: 50px; }
+}
+@keyframes fcardBob { 50% { transform: translateY(-6px); } }
+@media (prefers-reduced-motion: reduce) { .fcard { animation: none; } }
+@media (max-width: 900px) { .fcard { display: none !important; } }
+
 /* ---------- Monitor frame ---------- */
 .monitor { width: 100%; }
 .monitor-screen { background: var(--solid); padding: 10px; border-radius: 16px; box-shadow: var(--shadow-lg); aspect-ratio: 16 / 10; }

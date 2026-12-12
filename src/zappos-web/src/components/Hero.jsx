@@ -229,6 +229,13 @@ export default function Hero({ hero, brand, links, release }) {
             </div>
           )}
           <div className="hero-phone-tag"><Icon name="call" size={14} /> {brand.phone}</div>
+          {/* Feature cards float around the monitor (calm bob; hidden on small screens) */}
+          {hero.floatCards?.map((c, i) => (
+            <div className={`fcard fc${i + 1}`} key={c.title} style={{ '--d': `${i * -1.4}s` }} aria-hidden="true">
+              <img src={`/media/features/${c.icon}.svg`} alt="" width="64" height="64" decoding="async" />
+              <div><b>{c.title}</b><small>{c.sub}</small></div>
+            </div>
+          ))}
         </div>
       </div>
     </section>

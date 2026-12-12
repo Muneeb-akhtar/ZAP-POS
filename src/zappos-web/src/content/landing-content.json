@@ -78,7 +78,34 @@
       "FBR integrated",
       "Setup help on WhatsApp"
     ],
-    "syncedNote": "back online, every bill synced"
+    "syncedNote": "back online, every bill synced",
+    "floatCards": [
+      {
+        "icon": "barcode-scan",
+        "title": "Barcode billing",
+        "sub": "Scan, item added"
+      },
+      {
+        "icon": "receipt-qr",
+        "title": "FBR QR receipt",
+        "sub": "On every bill"
+      },
+      {
+        "icon": "owner-app",
+        "title": "Owner app",
+        "sub": "Sales on phone"
+      },
+      {
+        "icon": "branches",
+        "title": "Multi-branch",
+        "sub": "See all shops"
+      },
+      {
+        "icon": "reports",
+        "title": "Daily reports",
+        "sub": "Sales and stock"
+      }
+    ]
   },
   "ticker": [
     "Clothing boutiques",
