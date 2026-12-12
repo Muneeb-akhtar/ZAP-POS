@@ -104,6 +104,16 @@
         "icon": "reports",
         "title": "Daily reports",
         "sub": "Sales and stock"
+      },
+      {
+        "icon": "offline",
+        "title": "Offline billing",
+        "sub": "Keeps going"
+      },
+      {
+        "icon": "stock",
+        "title": "Inventory",
+        "sub": "Track every item"
       }
     ]
   },

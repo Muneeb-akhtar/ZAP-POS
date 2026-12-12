@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-13: two more hero tiles under the monitor
+Owner asked for one or two cards in the empty space right of the receipt. Added "Offline billing" (`offline.svg`) and "Inventory" (`stock.svg`) to `hero.floatCards` (repo JSON and the published Supabase `hero`), drawn in the same style as the other tile pictures in `public/media/features/`. `.fc6`/`.fc7` sit at `bottom: -112px` (left 236px and 354px of the stage) from 1101px and in the scaled phone stage; the tablet row (721 to 1100px) keeps five. Admin label lists the two new picture names. Files: `landing-content.json`, `offline.svg`, `stock.svg`, `styles.css`, `admin/sections.js`, docs.
+
 ## 2026-12-13: feature tiles float faster
 Owner wanted them floating, but faster and smoother. Back to a bob, now 3.2s (was 6s), 9px, each tile 0.7s apart (`--d` in `Hero.jsx`), with the hover lift kept (`translate`, so it adds to the float). Reduced motion: no float. Files: `Hero.jsx`, `styles.css`, docs.
 
