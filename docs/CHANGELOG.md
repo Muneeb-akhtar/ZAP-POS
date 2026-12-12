@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-12: hero stand redrawn as realistic brushed aluminium
+Owner pointed at a competitor's realistic stand and asked for a decent one. Replaced the round pedestal: a brushed-metal slab neck that widens into the foot, a flat foot in perspective with a thin darker front edge, and a soft contact shadow (`.hero-monitor::after`); dark-theme twins. 721px and up only. File: `src/styles.css`.
+
 ## 2026-12-12: hero monitor gets its own stand
 Owner asked for a unique, sensible stand. The hero monitor (desktop and laptop, 721px and up; phones keep the plain stand) now has a round metal pedestal: a cylinder neck on an oval disc with a thickness edge and a small yellow lightning bolt on the disc, with dark-theme twins. CSS only, scoped to `.hero-monitor`. (A receipt-printer foot was tried first and dropped: owner said it made no sense.) File: `src/styles.css`.
 
