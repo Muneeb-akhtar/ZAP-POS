@@ -8,6 +8,10 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-12: kitchen ticket page no longer promises item notes or options
+- `kitchen-order-ticket-kot` said the ticket shows each item's "options and the waiter's note" and that the waiter adds items "with any options and a note such as \"less spicy\"". The database and the ticket layout support both (`modifiers`, `order_lines.note`, `Zap.Core/Tickets.cs`), but the counter app (1.9.156) never sends either: `MainWindow` calls `AddItemWithIdAsync(order, item, qty)` with no note or modifiers, and there is no screen to pick them. Both lines removed; ADD-ON tickets stay (real). `updated` 2026-12-12. Do not claim item notes, add-ons or modifiers anywhere until the app has a way to enter them.
+- File: `src/zappos-web/src/content/landing-content.json`.
+
 ## 2026-12-12: editorial policy page
 - Hulm has an editorial policy and we did not. New `/editorial-policy` ("How we write"): who writes the pages, features only as the app really has them, no power-cut claim, one set of prices, tax guides name sources and are not tax advice, comparisons from each company's own pages with "not stated", reviews only from paying customers word for word, how to report a mistake (the published email). Every rule is one this repo already follows (CLAUDE.md rules 2, 5b, 1e and the comparison rules). Footer Help group and `pos-guides` related link to it. Sitemap 78 → 79.
 - File: `src/zappos-web/src/content/landing-content.json`.

@@ -8644,7 +8644,7 @@
           {
             "icon": "receipt",
             "title": "What the ticket shows",
-            "text": "Order number, station name, table number or TAKEAWAY or DELIVERY, the counter and time, then each item with its quantity, options and the waiter's note."
+            "text": "Order number, station name, table number or TAKEAWAY or DELIVERY, the counter and time, then each item with its quantity."
           },
           {
             "icon": "plus",
@@ -8701,7 +8701,7 @@
           {
             "h": "From the table to the kitchen",
             "p": [
-              "The waiter or cashier opens a bill on a table, as takeaway or for delivery, adds the items with any options and a note such as \"less spicy\", and sends it. ZAP POS splits the order by station and prints one ticket at each. The ticket header carries the order number, so when the food comes out it is matched to the right table.",
+              "The waiter or cashier opens a bill on a table, as takeaway or for delivery, adds the items, and sends it. ZAP POS splits the order by station and prints one ticket at each. The ticket header carries the order number, so when the food comes out it is matched to the right table.",
               "When the table asks for more, the new items are added to the same bill and sent again. Only the new items print, under the heading ADD-ON to the same order number, so the kitchen does not cook the first round twice.",
               "The bill stays open on the table until the customer pays. Other counters see the table as taken."
             ]
@@ -8734,7 +8734,8 @@
           "offline-billing",
           "multi-counter-pos",
           "daily-cash-closing-shop"
-        ]
+        ],
+        "updated": "2026-12-12"
       },
       {
         "slug": "restaurant-table-management",
