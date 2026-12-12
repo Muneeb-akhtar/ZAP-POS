@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-13: phone hero is the laptop design, scaled; softer light-mode network
+Owner wanted the exact laptop hero picture on phones (the cut-down phone monitor and pill/ring tries were rejected). Up to 720px the `.hero-stage` is drawn 620px wide with the laptop layout (two tiles on top, three in a right column, chip on the monitor corner, receipt hanging below, whole POS on the monitor with its side rail) and scaled down with `transform`. `Hero.jsx` sets `--ss` (phone width / 620), centres it and gives back the freed space (plus the receipt's overhang) with margins; `.hero-grid` is `minmax(0, 1fr)` so the wide stage cannot widen the page. The `fit` screen rules and the realistic stand now apply on every width. Light mode network (`HeroWaves.jsx`): strength 0.42 (was 0.8), 40% slower drift, fainter point centres, so it no longer flickers. Files: `Hero.jsx`, `HeroWaves.jsx`, `styles.css`, docs.
+
 ## 2026-12-12: glowing network also on phones
 Owner noticed phones did not get the network. Removed the `max-width: 720px` hide rule on `.hero-waves`; it now shows on every screen (checked 390px, light and dark, no sideways scroll). Files: `styles.css`, docs.
 

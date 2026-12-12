@@ -326,7 +326,6 @@ h2 .hl { display: block; }
 }
 @keyframes fcardBob { 50% { transform: translateY(-6px); } }
 @media (prefers-reduced-motion: reduce) { .fcard { animation: none; } }
-@media (max-width: 599px) { .fcard { display: none; } }
 @media (min-width: 600px) { .hero .hero-stage { padding-top: 124px; } }
 /* the one-row tiles use the top edge, so the sync chip drops to the bottom-right corner of the stage */
 @media (min-width: 600px) and (max-width: 1100px) { .hero-chip { top: auto; bottom: 52px; } }
@@ -339,7 +338,7 @@ h2 .hl { display: block; }
 
 /* The hero monitor's stand (desktop only; phones keep the plain stand), drawn to look like real smooth aluminium: a slab neck that widens into the foot,
    a flat foot seen in perspective with a thin front edge, and a soft contact shadow on the desk */
-@media (min-width: 721px) {
+@media all {
   .hero-monitor { position: relative; }
   /* smooth outlines (SVG curves used as masks): the neck curves out into the foot, the foot has rounded ends */
   .hero-monitor { --stand-neck: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M27 0H73C73 52 78 82 96 100H4C22 82 27 52 27 0Z'/%3E%3C/svg%3E"); --stand-foot: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M14 0H86C95 0 98 10 99.5 45C100 75 99 100 93 100H7C1 100 0 75 .5 45C2 10 5 0 14 0Z'/%3E%3C/svg%3E"); }
@@ -353,8 +352,7 @@ h2 .hl { display: block; }
   :root[data-theme="dark"] .hero-monitor::after { background: radial-gradient(ellipse at 50% 50%, rgba(0, 0, 0, .7), rgba(0, 0, 0, 0) 70%); }
 }
 
-/* A screen with `fit`: the UI is drawn at a fixed width and scaled down/up to the screen, so every part of the POS stays visible (phones use their own layout below) */
-@media (min-width: 721px) {
+/* A screen with `fit`: the UI is drawn at a fixed width and scaled down/up to the screen, so every part of the POS stays visible (phones too: the same whole screen, just smaller) */
   .monitor-screen.fit { position: relative; overflow: hidden; }
   /* out of the flow, so its drawn size never changes the monitor's size */
   /* a little tighter inside, so the scaled screen can stay large */
@@ -364,7 +362,6 @@ h2 .hl { display: block; }
   .monitor-screen.fit .bill-line { padding: 4px 9px 4px 5px; }
   .monitor-screen.fit .bill-cust { padding: 6px 10px; }
   .monitor-screen.fit > .app { position: absolute; left: 10px; top: 10px; width: var(--aw); height: var(--ah); transform: scale(var(--k)); transform-origin: 0 0; }
-}
 
 /* App UI inside screens */
 .app { display: grid; grid-template-columns: 44px 1fr; height: 100%; background: var(--surface); border-radius: 8px; overflow: hidden; font-size: 11px; }
@@ -1460,4 +1457,32 @@ h2 .hl { display: block; }
 @media (max-width: 900px) {
   .oa-grid { grid-template-columns: minmax(0, 1fr); gap: 44px; }
   .oa-lead { max-width: none; }
+}
+
+
+/* Phones: the hero picture is the SAME design as on a laptop (two tiles on top, three in a column at the right, the monitor with the whole POS,
+   the sync chip on its corner, the receipt hanging below it), drawn at a fixed 620px width and scaled down to the phone's width.
+   Hero.jsx sets --ss (the scale) and pulls the page up by the space the scaling frees. */
+@media (max-width: 720px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero .hero-stage { width: 620px; max-width: none; padding: 124px 118px 40px 30px; transform: scale(var(--ss, .56)); transform-origin: 0 0; justify-self: start; }
+  .hero .fcard { display: grid; width: 104px; padding: 10px 6px 9px; border-radius: 18px; }
+  .hero .fcard img { width: 54px; }
+  .hero .fcard b { font-size: 12px; }
+  .hero .fcard small { font-size: 10px; }
+  .hero .fc1 { top: 0; left: 0; }
+  .hero .fc2 { top: 0; left: 142px; }
+  .hero .fc3, .hero .fc4, .hero .fc5 { top: auto; left: auto; right: 0; }
+  .hero .fc3 { bottom: 0; }
+  .hero .fc5 { bottom: 134px; }
+  .hero .fc4 { bottom: 268px; }
+  .hero .hero-chip { top: 88px; right: 118px; bottom: auto; }
+  .hero .hero-receipt { display: block; width: 210px; left: -18px; bottom: -122px; }
+  .monitor-screen.fit { padding: 10px; border-radius: 16px; aspect-ratio: 16 / 10; height: auto; }
+  .monitor-screen.fit .app { grid-template-columns: 44px 1fr; }
+  .monitor-screen.fit .app-rail { display: flex; }
+  .monitor-screen.fit .bill { grid-template-columns: 1.5fr 1fr; }
+  .monitor-screen.fit .bill-line:nth-child(n+3) { display: grid; }
+  .monitor-screen.fit .bill-cust, .monitor-screen.fit .bill-row { display: flex; }
+  .monitor-screen.fit .bill-pay { display: grid; }
 }

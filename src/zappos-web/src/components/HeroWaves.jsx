@@ -38,11 +38,11 @@ export default function HeroWaves() {
       const t = ms / 1000
       const dark = document.documentElement.getAttribute('data-theme') === 'dark'
       const rgb = dark ? '120,190,255' : '11,132,240'
-      const k = dark ? 1 : 0.8
+      const k = dark ? 1 : 0.42 // light mode: much softer
       ctx.clearRect(0, 0, w, h)
       const p = pts.map((q) => ({
-        x: (q.x + Math.sin(t * q.sp + q.ph) * 0.03) * w,
-        y: (q.y + Math.cos(t * q.sp * 0.8 + q.ph) * 0.03) * h,
+        x: (q.x + Math.sin(t * q.sp * (dark ? 1 : 0.6) + q.ph) * 0.03) * w,
+        y: (q.y + Math.cos(t * q.sp * 0.8 * (dark ? 1 : 0.6) + q.ph) * 0.03) * h,
         z: q.z,
       }))
       // thin lines, fading with distance
@@ -66,7 +66,7 @@ export default function HeroWaves() {
         ctx.fillStyle = g
         ctx.beginPath(); ctx.arc(q.x, q.y, glow, 0, 6.2832); ctx.fill()
         if (q.z > 0.35) {
-          ctx.fillStyle = `rgba(${dark ? '215,238,255' : '255,255,255'},${0.9 * k})`
+          ctx.fillStyle = `rgba(${dark ? '215,238,255' : '255,255,255'},${(dark ? 0.9 : 0.7) * k})`
           ctx.beginPath(); ctx.arc(q.x, q.y, r * 0.55, 0, 6.2832); ctx.fill()
         }
       }

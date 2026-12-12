@@ -52,6 +52,26 @@ const slipAmounts = ['2,980', '890', '5,990', '3,450', '1,490', '2,250']
 export default function Hero({ hero, brand, links, release }) {
   const [phase, setPhase] = useState('online')
   const [bills, setBills] = useState(0)
+  // phones: the stage is drawn 620px wide like on a laptop and scaled to the phone's width (CSS reads --ss); the space this frees is taken back
+  useEffect(() => {
+    const el = stage.current
+    if (!el) return
+    const DESIGN = 620
+    const fit = () => {
+      if (!matchMedia('(max-width: 720px)').matches) { el.style.removeProperty('--ss'); el.style.marginBottom = ''; el.style.marginLeft = ''; return }
+      const cs = getComputedStyle(el.parentElement)
+      const room = el.parentElement.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)
+      const ss = Math.min(1, room / DESIGN)
+      el.style.setProperty('--ss', ss)
+      el.style.marginLeft = `${(room - DESIGN * ss) / 2}px`
+      // the receipt hangs 122px below the stage, so keep that much room too
+      el.style.marginBottom = `${-(1 - ss) * el.offsetHeight + 122 * ss}px`
+    }
+    fit()
+    const ro = new ResizeObserver(fit)
+    ro.observe(el.parentElement)
+    return () => ro.disconnect()
+  }, [])
   const stage = useRef(null)
   const offline = phase === 'offline'
   const slips = Math.min(bills, slipAmounts.length)
