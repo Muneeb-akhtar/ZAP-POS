@@ -836,6 +836,7 @@ h2 .hl { display: block; }
 .footer-col { display: grid; align-content: start; gap: 10px; }
 .footer-col a { font-size: 14px; }
 .footer a:hover { color: #fff; }
+.footer-note { margin: -8px 0 22px; font-size: 12.5px; opacity: .7; }
 .footer-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; padding: 24px 0; font-size: 13px; }
 .legal { display: flex; gap: 20px; }
 .socials { display: flex; gap: 8px; }

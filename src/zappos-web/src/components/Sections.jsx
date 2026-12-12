@@ -217,6 +217,7 @@ export function Footer({ brand, footer, links }) {
           <div className="socials">{socials.filter(([k]) => links.social[k]).map(([k, icon, label]) => <a key={k} href={links.social[k]} aria-label={label} title={label}><Icon name={icon} size={15} /></a>)}</div>
           <span className="legal"><a href="/privacy">Privacy</a><a href="/terms">Terms</a></span>
         </div>
+        {footer.note && <p className="footer-note">{footer.note}</p>}
       </div>
       <div className="wordmark" aria-hidden="true">ZAP POS</div>
     </footer>

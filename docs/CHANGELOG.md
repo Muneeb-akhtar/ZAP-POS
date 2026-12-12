@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-13: "not connected to Zappos.com" note and receipt text spacing
+Google's AI summary for "zappos.pk" called ZAP POS a "local version of the American shoe retailer", and a result snippet ran words together ("ZAP POSSHOE STORES", "6 → 12sizes"). Added `footer.note` ("ZAP POS is POS software made in Pakistan. It is not connected to Zappos.com."; shown under the footer bar as `.footer-note`; repo JSON and published Supabase `footer`) and the same sentence on the About page; the paper receipt on inner pages now has real spaces between its inline parts (`InfoPage.jsx`). Files: `Sections.jsx`, `InfoPage.jsx`, `styles.css`, `landing-content.json`.
+
 ## 2026-12-13: WhatsApp messages ask like Mint POS, with a ref code
 Owner showed Mint POS's WhatsApp page ("interested in the Solo plan, can you share more details? · ref MP-…") and asked ours to ask the same way. `demoWhatsApp.message` and `planMessage` now read "Hi, I'm interested in the ZAP POS {plan} plan. Can you share more details? · ref {ref}"; `App.jsx` fills `{ref}` with a random `ZP-XXXXX` code at click time (nothing stored). Repo JSON and the published Supabase `demoWhatsApp`. Files: `App.jsx`, `landing-content.json`, `admin/sections.js`.
 

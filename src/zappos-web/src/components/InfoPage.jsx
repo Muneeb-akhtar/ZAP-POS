@@ -33,15 +33,15 @@ function PageHero({ page, links }) {
           <div className="ip-receipt paper zz zz-top" aria-label={`${page.menu} at a glance`}>
             <div className="rp-head">
               <span className="rp-logo"><Icon name="zap" size={14} fill /></span>
-              <b>ZAP POS</b>
+              <b>ZAP POS</b>{' '}
               <small>{page.menu.toUpperCase()}</small>
             </div>
             <div className="r-rule" />
             <div className="ip-rlines">
-              {page.stats.map((s) => <div key={s.label}><b>{s.value}</b><span>{s.label}</span></div>)}
+              {page.stats.map((s) => <div key={s.label}><b>{s.value}</b>{' '}<span>{s.label}</span></div>)}
             </div>
             <div className="r-rule" />
-            <div className="ip-rtotal"><span>TOTAL</span><b>✓ ALL INCLUDED</b></div>
+            <div className="ip-rtotal"><span>TOTAL</span>{' '}<b>✓ ALL INCLUDED</b></div>
             <Barcode seed={page.slug} />
             <small className="ip-rthanks">*** zappos.pk ***</small>
           </div>

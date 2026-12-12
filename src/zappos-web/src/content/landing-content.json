@@ -1171,6 +1171,7 @@
   },
   "footer": {
     "copyright": "ZAP POS. All rights reserved.",
+    "note": "ZAP POS is POS software made in Pakistan. It is not connected to Zappos.com.",
     "groups": [
       {
         "title": "ZAP POS",
@@ -9949,7 +9950,8 @@
           {
             "h": "Why ZAP POS exists",
             "p": [
-              "Most POS software is built for places where the internet is always on. In Pakistan the router goes off with the power, and a counter that waits for a server loses customers. ZAP POS was built the other way round: the shop runs on its own PCs, and the internet is only a bonus."
+              "Most POS software is built for places where the internet is always on. In Pakistan the router goes off with the power, and a counter that waits for a server loses customers. ZAP POS was built the other way round: the shop runs on its own PCs, and the internet is only a bonus.",
+          "ZAP POS is made in Pakistan and is not connected to Zappos.com, the American shoe retailer."
             ]
           },
           {
