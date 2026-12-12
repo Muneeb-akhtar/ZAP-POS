@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-13: "Shop types" page (`/industries`) with 3D shop pictures
+Owner liked Hulm's industries page and asked for one with business pictures, drawn in a real 3D look. New page `industries` (hub of the 10 shop-type pages and the 10 city pages; menu "Shop types", footer link "All shop types"). `InfoPage.jsx` has a new `shops` block (`page.shops[{slug,title,text,img,alt,points[]}]`, heading `shopsTitle`; styles `.ip-shop*` at the end of `styles.css`, dark-mode dimming of the pictures, lift on hover only inside the hover block). The ten pictures `public/media/industries/<slug>.webp` are real 3D renders (Blender, Cycles, lit scenes with soft shadows and reflections; 960x600, about 15 to 30 KB each as webp), made outside the repo. Each monitor shows our own ZAP POS billing screen, drawn per shop with that shop's categories and items (Demo Pharmacy: Tablets, Syrups, Care; Demo Hardware: Tools, Paint, Pipes; and so on). They replace flat vector drawings tried first. Files: `landing-content.json` (page item, footer link), `InfoPage.jsx`, `styles.css`, `public/media/industries/*.webp`.
+
 ## 2026-12-13: "Easy switch to ZAP POS" tile on the top row
 Owner asked for one more card in the empty top-right area. Added `switch.svg` and the tile (`.fc9`, top row, left 284px; repo JSON and published Supabase `hero`, now 9 tiles) from 1101px up and in the scaled phone stage. The sync chip moved down from `top: 88px` to `108px` so the new tile and the chip never meet (tiles only float upward from their resting spot). Sampled all tiles and the chip for 4.5s at 1920, 1440, 1319, 1280, 1101, 720, 600, 390 and 360px: no overlaps, no sideways scroll. Files: `landing-content.json`, `switch.svg`, `styles.css`, `admin/sections.js`, docs.
 

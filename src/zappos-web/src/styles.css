@@ -1504,3 +1504,19 @@ h2 .hl { display: block; }
 @media (hover: hover) and (pointer: fine) {
   .fcard:hover { translate: 0 -4px; border-color: var(--brand-300, var(--brand-200)); box-shadow: 0 22px 40px -14px rgba(15, 23, 42, .34), 0 2px 6px rgba(15, 23, 42, .08); }
 }
+
+/* Shop types page: a card per shop type, a drawn picture on top (light and dark), three facts, a link to the shop's own page */
+.ip-shops { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.ip-shop { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; color: inherit; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.ip-shop img { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; background: var(--bg-soft); }
+.ip-shop-body { display: flex; flex: 1; flex-direction: column; padding: 18px 20px 20px; }
+.ip-shop h3 { font-size: 19px; letter-spacing: -.02em; margin: 0 0 6px; }
+.ip-shop p { color: var(--text); font-size: 14.5px; line-height: 1.55; margin: 0 0 12px; }
+.ip-shop ul { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 6px; font-size: 13.5px; color: var(--muted); }
+.ip-shop li { display: flex; align-items: center; gap: 8px; }
+.ip-shop li svg { color: var(--brand-600, var(--brand-500)); flex: none; }
+.ip-shop-go { margin-top: auto; display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 14px; color: var(--brand-600, var(--brand-500)); }
+@media (hover: hover) and (pointer: fine) { .ip-shop:hover { transform: translateY(-4px); border-color: var(--brand-300, var(--brand-200)); box-shadow: 0 22px 40px -18px rgba(15, 23, 42, .3); } }
+@media (max-width: 960px) { .ip-shops { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .ip-shops { grid-template-columns: 1fr; } }
+:root[data-theme="dark"] .ip-shop img { filter: brightness(.82) saturate(.95); }

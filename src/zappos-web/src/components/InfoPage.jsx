@@ -98,6 +98,26 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
           </div>
         </section>
       )}
+      {page.shops?.length > 0 && (
+        <section className="ip-block">
+          <div className="container">
+            <Head title={page.shopsTitle} />
+            <div className="ip-shops">
+              {page.shops.map((sh) => (
+                <a key={sh.slug} href={`/${sh.slug}`} className="ip-shop">
+                  <img src={sh.img} alt={sh.alt} width="640" height="400" loading="lazy" decoding="async" />
+                  <div className="ip-shop-body">
+                    <h3>{sh.title}</h3>
+                    <p>{sh.text}</p>
+                    <ul>{sh.points.map((pt) => <li key={pt}><Icon name="check" size={14} />{pt}</li>)}</ul>
+                    <span className="ip-shop-go">See {sh.title.toLowerCase()} <Icon name="arrow" size={14} /></span>
+                  </div>
+                </a>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
       {page.calculator && <TaxCalculator data={page.calculator} />}
       {page.image && (
         <section className="ip-block ip-shot-wrap">

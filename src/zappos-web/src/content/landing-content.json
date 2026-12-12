@@ -1269,6 +1269,10 @@
         "title": "For your shop",
         "links": [
           {
+            "label": "All shop types",
+            "href": "/industries"
+          },
+          {
             "label": "Pharmacies",
             "href": "/pharmacy-pos"
           },
@@ -3786,6 +3790,184 @@
           "barcode-system-for-your-shop",
           "offline-billing",
           "plans"
+        ]
+      },
+      {
+        "slug": "industries",
+        "menu": "Shop types",
+        "icon": "layers",
+        "seoTitle": "POS Software for Every Shop Type in Pakistan | ZAP POS",
+        "seoDescription": "ZAP POS for pharmacies, restaurants, supermarkets, kiryana stores, bakeries, clothing, shoe, cosmetics, mobile and hardware shops in Pakistan. Pick your shop type.",
+        "kicker": "Shop types",
+        "title": "POS software for every kind of shop",
+        "titleHighlight": "in Pakistan.",
+        "description": "Every shop counts differently: sizes and colours, expiry dates, loose items, tables and kitchens. Pick your shop type to see how ZAP POS handles it, then book a free demo with your own items.",
+        "shortAnswer": "ZAP POS runs ten kinds of shop today: pharmacies, restaurants and cafes, supermarkets, kiryana stores, bakeries, clothing stores, shoe stores, cosmetics shops, mobile accessories shops and hardware stores. Each has its own page showing how billing, stock and FBR invoicing work for that shop.",
+        "shopsTitle": "Pick your shop type",
+        "shops": [
+          {
+            "slug": "pharmacy-pos",
+            "title": "Pharmacies",
+            "text": "Expiry dates stop the sale, and you sell by strip or by box from one stock.",
+            "img": "/media/industries/pharmacy-pos.webp",
+            "alt": "Picture of a pharmacies counter running ZAP POS",
+            "points": [
+              "Expiry dates that stop the sale",
+              "Warnings 30 days ahead",
+              "Strips, boxes and cartons"
+            ]
+          },
+          {
+            "slug": "restaurant-pos",
+            "title": "Restaurants & cafes",
+            "text": "Tables, takeaway and delivery, with each item sent to the right kitchen printer.",
+            "img": "/media/industries/restaurant-pos.webp",
+            "alt": "Picture of a restaurants & cafes counter running ZAP POS",
+            "points": [
+              "Tables, takeaway and delivery",
+              "Kitchen stations",
+              "Tax by payment method"
+            ]
+          },
+          {
+            "slug": "supermarket-pos",
+            "title": "Supermarkets",
+            "text": "Fast scanning at every counter, shared live stock, bulk prices and your own labels.",
+            "img": "/media/industries/supermarket-pos.webp",
+            "alt": "Picture of a supermarkets counter running ZAP POS",
+            "points": [
+              "Live stock across counters",
+              "Pieces, dozens and cartons",
+              "Bulk prices"
+            ]
+          },
+          {
+            "slug": "kiryana-store-pos",
+            "title": "Kiryana stores",
+            "text": "Bill in seconds, sell loose items with a quick sale and see what is running low.",
+            "img": "/media/industries/kiryana-store-pos.webp",
+            "alt": "Picture of a kiryana stores counter running ZAP POS",
+            "points": [
+              "Fast billing",
+              "Quick sale",
+              "Low stock warnings"
+            ]
+          },
+          {
+            "slug": "bakery-pos",
+            "title": "Bakeries",
+            "text": "Sell by weight, packet or piece, with expiry dates on fresh items.",
+            "img": "/media/industries/bakery-pos.webp",
+            "alt": "Picture of a bakeries counter running ZAP POS",
+            "points": [
+              "Sold by weight",
+              "Expiry dates",
+              "Dozens and boxes"
+            ]
+          },
+          {
+            "slug": "clothing-store-pos",
+            "title": "Clothing stores",
+            "text": "Stock for every size and colour, with a barcode tag for each one.",
+            "img": "/media/industries/clothing-store-pos.webp",
+            "alt": "Picture of a clothing stores counter running ZAP POS",
+            "points": [
+              "Sizes and colours",
+              "A quick size picker",
+              "A barcode tag for each size"
+            ]
+          },
+          {
+            "slug": "shoe-store-pos",
+            "title": "Shoe stores",
+            "text": "See the pairs left in every size and colour before anyone walks to the store room.",
+            "img": "/media/industries/shoe-store-pos.webp",
+            "alt": "Picture of a shoe stores counter running ZAP POS",
+            "points": [
+              "Every size counted",
+              "Sizes in the right order",
+              "Barcode on every box"
+            ]
+          },
+          {
+            "slug": "cosmetics-store-pos",
+            "title": "Cosmetics shops",
+            "text": "Expiry dates, sizes and shades, each with its own barcode and stock.",
+            "img": "/media/industries/cosmetics-store-pos.webp",
+            "alt": "Picture of a cosmetics shops counter running ZAP POS",
+            "points": [
+              "Expiry dates that stop the sale",
+              "Sizes and shades",
+              "Barcode and price tags"
+            ]
+          },
+          {
+            "slug": "mobile-accessories-shop-pos",
+            "title": "Mobile accessories",
+            "text": "Cases, chargers and cables, each with its own barcode and stock.",
+            "img": "/media/industries/mobile-accessories-shop-pos.webp",
+            "alt": "Picture of a mobile accessories counter running ZAP POS",
+            "points": [
+              "Scan to bill",
+              "Colours and sizes",
+              "Barcode tags"
+            ]
+          },
+          {
+            "slug": "hardware-store-pos",
+            "title": "Hardware stores",
+            "text": "Sell singly or by the box, record supplier purchases and bill in seconds.",
+            "img": "/media/industries/hardware-store-pos.webp",
+            "alt": "Picture of a hardware stores counter running ZAP POS",
+            "points": [
+              "Pieces and boxes",
+              "Fast billing",
+              "Suppliers and dues"
+            ]
+          }
+        ],
+        "article": [
+          {
+            "h": "What every shop gets",
+            "p": [
+              "Billing that keeps going when the internet drops, and syncs later: [Offline billing](/offline-billing).",
+              "FBR-integrated invoicing for shops that must report: [FBR invoicing](/fbr-invoicing).",
+              "Several counters and branches on one stock: [Multi-branch POS](/multi-branch-pos).",
+              "Your sales and stock on your phone: [Owner app](/pos-mobile-app)."
+            ]
+          },
+          {
+            "h": "POS by city",
+            "p": [
+              "ZAP POS is set up and supported from Lahore for shops across Pakistan. Find your city: [Lahore](/pos-software-lahore), [Karachi](/pos-software-karachi), [Islamabad](/pos-software-islamabad), [Rawalpindi](/pos-software-rawalpindi), [Faisalabad](/pos-software-faisalabad), [Multan](/pos-software-multan), [Peshawar](/pos-software-peshawar), [Sialkot](/pos-software-sialkot), [Gujranwala](/pos-software-gujranwala), [Quetta](/pos-software-quetta)."
+            ]
+          }
+        ],
+        "faqTitle": "Shop type questions",
+        "faq": [
+          {
+            "q": "Which shop types does ZAP POS support?",
+            "a": "Pharmacies, restaurants and cafes, supermarkets, kiryana stores, bakeries, clothing stores, shoe stores, cosmetics shops, mobile accessories shops and hardware stores each have their own page. Other shops that sell items by barcode or by name can use ZAP POS too."
+          },
+          {
+            "q": "My shop type is not listed. Can I still use ZAP POS?",
+            "a": "Most likely yes. If you sell items at a counter, ZAP POS can bill and count them. Send us a WhatsApp message with what you sell and we will tell you honestly if it is a fit."
+          },
+          {
+            "q": "Does it work if my internet is unreliable?",
+            "a": "Yes. Counters keep billing when the internet drops and send everything to the cloud when it comes back."
+          }
+        ],
+        "ctaTitle": "Not sure which page fits your shop?",
+        "ctaText": "Book a free demo and we will set it up with your own items.",
+        "published": "2026-12-13",
+        "related": [
+          "pos-guides",
+          "best-pos-software-pakistan",
+          "pos-software-price-pakistan",
+          "how-it-works",
+          "fbr-invoicing",
+          "offline-billing"
         ]
       },
       {
