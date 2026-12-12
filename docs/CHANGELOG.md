@@ -8,6 +8,10 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-12: kitchen notes and add-ons shown as "Coming soon"
+- Owner: these will be built. Added a feature card "Kitchen notes and add-ons" with `soon: true` (dashed card, yellow "Coming soon" label) to `kitchen-order-ticket-kot` and `restaurant-pos`. When the counter app can enter notes and add-ons, remove `soon` and put the ticket line back ("each item with its quantity, add-ons and note"). Until then no page may describe them as working.
+- File: `src/zappos-web/src/content/landing-content.json`.
+
 ## 2026-12-12: kitchen ticket page no longer promises item notes or options
 - `kitchen-order-ticket-kot` said the ticket shows each item's "options and the waiter's note" and that the waiter adds items "with any options and a note such as \"less spicy\"". The database and the ticket layout support both (`modifiers`, `order_lines.note`, `Zap.Core/Tickets.cs`), but the counter app (1.9.156) never sends either: `MainWindow` calls `AddItemWithIdAsync(order, item, qty)` with no note or modifiers, and there is no screen to pick them. Both lines removed; ADD-ON tickets stay (real). `updated` 2026-12-12. Do not claim item notes, add-ons or modifiers anywhere until the app has a way to enter them.
 - File: `src/zappos-web/src/content/landing-content.json`.

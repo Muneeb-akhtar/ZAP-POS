@@ -2748,6 +2748,12 @@
             "icon": "calendar",
             "title": "Open past midnight",
             "text": "Sales after 12 AM count for the next calendar day, so a late night stays out of the day before's report."
+          },
+          {
+            "icon": "edit",
+            "title": "Kitchen notes and add-ons",
+            "text": "Type a note like \"less spicy\" or pick add-ons like extra cheese, with their price, and they print under the item on the kitchen ticket.",
+            "soon": true
           }
         ],
         "showVideo": true,
@@ -8660,6 +8666,12 @@
             "icon": "wifiOff",
             "title": "Main PC off",
             "text": "Counters send tickets straight to the kitchen printers, so tickets still print when the main PC is off. The order gets a counter number like C2-07 that stays the same on the slip, the ticket and the record."
+          },
+          {
+            "icon": "edit",
+            "title": "Kitchen notes and add-ons",
+            "text": "Type a note like \"less spicy\" or pick add-ons like extra cheese, with their price, and they print under the item on the kitchen ticket.",
+            "soon": true
           }
         ],
         "faqTitle": "Kitchen ticket questions",
