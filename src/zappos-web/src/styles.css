@@ -337,10 +337,12 @@ h2 .hl { display: block; }
    a flat foot seen in perspective with a thin front edge, and a soft contact shadow on the desk */
 @media (min-width: 721px) {
   .hero-monitor { position: relative; }
+  /* smooth outlines (SVG curves used as masks): the neck curves out into the foot, the foot has rounded ends */
+  .hero-monitor { --stand-neck: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M27 0H73C73 52 78 82 96 100H4C22 82 27 52 27 0Z'/%3E%3C/svg%3E"); --stand-foot: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M14 0H86C95 0 98 10 99.5 45C100 75 99 100 93 100H7C1 100 0 75 .5 45C2 10 5 0 14 0Z'/%3E%3C/svg%3E"); }
   .hero-monitor::after { content: ""; position: absolute; z-index: -1; left: 24%; right: 24%; bottom: -12px; height: 22px; border-radius: 50%; background: radial-gradient(ellipse at 50% 50%, rgba(15, 23, 42, .38), rgba(15, 23, 42, 0) 70%); filter: blur(5px); }
-  .hero-monitor .monitor-neck { width: 24%; height: 52px; border-radius: 0; clip-path: polygon(27% 0, 73% 0, 74% 52%, 90% 100%, 10% 100%, 26% 52%);
+  .hero-monitor .monitor-neck { width: 24%; height: 52px; border-radius: 0; -webkit-mask: var(--stand-neck) 0 0 / 100% 100% no-repeat; mask: var(--stand-neck) 0 0 / 100% 100% no-repeat;
     background: linear-gradient(180deg, rgba(15, 23, 42, .28), rgba(15, 23, 42, 0) 38%), repeating-linear-gradient(90deg, rgba(255, 255, 255, .1) 0 1px, transparent 1px 3px), linear-gradient(90deg, #98a2b0, #dfe4ea 22%, #f4f6f9 40%, #c3cad4 62%, #aeb6c2 82%, #8d97a6); }
-  .hero-monitor .monitor-base { position: relative; z-index: 1; width: 46%; height: 20px; margin-top: -9px; border-radius: 0; clip-path: polygon(9% 0, 91% 0, 94% 6%, 100% 74%, 98% 100%, 2% 100%, 0 74%, 6% 6%);
+  .hero-monitor .monitor-base { position: relative; z-index: 1; width: 46%; height: 20px; margin-top: -9px; border-radius: 0; -webkit-mask: var(--stand-foot) 0 0 / 100% 100% no-repeat; mask: var(--stand-foot) 0 0 / 100% 100% no-repeat;
     background: linear-gradient(180deg, #f7f9fb 0, #dbe0e7 38%, #c1c8d2 62%, #7f8998 62%, #636d7c 100%); }
   :root[data-theme="dark"] .hero-monitor .monitor-neck { background: linear-gradient(180deg, rgba(0, 0, 0, .4), rgba(0, 0, 0, 0) 40%), repeating-linear-gradient(90deg, rgba(255, 255, 255, .06) 0 1px, transparent 1px 3px), linear-gradient(90deg, #3a465c, #7a89a6 24%, #a1aec6 40%, #5f6e8b 62%, #46536b 82%, #2f3a4f); }
   :root[data-theme="dark"] .hero-monitor .monitor-base { background: linear-gradient(180deg, #a2aec4 0, #7c89a3 38%, #5f6c86 62%, #2c3547 62%, #1b2332 100%); box-shadow: none; }

@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-12: smoother stand outline
+Owner asked for more smoothness. The stand's neck and foot no longer use straight polygon cuts: both are masked with smooth SVG curves (`--stand-neck`, `--stand-foot` on `.hero-monitor`), so the neck curves out into the foot and the foot has rounded ends. File: `src/styles.css`.
+
 ## 2026-12-12: hero stand redrawn as realistic brushed aluminium
 Owner pointed at a competitor's realistic stand and asked for a decent one. Replaced the round pedestal: a brushed-metal slab neck that widens into the foot, a flat foot in perspective with a thin darker front edge, and a soft contact shadow (`.hero-monitor::after`); dark-theme twins. 721px and up only. File: `src/styles.css`.
 
