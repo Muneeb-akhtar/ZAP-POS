@@ -66,7 +66,7 @@ Rendered by `App.jsx` in this order (plus `WhatsAppFloat.jsx`, the round WhatsAp
 | # | Component | File | JSON key(s) | Anchor | CSS block |
 |---|---|---|---|---|---|
 | 1 | `Navbar` | Sections.jsx | `brand`, `nav`, `links` | n/a | Navbar (floating pill) |
-| 2 | `Hero` | Hero.jsx | `hero`, `brand`, `links` | `#home` | Hero, Monitor frame |
+| 2 | `Hero` | Hero.jsx | `hero`, `brand`, `links` | `#home` | Hero, Monitor frame, HeroWaves (glowing network canvas behind the monitor, hidden up to 720px) |
 | 3 | `Ticker` | Sections.jsx | `ticker` | n/a | Ticker |
 | 4 | `Day` | Day.jsx | `day` | `#day` | A day at the counter |
 | 5 | `DemoVideo` | DemoVideo.jsx | `video`, `links` | `#video` | Demo video |

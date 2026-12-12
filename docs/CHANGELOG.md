@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-12: soft glowing network behind the hero monitor
+Owner asked for a rich background like a reference (a glowing point network, soft, with a little glow), only around the monitor. New `HeroWaves.jsx` (canvas, 64 points joined by thin lines, far points larger and blurrier, slow drift, ~30 fps, paused off screen, one still frame with reduced motion) is the first child of `.hero-stage`; `.hero-waves` in `styles.css` fades its edges with a mask and hides it up to 720px (phones unchanged). Colours follow the theme (light, dark). Files: `Hero.jsx`, `HeroWaves.jsx`, `styles.css`, docs.
+
 ## 2026-12-12: hero receipt lowered below the screen border
 Owner asked to lower the receipt to the border of the screen. From 1101px `.hero-receipt` is `bottom: -122px`, so it hangs from the monitor's bottom border and no longer covers the bill (all five items show). Phones and tablets unchanged. File: `src/styles.css`.
 

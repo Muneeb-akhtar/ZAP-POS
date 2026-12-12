@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import Icon from './Icons.jsx'
 import DownloadLink from './DownloadLink.jsx'
 import { Monitor, PosBillingScreen } from './Mockups.jsx'
+import HeroWaves from './HeroWaves.jsx'
 
 // the POS screen is drawn at this size, then scaled to the monitor (see Monitor)
 const FIT = { w: 540, h: 334 }
@@ -198,6 +199,7 @@ export default function Hero({ hero, brand, links, release }) {
         </div>
 
         <div className="hero-stage" ref={stage} onPointerMove={onMove} onPointerLeave={onLeave}>
+          <HeroWaves />
           <Monitor className="hero-monitor" fit={FIT}><PosBillingScreen status={status} /></Monitor>
           <Receipt phase={phase} bills={bills} />
           <div className={`hero-chip ${phase}`}>
