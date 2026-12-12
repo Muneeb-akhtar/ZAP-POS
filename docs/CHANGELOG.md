@@ -8,6 +8,10 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-12: editorial policy page
+- Hulm has an editorial policy and we did not. New `/editorial-policy` ("How we write"): who writes the pages, features only as the app really has them, no power-cut claim, one set of prices, tax guides name sources and are not tax advice, comparisons from each company's own pages with "not stated", reviews only from paying customers word for word, how to report a mistake (the published email). Every rule is one this repo already follows (CLAUDE.md rules 2, 5b, 1e and the comparison rules). Footer Help group and `pos-guides` related link to it. Sitemap 78 → 79.
+- File: `src/zappos-web/src/content/landing-content.json`.
+
 ## 2026-12-12: one clear job for each FBR page
 - Search Console (Pakistan only, 28 days to 9 Dec): "fbr pos integration" 88.6, "fbr pos invoice" 68.9, "fbr pos invoicing system" 92.7; the two FBR pages were competing for the same words. `fbr-invoicing` is now the product page for "FBR integrated POS software" (the search Hulm targets with /fbr-integrated-pos-pakistan): new seoTitle/description, kicker and H1, short answer opens with "made by a licensed FBR integrator, integration included in the price" (owner confirmed 24 Nov and 11 Dec), new first FAQ on what is included. `fbr-pos-integration-guide` answers "how do I integrate": title shortened to 48 characters, short answer is now the steps in order, new FAQ "Which companies are licensed FBR integrators?" (PRAL, Haball, EY, WebDNAworks from the Circular already cited, plus ZAP POS; check FBR's current list), answering the autocomplete "fbr pos integration vendor list". Both `updated` 2026-12-12. The 9 Dec article additions were not yet in that export.
 - File: `src/zappos-web/src/content/landing-content.json`.

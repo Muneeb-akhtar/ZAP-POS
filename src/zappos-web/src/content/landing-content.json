@@ -1466,6 +1466,10 @@
             "href": "/about"
           },
           {
+            "label": "How we write",
+            "href": "/editorial-policy"
+          },
+          {
             "label": "Our customers",
             "href": "/zap-pos-customers"
           },
@@ -7905,7 +7909,8 @@
           "what-is-pos-software",
           "daily-cash-closing-shop",
           "pos-software-kya-hai",
-          "pos-software-price-pakistan"
+          "pos-software-price-pakistan",
+          "editorial-policy"
         ]
       },
       {
@@ -9804,6 +9809,66 @@
           "offline-billing",
           "about"
         ]
+      },
+      {
+        "slug": "editorial-policy",
+        "menu": "How we write",
+        "icon": "edit",
+        "seoTitle": "Editorial Policy: How We Write and Check | ZAP POS",
+        "seoDescription": "Who writes the ZAP POS guides, where the facts come from, how FBR rules, prices and competitors are checked, and how to report a mistake.",
+        "kicker": "Editorial policy",
+        "title": "How we write,",
+        "titleHighlight": "and how we check it.",
+        "description": "The guides, comparisons and feature pages on zappos.pk are written by the ZAP POS team in Lahore. These are the rules we follow, so you know what you can rely on.",
+        "published": "2026-12-12",
+        "article": [
+          {
+            "h": "Who writes these pages",
+            "p": [
+              "The ZAP POS team in Lahore writes every page on this site: the people who build the software and set it up in shops. Pages show the date they were published and, when the content changes, the date it was updated."
+            ]
+          },
+          {
+            "h": "What we say about ZAP POS",
+            "p": [
+              "We only describe features that ZAP POS really has today. Before a feature goes on a page, it is checked against the software itself. If a feature is planned but not ready, we don't write about it as if it were.",
+              "We don't claim what the software can't do. For example, a power cut also switches off the PC, so we never say billing works in a power cut. What ZAP POS does is keep billing when the internet drops, with the PC on a UPS.",
+              "Prices on this site are the prices we charge, the same on every page. When they change, every page changes."
+            ]
+          },
+          {
+            "h": "FBR, tax and the law",
+            "p": [
+              "Tax guides explain published rules in plain words and name their sources, official pages wherever possible. We don't state a rate, fee or rule we have not checked. These guides are not legal or tax advice; for your own case, ask FBR, your province's revenue authority or a tax adviser."
+            ]
+          },
+          {
+            "h": "Comparisons with other POS software",
+            "p": [
+              "Comparison pages use each company's own public pages, and say when they were checked. Where a company's page does not say something, we write \"not stated\". We never claim that another product lacks a feature just because we could not find it, and we correct a comparison when a company changes its prices or features.",
+              "We are ZAP POS, so we have an interest. That is why we stick to published facts and tell you to test both products, for example with the router switched off."
+            ]
+          },
+          {
+            "h": "Reviews and customers",
+            "p": [
+              "We show reviews only from paying customers, word for word, and we name a customer only with their permission. We never write reviews ourselves, and never count reviews from our team, family or friends."
+            ]
+          },
+          {
+            "h": "Mistakes and corrections",
+            "p": [
+              "If you find a mistake on any page, a wrong rule, an old price or something unfair about another product, email zappos.contact@gmail.com or message us on WhatsApp. We check it and correct the page, and the updated date changes."
+            ]
+          }
+        ],
+        "ctaTitle": "Found something to correct?",
+        "ctaText": "Message us on WhatsApp and we'll check it.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Is site par sirf woh features likhe jate hain jo ZAP POS mein waqai hain. Tax ke qanoon aur doosri companies ki maloomat unke apne pages se check karke likhi jati hain.",
+          "ur": "اس سائٹ پر صرف وہ فیچرز لکھے جاتے ہیں جو زیپ پی او ایس میں واقعی ہیں۔ ٹیکس کے قانون اور دوسری کمپنیوں کی معلومات ان کے اپنے صفحات سے چیک کر کے لکھی جاتی ہیں۔"
+        }
       },
       {
         "slug": "privacy",
