@@ -8,6 +8,15 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-12: claims checked against the counter app's screens
+- After the kitchen-notes find, every ZAP POS feature claim was checked against what a person can actually do in the app (src/Zap.Counter.App), not only what the database supports. Fixed in the page text:
+  - Owner phone app: it shows sales, stock, products, customers, suppliers, ledgers and purchases, and can only open or close shifts (`cloud/0008` allows just `open_shift`/`close_shift`; `PhoneConsole.jsx` reads only). Removed "add or edit products", "record purchases", "manage products" from `pos-mobile-app` (description, seoDescription, shortAnswer, two features) and the home `ownerApp` card.
+  - Kitchen backup station: the database and printing code support one, but no screen sets it (`Dialogs.cs` sends `backupStationId` null when a station is added). `kitchen-order-ticket-kot`, `restaurant-pos`, `pos-hardware`, `zap-pos-vs-nosh`, `zap-pos-vs-foodnerd` now describe what happens: one retry, the ticket waits, the counter shows the station, Reprint kitchen.
+  - "Daily cloud backup": the verified backup is nightly on the main PC (last two weeks); cloud upload is a later phase (`real-world-problems.md`). Fixed on `plans`, `pos-software-price-pakistan` (two places, including text added 11 Dec), `zap-pos-vs-cloudpos`, `zap-pos-vs-hulm`.
+  - Excel import is CSV: `pos-vs-register-excel`, `what-is-pos-software`, `pos-software-kya-hai` now say "save from Excel as CSV".
+- Not changed here, because the live values come from the published admin content (`site_content`): plan card lines "Daily cloud backup", "Real-time inter-branch stock", "Fraud alerts & access control" (Brand), "Central warehouse", "Custom reports" (Enterprise), and the home FAQ "Import your product list from Excel". Owner to decide and edit in Admin → Pricing / FAQ.
+- File: `src/zappos-web/src/content/landing-content.json`.
+
 ## 2026-12-12: kitchen notes and add-ons shown as "Coming soon"
 - Owner: these will be built. Added a feature card "Kitchen notes and add-ons" with `soon: true` (dashed card, yellow "Coming soon" label) to `kitchen-order-ticket-kot` and `restaurant-pos`. When the counter app can enter notes and add-ons, remove `soon` and put the ticket line back ("each item with its quantity, add-ons and note"). Until then no page may describe them as working.
 - File: `src/zappos-web/src/content/landing-content.json`.

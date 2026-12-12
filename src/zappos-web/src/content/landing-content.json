@@ -181,7 +181,7 @@
       {
         "icon": "box",
         "title": "Products and stock",
-        "text": "See what is low or out, and add or fix items from your phone."
+        "text": "See what is low or out of stock in every branch, from your phone."
       },
       {
         "icon": "drawer",
@@ -2424,7 +2424,7 @@
         "steps": [
           {
             "title": "A small shop with one counter → Dukaan",
-            "text": "Rs 2,499 a month billed yearly (Rs 3,499 if you pay monthly). One PC does everything: billing that keeps going when the internet drops, barcode scanner and thermal printer, stock, purchases, supplier and customer ledgers, daily reports and a daily cloud backup. Ideal for a kiryana store, pharmacy, bakery or mobile shop run from one counter."
+            "text": "Rs 2,499 a month billed yearly (Rs 3,499 if you pay monthly). One PC does everything: billing that keeps going when the internet drops, barcode scanner and thermal printer, stock, purchases, supplier and customer ledgers, daily reports and a backup every night on the main PC. Ideal for a kiryana store, pharmacy, bakery or mobile shop run from one counter."
           },
           {
             "title": "A busy shop with more counters → Brand",
@@ -2438,7 +2438,8 @@
             "title": "Four or more branches, or a premium brand → Enterprise",
             "text": "A custom price based on your real branch count. Everything in Brand, plus a central warehouse, on-site setup and staff training, custom reports, priority support and your own account manager. Made for clothing chains, shoe brands and retail groups."
           }
-        ]
+        ],
+        "updated": "2026-12-12"
       },
       {
         "slug": "download",
@@ -2727,7 +2728,7 @@
           {
             "icon": "printer",
             "title": "Kitchen stations",
-            "text": "Each product goes to its station's printer, with a backup station if a printer stops answering."
+            "text": "Each product goes to its station's printer. If a printer stops answering, the ticket waits and the counter shows Reprint kitchen."
           },
           {
             "icon": "card",
@@ -2769,7 +2770,7 @@
           },
           {
             "q": "Does ZAP POS print kitchen tickets?",
-            "a": "Yes. Each product belongs to a kitchen station with its own printer, and tickets go there directly from the counter. A backup station can take over if a printer stops answering."
+            "a": "Yes. Each product belongs to a kitchen station with its own printer, and tickets go there directly from the counter. If a printer stops answering, the ticket waits and is printed again with Reprint kitchen once the printer is back."
           },
           {
             "q": "Can I charge different tax for cash and card?",
@@ -2837,7 +2838,7 @@
           {
             "h": "One flow from the table to the kitchen to the till",
             "p": [
-              "A waiter opens a bill on a table, as takeaway or for delivery. Each item goes to its own kitchen station and printer, so the tandoor sees tandoor orders and the kitchen sees kitchen orders. If a printer stops answering, a backup station prints the ticket instead.",
+              "A waiter opens a bill on a table, as takeaway or for delivery. Each item goes to its own kitchen station and printer, so the tandoor sees tandoor orders and the kitchen sees kitchen orders. If a printer stops answering, the ticket waits and the counter shows which station could not print.",
               "When an order is cancelled or an item is removed, ZAP POS keeps a record of who did it and why. Nothing is deleted, so the end-of-day report adds up to the cash in the drawer."
             ]
           },
@@ -2849,7 +2850,7 @@
             ]
           }
         ],
-        "updated": "2026-12-07"
+        "updated": "2026-12-12"
       },
       {
         "slug": "supermarket-pos",
@@ -5245,7 +5246,7 @@
           {
             "icon": "box",
             "title": "About Rs 2,000 to 5,000: one shop",
-            "text": "Nosh Starter Rs 1,999 per branch, Mint POS and ZAP POS Dukaan from Rs 2,499 (billed yearly), Amanat POS Rs 4,999 per user. ZAP POS Dukaan sits here, with offline billing, inventory, purchases, reports and daily cloud backup."
+            "text": "Nosh Starter Rs 1,999 per branch, Mint POS and ZAP POS Dukaan from Rs 2,499 (billed yearly), Amanat POS Rs 4,999 per user. ZAP POS Dukaan sits here, with offline billing, inventory, purchases, reports and a nightly backup."
           },
           {
             "icon": "layers",
@@ -5283,7 +5284,7 @@
               "Per extra branch: Moneypex lists Rs 18,000 per additional branch. ZAP POS Brand is priced per branch, at the same Rs 6,999 a month billed yearly for each.",
               "Onboarding or setup: Nosh lists a one-time Rs 5,000 to Rs 15,000 depending on the plan. ZAP POS charges no setup fee; we set up the shop with you over WhatsApp.",
               "FBR integration: Moneypex lists Rs 2,000 for it. In ZAP POS, FBR integration is included in the price. FBR's own Rs 1 service fee per bill is separate and goes on the bill, as with any system.",
-              "Backup: ask whether your data is backed up and where. ZAP POS Dukaan includes a daily cloud backup.",
+              "Backup: ask whether your data is backed up, where, and how a restore works. ZAP POS takes a verified backup every night on the main PC and keeps the last two weeks.",
               "Dollar prices: international systems often charge in US dollars, so the rupee cost moves with the exchange rate. ZAP POS is priced in rupees.",
               "Hardware lock-in: some systems want their own printers. ZAP POS works with standard thermal receipt printers, USB barcode scanners, cash drawers and label printers you can buy anywhere; see [POS hardware](/pos-hardware).",
               "The fair way to compare is one number: the total for a full year, for your real number of counters, users and branches, with FBR switched on and setup included. Ask every company for that number in writing."
@@ -5360,7 +5361,7 @@
           "zap-pos-vs-nosh",
           "fbr-invoicing"
         ],
-        "updated": "2026-12-11"
+        "updated": "2026-12-12"
       },
       {
         "slug": "pos-vs-register-excel",
@@ -5408,7 +5409,7 @@
         "faq": [
           {
             "q": "Can I move my Excel product list into ZAP POS?",
-            "a": "Yes. Import your product list from Excel instead of typing it again, then add barcodes where needed."
+            "a": "Yes. Save your product list from Excel as a CSV file and import it instead of typing it again, then add barcodes where needed."
           },
           {
             "q": "Is a POS worth it for a small shop?",
@@ -6347,7 +6348,7 @@
             },
             {
               "f": "Add-ons",
-              "a": "Barcode scanning, printing, inventory, purchases, ledger and daily cloud backup are in the plan lines.",
+              "a": "Barcode scanning, printing, inventory, purchases, ledger and a nightly backup on the main PC are in the plan.",
               "b": "Extra branch PKR 20,000 a year, extra user PKR 500 a month, mobile app PKR 20,000, WhatsApp bill sharing and SMS alerts PKR 5,000 a month each, dedicated support PKR 10,000 a month."
             },
             {
@@ -6453,7 +6454,7 @@
             },
             {
               "f": "Kitchen",
-              "a": "Kitchen tickets print at each station's printer, with a backup station if a printer stops answering.",
+              "a": "Kitchen tickets print at each station's printer; if one stops, the ticket waits for Reprint kitchen.",
               "b": "Kitchen display screen (KDS) on Growth and Pro, multi kitchens on Pro."
             },
             {
@@ -6761,7 +6762,7 @@
             },
             {
               "f": "Where the data lives",
-              "a": "On your own main PC in the shop, with a daily cloud backup and branch sync.",
+              "a": "On your own main PC in the shop, with a backup there every night, and sales sent to ZAP's cloud for the owner app and branch sync.",
               "b": "In the cloud, according to its site."
             }
           ],
@@ -6887,7 +6888,7 @@
             },
             {
               "f": "Kitchen",
-              "a": "Kitchen tickets print at each station's printer, with a backup station.",
+              "a": "Kitchen tickets print at each station's printer; if one stops, the ticket waits for Reprint kitchen.",
               "b": "Kitchen order management is listed."
             },
             {
@@ -7133,7 +7134,7 @@
           },
           {
             "q": "Can I use my old Excel product list?",
-            "a": "Usually yes. Ask whether the POS imports from Excel. ZAP POS can import a product list so you do not type it again."
+            "a": "Usually yes. Ask whether the POS imports from Excel. ZAP POS imports a product list saved from Excel as a CSV file, so you do not type it again."
           },
           {
             "q": "Is POS software only for big shops?",
@@ -7594,7 +7595,7 @@
           },
           {
             "q": "Kya purani Excel list use ho sakti hai?",
-            "a": "Aam taur par haan. ZAP POS product list Excel se import kar sakta hai."
+            "a": "Haan. Excel list ko CSV file ke taur par save karein, phir ZAP POS us se product list import kar leta hai."
           },
           {
             "q": "Kya POS sirf bari dukanon ke liye hai?",
@@ -8603,11 +8604,11 @@
         "menu": "Kitchen tickets (KOT)",
         "icon": "printer",
         "seoTitle": "KOT Printing: Kitchen Order Tickets per Station | ZAP POS",
-        "seoDescription": "Kitchen order tickets that go to the right printer: one KOT per station, add-on tickets for extra items, a backup printer, and printing when the main PC is off.",
+        "seoDescription": "Kitchen order tickets that go to the right printer: one KOT per station, add-on tickets for extra items, Reprint kitchen if a printer stops, and printing when the main PC is off.",
         "kicker": "For restaurants, cafes and bakeries",
         "title": "Kitchen order tickets,",
         "titleHighlight": "each to its own station.",
-        "description": "When an order is sent, ZAP POS prints one kitchen order ticket (KOT) per station, with only that station's items. The tandoor gets the naan, the kitchen gets the karahi, and drinks served at the counter don't print at all. If a printer stops, the ticket goes to a backup station instead of getting lost.",
+        "description": "When an order is sent, ZAP POS prints one kitchen order ticket (KOT) per station, with only that station's items. The tandoor gets the naan, the kitchen gets the karahi, and drinks served at the counter don't print at all. If a printer stops, the ticket waits in a queue instead of getting lost.",
         "stats": [
           {
             "value": "1 KOT",
@@ -8618,8 +8619,8 @@
             "label": "ticket for items added later"
           },
           {
-            "value": "Backup",
-            "label": "printer if a station's printer stops"
+            "value": "Reprint",
+            "label": "waiting tickets once a printer is fixed"
           },
           {
             "value": "Offline",
@@ -8660,7 +8661,7 @@
           {
             "icon": "refresh",
             "title": "Printer trouble",
-            "text": "If a station's printer does not answer, ZAP POS tries once more, then prints on the backup station's printer. If both fail, the ticket waits and the counter shows Reprint kitchen."
+            "text": "If a station's printer does not answer, ZAP POS tries once more. If it still fails, the ticket waits, the counter shows which station could not print, and Reprint kitchen sends it once the printer is fixed."
           },
           {
             "icon": "wifiOff",
@@ -8700,14 +8701,14 @@
         "ctaTitle": "Want to see a ticket print?",
         "ctaText": "Book a free demo and we'll set up your stations and send a test order to each kitchen printer.",
         "published": "2026-12-07",
-        "shortAnswer": "In ZAP POS each product belongs to a kitchen station, and each station has its own network printer. When an order is sent, every station gets its own kitchen order ticket (KOT) with only its items; items added later print as an ADD-ON ticket; a stopped printer hands the ticket to a backup station; and counters print tickets directly, so the kitchen keeps working when the main PC is off.",
+        "shortAnswer": "In ZAP POS each product belongs to a kitchen station, and each station has its own network printer. When an order is sent, every station gets its own kitchen order ticket (KOT) with only its items; items added later print as an ADD-ON ticket; a ticket for a stopped printer waits for Reprint kitchen; and counters print tickets directly, so the kitchen keeps working when the main PC is off.",
         "article": [
           {
             "h": "Setting up stations",
             "p": [
               "A station is any place in your restaurant that makes something: the main kitchen, the tandoor, the BBQ grill, the tea and juice counter. In ZAP POS you add each station once and give it the address of its printer.",
               "Then tell each product where it is made. The quick way is the category: set the Tandoor station on the Bread category and the products you tick in it, and new products you add to it, are set to the tandoor. A product with no station, like a sealed water bottle handed over at the counter, never prints a kitchen ticket.",
-              "Give each station a backup station too. If the tandoor printer is out of paper in the middle of dinner, its tickets print at the kitchen instead, with a note on the counter saying where they went."
+              "Keep the station printers on the shop network and switched on with the counters. Settings › General has a Devices card that checks whether each kitchen printer answers, without printing anything."
             ]
           },
           {
@@ -8721,7 +8722,7 @@
           {
             "h": "When something goes wrong",
             "p": [
-              "Printers run out of paper, get switched off and lose their network cable. ZAP POS saves the order first and prints second, so a printer problem never loses an order. It tries the printer once more, then the backup station, and if both fail the ticket waits in a queue. The counter shows which station could not print, and Reprint kitchen sends the waiting tickets once the printer is fixed.",
+              "Printers run out of paper, get switched off and lose their network cable. ZAP POS saves the order first and prints second, so a printer problem never loses an order. It tries the printer once more, and if that fails the ticket waits in a queue. The counter shows which station could not print, and Reprint kitchen sends the waiting tickets once the printer is fixed.",
               "If the main PC goes off, for example its UPS runs out, the counters keep taking orders and printing kitchen tickets on their own, because they talk to the kitchen printers directly. Each such order gets a counter number like C2-07 that never changes, and the counters send the finished bills to the main PC when it is back. Read more in [offline billing](/offline-billing)."
             ]
           },
@@ -8735,8 +8736,8 @@
         ],
         "urdu": {
           "title": "Urdu mein · اردو میں",
-          "roman": "Order bhejne par har station ko sirf apne items ki kitchen slip (KOT) milti hai. Printer band ho to slip backup printer par chhapti hai.",
-          "ur": "آرڈر بھیجنے پر ہر اسٹیشن کو صرف اپنے آئٹمز کی کچن سلپ (KOT) ملتی ہے۔ پرنٹر بند ہو تو سلپ بیک اپ پرنٹر پر چھپتی ہے۔"
+          "roman": "Order bhejne par har station ko sirf apne items ki kitchen slip (KOT) milti hai. Printer band ho to slip intezar karti hai aur Reprint kitchen se dobara chhapti hai.",
+          "ur": "آرڈر بھیجنے پر ہر اسٹیشن کو صرف اپنے آئٹمز کی کچن سلپ (KOT) ملتی ہے۔ پرنٹر بند ہو تو سلپ انتظار کرتی ہے اور Reprint kitchen سے دوبارہ چھپتی ہے۔"
         },
         "related": [
           "restaurant-table-management",
@@ -9458,11 +9459,11 @@
         "menu": "Owner app",
         "icon": "phone",
         "seoTitle": "POS Mobile App for Shop Owners in Pakistan | ZAP POS",
-        "seoDescription": "ZAP POS owner app for Android and iPhone: see every branch's sales, stock, customers and cash on your phone, and manage products and shifts from anywhere.",
+        "seoDescription": "ZAP POS owner app for Android and iPhone: every branch's sales, stock, customers, suppliers and purchases on your phone, and open or close shifts from anywhere.",
         "kicker": "Owner app · Android & iPhone",
         "title": "Your shop on your phone.",
         "titleHighlight": "Every branch, live.",
-        "description": "The ZAP POS owner app shows today's sales of every branch, what is running low and who owes you, and lets you add products, record purchases and open or close a shift from your phone. It installs from zappos.pk/account in under a minute.",
+        "description": "The ZAP POS owner app shows today's sales of every branch, what is running low, your products, customers, suppliers and purchases, and lets you open or close a shift from your phone. It installs from zappos.pk/account in under a minute.",
         "stats": [
           {
             "value": "Android",
@@ -9482,7 +9483,7 @@
           }
         ],
         "shortLabel": "Short answer",
-        "shortAnswer": "Yes, ZAP POS has an owner app for Android and iPhone. You install it from zappos.pk/account (it is not in the Play Store or App Store yet) and sign in with your ZAP POS login. It shows each branch's sales, bills, cash, stock and customers, and you can manage products, purchases and shifts from it.",
+        "shortAnswer": "Yes, ZAP POS has an owner app for Android and iPhone. You install it from zappos.pk/account (it is not in the Play Store or App Store yet) and sign in with your ZAP POS login. It shows each branch's sales, bills, cash, stock and customers, and you can see products, suppliers and purchases and open or close shifts from it. Products and purchases are added on the shop's PC.",
         "urdu": {
           "title": "Mukhtasar jawab",
           "roman": "Haan, ZAP POS ki owner app Android aur iPhone dono par chalti hai. Phone par zappos.pk/account kholein, login karein aur app install kar lein. Har branch ki aaj ki sale, stock, customers aur cash aap ke phone par.",
@@ -9516,12 +9517,12 @@
           {
             "icon": "tag",
             "title": "Products and categories",
-            "text": "Add or edit products and categories from your phone; the counters pick up the change."
+            "text": "See every product with its category, price and stock, branch by branch. Products are added and changed on the shop's PC."
           },
           {
             "icon": "id",
             "title": "Customers, suppliers and ledger",
-            "text": "See who owes you and whom you owe, and record purchases from suppliers."
+            "text": "See who owes you and whom you owe, each party's ledger, and the purchases entered at the shop."
           },
           {
             "icon": "lock",
@@ -9576,7 +9577,8 @@
           "branch-stock-transfer",
           "daily-cash-closing-shop",
           "plans"
-        ]
+        ],
+        "updated": "2026-12-12"
       },
       {
         "slug": "pos-hardware",
@@ -9598,8 +9600,8 @@
             "label": "printer connections"
           },
           {
-            "value": "Backup",
-            "label": "kitchen printer if one stops"
+            "value": "Reprint",
+            "label": "kitchen tickets once a printer is back"
           },
           {
             "value": "Live",
@@ -9616,7 +9618,7 @@
           {
             "icon": "printer",
             "title": "Kitchen printers",
-            "text": "Network printers for each kitchen station, with a backup station if one stops answering."
+            "text": "Network printers for each kitchen station. If one stops answering, its tickets wait and print again with Reprint kitchen."
           },
           {
             "icon": "scan",
@@ -9696,7 +9698,8 @@
           "what-is-pos-software",
           "offline-billing",
           "download"
-        ]
+        ],
+        "updated": "2026-12-12"
       },
       {
         "slug": "about",
