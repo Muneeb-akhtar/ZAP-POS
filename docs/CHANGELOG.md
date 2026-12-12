@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-12: hero tiles keep the owner's design on laptops
+Owner asked to keep the two-on-top + column-of-three design on PC and laptop (mobile stays as is). From 1101px the hero uses that design; on laptops (1101-1319px) the left column and headline get a little smaller and the stage keeps 118px on the right for the column, so nothing is cut off. The one-row version now only serves the stacked hero (600-1100px). Checked at 1920, 1536, 1280, 1200, 1120px, light and dark, no sideways scroll. Files: `src/styles.css`, `docs/ARCHITECTURE.md`.
+
 ## 2026-12-12: hero feature tiles fit every screen and sit at header height
 Owner feedback on a 1280px laptop: the tiles sat too low and the right-hand column never showed. Now the five tiles are one fluid row across the top of the hero stage (each a fifth of the stage width, text sizes scale), level with the top of the headline column and just under the header (`.hero-stage` is `align-self: start` from 900px, top padding 124px from 600px). From 1320px the row keeps two tiles and the other three stay in the right-edge column (moved down so the monitor's "Online · synced" label is not covered). Below 1320px the "3 branches synced" chip moves to the bottom-right of the stage; under 600px (phones) the tiles are hidden as before. Checked at 1920, 1366, 1320, 1280, 1180, 820, 700, 600 and 390px: no sideways scroll; light and dark. Files: `src/styles.css`, `docs/ARCHITECTURE.md`. No content change (nothing to republish).
 

@@ -280,24 +280,36 @@ h2 .hl { display: block; }
 .fc3 { left: 40%; }
 .fc4 { left: 60%; }
 .fc5 { left: 80%; }
-@media (min-width: 900px) { .hero-grid .hero-stage { align-self: start; } }
-@media (min-width: 1320px) {
+@media (min-width: 1101px) {
+  .hero-grid .hero-stage { align-self: start; }
+  /* two-column hero: two tiles on top, three in a column at the right edge */
   .fcard { width: 104px; padding: 10px 6px 9px; }
   .fcard img { width: 54px; }
-  .fc1 { left: 0; }
   .fc2 { left: 142px; }
-  .fc3, .fc4, .fc5 { left: auto; right: -70px; }
-  .fc4 { top: 170px; }
-  .fc5 { top: 302px; }
-  .fc3 { top: auto; bottom: 0; }
+  .fc3, .fc4, .fc5 { top: auto; left: auto; right: 0; }
+  .fc3 { bottom: 0; }
+  .fc5 { bottom: 134px; }
+  .fc4 { bottom: 268px; }
+  .hero-chip { top: 0; right: -14px; bottom: auto; }
   .hero-phone-tag { right: 50px; }
+}
+/* laptops (1101 to 1319px): a little less room for the headline, the column sits inside the stage so nothing is cut off */
+@media (min-width: 1101px) and (max-width: 1319px) {
+  .hero-grid { grid-template-columns: .86fr 1.14fr; gap: 40px; }
+  .h-rows { font-size: 3.7vw; }
+  .hero .hero-stage { padding-right: 118px; }
+  .hero-chip { right: 118px; }
+  .hero-phone-tag { right: 130px; }
+}
+@media (min-width: 1320px) {
+  .fc3, .fc4, .fc5 { right: -70px; }
 }
 @keyframes fcardBob { 50% { transform: translateY(-6px); } }
 @media (prefers-reduced-motion: reduce) { .fcard { animation: none; } }
 @media (max-width: 599px) { .fcard { display: none; } }
 @media (min-width: 600px) { .hero .hero-stage { padding-top: 124px; } }
 /* the one-row tiles use the top edge, so the sync chip drops to the bottom-right corner of the stage */
-@media (min-width: 600px) and (max-width: 1319px) { .hero-chip { top: auto; bottom: 52px; } }
+@media (min-width: 600px) and (max-width: 1100px) { .hero-chip { top: auto; bottom: 52px; } }
 
 /* ---------- Monitor frame ---------- */
 .monitor { width: 100%; }
