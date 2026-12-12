@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-12: stand has no hard lines
+Owner still saw lines on the stand. Removed the two hard ones: the seam where the neck met the foot (the neck now fades into the foot's top colour) and the hard step between the foot's top and its front edge (one smooth gradient). Both themes. File: `src/styles.css`.
+
 ## 2026-12-12: stand stripes removed
 Owner disliked the vertical stripes on the stand's neck (a "brushed" texture). Removed them in both themes; the neck is now a plain smooth metal gradient like a real stand. File: `src/styles.css`.
 
