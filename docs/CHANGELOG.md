@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-13: feature tiles float faster
+Owner wanted them floating, but faster and smoother. Back to a bob, now 3.2s (was 6s), 9px, each tile 0.7s apart (`--d` in `Hero.jsx`), with the hover lift kept (`translate`, so it adds to the float). Reduced motion: no float. Files: `Hero.jsx`, `styles.css`, docs.
+
 ## 2026-12-13: feature tiles calm and professional
 The five hero tiles floated slowly forever (6s bob), which felt slow and unprofessional. Removed the bob (and the unused `--d` delay in `Hero.jsx`); tiles now stay still and, on mouse devices only, lift 4px in .22s with a firmer shadow and a blue edge (`translate` + hover block at the end of `styles.css`). Touch and reduced-motion get no motion. Files: `Hero.jsx`, `styles.css`, docs.
 

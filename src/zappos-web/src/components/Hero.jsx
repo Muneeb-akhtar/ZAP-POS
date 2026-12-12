@@ -255,7 +255,7 @@ export default function Hero({ hero, brand, links, release }) {
           )}
           {/* Feature cards float around the monitor (calm bob; hidden on small screens) */}
           {hero.floatCards?.map((c, i) => (
-            <div className={`fcard fc${i + 1}`} key={c.title} aria-hidden="true">
+            <div className={`fcard fc${i + 1}`} key={c.title} style={{ '--d': `${i * -0.7}s` }} aria-hidden="true">
               <img src={`/media/features/${c.icon}.svg`} alt="" width="64" height="64" decoding="async" />
               <div><b>{c.title}</b><small>{c.sub}</small></div>
             </div>
