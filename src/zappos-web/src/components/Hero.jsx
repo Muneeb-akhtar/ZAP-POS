@@ -64,8 +64,8 @@ export default function Hero({ hero, brand, links, release }) {
       const ss = Math.min(1, room / DESIGN)
       el.style.setProperty('--ss', ss)
       el.style.marginLeft = `${(room - DESIGN * ss) / 2}px`
-      // the receipt hangs 122px below the stage, so keep that much room too
-      el.style.marginBottom = `${-(1 - ss) * el.offsetHeight + 122 * ss}px`
+      // the receipt and the lower tiles hang up to 136px below the stage, so keep that much room too
+      el.style.marginBottom = `${-(1 - ss) * el.offsetHeight + 136 * ss}px`
     }
     fit()
     const ro = new ResizeObserver(fit)

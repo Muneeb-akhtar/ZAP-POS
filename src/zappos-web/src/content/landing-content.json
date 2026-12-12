@@ -114,6 +114,11 @@
         "icon": "stock",
         "title": "Inventory",
         "sub": "Track every item"
+      },
+      {
+        "icon": "printer",
+        "title": "Printer support",
+        "sub": "Thermal receipts"
       }
     ]
   },
@@ -350,7 +355,7 @@
     "items": [
       {
         "icon": "printer",
-        "label": "Thermal printers"
+        "label": "Thermal receipts"
       },
       {
         "icon": "scan",
