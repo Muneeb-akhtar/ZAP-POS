@@ -307,7 +307,6 @@ h2 .hl { display: block; }
   .h-rows { font-size: 3.7vw; }
   .hero .hero-stage { padding-right: 118px; }
   .hero-chip { right: 118px; }
-  .fc8 { display: none; } /* no room for a third tile under the monitor on laptops */
 }
 /* desktop and laptop: a tighter left column, so there is less empty space under the monitor */
 @media (min-width: 1101px) {

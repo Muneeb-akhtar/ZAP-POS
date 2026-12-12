@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-13: Printer support tile shown on laptops too
+Owner could not see the third lower tile (a laptop or scaled Windows screen is 1101 to 1319px wide, where it was hidden). With the lower tiles now at -126px it no longer meets the Owner app tile, so the hide rule is gone and all eight tiles show at every width from 1101px up and on phones. Sampled 4.5s at 1920, 1440, 1319, 1280, 1200 and 1101px: no overlaps, no sideways scroll. File: `styles.css`.
+
 ## 2026-12-13: third lower tile and no tile collisions
 Owner asked for one more tile and to be sure tiles never touch while floating. Added "Printer support" (`printer.svg`) as `.fc8` (left 472px under the monitor; hidden on laptops 1101 to 1319px, where it would meet the Owner app tile; also in the published Supabase `hero`, now 8 tiles). The lower tiles moved to `bottom: -126px` (was -112px) so the 9px float of two neighbours (18px) cannot close the gap to the right column; `Hero.jsx` keeps 136px of room below the scaled phone stage. Checked by sampling every tile and the sync chip for 4.5s at 1920, 1440, 1320, 1280, 1101, 600, 390 and 360px: no overlaps. Files: `landing-content.json`, `printer.svg`, `styles.css`, `Hero.jsx`, `admin/sections.js`, docs.
 
