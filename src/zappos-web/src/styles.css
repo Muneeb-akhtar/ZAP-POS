@@ -505,6 +505,12 @@ h2 .hl { display: block; }
 .lan-master > div { display: grid; line-height: 1.3; }
 .lan-master b { color: #fff; font-family: var(--font-head); font-size: 17px; }
 .lan-master small { font-size: 12px; }
+.lan-tags { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.lan-tags span { display: inline-flex; align-items: center; gap: 5px; color: #cbd5e1; }
+.lan-tags svg { padding: 3px; box-sizing: content-box; width: 13px; height: 13px; border-radius: 6px; color: #fff; }
+.lan-tags .t-stock svg { background: #10b981; }
+.lan-tags .t-price svg { background: #f59e0b; }
+.lan-tags .t-bill svg { background: #ec4899; }
 .lan-ic { width: 44px; height: 44px; border-radius: 12px; background: var(--brand-500); color: #fff; display: grid; place-items: center; }
 .lan-stock { display: grid; text-align: center; padding: 4px 14px; border-left: 1px solid #1e293b; margin-left: 6px; }
 .lan-stock b { font-family: var(--font-mono); font-size: 24px; color: var(--yellow); }

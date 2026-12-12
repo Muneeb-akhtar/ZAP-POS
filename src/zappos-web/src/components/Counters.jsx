@@ -30,7 +30,7 @@ export default function Counters({ data }) {
         <div className="lan">
           <div className={`lan-master ${last ? 'ping' : ''}`} key={last ? `m${last.n}` : 'm'}>
             <span className="lan-ic"><Icon name="server" size={20} /></span>
-            <div><b>Master PC</b><small>Stock · Prices · Bills</small></div>
+            <div><b>Master PC</b><small className="lan-tags"><span className="t-stock"><Icon name="box" size={13} />Stock</span><span className="t-price"><Icon name="tag" size={13} />Prices</span><span className="t-bill"><Icon name="receipt" size={13} />Bills</span></small></div>
             <span className="lan-stock"><small>Stock</small><b>{stock}</b></span>
           </div>
 
