@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-12: "3 branches synced" chip sits on the monitor corner
+Owner: the chip floated too far above the monitor. From 1101px it now sits at `top: 88px` of the stage, overlapping the monitor's top-right corner. File: `src/styles.css`.
+
 ## 2026-12-12: hero takes less empty space on desktop and laptop
 Owner: too much empty space under the hero. Hero bottom padding 110px to 64px; from 1101px the left column has tighter gaps (headline, buttons, app badges, Internet switch, trust line); on laptops (1101-1319px) the three app badges stay on one line, the Internet switch and its note share a row, and the lead text is 16.5px. The hero is now about 860px tall at 1280px instead of about 1020px. Files: `src/styles.css`.
 

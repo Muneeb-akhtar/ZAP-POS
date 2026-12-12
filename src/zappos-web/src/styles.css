@@ -289,7 +289,7 @@ h2 .hl { display: block; }
   .fc3 { bottom: 0; }
   .fc5 { bottom: 134px; }
   .fc4 { bottom: 268px; }
-  .hero-chip { top: 0; right: -14px; bottom: auto; }
+  .hero-chip { top: 88px; right: -14px; bottom: auto; }
 }
 /* laptops (1101 to 1319px): a little less room for the headline, the column sits inside the stage so nothing is cut off */
 @media (min-width: 1101px) and (max-width: 1319px) {
