@@ -333,6 +333,16 @@ h2 .hl { display: block; }
 .monitor-neck { width: 16%; height: 40px; margin: 0 auto; background: linear-gradient(90deg, #cbd5e1, #e2e8f0, #cbd5e1); }
 .monitor-base { width: 34%; height: 10px; margin: 0 auto; border-radius: 6px 6px 10px 10px; background: linear-gradient(180deg, #e2e8f0, #94a3b8); box-shadow: 0 16px 30px -10px rgba(15,23,42,.35); }
 
+/* The hero monitor's own stand (desktop only; phones keep the plain stand): a round metal pedestal, like a real counter monitor,
+   with a small yellow lightning bolt on the disc */
+@media (min-width: 721px) {
+  .hero-monitor .monitor-neck { width: 9%; height: 46px; background: linear-gradient(90deg, #aeb9c8, #eef2f7 42%, #c6cfdb 62%, #94a1b3); border-radius: 0 0 6px 6px / 0 0 10px 10px; }
+  .hero-monitor .monitor-base { position: relative; z-index: 1; width: 36%; height: 20px; margin-top: -8px; border-radius: 50%; background: radial-gradient(ellipse at 50% 30%, #f6f8fc, #c5cedb 68%, #a4b0c1); box-shadow: 0 5px 0 -1px #8794a7, 0 24px 30px -10px rgba(15, 23, 42, .45); }
+  .hero-monitor .monitor-base::after { content: ""; position: absolute; left: 50%; top: 52%; width: 12px; height: 17px; transform: translate(-50%, -50%) scaleY(.55); background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 22'%3E%3Cpath d='M10 0 1 13h6l-2 9 10-14H9z' fill='%23ffd60a'/%3E%3C/svg%3E") center / contain no-repeat; filter: drop-shadow(0 0 4px rgba(255, 214, 10, .6)); }
+  :root[data-theme="dark"] .hero-monitor .monitor-neck { background: linear-gradient(90deg, #2a364e, #5a6b8f 42%, #364563 62%, #1c2639); }
+  :root[data-theme="dark"] .hero-monitor .monitor-base { background: radial-gradient(ellipse at 50% 30%, #44526e, #243049 68%, #151e30); box-shadow: 0 5px 0 -1px #0a101c, 0 24px 30px -10px rgba(0, 0, 0, .85); }
+}
+
 /* A screen with `fit`: the UI is drawn at a fixed width and scaled down/up to the screen, so every part of the POS stays visible (phones use their own layout below) */
 @media (min-width: 721px) {
   .monitor-screen.fit { position: relative; overflow: hidden; }
