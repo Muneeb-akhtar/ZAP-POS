@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-13: "Shops" tab in the top menu
+Owner asked for a navbar tab for the new Shop types page, with a different name. Added `nav` item `{href:"/industries", label:"Shops", icon:"cart"}` after "How it works" (repo JSON and the published Supabase `nav`, since published arrays replace the bundled ones).
+
 ## 2026-12-13: "Shop types" page (`/industries`) with 3D shop pictures
 Owner liked Hulm's industries page and asked for one with business pictures, drawn in a real 3D look. New page `industries` (hub of the 10 shop-type pages and the 10 city pages; menu "Shop types", footer link "All shop types"). `InfoPage.jsx` has a new `shops` block (`page.shops[{slug,title,text,img,alt,points[]}]`, heading `shopsTitle`; styles `.ip-shop*` at the end of `styles.css`, dark-mode dimming of the pictures, lift on hover only inside the hover block). The ten pictures `public/media/industries/<slug>.webp` are real 3D renders (Blender, Cycles, lit scenes with soft shadows and reflections; 960x600, about 15 to 30 KB each as webp), made outside the repo. Each monitor shows our own ZAP POS billing screen, drawn per shop with that shop's categories and items (Demo Pharmacy: Tablets, Syrups, Care; Demo Hardware: Tools, Paint, Pipes; and so on). They replace flat vector drawings tried first. Files: `landing-content.json` (page item, footer link), `InfoPage.jsx`, `styles.css`, `public/media/industries/*.webp`.
 
