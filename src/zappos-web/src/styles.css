@@ -266,26 +266,38 @@ h2 .hl { display: block; }
 @keyframes planeFly { 0% { left: 62%; top: 86%; opacity: 0; transform: rotate(-20deg) scale(.4); } 12% { opacity: 1; transform: rotate(-25deg) scale(1); } 45% { left: 70%; top: 44%; transform: rotate(-12deg) scale(1.15); } 80% { opacity: 1; } 100% { left: 86%; top: 7%; opacity: 0; transform: rotate(5deg) scale(.5); } }
 .hero-phone-tag { position: absolute; right: 8px; bottom: 6px; z-index: 3; display: inline-flex; align-items: center; gap: 7px; font-family: var(--font-mono); font-size: 12px; font-weight: 700; color: var(--on-paper); background: var(--yellow); padding: 6px 12px; border-radius: 999px; transform: rotate(3deg); box-shadow: var(--shadow); }
 
-/* Feature tiles that float around the hero monitor: drawn pictures in /media/features, calm bob, hidden on small screens */
-.hero-stage { padding-top: 88px; }
-.fcard { position: absolute; z-index: 2; width: 104px; padding: 10px 6px 9px; display: grid; justify-items: center; gap: 4px; text-align: center; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 18px 36px -14px rgba(15,23,42,.28), 0 2px 6px rgba(15,23,42,.06); animation: fcardBob 6s ease-in-out var(--d, 0s) infinite; pointer-events: none; }
-.fcard img { width: 54px; height: 54px; }
+/* Feature tiles around the hero monitor: drawn pictures in /media/features, calm bob.
+   Two-column hero (900px and up): one row of five tiles across the top of the stage, level with the top of the headline column,
+   each tile a fifth of the stage width, so it fits any screen. From 1320px the last three move to a column at the right edge.
+   Under 900px (stacked hero) the row stays down to 600px; phones skip it. */
+.fcard { position: absolute; z-index: 2; top: 0; width: calc(20% - 8px); min-width: 0; padding: 10px 4px 9px; display: grid; justify-items: center; gap: 4px; text-align: center; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 18px 36px -14px rgba(15,23,42,.28), 0 2px 6px rgba(15,23,42,.06); animation: fcardBob 6s ease-in-out var(--d, 0s) infinite; pointer-events: none; }
+.fcard img { width: min(54px, 58%); height: auto; aspect-ratio: 1; }
 .fcard > div { display: grid; line-height: 1.25; }
-.fcard b { font-size: 12px; color: var(--ink); }
-.fcard small { font-size: 10px; color: var(--muted); }
-.fc1 { left: 0; top: 0; }
-.fc2 { left: 142px; top: 0; }
-.fc3, .fc4, .fc5 { display: none; }
+.fcard b { font-size: clamp(10.5px, 1.05vw, 12px); color: var(--ink); }
+.fcard small { font-size: clamp(9px, .85vw, 10px); color: var(--muted); }
+.fc1 { left: 0; }
+.fc2 { left: 20%; }
+.fc3 { left: 40%; }
+.fc4 { left: 60%; }
+.fc5 { left: 80%; }
+@media (min-width: 900px) { .hero-grid .hero-stage { align-self: start; } }
 @media (min-width: 1320px) {
-  .fc3, .fc4, .fc5 { display: grid; right: -70px; }
-  .fc4 { top: 140px; }
-  .fc5 { top: 281px; }
-  .fc3 { bottom: 0; }
+  .fcard { width: 104px; padding: 10px 6px 9px; }
+  .fcard img { width: 54px; }
+  .fc1 { left: 0; }
+  .fc2 { left: 142px; }
+  .fc3, .fc4, .fc5 { left: auto; right: -70px; }
+  .fc4 { top: 170px; }
+  .fc5 { top: 302px; }
+  .fc3 { top: auto; bottom: 0; }
   .hero-phone-tag { right: 50px; }
 }
 @keyframes fcardBob { 50% { transform: translateY(-6px); } }
 @media (prefers-reduced-motion: reduce) { .fcard { animation: none; } }
-@media (max-width: 900px) { .fcard { display: none !important; } }
+@media (max-width: 599px) { .fcard { display: none; } }
+@media (min-width: 600px) { .hero .hero-stage { padding-top: 124px; } }
+/* the one-row tiles use the top edge, so the sync chip drops to the bottom-right corner of the stage */
+@media (min-width: 600px) and (max-width: 1319px) { .hero-chip { top: auto; bottom: 52px; } }
 
 /* ---------- Monitor frame ---------- */
 .monitor { width: 100%; }

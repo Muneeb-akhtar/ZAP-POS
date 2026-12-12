@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-12: hero feature tiles fit every screen and sit at header height
+Owner feedback on a 1280px laptop: the tiles sat too low and the right-hand column never showed. Now the five tiles are one fluid row across the top of the hero stage (each a fifth of the stage width, text sizes scale), level with the top of the headline column and just under the header (`.hero-stage` is `align-self: start` from 900px, top padding 124px from 600px). From 1320px the row keeps two tiles and the other three stay in the right-edge column (moved down so the monitor's "Online · synced" label is not covered). Below 1320px the "3 branches synced" chip moves to the bottom-right of the stage; under 600px (phones) the tiles are hidden as before. Checked at 1920, 1366, 1320, 1280, 1180, 820, 700, 600 and 390px: no sideways scroll; light and dark. Files: `src/styles.css`, `docs/ARCHITECTURE.md`. No content change (nothing to republish).
+
 ## 2026-12-12: floating feature tiles around the hero monitor
 - Owner request (inspired by competitor hero, own artwork): five clean tiles with drawn SVG pictures (`public/media/features/barcode-scan, receipt-qr, owner-app, branches, reports`). Two sit in a row above the monitor; on screens 1320px and wider a column of three (Multi-branch, Daily reports, Owner app at the bottom border) sits at the right edge and the yellow phone tag moves left. Hidden under 900px; no horizontal scroll at 1366/1280/1200. Text is `hero.floatCards` in the JSON and **also published in Supabase `site_content` (hero)**, since published hero content overrides the file.
 - Light and dark checked at 1366px. Files: `landing-content.json`, `Hero.jsx`, `styles.css` (`.fcard` block before "Monitor frame"), `admin/sections.js` (label), `public/media/features/*.svg`, `CLAUDE.md` (hero rule), `ARCHITECTURE.md`.
