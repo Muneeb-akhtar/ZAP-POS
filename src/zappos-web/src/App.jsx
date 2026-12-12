@@ -48,7 +48,9 @@ export default function App({ initialContent, path = '/' }) {
   const demoRef = useRef(null)
   demoRef.current = (plan) => {
     const d = c.demoWhatsApp
-    const text = plan ? d.planMessage.replace('{plan}', plan) : d.message
+    // A short reference code ends every message so the owner can match a chat to the button that sent it (nothing is stored)
+    const ref = 'ZP-' + Array.from({ length: 5 }, () => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random() * 32)]).join('')
+    const text = (plan ? d.planMessage.replace('{plan}', plan) : d.message).replace('{ref}', ref)
     return `https://wa.me/${waNumber(c.brand.phone)}?text=${encodeURIComponent(text)}`
   }
 

@@ -9,6 +9,9 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-13: WhatsApp messages ask like Mint POS, with a ref code
+Owner showed Mint POS's WhatsApp page ("interested in the Solo plan, can you share more details? · ref MP-…") and asked ours to ask the same way. `demoWhatsApp.message` and `planMessage` now read "Hi, I'm interested in the ZAP POS {plan} plan. Can you share more details? · ref {ref}"; `App.jsx` fills `{ref}` with a random `ZP-XXXXX` code at click time (nothing stored). Repo JSON and the published Supabase `demoWhatsApp`. Files: `App.jsx`, `landing-content.json`, `admin/sections.js`.
+
 ## 2026-12-13: coloured icons on the Master PC card
 Owner asked for coloured icons on the "Master PC" card in the counters section. "Stock · Prices · Bills" is now three tags with small coloured icon chips (green box, amber tag, pink receipt; `.lan-tags` in `styles.css`). Spacing tuned after the owner saw the tags cramped: 7px gap under the title, tags 13px and vertically centred, more card padding. Files: `components/Counters.jsx`, `styles.css`.
 

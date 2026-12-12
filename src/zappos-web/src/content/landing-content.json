@@ -752,8 +752,8 @@
     "iphone": "iPhone"
   },
   "demoWhatsApp": {
-    "message": "Assalam o Alaikum, I'd like a free demo of ZAP POS.",
-    "planMessage": "Assalam o Alaikum, I'd like a free demo of ZAP POS ({plan} plan)."
+    "message": "Hi, I'm interested in ZAP POS. Can you share a free demo? · ref {ref}",
+    "planMessage": "Hi, I'm interested in the ZAP POS {plan} plan. Can you share more details? · ref {ref}"
   },
   "account": {
     "phoneLabel": "Mobile number",
