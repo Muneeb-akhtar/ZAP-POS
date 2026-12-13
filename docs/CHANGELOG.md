@@ -9,6 +9,11 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-13: SEO audit, titles and descriptions cut to fit
+- Audit of the 84 built pages: every page has one H1, a canonical link and a unique title and description; the footer links every page (81 inbound links each, so none is an orphan); sitemap 81 addresses. Only problems: 2 titles over 60 characters and 3 descriptions over 165, which Google cuts off.
+- `billing-software-pakistan` title 69 to 51 characters; `pharmacy-pos` 63 to 50; descriptions of `restaurant-pos`, `kitchen-order-ticket-kot` and `fbr-pos-integration-guide` now 155 or less. `updated` 2026-12-13 on all five (sitemap lastmod, so IndexNow submits them). Page text unchanged.
+- File: `src/zappos-web/src/content/landing-content.json`
+
 ## 2026-12-13: New page (weekly SEO): refunds, returns and credit notes
 - `/pos-refund-return-credit-note` (feature page, targets "POS refund", "POS return and credit note"): manager PIN on every refund, own credit note number (branch code, CN, year, running number), a refund can't pass what was sold counting earlier refunds, returned shop products can go back into stock (food does not), bill discount shared across refunded lines, cash refund comes out of the open shift, other methods card/JazzCash/Easypaisa/bank, the original bill is never edited, FBR gets the refund as a return linked to the invoice. Checked against desktop migrations 0004 and 0008 (`refund`), `docs/DATABASE.md` and ARCHITECTURE (FBR kind 3).
 - Skipped: a customer credit (udhaar) page, because desktop migration 0016 stops new udhaar bills; the site must not offer it.
