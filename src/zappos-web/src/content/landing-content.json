@@ -1213,6 +1213,10 @@
             "href": "/cashier-roles-manager-approval"
           },
           {
+            "label": "Refunds & returns",
+            "href": "/pos-refund-return-credit-note"
+          },
+          {
             "label": "Purchases & suppliers",
             "href": "/purchase-management-software"
           },
@@ -7790,6 +7794,7 @@
         },
         "related": [
           "expense-tracking-software",
+          "pos-refund-return-credit-note",
           "cashier-roles-manager-approval",
           "how-to-count-stock-in-a-shop",
           "best-pos-software-pakistan",
@@ -9540,6 +9545,7 @@
         },
         "related": [
           "expense-tracking-software",
+          "pos-refund-return-credit-note",
           "purchase-management-software",
           "daily-cash-closing-shop",
           "pos-mobile-app",
@@ -9682,6 +9688,7 @@
         },
         "related": [
           "daily-cash-closing-shop",
+          "pos-refund-return-credit-note",
           "multi-counter-pos",
           "kitchen-order-ticket-kot",
           "restaurant-pos",
@@ -9951,7 +9958,7 @@
             "h": "Why ZAP POS exists",
             "p": [
               "Most POS software is built for places where the internet is always on. In Pakistan the router goes off with the power, and a counter that waits for a server loses customers. ZAP POS was built the other way round: the shop runs on its own PCs, and the internet is only a bonus.",
-          "ZAP POS is made in Pakistan and is not connected to Zappos.com, the American shoe retailer."
+              "ZAP POS is made in Pakistan and is not connected to Zappos.com, the American shoe retailer."
             ]
           },
           {
@@ -10440,6 +10447,152 @@
           "billing-during-load-shedding",
           "plans",
           "download"
+        ]
+      },
+      {
+        "slug": "pos-refund-return-credit-note",
+        "menu": "Refunds & returns",
+        "icon": "receipt",
+        "seoTitle": "POS Refund and Return Software | Credit Notes | ZAP POS",
+        "seoDescription": "How ZAP POS handles customer returns: a manager-approved refund, its own credit note number, stock back on the shelf, and the original bill never edited.",
+        "kicker": "For shops that take returns",
+        "title": "A return is its own record,",
+        "titleHighlight": "the original bill stays untouched.",
+        "description": "When a customer brings an item back, ZAP POS makes a refund linked to the original bill. A manager approves it with their PIN, it gets its own credit note number, the returned product can go back into stock, and the old bill is never changed. You can't refund more than was sold.",
+        "stats": [
+          {
+            "value": "Own number",
+            "label": "each refund is a numbered credit note"
+          },
+          {
+            "value": "Manager PIN",
+            "label": "needed to approve every refund"
+          },
+          {
+            "value": "Never more",
+            "label": "than was sold, counting earlier refunds"
+          },
+          {
+            "value": "Bill kept",
+            "label": "the original is never edited or deleted"
+          }
+        ],
+        "problemsTitle": "Where returns go wrong in a shop",
+        "problems": [
+          "A return is handled by crossing out the old bill, so the daily total no longer matches the cash.",
+          "The cashier gives cash back and nobody knows who approved it or why.",
+          "The same bill is refunded twice, or for more than the customer paid.",
+          "The item goes back on the shelf but the stock count never moves.",
+          "A discount was given on the bill, and the refund returns the full price."
+        ],
+        "solvedLine": "ZAP POS writes each return as a separate, numbered credit note and ties it to the bill, the cashier and the manager who approved it.",
+        "featuresTitle": "Refunds and returns in ZAP POS",
+        "features": [
+          {
+            "icon": "receipt",
+            "title": "Its own credit note number",
+            "text": "Every refund gets a credit note number from its own series (branch code, CN, year, then a running number). It is printed on a slip and kept with the original bill."
+          },
+          {
+            "icon": "key",
+            "title": "Manager PIN every time",
+            "text": "A cashier can't refund alone. The main PC checks a manager's or owner's PIN and the approval works for that one refund only. A reason must be written."
+          },
+          {
+            "icon": "box",
+            "title": "Product back into stock",
+            "text": "Choose per item whether a returned shop product goes back on the shelf. Food and other made-to-order items are not put back into stock."
+          },
+          {
+            "icon": "lock",
+            "title": "Never more than was sold",
+            "text": "A refund can't go above what was sold on that bill, counting earlier refunds. Partly returning a bill in two visits works, and the total stays inside what the customer paid."
+          },
+          {
+            "icon": "tag",
+            "title": "Discounts shared out fairly",
+            "text": "If the bill had a discount, the refund returns what the customer actually paid for those items, with tax included when it was added on top."
+          },
+          {
+            "icon": "drawer",
+            "title": "Cash comes from the open shift",
+            "text": "A cash refund comes out of the drawer of the shift that is open on that counter, so the end-of-day count still adds up. Refunds can also be paid back by card, JazzCash, Easypaisa or bank."
+          }
+        ],
+        "faqTitle": "Refund and return questions",
+        "faq": [
+          {
+            "q": "How do I refund a customer in ZAP POS?",
+            "a": "Open the original bill, choose the items and quantities coming back, write a reason, and have a manager enter their PIN. ZAP POS makes a numbered credit note, prints the slip, takes the cash from the open shift if you pay back in cash, and puts returned shop products back into stock if you choose that."
+          },
+          {
+            "q": "Does a refund change the original bill?",
+            "a": "No. The bill is never edited or deleted. The refund is a separate credit note linked to it, so the sales report shows the bill as completed, partly refunded or refunded, and the history stays complete."
+          },
+          {
+            "q": "Can a cashier refund without a manager?",
+            "a": "No. Every refund needs a manager's or owner's PIN. The approval is used once for that refund, and the cashier, the manager and the reason all stay on record."
+          },
+          {
+            "q": "Can I refund more than the customer bought?",
+            "a": "No. ZAP POS refuses a refund above what was sold on that bill, counting any earlier refunds on it, and also refuses one above what is left on the bill."
+          },
+          {
+            "q": "What about FBR when a customer returns something?",
+            "a": "When FBR invoicing is switched on, the refund is sent to FBR as a return document that points back to the original invoice, so the two stay linked."
+          },
+          {
+            "q": "Where can the owner see refunds?",
+            "a": "Refunds show in the daily control report with who made them and who approved them, and the sales report shows each bill's status. Nothing is removed, so a refund can always be traced."
+          }
+        ],
+        "ctaTitle": "Want to see a refund done properly?",
+        "ctaText": "Book a free demo and we'll show a return with a manager's PIN, the credit note slip and the stock going back.",
+        "published": "2026-12-13",
+        "updated": "2026-12-13",
+        "shortAnswer": "In ZAP POS a customer return is a refund made from the original bill. A manager enters their PIN, the refund gets its own credit note number, a returned shop product can go back into stock, and a cash refund comes out of the open shift. The original bill is never edited, and a refund can't be more than what was sold, counting earlier refunds.",
+        "article": [
+          {
+            "h": "Why you shouldn't edit the old bill",
+            "p": [
+              "Many shops fix a return by crossing out or deleting the old bill. Then the day's sales no longer match the cash in the drawer, and the owner can't tell what really happened.",
+              "ZAP POS never changes a finished bill. A return is written as a separate credit note that points to the bill. The bill stays as it was, the credit note shows what was given back, and both are on record."
+            ]
+          },
+          {
+            "h": "What happens when you press Refund",
+            "p": [
+              "You pick the items and quantities coming back and type a reason. A manager or the owner enters their PIN. The main PC checks it and allows that one refund.",
+              "ZAP POS then makes the credit note with its own number and prints the slip. If you pay back in cash, the money comes out of the open shift's drawer. If the item is a shop product, you can choose to put it back into stock. Food is not put back."
+            ]
+          },
+          {
+            "h": "Part returns and discounts",
+            "p": [
+              "A customer may return one item now and another next week. ZAP POS counts earlier refunds on the bill, so the total can never go above what was sold.",
+              "If the bill had a discount, the refund gives back what the customer actually paid for those items, not the full shelf price. Tax is included when it was added on top of the price."
+            ]
+          },
+          {
+            "h": "What the owner can see",
+            "p": [
+              "Every refund records the cashier, the approving manager, the reason, the amount and the time. Refunds appear in the daily control report with voids, discounts and reprints, so you can check the day in a few minutes. Credit note slips that are printed again are counted too.",
+              "With FBR invoicing on, the refund is also sent to FBR as a return linked to the original invoice."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Wapsi par purana bill nahi badalta. Manager ke PIN se refund hota hai, uska apna credit note number banta hai, maal wapas stock mein ja sakta hai, aur jitna bika us se zyada refund nahi hota.",
+          "ur": "واپسی پر پرانا بل نہیں بدلتا۔ منیجر کے PIN سے ریفنڈ ہوتا ہے، اس کا اپنا کریڈٹ نوٹ نمبر بنتا ہے، مال واپس اسٹاک میں جا سکتا ہے، اور جتنا بکا اس سے زیادہ ریفنڈ نہیں ہوتا۔"
+        },
+        "related": [
+          "cashier-roles-manager-approval",
+          "daily-cash-closing-shop",
+          "fbr-invoicing",
+          "pos-sales-reports",
+          "offline-billing",
+          "how-to-count-stock-in-a-shop"
         ]
       }
     ],

@@ -9,6 +9,12 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-13: New page (weekly SEO): refunds, returns and credit notes
+- `/pos-refund-return-credit-note` (feature page, targets "POS refund", "POS return and credit note"): manager PIN on every refund, own credit note number (branch code, CN, year, running number), a refund can't pass what was sold counting earlier refunds, returned shop products can go back into stock (food does not), bill discount shared across refunded lines, cash refund comes out of the open shift, other methods card/JazzCash/Easypaisa/bank, the original bill is never edited, FBR gets the refund as a return linked to the invoice. Checked against desktop migrations 0004 and 0008 (`refund`), `docs/DATABASE.md` and ARCHITECTURE (FBR kind 3).
+- Skipped: a customer credit (udhaar) page, because desktop migration 0016 stops new udhaar bills; the site must not offer it.
+- Linked from the footer (ZAP POS group, "Refunds & returns") and from `related` of `cashier-roles-manager-approval`, `daily-cash-closing-shop` and `pos-sales-reports`. Sitemap 80 to 81 addresses.
+- File: `src/zappos-web/src/content/landing-content.json`
+
 ## 2026-12-13: "not connected to Zappos.com" note and receipt text spacing
 Google's AI summary for "zappos.pk" called ZAP POS a "local version of the American shoe retailer", and a result snippet ran words together ("ZAP POSSHOE STORES", "6 → 12sizes"). Added `footer.note` ("ZAP POS is POS software made in Pakistan. It is not connected to Zappos.com."; shown under the footer bar as `.footer-note`; repo JSON and published Supabase `footer`) and the same sentence on the About page; the paper receipt on inner pages now has real spaces between its inline parts (`InfoPage.jsx`). Files: `Sections.jsx`, `InfoPage.jsx`, `styles.css`, `landing-content.json`.
 
