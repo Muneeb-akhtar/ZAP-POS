@@ -9,6 +9,12 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+## 2026-12-14: Two new feature pages (discount control, low stock alerts)
+
+- Added `pos-discount-control` (cashier discount limit, manager PIN, price-change limit) and `low-stock-alert-software` (low-stock level per product, category and size/colour; Inventory filters; owner app). Facts checked in the desktop app screens (`SettingsView` Discounts, `MainWindow` F7, `InventoryView`). The low-stock page says plainly there are no SMS or WhatsApp alerts.
+- Both added to the `pos-guides` hub; related links added on the staff-roles, inventory and stock-counting pages.
+- Files: `src/content/landing-content.json`, this file. No structural change, so ARCHITECTURE.md and CLAUDE.md are unchanged.
+
 ## 2026-12-13: SEO audit, titles and descriptions cut to fit
 - Audit of the 84 built pages: every page has one H1, a canonical link and a unique title and description; the footer links every page (81 inbound links each, so none is an orphan); sitemap 81 addresses. Only problems: 2 titles over 60 characters and 3 descriptions over 165, which Google cuts off.
 - `billing-software-pakistan` title 69 to 51 characters; `pharmacy-pos` 63 to 50; descriptions of `restaurant-pos`, `kitchen-order-ticket-kot` and `fbr-pos-integration-guide` now 155 or less. `updated` 2026-12-13 on all five (sitemap lastmod, so IndexNow submits them). Page text unchanged.

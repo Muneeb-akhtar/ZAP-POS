@@ -7592,7 +7592,8 @@
           "pharmacy-pos",
           "branch-stock-transfer",
           "what-is-pos-software",
-          "plans"
+          "plans",
+          "low-stock-alert-software"
         ]
       },
       {
@@ -7697,7 +7698,8 @@
           "kiryana-store-pos",
           "pharmacy-pos",
           "retail-pos-software-pakistan",
-          "pos-vs-register-excel"
+          "pos-vs-register-excel",
+          "low-stock-alert-software"
         ]
       },
       {
@@ -8113,7 +8115,9 @@
               "[Kitchen tickets (KOT)](/kitchen-order-ticket-kot): In ZAP POS each product belongs to a kitchen station, and each station has its own network printer.",
               "[Offline billing](/offline-billing): ZAP POS never needs the internet to make a bill.",
               "[Branches](/multi-branch-pos): Each branch runs ZAP POS on its own main PC, so a problem in one branch, or a dead internet line, never stops the others.",
-              "[Stock transfer](/branch-stock-transfer): A manager picks the other branch and the products, and ZAP POS takes the stock off the shelf at once and prints a numbered slip that travels with the…"
+              "[Stock transfer](/branch-stock-transfer): A manager picks the other branch and the products, and ZAP POS takes the stock off the shelf at once and prints a numbered slip that travels with the…",
+              "[Discount control](/pos-discount-control): In ZAP POS the owner sets the largest discount a cashier can give alone, as a percentage of the bill (5% to start, 0 to 100% possible). A bigger discount asks for a manager's PIN when the…",
+              "[Low stock alerts](/low-stock-alert-software): In ZAP POS you give each product, or a whole category, a low-stock level. Inventory can then filter Low stock, Out of stock and Stock not counted, sizes and colours can have their own…"
             ]
           },
           {
@@ -9693,8 +9697,7 @@
           "multi-counter-pos",
           "kitchen-order-ticket-kot",
           "restaurant-pos",
-          "supermarket-pos",
-          "offline-billing"
+          "pos-discount-control"
         ]
       },
       {
@@ -10594,6 +10597,300 @@
           "pos-sales-reports",
           "offline-billing",
           "how-to-count-stock-in-a-shop"
+        ]
+      },
+      {
+        "slug": "pos-discount-control",
+        "menu": "Discount control",
+        "icon": "tag",
+        "seoTitle": "POS Discount Limit and Manager PIN | ZAP POS",
+        "seoDescription": "Set how much discount a cashier can give alone in ZAP POS. Bigger discounts ask for a manager's PIN, are logged, and show on the receipt. For Pakistani shops.",
+        "kicker": "For owners who can't watch every counter",
+        "title": "Cashiers can give discounts,",
+        "titleHighlight": "only as much as you allow.",
+        "description": "Choose the largest discount a cashier may give alone. Anything bigger asks for a manager's PIN at the counter, and it is logged. Price edits have a limit too, so a typing mistake can't become the new price.",
+        "stats": [
+          {
+            "value": "You set",
+            "label": "the largest discount a cashier can give alone"
+          },
+          {
+            "value": "PIN",
+            "label": "a manager's PIN for anything bigger"
+          },
+          {
+            "value": "Logged",
+            "label": "every approved discount is recorded"
+          },
+          {
+            "value": "On receipt",
+            "label": "the customer sees the discount given"
+          }
+        ],
+        "problemsTitle": "Why discounts need a limit",
+        "problems": [
+          "A cashier gives a friend 50% off and the owner finds out at month end.",
+          "\"Thora kam kar do\" turns into a small loss on every bill.",
+          "Nobody can say who allowed a big discount, or when.",
+          "Someone types 5000 instead of 500 and the new price goes live."
+        ],
+        "solvedLine": "In ZAP POS the owner sets the limit once. The counter enforces it on every bill.",
+        "featuresTitle": "How discount control works",
+        "features": [
+          {
+            "icon": "tag",
+            "title": "A discount on the bill",
+            "text": "On the bill screen the cashier presses Discount (F7) and types the amount in rupees. The total, tax and receipt update straight away."
+          },
+          {
+            "icon": "lock",
+            "title": "Your limit, your number",
+            "text": "Under Settings, Discounts, the owner sets the largest discount a cashier may give alone, as a percentage of the bill. Quick picks are 0, 5, 10, 15 and 20%."
+          },
+          {
+            "icon": "key",
+            "title": "Manager PIN for more",
+            "text": "Above the limit, the counter asks for a manager's PIN when the cashier pays. The approval is for that one bill only."
+          },
+          {
+            "icon": "receipt",
+            "title": "Shown on the receipt",
+            "text": "The discount appears on the printed receipt, so the customer and the owner both see what was given."
+          },
+          {
+            "icon": "edit",
+            "title": "Price change limit",
+            "text": "Editing a product's price has its own limit. A change larger than the limit is refused, which stops 5000 instead of 500."
+          },
+          {
+            "icon": "users",
+            "title": "Only the owner changes limits",
+            "text": "A manager can approve a big discount at the counter, but only the owner can change the limits themselves."
+          }
+        ],
+        "faqTitle": "Discount questions",
+        "faq": [
+          {
+            "q": "What is the default discount limit?",
+            "a": "A new shop starts at 5%. The owner can change it to any value from 0 to 100%."
+          },
+          {
+            "q": "Can I make every discount need a manager?",
+            "a": "Yes. Set the limit to 0 and every discount asks for a manager's PIN. The screen shows an example, such as what 5% means on a Rs 1,000 bill."
+          },
+          {
+            "q": "Who can approve a bigger discount?",
+            "a": "A manager or owner, by typing their PIN at the counter. It works for that one discount only, and it is recorded."
+          },
+          {
+            "q": "Are manager PINs kept on the counter?",
+            "a": "No. Manager and owner PINs are never saved on a counter. They are checked when the discount is approved."
+          },
+          {
+            "q": "Does a discount change the tax and the FBR invoice?",
+            "a": "The bill total, the tax and the receipt are all worked out from the discounted bill, the same way at the counter and in the database."
+          }
+        ],
+        "ctaTitle": "Want to set your own discount limit?",
+        "ctaText": "Book a free demo. We'll set the limit you want and show what a cashier sees when a discount is too big.",
+        "published": "2026-12-14",
+        "shortAnswer": "In ZAP POS the owner sets the largest discount a cashier can give alone, as a percentage of the bill (5% to start, 0 to 100% possible). A bigger discount asks for a manager's PIN when the cashier pays. The approval is for that one bill, it is logged, and the discount shows on the receipt. Price edits have a separate limit that stops typing mistakes. Only the owner can change the limits.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Cashier kitna discount de sakta hai, yeh malik tay karta hai. Us se zyada discount par manager ka PIN poochha jata hai, aur yeh record ho jata hai.",
+          "ur": "کیشیئر کتنا ڈسکاؤنٹ دے سکتا ہے، یہ مالک طے کرتا ہے۔ اس سے زیادہ ڈسکاؤنٹ پر مینیجر کا پن پوچھا جاتا ہے، اور یہ ریکارڈ ہو جاتا ہے۔"
+        },
+        "related": [
+          "cashier-roles-manager-approval",
+          "pos-sales-reports",
+          "pos-refund-return-credit-note",
+          "daily-cash-closing-shop",
+          "multi-counter-pos",
+          "pos-software-price-pakistan"
+        ],
+        "article": [
+          {
+            "h": "Giving a discount at the counter",
+            "p": [
+              "Discounts are part of selling. A regular customer asks for a little off, or a shopkeeper wants to clear old stock. The risk is not the discount itself. It is that nobody knows how much was given, to whom, and who agreed.",
+              "In ZAP POS the cashier opens the bill, adds the items and presses Discount (F7). The screen asks for the discount in rupees. Once typed, the bill total, the tax and the receipt are recalculated at once, so the customer sees the final amount before paying."
+            ]
+          },
+          {
+            "h": "The owner sets the limit",
+            "p": [
+              "Open Settings and go to Discounts. There is one number: the largest discount a cashier can give alone, as a percentage of the bill. A new shop starts at 5%. You can type any number from 0 to 100, or use the quick picks: 0, 5, 10, 15 and 20.",
+              "The screen shows a plain example. At 5%, a cashier can take off up to Rs 50 on a Rs 1,000 bill. At 0, every discount needs a manager. Only the owner can save these limits, so a cashier or manager cannot raise their own."
+            ]
+          },
+          {
+            "h": "What happens above the limit",
+            "p": [
+              "If the discount is bigger than the limit, nothing is blocked while the cashier builds the bill. When they press pay, the counter asks for a manager's PIN. The manager types it, the discount is approved for that one bill, and the sale goes through.",
+              "The approval is recorded. Later, the owner can see that a manager approved a discount on that bill, rather than guessing. Read more about this in [staff roles and manager approval](/cashier-roles-manager-approval). Manager and owner PINs are never stored on a counter."
+            ]
+          },
+          {
+            "h": "A limit on price edits too",
+            "p": [
+              "Discounts are not the only way money leaks. Someone can also change a product's price by mistake, for example 5000 instead of 500. ZAP POS has a second limit for this: the largest price change allowed in one go. The default is 50%. A bigger change is refused, so the typing mistake never becomes the price on the shelf.",
+              "If a price really does need to change by a lot, the owner raises the limit or sets the new price in steps. Either way it is a decision, not an accident."
+            ]
+          },
+          {
+            "h": "Discounts, returns and reports",
+            "p": [
+              "A discount is part of the bill, so it flows into the [sales reports](/pos-sales-reports) with everything else, and into any later [return or credit note](/pos-refund-return-credit-note). Nothing is deleted if a discount was wrong: the bill is voided or reversed and the record stays.",
+              "If you run several counters, the same limit applies on all of them, because the rule lives in the shop's database, not on each cashier's screen. See [many counters](/multi-counter-pos)."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "low-stock-alert-software",
+        "menu": "Low stock alerts",
+        "icon": "box",
+        "seoTitle": "Low Stock Alert Software for Shops | ZAP POS",
+        "seoDescription": "Set a low-stock level for each product in ZAP POS. See what is low or out of stock in Inventory, and on the owner app for every branch. For Pakistani shops.",
+        "kicker": "For shops that run out of the fast sellers",
+        "title": "Know what's running low,",
+        "titleHighlight": "before the shelf is empty.",
+        "description": "Give each product, or a whole category, a low-stock level. ZAP POS then shows what is low or out of stock in Inventory, and the owner sees low-stock items for each branch on the phone.",
+        "stats": [
+          {
+            "value": "Per item",
+            "label": "low-stock level, also per size and colour"
+          },
+          {
+            "value": "Per category",
+            "label": "set once for a whole group"
+          },
+          {
+            "value": "Filter",
+            "label": "Low stock and Out of stock in Inventory"
+          },
+          {
+            "value": "Owner app",
+            "label": "low stock for every branch"
+          }
+        ],
+        "problemsTitle": "Why shops run out of stock",
+        "problems": [
+          "The best seller finishes on a Friday and the shop notices on Saturday.",
+          "The owner buys by memory, so slow items pile up while fast ones run out.",
+          "Each branch tells the owner about shortages by phone, if at all.",
+          "Nobody knows the minimum a shelf should have."
+        ],
+        "solvedLine": "You decide the level once. ZAP POS shows you what has reached it.",
+        "featuresTitle": "What you can do",
+        "features": [
+          {
+            "icon": "box",
+            "title": "A level for each product",
+            "text": "In the product's details, type the quantity at which it counts as low, for example 10 packs. Stock tracking must be on for that product."
+          },
+          {
+            "icon": "layers",
+            "title": "Set it for a whole category",
+            "text": "Give a category a low-stock level once and new products in it start with the same number, which you can still change."
+          },
+          {
+            "icon": "grid",
+            "title": "Sizes and colours",
+            "text": "Clothes and shoes can have a level for each size and colour, so a missing 42 doesn't hide behind a full shelf of 40s."
+          },
+          {
+            "icon": "search",
+            "title": "Filter in Inventory",
+            "text": "Pick Low stock, Out of stock or Stock not counted in the status filter to see just those products."
+          },
+          {
+            "icon": "phone",
+            "title": "On the owner app",
+            "text": "The owner's phone shows the low-stock items for each branch, next to that branch's sales today."
+          },
+          {
+            "icon": "download",
+            "title": "Take it to the supplier",
+            "text": "Export the product list to Excel or CSV, and enter the supplier's bill in [Purchases](/purchase-management-software) when the stock arrives."
+          }
+        ],
+        "faqTitle": "Low stock questions",
+        "faq": [
+          {
+            "q": "Does ZAP POS send a message when stock is low?",
+            "a": "No. It shows what is low in Inventory, in the shop overview, and on the owner app. It does not send SMS or WhatsApp alerts."
+          },
+          {
+            "q": "Does a product need a low-stock level?",
+            "a": "It is optional. A product with no level is simply not flagged as low. Out-of-stock products can still be found with the Out of stock filter."
+          },
+          {
+            "q": "Does it work for items sold by weight?",
+            "a": "Yes. The level uses the same unit as the item, such as kilograms or litres."
+          },
+          {
+            "q": "Will it work if the internet is down?",
+            "a": "Yes, in the shop. Stock is kept on the main PC. The owner app updates when the shop is back online."
+          },
+          {
+            "q": "How do I put new stock in?",
+            "a": "Enter the supplier's bill in Purchases. Stock goes up and the item stops showing as low. A stock count can fix any difference."
+          }
+        ],
+        "ctaTitle": "Want to stop running out of the fast sellers?",
+        "ctaText": "Book a free demo. We'll set low-stock levels on your own items and show you the low-stock list.",
+        "published": "2026-12-14",
+        "shortAnswer": "In ZAP POS you give each product, or a whole category, a low-stock level. Inventory can then filter Low stock, Out of stock and Stock not counted, sizes and colours can have their own level, and the owner app shows low-stock items for each branch. ZAP POS shows the list; it does not send SMS or WhatsApp alerts. Enter supplier bills in Purchases and the stock goes up.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Har cheez ke liye kam stock ki had likhein. ZAP POS dikhata hai ke kaunsi cheez kam ya khatam hai, aur malik apne phone par har branch ka kam stock dekh sakta hai.",
+          "ur": "ہر چیز کے لیے کم اسٹاک کی حد لکھیں۔ زیپ پی او ایس دکھاتا ہے کہ کون سی چیز کم یا ختم ہے، اور مالک اپنے فون پر ہر برانچ کا کم اسٹاک دیکھ سکتا ہے۔"
+        },
+        "related": [
+          "inventory-software-pakistan",
+          "how-to-count-stock-in-a-shop",
+          "purchase-management-software",
+          "branch-stock-transfer",
+          "pos-mobile-app",
+          "barcode-system-for-your-shop"
+        ],
+        "article": [
+          {
+            "h": "Setting a low-stock level",
+            "p": [
+              "Open Inventory and edit a product. There is a field for the low-stock level. Type the quantity below which you want a warning: 10 packs of biscuits, 5 kg of rice, 3 phone chargers. Save, and the product is now watched.",
+              "The product must have stock tracking switched on. Items you don't count, such as a service or a made-to-order dish, don't need a level."
+            ]
+          },
+          {
+            "h": "One number for a whole category",
+            "p": [
+              "If every item in a category needs the same level, set it on the category. New products added to that category start with that number, and you can still change it for one item. This saves typing for shops with hundreds of items, such as a kiryana store or a supermarket.",
+              "Clothes, shoes and similar items come in sizes and colours. ZAP POS lets each size and colour have its own level, so you see that size 42 is low even when the shelf looks full. See [clothing stores](/clothing-store-pos)."
+            ]
+          },
+          {
+            "h": "Seeing what is low",
+            "p": [
+              "In Inventory, the status filter has All products, In stock, Low stock, Out of stock, Stock not counted and Not selling (Off). Choose Low stock to see only what has reached its level, and Out of stock for what has finished.",
+              "The shop overview also lists items at or below their level, so the owner can open it in the morning and know what to buy that day."
+            ]
+          },
+          {
+            "h": "For owners with more than one branch",
+            "p": [
+              "The owner app shows each branch's low-stock items next to its sales today, so you don't need to phone each manager. Branches can also send stock to each other. Read about [branch stock transfer](/branch-stock-transfer) and the [owner app](/pos-mobile-app).",
+              "The owner app only reads this data. Levels are set in the ZAP POS app on the shop PC."
+            ]
+          },
+          {
+            "h": "From low stock to buying",
+            "p": [
+              "ZAP POS shows the list; the buying is still your decision. Export the product list to Excel or CSV if you want to take it to a supplier. When the goods arrive, enter the bill in [Purchases](/purchase-management-software): stock goes up, the cost price updates and the supplier's book shows what you owe.",
+              "If the shelf and the screen disagree, do a count. See [how to count stock in a shop](/how-to-count-stock-in-a-shop)."
+            ]
+          }
         ]
       }
     ],
