@@ -9,6 +9,13 @@ Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, 
 
 
 
+
+## 2026-12-14 — Phone app: add a product from the phone
+- `account/PhoneConsole.jsx`: Stock tab has an "Add product" button and a sheet (name, price, optional cost, barcode, opening stock). It sends the cloud command `save_product` through `my_command`; the sheet shows the same waiting/done/refused status as shifts, and the product list reloads when the answer comes.
+- Texts: `account.owner.app` keys `addProduct`, `addProductButton`, `addProductHelp`, `productName/Price/Cost/Barcode/Stock`, `cmdProductAdded`, `cmdAlreadyAdded`.
+- Supabase: migration `phone_products_0009` (same as desktop repo `cloud/0009_phone_products.sql`): `zap_cloud.commands.kind` accepts `save_product`; `my_command` checks name and price.
+- The main PC runs it with desktop migration 0041 (ZAP POS release after 1.9.153). Until a shop's main PC has that release, it answers "unknown command" and the sheet shows the refusal. The site copy does not yet claim "add products" (add it after the release ships).
+
 ## 2026-12-14: Two new feature pages (discount control, low stock alerts)
 
 - Added `pos-discount-control` (cashier discount limit, manager PIN, price-change limit) and `low-stock-alert-software` (low-stock level per product, category and size/colour; Inventory filters; owner app). Facts checked in the desktop app screens (`SettingsView` Discounts, `MainWindow` F7, `InventoryView`). The low-stock page says plainly there are no SMS or WhatsApp alerts.

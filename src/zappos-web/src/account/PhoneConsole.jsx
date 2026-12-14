@@ -88,6 +88,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
   const [picker, setPicker] = useState(false)
   const [openForm, setOpenForm] = useState(null)    // { branchId, code, cash } while the Open shift sheet is up
   const [closeForm, setCloseForm] = useState(null)  // { shift, cash } while the Close shift sheet is up
+  const [prodForm, setProdForm] = useState(null)  // { branchId, name, price, cost, barcode, stock } while the Add product sheet is up
   const [cmd, setCmd] = useState(null)              // the command just sent: { id, status, result, error }
   const [prodQ, setProdQ] = useState('')
   const [prodQd, setProdQd] = useState('')          // the search, a moment after typing stops
@@ -135,7 +136,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
     const poll = async () => {
       const { data: list } = await supabase.rpc('my_commands', { p_limit: 10 })
       const c = (list ?? []).find((x) => x.id === id)
-      if (c && c.status !== 'waiting') { setCmd({ id, status: c.status, result: c.result }); reloadShifts(); return }
+      if (c && c.status !== 'waiting') { setCmd({ id, status: c.status, result: c.result }); reloadShifts(); reloadProducts(); return }
       if (Date.now() - started > 120000) { setCmd({ id, status: 'slow' }); return }
       setTimeout(poll, 3000)
     }
@@ -166,6 +167,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
     const free = counterList.find((c) => !c.open && (!pick || c.branchId === pick)) ?? counterList[0]
     setOpenForm({ branchId: free?.branchId ?? branches[0]?.id, code: free?.code ?? '', cash: '' })
   }
+  const startProduct = () => { setCmd(null); setProdForm({ branchId: pick ?? branches[0]?.id, name: '', price: '', cost: '', barcode: '', stock: '' }) }
   const balance = (n) => { const v = Number(n ?? 0); return v === 0 ? a.settled : fill(v > 0 ? a.owesYou : a.youOwe, { amt: rs(Math.abs(v)) }) }
 
   // ---------- the screens ----------
@@ -401,6 +403,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
           <button className={`pa-stat amber${prodStock === 'low' ? ' sel' : ''}`} onClick={() => setProdStock(prodStock === 'low' ? null : 'low')}><small>{a.low}</small><b>{res ? res.low : '–'}</b></button>
           <button className={`pa-stat red${prodStock === 'out' ? ' sel' : ''}`} onClick={() => setProdStock(prodStock === 'out' ? null : 'out')}><small>{a.out}</small><b>{res ? res.out : '–'}</b></button>
         </div>
+        {online && <button className="pa-action wide" onClick={startProduct}><Icon name="plus" size={18} /> {a.addProduct}</button>}
         <label className="pa-search"><Icon name="search" size={18} /><input type="search" value={prodQ} onChange={(e) => setProdQ(e.target.value)} placeholder={a.search} /></label>
         <div className="pa-pills">{a.types.map((f, i) => <button key={f} className={prodType === i ? 'on' : ''} onClick={() => setProdType(i)}>{f}</button>)}</div>
         {!online ? needNet : !products ? <div className="pa-wait"><i /><i /></div> : products.error ? <Empty icon="box" title={a.needsNetTitle} text={t.error} />
@@ -518,7 +521,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
   const cmdState = cmd && (
     <div className={`pa-cmd ${cmd.status}`} role="status">
       {cmd.status === 'sending' || cmd.status === 'waiting' ? <><i className="pa-spin" />{a.cmdWaiting}</>
-        : cmd.status === 'done' ? <><Icon name="check" size={18} />{cmd.result?.alreadyOpen ? a.cmdAlreadyOpen : cmd.result?.alreadyClosed ? a.cmdAlreadyClosed : a.cmdDone}</>
+        : cmd.status === 'done' ? <><Icon name="check" size={18} />{cmd.result?.alreadyOpen ? a.cmdAlreadyOpen : cmd.result?.alreadyClosed ? a.cmdAlreadyClosed : cmd.result?.alreadyAdded ? a.cmdAlreadyAdded : cmd.result?.item ? a.cmdProductAdded : a.cmdDone}</>
         : cmd.status === 'refused' ? <span>{a.cmdRefused} {cmd.result?.message}{cmd.result?.next ? `. ${cmd.result.next}` : ''}</span>
         : cmd.status === 'expired' ? <span>{a.cmdExpired}</span>
         : cmd.status === 'slow' ? <span>{a.cmdSlow}</span>
@@ -589,6 +592,31 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
               <label><span>{a.openingCash}</span><input required inputMode="numeric" pattern="[0-9]*" value={openForm.cash} onChange={(e) => setOpenForm({ ...openForm, cash: e.target.value.replace(/[^0-9]/g, '') })} placeholder="5000" /></label>
               <p className="pa-sheet-p">{a.openHelp}</p>
               <button className="btn btn-primary btn-block" disabled={!online}>{a.openButton}</button>
+            </form>
+          )}
+        </Sheet>
+      )}
+      {prodForm && (
+        <Sheet title={a.addProduct} onClose={() => setProdForm(null)}>
+          {cmd ? <>{cmdState}<button className="btn btn-outline btn-block" onClick={() => { setProdForm(null); setCmd(null) }}>{a.close}</button></> : (
+            <form className="pa-form" onSubmit={(e) => {
+              e.preventDefault()
+              const num = (v) => (v === '' ? undefined : Number(v))
+              send('save_product', prodForm.branchId, { name: prodForm.name.trim(), price: Number(prodForm.price || 0), cost: num(prodForm.cost), barcode: prodForm.barcode.trim() || undefined, openingStock: num(prodForm.stock) })
+            }}>
+              {branches.length > 1 && (
+                <label><span>{a.branchLabel}</span>
+                  <select value={prodForm.branchId} onChange={(e) => setProdForm({ ...prodForm, branchId: e.target.value })}>
+                    {branches.map((b) => <option key={b.id} value={b.id}>{b.name}</option>)}
+                  </select></label>
+              )}
+              <label><span>{a.productName}</span><input required maxLength={120} value={prodForm.name} onChange={(e) => setProdForm({ ...prodForm, name: e.target.value })} /></label>
+              <label><span>{a.productPrice}</span><input required inputMode="decimal" value={prodForm.price} onChange={(e) => setProdForm({ ...prodForm, price: e.target.value.replace(/[^0-9.]/g, '') })} placeholder="0" /></label>
+              <label><span>{a.productCost}</span><input inputMode="decimal" value={prodForm.cost} onChange={(e) => setProdForm({ ...prodForm, cost: e.target.value.replace(/[^0-9.]/g, '') })} /></label>
+              <label><span>{a.productBarcode}</span><input value={prodForm.barcode} onChange={(e) => setProdForm({ ...prodForm, barcode: e.target.value })} maxLength={40} /></label>
+              <label><span>{a.productStock}</span><input inputMode="decimal" value={prodForm.stock} onChange={(e) => setProdForm({ ...prodForm, stock: e.target.value.replace(/[^0-9.]/g, '') })} placeholder="0" /></label>
+              <p className="pa-sheet-p">{a.addProductHelp}</p>
+              <button className="btn btn-primary btn-block" disabled={!online}>{a.addProductButton}</button>
             </form>
           )}
         </Sheet>

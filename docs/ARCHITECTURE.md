@@ -242,3 +242,6 @@ Gotchas:
 - Download PDF = `window.print()`; `invoice.css` prints only `.inv-doc` while one is on screen (`body:has(.inv-doc)`). The document stays paper-white in dark mode.
 - Upload payment screenshot (bills only, unpaid or proof, ≤ 8 MB): POST to `storage/v1/object/bill-proofs/shared/<token>/<time>-<name>`, then `rpc/invoice_proof`. The admin sees "Proof received".
 - Switching the link off in the admin (`share_on = false`) makes the page say the link isn't valid.
+
+### Phone commands (owner app)
+`PhoneConsole.jsx` sends commands to a branch's main PC with `my_command(p_branch, p_kind, p_payload)`: `open_shift`, `close_shift`, and (14 Dec 2026) `save_product` (new product: name, price, cost, barcode, openingStock). The command id becomes the shift/product id in the branch, so a resend changes nothing. The cloud side lives in the desktop repo's `cloud/0008` and `cloud/0009`, not in `supabase/schema.sql`.
