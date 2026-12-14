@@ -2,6 +2,12 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-15 - Phone app: buying list
+
+- Stock tab: a "Buying list" button opens a sheet with every low and out product, grouped by vendor (the usual supplier the owner chose, else where it was last bought; "No vendor chosen" last), with a suggested amount (twice the low-stock level) and a Copy the list button. Needs the main PC on desktop migration 0049 (products carry `supplier`); on older main PCs everything shows under "No vendor chosen".
+- Files: `src/account/PhoneConsole.jsx`, `src/content/landing-content.json` (account keys), `docs/ARCHITECTURE.md`.
+
+
 ## 2026-12-15 - Phone app: change a price and fix stock
 
 - Stock tab: tapping a product (online only) opens an Edit sheet. Change the price (`set_price`) or fix the stock: more, fewer, or broken/expired (`adjust_stock`). One change per save; the command id makes a resend harmless.

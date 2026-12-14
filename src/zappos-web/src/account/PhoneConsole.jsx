@@ -119,6 +119,9 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
   const [licence, reloadLicence] = useRpc('my_licence', {}, 'x', online && tab === 'me')
   const [products, reloadProducts] = useRpc('my_products', { p_branch: pick, p_q: prodQd || null, p_type: TYPES[prodType], p_stock: prodStock, p_limit: 200 },
     `${pick}|${prodQd}|${prodType}|${prodStock}`, online && (tab === 'stock' || tab === 'all'))
+  const [buyOpen, setBuyOpen] = useState(false)   // the Buying list sheet on the Stock tab
+  const [lowRes] = useRpc('my_products', { p_branch: pick, p_q: null, p_type: null, p_stock: 'low', p_limit: 500 }, `buy-low|${pick}`, online && buyOpen)
+  const [outRes] = useRpc('my_products', { p_branch: pick, p_q: null, p_type: null, p_stock: 'out', p_limit: 500 }, `buy-out|${pick}`, online && buyOpen)
   const partyKind = sub === 'suppliers' ? 'supplier' : 'customer'
   const [parties, reloadParties] = useRpc('my_parties', { p_kind: partyKind, p_q: partyQ.trim() || null, p_limit: 300 }, `${partyKind}|${partyQ.trim()}`, online && (sub === 'customers' || sub === 'suppliers'))
   const [ledger, reloadLedger] = useRpc('my_ledger', { p_party: partyId, p_limit: 200 }, `${partyId}`, online && !!partyId)
@@ -405,6 +408,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
           <button className={`pa-stat amber${prodStock === 'low' ? ' sel' : ''}`} onClick={() => setProdStock(prodStock === 'low' ? null : 'low')}><small>{a.low}</small><b>{res ? res.low : '–'}</b></button>
           <button className={`pa-stat red${prodStock === 'out' ? ' sel' : ''}`} onClick={() => setProdStock(prodStock === 'out' ? null : 'out')}><small>{a.out}</small><b>{res ? res.out : '–'}</b></button>
         </div>
+        {online && <button className="pa-action wide" onClick={() => setBuyOpen(true)}><Icon name="box" size={18} /> {a.buyingList}</button>}
         {online && <button className="pa-action wide" onClick={startProduct}><Icon name="plus" size={18} /> {a.addProduct}</button>}
         <label className="pa-search"><Icon name="search" size={18} /><input type="search" value={prodQ} onChange={(e) => setProdQ(e.target.value)} placeholder={a.search} /></label>
         <div className="pa-pills">{a.types.map((f, i) => <button key={f} className={prodType === i ? 'on' : ''} onClick={() => setProdType(i)}>{f}</button>)}</div>
@@ -599,6 +603,36 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
           )}
         </Sheet>
       )}
+      {buyOpen && (() => {
+        const loaded = lowRes && outRes
+        const rows = loaded ? [...(outRes.data?.items ?? []), ...(lowRes.data?.items ?? [])] : []
+        const groups = {}
+        rows.forEach((x) => {
+          const need = Math.max(1, Math.ceil(2 * Number(x.lowAt ?? 0) - Number(x.stock ?? 0)))
+          const who = x.supplier || a.noVendor
+          ;(groups[who] ??= []).push({ ...x, need })
+        })
+        const names = Object.keys(groups).sort((p, q) => (p === a.noVendor) - (q === a.noVendor) || p.localeCompare(q))
+        const text = names.map((n) => `${n}\n${groups[n].map((x) => `- ${x.name}: ${x.need} ${x.unit === 'pcs' ? '' : x.unit}`.trimEnd()).join('\n')}`).join('\n\n')
+        return (
+          <Sheet title={a.buyingList} onClose={() => setBuyOpen(false)}>
+            {!loaded ? <div className="pa-wait"><i /><i /></div> : !names.length ? <p className="pa-sheet-p">{a.buyNothing}</p> : (
+              <>
+                {names.map((n) => (
+                  <section key={n} className="pa-card">
+                    <h3 className="pa-h">{n}</h3>
+                    <div className="pa-list">{groups[n].map((x) => (
+                      <div key={`${x.branch}-${x.id}`} className="pa-shift"><span><b>{x.name}</b><small>{fill(a.buyHave, { n: qty(x.stock) })}</small></span><span className="pa-chip low">{fill(a.buyN, { n: x.need })}</span></div>
+                    ))}</div>
+                  </section>
+                ))}
+                <p className="pa-sheet-p">{a.buyHelp}</p>
+                <button className="btn btn-outline btn-block" onClick={async () => { try { await navigator.clipboard.writeText(text); setCopied(true); setTimeout(() => setCopied(false), 1800) } catch { /* no clipboard */ } }}>{copied ? a.copied : a.buyCopy}</button>
+              </>
+            )}
+          </Sheet>
+        )
+      })()}
       {editForm && (
         <Sheet title={editForm.x.name} onClose={() => setEditForm(null)}>
           {cmd ? <>{cmdState}<button className="btn btn-outline btn-block" onClick={() => { setEditForm(null); setCmd(null) }}>{a.close}</button></> : (
