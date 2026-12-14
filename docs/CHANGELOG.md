@@ -2,6 +2,13 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-15 - Phone app: change a price and fix stock
+
+- Stock tab: tapping a product (online only) opens an Edit sheet. Change the price (`set_price`) or fix the stock: more, fewer, or broken/expired (`adjust_stock`). One change per save; the command id makes a resend harmless.
+- Cloud side applied to Supabase as `phone_price_stock_0010` (desktop repo `cloud/0010_phone_price_stock.sql`): `my_command` accepts the two new kinds. The main PC needs desktop migration 0048; an older main PC answers "unknown command".
+- Files: `src/account/PhoneConsole.jsx`, `src/content/landing-content.json` (account keys), `docs/ARCHITECTURE.md`.
+
+
 
 
 

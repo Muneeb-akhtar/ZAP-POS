@@ -88,6 +88,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
   const [picker, setPicker] = useState(false)
   const [openForm, setOpenForm] = useState(null)    // { branchId, code, cash } while the Open shift sheet is up
   const [closeForm, setCloseForm] = useState(null)  // { shift, cash } while the Close shift sheet is up
+  const [editForm, setEditForm] = useState(null)  // { x (the product row), branchId, price, change, reason, note } while the Edit product sheet is up
   const [prodForm, setProdForm] = useState(null)  // { branchId, name, price, cost, barcode, stock } while the Add product sheet is up
   const [cmd, setCmd] = useState(null)              // the command just sent: { id, status, result, error }
   const [prodQ, setProdQ] = useState('')
@@ -168,6 +169,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
     setOpenForm({ branchId: free?.branchId ?? branches[0]?.id, code: free?.code ?? '', cash: '' })
   }
   const startProduct = () => { setCmd(null); setProdForm({ branchId: pick ?? branches[0]?.id, name: '', price: '', cost: '', barcode: '', stock: '' }) }
+  const startEdit = (x) => { setCmd(null); setEditForm({ x, branchId: branches.find((b) => b.name === x.branch)?.id ?? branches[0]?.id, price: String(x.price ?? ''), change: '', reason: 'adjust', note: '' }) }
   const balance = (n) => { const v = Number(n ?? 0); return v === 0 ? a.settled : fill(v > 0 ? a.owesYou : a.youOwe, { amt: rs(Math.abs(v)) }) }
 
   // ---------- the screens ----------
@@ -417,7 +419,8 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
             </>
           )
           : res.items.length ? <div className="pa-card pa-list">{res.items.map((x) => (
-            <div key={`${x.branch}-${x.id}`} className="pa-shift">
+            <div key={`${x.branch}-${x.id}`} className="pa-shift" role={online ? 'button' : undefined} tabIndex={online ? 0 : undefined}
+              onClick={online ? () => startEdit(x) : undefined} onKeyDown={online ? (e) => { if (e.key === 'Enter') startEdit(x) } : undefined}>
               <span><b>{x.name}</b><small>{[x.category, a.typeNames[x.type], branches.length > 1 ? x.branch : null].filter(Boolean).join(' · ')}</small></span>
               <span className="pa-bill-amt"><em>{rs(x.price)}</em>
                 {x.state === 'none' ? <small>{a.notCounted}</small>
@@ -521,7 +524,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
   const cmdState = cmd && (
     <div className={`pa-cmd ${cmd.status}`} role="status">
       {cmd.status === 'sending' || cmd.status === 'waiting' ? <><i className="pa-spin" />{a.cmdWaiting}</>
-        : cmd.status === 'done' ? <><Icon name="check" size={18} />{cmd.result?.alreadyOpen ? a.cmdAlreadyOpen : cmd.result?.alreadyClosed ? a.cmdAlreadyClosed : cmd.result?.alreadyAdded ? a.cmdAlreadyAdded : cmd.result?.item ? a.cmdProductAdded : a.cmdDone}</>
+        : cmd.status === 'done' ? <><Icon name="check" size={18} />{cmd.result?.alreadyOpen ? a.cmdAlreadyOpen : cmd.result?.alreadyClosed ? a.cmdAlreadyClosed : cmd.result?.alreadyAdded || cmd.result?.alreadyDone ? a.cmdAlreadyAdded : cmd.result?.new !== undefined || cmd.result?.change !== undefined ? a.cmdChanged : cmd.result?.item ? a.cmdProductAdded : a.cmdDone}</>
         : cmd.status === 'refused' ? <span>{a.cmdRefused} {cmd.result?.message}{cmd.result?.next ? `. ${cmd.result.next}` : ''}</span>
         : cmd.status === 'expired' ? <span>{a.cmdExpired}</span>
         : cmd.status === 'slow' ? <span>{a.cmdSlow}</span>
@@ -592,6 +595,32 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
               <label><span>{a.openingCash}</span><input required inputMode="numeric" pattern="[0-9]*" value={openForm.cash} onChange={(e) => setOpenForm({ ...openForm, cash: e.target.value.replace(/[^0-9]/g, '') })} placeholder="5000" /></label>
               <p className="pa-sheet-p">{a.openHelp}</p>
               <button className="btn btn-primary btn-block" disabled={!online}>{a.openButton}</button>
+            </form>
+          )}
+        </Sheet>
+      )}
+      {editForm && (
+        <Sheet title={editForm.x.name} onClose={() => setEditForm(null)}>
+          {cmd ? <>{cmdState}<button className="btn btn-outline btn-block" onClick={() => { setEditForm(null); setCmd(null) }}>{a.close}</button></> : (
+            <form className="pa-form" onSubmit={(e) => {
+              e.preventDefault()
+              const priceChanged = Number(editForm.price) !== Number(editForm.x.price)
+              if (editForm.change !== '' && Number(editForm.change) !== 0) {
+                const n = Math.abs(Number(editForm.change)) * (editForm.reason === 'waste' ? 1 : (editForm.sign === '-' ? -1 : 1))
+                send('adjust_stock', editForm.branchId, { item: editForm.x.id, change: n, reason: editForm.reason, note: editForm.note.trim() || undefined })
+              } else if (priceChanged) send('set_price', editForm.branchId, { item: editForm.x.id, price: Number(editForm.price || 0) })
+            }}>
+              <label><span>{a.productPrice}</span><input inputMode="decimal" value={editForm.price} onChange={(e) => setEditForm({ ...editForm, price: e.target.value.replace(/[^0-9.]/g, '') })} /></label>
+              <p className="pa-sheet-p">{a.editOneAtATime}</p>
+              <label><span>{a.stockFix}</span>
+                <select value={`${editForm.reason}${editForm.sign ?? '+'}`} onChange={(e) => setEditForm({ ...editForm, reason: e.target.value.slice(0, -1), sign: e.target.value.slice(-1) })}>
+                  <option value="adjust+">{a.stockMore}</option>
+                  <option value="adjust-">{a.stockFewer}</option>
+                  <option value="waste-">{a.stockBroken}</option>
+                </select></label>
+              <label><span>{a.stockHowMany}</span><input inputMode="decimal" value={editForm.change} onChange={(e) => setEditForm({ ...editForm, change: e.target.value.replace(/[^0-9.]/g, '') })} placeholder="0" /></label>
+              <label><span>{a.stockNote}</span><input maxLength={80} value={editForm.note} onChange={(e) => setEditForm({ ...editForm, note: e.target.value })} /></label>
+              <button className="btn btn-primary btn-block" disabled={!online}>{a.saveChange}</button>
             </form>
           )}
         </Sheet>
