@@ -2,6 +2,11 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-15: Sell from the phone
+- `account/PhoneConsole.jsx`: each open shift on the Shifts tab has a **Sell** button. It opens a sheet to search products, set quantities, pick the payment method and an optional discount, then sends a `quick_sale` command to the main PC (same channel as price/stock fixes). The exact total is worked out by the main PC.
+- `content/landing-content.json`: new `account.app` keys `sellButton`, `sellTitle`, `removeLine`, `saleAbout`, `saleMethod`, `saleDiscount`, `saleButton`, `saleHelp`.
+- Supabase: `my_command` accepts `quick_sale` (desktop repo `cloud/0011_phone_quick_sale.sql`, applied as `phone_quick_sale_0011`). Needs ZAP POS with desktop migration 0052; older main PCs answer "unknown command".
+
 ## 2026-12-15 - Phone app: buying list
 
 - Stock tab: a "Buying list" button opens a sheet with every low and out product, grouped by vendor (the usual supplier the owner chose, else where it was last bought; "No vendor chosen" last), with a suggested amount (twice the low-stock level) and a Copy the list button. Needs the main PC on desktop migration 0049 (products carry `supplier`); on older main PCs everything shows under "No vendor chosen".

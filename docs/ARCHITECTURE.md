@@ -245,3 +245,6 @@ Gotchas:
 
 ### Phone commands (owner app)
 `PhoneConsole.jsx` sends commands to a branch's main PC with `my_command(p_branch, p_kind, p_payload)`: `open_shift`, `close_shift`, and (14 Dec 2026) `save_product` (new product: name, price, cost, barcode, openingStock), and (15 Dec 2026) `set_price` (item, price) and `adjust_stock` (item, change, reason adjust|waste, note) from the Edit sheet on the Stock tab; cloud `cloud/0010`. The Stock tab's Buying list sheet reads `my_products` twice (low, out) and groups by the record's `supplier` field (desktop 0049). The command id becomes the shift/product id in the branch, so a resend changes nothing. The cloud side lives in the desktop repo's `cloud/0008` and `cloud/0009`, not in `supabase/schema.sql`.
+
+
+- Phone console (2026-12-15): the Sell sheet in `PhoneConsole.jsx` sends the `quick_sale` command ({counter, method, discount, lines:[{item, qty}]}) through `my_command`; the command id is the order id on the main PC, so a repeat sells once.

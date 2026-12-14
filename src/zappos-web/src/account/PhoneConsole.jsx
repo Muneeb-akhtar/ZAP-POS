@@ -119,6 +119,11 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
   const [licence, reloadLicence] = useRpc('my_licence', {}, 'x', online && tab === 'me')
   const [products, reloadProducts] = useRpc('my_products', { p_branch: pick, p_q: prodQd || null, p_type: TYPES[prodType], p_stock: prodStock, p_limit: 200 },
     `${pick}|${prodQd}|${prodType}|${prodStock}`, online && (tab === 'stock' || tab === 'all'))
+  const [saleForm, setSaleForm] = useState(null)   // a sale being billed from the phone: { branchId, code, lines, method, discount }
+  const [saleQ, setSaleQ] = useState('')
+  const [saleQd, setSaleQd] = useState('')
+  useEffect(() => { const t = setTimeout(() => setSaleQd(saleQ.trim()), 350); return () => clearTimeout(t) }, [saleQ])
+  const [saleRes] = useRpc('my_products', { p_branch: saleForm?.branchId ?? null, p_q: saleQd || null, p_type: null, p_stock: null, p_limit: 8 }, `sale|${saleForm?.branchId}|${saleQd}`, online && !!saleForm && saleQd.length > 0)
   const [buyOpen, setBuyOpen] = useState(false)   // the Buying list sheet on the Stock tab
   const [lowRes] = useRpc('my_products', { p_branch: pick, p_q: null, p_type: null, p_stock: 'low', p_limit: 500 }, `buy-low|${pick}`, online && buyOpen)
   const [outRes] = useRpc('my_products', { p_branch: pick, p_q: null, p_type: null, p_stock: 'out', p_limit: 500 }, `buy-out|${pick}`, online && buyOpen)
@@ -222,6 +227,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
           <div key={s.id} className="pa-shift">
             <span><b><i className="pa-live" />{s.branch} · {s.counter ?? '–'}</b><small>{fill(a.openedAt, { time: clock(new Date(s.openedAt).getTime()), cash: rs(s.openingCash) })} · {fill(a.cashTaken, { cash: rs(s.cashTaken) })}</small></span>
             <span className="pa-bill-amt"><em>{rs(Number(s.openingCash) + Number(s.cashTaken))}</em><small>{a.inDrawer}</small>
+              <button className="pa-mini" onClick={() => { setCmd(null); setSaleQ(''); setSaleForm({ branchId: s.branchId, code: s.counter, lines: [], method: 'cash', discount: '' }) }}>{a.sellButton}</button>
               <button className="pa-mini" onClick={() => { setCmd(null); setCloseForm({ shift: s, cash: '' }) }}>{a.closeButton}</button></span>
           </div>
         ))}</div> : <p className="pa-note">{a.noOpen}</p>}
@@ -633,6 +639,43 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
           </Sheet>
         )
       })()}
+      {saleForm && (
+        <Sheet title={fill(a.sellTitle, { counter: saleForm.code })} onClose={() => { setSaleForm(null); setCmd(null) }}>
+          {cmd ? <>{cmdState}<button className="btn btn-outline btn-block" onClick={() => { setSaleForm(null); setCmd(null) }}>{a.close}</button></> : (() => {
+            const lines = saleForm.lines
+            const total = lines.reduce((t, l) => t + Number(l.price) * Number(l.qty || 0), 0)
+            const add = (x) => setSaleForm({ ...saleForm, lines: lines.some((l) => l.id === x.id) ? lines.map((l) => l.id === x.id ? { ...l, qty: String(Number(l.qty || 0) + 1) } : l) : [...lines, { id: x.id, name: x.name, price: x.price, qty: '1' }] })
+            const ready = lines.length > 0 && lines.every((l) => Number(l.qty) > 0)
+            return (
+              <form className="pa-form" onSubmit={(e) => {
+                e.preventDefault()
+                if (!ready) return
+                send('quick_sale', saleForm.branchId, { counter: saleForm.code, method: saleForm.method, discount: Number(saleForm.discount || 0) || undefined, lines: lines.map((l) => ({ item: l.id, qty: Number(l.qty) })) })
+              }}>
+                <label className="pa-search"><Icon name="search" size={18} /><input type="search" value={saleQ} onChange={(e) => setSaleQ(e.target.value)} placeholder={a.search} /></label>
+                {saleQd && saleRes?.data?.items?.length > 0 && <div className="pa-card pa-list">{saleRes.data.items.map((x) => (
+                  <button type="button" key={x.id} className="pa-bill" onClick={() => { add(x); setSaleQ('') }}>
+                    <span><b>{x.name}</b></span><span className="pa-bill-amt"><em>{rs(x.price)}</em></span>
+                  </button>
+                ))}</div>}
+                {lines.length > 0 && <div className="pa-card pa-list">{lines.map((l) => (
+                  <div key={l.id} className="pa-shift"><span><b>{l.name}</b><small>{rs(l.price)}</small></span>
+                    <span className="pa-bill-amt"><input inputMode="decimal" style={{ width: 64, textAlign: 'right' }} value={l.qty} onChange={(e) => setSaleForm({ ...saleForm, lines: lines.map((m) => m.id === l.id ? { ...m, qty: e.target.value.replace(/[^0-9.]/g, '') } : m) })} />
+                      <button type="button" className="pa-mini" onClick={() => setSaleForm({ ...saleForm, lines: lines.filter((m) => m.id !== l.id) })}>{a.removeLine}</button></span></div>
+                ))}</div>}
+                <p className="pa-sheet-p"><b>{a.saleAbout}: {rs(total)}</b></p>
+                <label><span>{a.saleMethod}</span>
+                  <select value={saleForm.method} onChange={(e) => setSaleForm({ ...saleForm, method: e.target.value })}>
+                    {['cash', 'card', 'jazzcash', 'easypaisa', 'bank'].map((m) => <option key={m} value={m}>{a.methods[m] ?? m}</option>)}
+                  </select></label>
+                <label><span>{a.saleDiscount}</span><input inputMode="decimal" value={saleForm.discount} onChange={(e) => setSaleForm({ ...saleForm, discount: e.target.value.replace(/[^0-9.]/g, '') })} placeholder="0" /></label>
+                <p className="pa-sheet-p">{a.saleHelp}</p>
+                <button className="btn btn-primary btn-block" disabled={!online || !ready}>{a.saleButton}</button>
+              </form>
+            )
+          })()}
+        </Sheet>
+      )}
       {editForm && (
         <Sheet title={editForm.x.name} onClose={() => setEditForm(null)}>
           {cmd ? <>{cmdState}<button className="btn btn-outline btn-block" onClick={() => { setEditForm(null); setCmd(null) }}>{a.close}</button></> : (
