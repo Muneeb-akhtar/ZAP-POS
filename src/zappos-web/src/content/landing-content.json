@@ -1314,6 +1314,10 @@
           {
             "label": "Offline POS options",
             "href": "/offline-pos-options-pakistan"
+          },
+          {
+            "label": "POS kya hota hai?",
+            "href": "/pos-software-kya-hai"
           }
         ]
       },
@@ -1807,7 +1811,8 @@
             "p": [
               "FBR's rules let an integrated shop keep issuing invoices offline, mark them as offline invoices and upload them within 24 hours of the connection coming back (Rule 150XC). ZAP POS does this by itself: the counter keeps billing, the receipt says the bill will be sent, and the bill goes to FBR once the internet returns. Pending bills show in Notifications with a Send again button.",
               "A bill that got no answer is marked unsure and is sent again only when you choose, so one sale is never reported twice. A power cut also turns off the PC, so keep the main PC on a UPS. Read more on [offline billing](/offline-billing).",
-              "Customers can check any invoice in under a minute: [how to verify an FBR invoice](/fbr-invoice-verification). For the rules, read the [FBR POS integration guide](/fbr-pos-integration-guide), and to work out the tax by hand use the [sales tax calculator](/sales-tax-calculator)."
+              "Customers can check any invoice in under a minute: [how to verify an FBR invoice](/fbr-invoice-verification). For the rules, read the [FBR POS integration guide](/fbr-pos-integration-guide), and to work out the tax by hand use the [sales tax calculator](/sales-tax-calculator).",
+              "POS ka matlab samajhna ho to [POS kya hota hai](/pos-software-kya-hai) dekhein."
             ]
           }
         ],
@@ -1954,7 +1959,8 @@
           {
             "h": "Sources and checking",
             "p": [
-              "This guide is a summary, not legal or tax advice, and the rules change. Check them at the source: the FBR POS Integration pages and POS Booklet at fbr.gov.pk, FBR's frequently asked questions on electronic invoicing, SRO 69(I)/2025 on electronic invoicing, Sales Tax Circular No. 1 of 2025 on licensed integrators, Rule 150XC on offline invoices, and Punjab Revenue Authority notices on e-IMS. Business Recorder, Dawn and Express Tribune have reported the integration numbers and enforcement actions mentioned here."
+              "This guide is a summary, not legal or tax advice, and the rules change. Check them at the source: the FBR POS Integration pages and POS Booklet at fbr.gov.pk, FBR's frequently asked questions on electronic invoicing, SRO 69(I)/2025 on electronic invoicing, Sales Tax Circular No. 1 of 2025 on licensed integrators, Rule 150XC on offline invoices, and Punjab Revenue Authority notices on e-IMS. Business Recorder, Dawn and Express Tribune have reported the integration numbers and enforcement actions mentioned here.",
+              "Roman Urdu mein POS ka matlab: [POS kya hota hai](/pos-software-kya-hai)."
             ]
           }
         ],
@@ -5400,7 +5406,8 @@
           {
             "h": "Where ZAP POS fits",
             "p": [
-              "ZAP POS was built around these questions: billing keeps going without internet, FBR and PRA invoicing is built in, many counters share live stock, and it works with standard printers and scanners. Today it runs on Windows PCs. Clothing and shoe shops can stock by size and colour. Owners see every branch, its stock, customers and cash drawers in the ZAP POS owner app on Android and iPhone."
+              "ZAP POS was built around these questions: billing keeps going without internet, FBR and PRA invoicing is built in, many counters share live stock, and it works with standard printers and scanners. Today it runs on Windows PCs. Clothing and shoe shops can stock by size and colour. Owners see every branch, its stock, customers and cash drawers in the ZAP POS owner app on Android and iPhone.",
+              "Not sure what POS means? Read [POS kya hota hai](/pos-software-kya-hai) in simple Roman Urdu first."
             ]
           }
         ],
@@ -5657,7 +5664,8 @@
           {
             "h": "POS software ki qeemat kaise compare karein (Roman Urdu)",
             "p": [
-              "Sirf mahana price na dekhein. Poochein: kitne counter aur user ke liye, setup fee kitni, FBR integration free hai ya nahi, aur extra branch ka kitna. Phir poore saal ka total likhwa kar lein. ZAP POS ki qeemat [plans page](/plans) par hai, aur har plan par free trial hai."
+              "Sirf mahana price na dekhein. Poochein: kitne counter aur user ke liye, setup fee kitni, FBR integration free hai ya nahi, aur extra branch ka kitna. Phir poore saal ka total likhwa kar lein. ZAP POS ki qeemat [plans page](/plans) par hai, aur har plan par free trial hai.",
+              "Pehli baar POS le rahe hain? [POS kya hota hai](/pos-software-kya-hai) Roman Urdu mein padhein."
             ]
           }
         ],
@@ -7521,7 +7529,8 @@
             "h": "How to choose and start",
             "p": [
               "Write down how your shop really sells: how many counters, whether you use barcodes, whether you need FBR invoicing, and how many branches. Then try a demo with your own products and a busy hour in mind. Our guide to choosing POS software in Pakistan lists the ten questions to ask.",
-              "Start with one counter and a short product list, bill on it for a week alongside your old method, then switch fully."
+              "Start with one counter and a short product list, bill on it for a week alongside your old method, then switch fully.",
+              "Roman Urdu mein padhna chahein to dekhein: [POS kya hota hai? Matlab aur dukan ke faide](/pos-software-kya-hai)."
             ]
           }
         ],
@@ -8026,7 +8035,8 @@
             "h": "Kaise shuru karein",
             "p": [
               "Pehle likhein ke aapki dukan kaise chalti hai: kitne counter hain, barcode use hota hai ya nahi, FBR invoicing chahiye ya nahi, aur kitni branches hain. Phir apne products aur busy waqt ke hisaab se demo dekhein.",
-              "Ek counter aur chhoti product list se shuru karein, ek hafta purane tareeqe ke saath chalayein, phir poori tarah POS par aa jayein."
+              "Ek counter aur chhoti product list se shuru karein, ek hafta purane tareeqe ke saath chalayein, phir poori tarah POS par aa jayein.",
+              "Do aur teen software compare karne hon to [offline POS options in Pakistan](/offline-pos-options-pakistan) mein sawal ki list hai."
             ]
           }
         ],
@@ -12638,7 +12648,8 @@
           {
             "h": "Where ZAP POS may not fit",
             "p": [
-              "ZAP POS runs on Windows PCs. If you want an all-cloud system you only open in a browser on any device, or live stock shared across branches in one pool, ask about that first. Each ZAP branch keeps its own stock, with transfer slips between branches. See [cloud vs offline POS](/cloud-pos-vs-offline-pos)."
+              "ZAP POS runs on Windows PCs. If you want an all-cloud system you only open in a browser on any device, or live stock shared across branches in one pool, ask about that first. Each ZAP branch keeps its own stock, with transfer slips between branches. See [cloud vs offline POS](/cloud-pos-vs-offline-pos).",
+              "New to POS? Start with [POS kya hota hai](/pos-software-kya-hai), in simple Roman Urdu."
             ]
           }
         ],

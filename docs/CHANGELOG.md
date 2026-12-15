@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-16 (Roman Urdu page links)
+- `/pos-software-kya-hai` (target for "pos kya hota hai") now has a footer link ("POS kya hota hai?" in Explore) and one in-text link from seven related guides, and links back to the offline POS guide. File: `landing-content.json`.
+
 ## 2026-12-16 (click-rate descriptions)
 - Meta descriptions of `sales-tax-calculator` (now shows the answer: Rs 1,00,000 + 18% = Rs 1,18,000) and `fbr-invoice-verification` (the exact SMS steps) rewritten to win more clicks from results that already show our pages. File: `landing-content.json`.
 
