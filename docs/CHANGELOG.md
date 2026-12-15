@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-16 (WhatsApp support on Enterprise)
+- Enterprise plan card: new line "WhatsApp support" before "Priority support"; comparison row "Support" for Enterprise now "WhatsApp + priority + account manager". Owner request. Same change saved in the published content. File: `landing-content.json`.
+
 ## 2026-12-16 (WhatsApp support on Brand)
 - Brand plan card: new line "WhatsApp support"; comparison row "Support" for Brand now "WhatsApp + dedicated + onboarding". Owner request. Same change saved in the published content. File: `landing-content.json`.
 

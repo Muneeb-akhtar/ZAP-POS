@@ -532,6 +532,10 @@
           ],
           [
             "✓",
+            "WhatsApp support"
+          ],
+          [
+            "✓",
             "Priority support"
           ],
           [
@@ -700,7 +704,7 @@
         "values": [
           "Standard",
           "WhatsApp + dedicated + onboarding",
-          "Priority + account manager"
+          "WhatsApp + priority + account manager"
         ]
       }
     ]
