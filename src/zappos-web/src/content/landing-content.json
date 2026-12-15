@@ -5690,7 +5690,8 @@
           "pos-hardware",
           "zap-pos-vs-moneypex",
           "zap-pos-vs-nosh",
-          "fbr-invoicing"
+          "fbr-invoicing",
+          "offline-pos-options-pakistan"
         ],
         "updated": "2026-12-12"
       },
@@ -5878,7 +5879,8 @@
           "billing-during-load-shedding",
           "best-pos-software-pakistan",
           "how-it-works",
-          "pos-cloud-sync"
+          "pos-cloud-sync",
+          "offline-pos-options-pakistan"
         ]
       },
       {
@@ -12537,6 +12539,136 @@
             ]
           }
         ]
+      },
+      {
+        "slug": "offline-pos-options-pakistan",
+        "menu": "Offline POS options",
+        "icon": "check",
+        "seoTitle": "Offline POS Options in Pakistan: What to Compare (2026)",
+        "seoDescription": "Choosing an offline-first POS for a shop or restaurant in Pakistan? What to compare: offline billing, backups, branches, FBR, owner app and price. With ZAP POS answers.",
+        "kicker": "Buyer's guide",
+        "title": "Offline POS options in Pakistan,",
+        "titleHighlight": "what to compare before you pay.",
+        "description": "Many POS systems say they work offline. Here are the questions to ask every vendor, and what ZAP POS answers, so you can compare like for like.",
+        "shortAnswer": "For a shop or restaurant in Pakistan, compare six things on any offline POS: what happens to billing when the internet drops, where the data and backups are kept (and whether a backup leaves the shop), how counters and branches are handled, FBR and PRA invoicing, the owner's phone view, and the real monthly price. ZAP POS runs on your own Windows PCs, keeps billing going without internet, backs up every night and (from version 1.9.182) also sends the backup to ZAP's cloud, and is priced per shop or branch: Rs 2,499 a month (billed yearly) for one shop and one counter, Rs 6,999 a month per branch with unlimited counters.",
+        "compare": {
+          "title": "The questions, and ZAP POS's answers",
+          "columns": [
+            "ZAP POS",
+            "Ask every vendor"
+          ],
+          "rows": [
+            {
+              "f": "Billing when the internet drops",
+              "a": "Bills never need the internet. Counters bill through the shop's main PC and keep going on their own for a few hours if even that PC is off; everything is sent later, once.",
+              "b": "Can I still print a bill, an FBR invoice and take cash if the router is off? For how long?"
+            },
+            {
+              "f": "Where the data lives",
+              "a": "On your own main PC in the shop, one per branch. Sales are also sent to ZAP's cloud for the owner app and branch sync.",
+              "b": "Is the data on my PC, in the vendor's cloud, or both? Who can open it?"
+            },
+            {
+              "f": "Backups",
+              "a": "A verified backup every night at 03:30, the last two weeks kept on the PC, a copy in ZAP's own cloud (newest 30 nightly kept, from 1.9.182) and an optional second copy in a Google Drive, OneDrive or USB folder. Restoring: ask ZAP; an in-app restore screen is planned.",
+              "b": "Is the backup only on the same PC? Is it checked? How do I restore if the PC dies?"
+            },
+            {
+              "f": "Counters and branches",
+              "a": "Every plan has unlimited counters. Each branch runs its own main PC, so one branch's problem does not stop the others. Stock transfers between branches have numbered slips.",
+              "b": "Is it priced per counter, per user or per branch? Is stock shared live across branches?"
+            },
+            {
+              "f": "FBR and PRA",
+              "a": "FBR and PRA invoicing is built in; the receipt prints FBR's invoice number and QR code. FBR integration is included.",
+              "b": "Is FBR integration included or extra? Does the receipt show the QR code?"
+            },
+            {
+              "f": "Owner's phone view",
+              "a": "Sales, shifts, stock and customers for every branch on your phone at zappos.pk/account (installable web app).",
+              "b": "Is there an owner app? Is it in the app store or a web app? Does it show every branch?"
+            },
+            {
+              "f": "Staff and fraud control",
+              "a": "Each person logs in with their own PIN; discounts, voids and refunds need a manager's approval; cancelled bills and refunds are logged and never deleted.",
+              "b": "Can a cashier delete a bill? Is every change recorded?"
+            },
+            {
+              "f": "Price",
+              "a": "Dukaan Rs 2,499 a month (1 shop, 1 counter). Brand Rs 6,999 a month per branch. Both billed yearly, unlimited counters. Enterprise is custom. No setup fee.",
+              "b": "What is the real monthly price for my counters and branches, and what is extra (setup, training, FBR, updates)?"
+            }
+          ],
+          "note": "ZAP POS answers are from our own product and plans, checked on 16 December 2026. The right-hand column is a list of questions, not a statement about any company. Prices and plans change, so confirm with each vendor before you decide."
+        },
+        "published": "2026-12-16",
+        "updated": "2026-12-16",
+        "article": [
+          {
+            "h": "Why \"works offline\" is not enough",
+            "p": [
+              "Almost every POS says it works offline. The difference is in the details: how long, for which tasks, and what happens to the data afterwards. Ask for a live test: switch the router off during the demo and make a bill.",
+              "In Pakistan the usual problem is the internet dropping during load shedding while the PC stays on a UPS. That is the case ZAP POS is built for. See [offline billing](/offline-billing). A power cut that turns the PC off is different, so keep the main PC and router on a UPS."
+            ]
+          },
+          {
+            "h": "Backups: the part owners forget",
+            "p": [
+              "A backup on the same PC does not help if that PC breaks or is stolen. Ask where the backup goes and who can restore it. ZAP POS backs up every night, can copy to a second folder, and from version 1.9.182 also sends a copy to ZAP's own cloud. See [automatic cloud backup](/pos-automatic-backup-copy)."
+            ]
+          },
+          {
+            "h": "Price per shop, per counter or per user",
+            "p": [
+              "A per-user or per-counter price grows when you add staff or tills. ZAP POS is priced per shop or branch with unlimited counters. Compare the total for your real number of counters, not the starting price. See [POS software price in Pakistan](/pos-software-price-pakistan)."
+            ]
+          },
+          {
+            "h": "Where ZAP POS may not fit",
+            "p": [
+              "ZAP POS runs on Windows PCs. If you want an all-cloud system you only open in a browser on any device, or live stock shared across branches in one pool, ask about that first. Each ZAP branch keeps its own stock, with transfer slips between branches. See [cloud vs offline POS](/cloud-pos-vs-offline-pos)."
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "What should an offline POS do when the internet is down?",
+            "a": "Print bills and FBR invoices, take cash and card payments, update stock and keep every bill safe, then send everything once when the internet returns."
+          },
+          {
+            "q": "Is an offline POS safe for my data?",
+            "a": "Only if it has backups that leave the PC. ZAP POS backs up every night, can copy to a second folder, and from 1.9.182 also sends a copy to ZAP's cloud."
+          },
+          {
+            "q": "Does ZAP POS work if the main PC is off?",
+            "a": "Counters keep billing on their own for a few hours and send the bills to the main PC when it is back."
+          },
+          {
+            "q": "Is FBR invoicing included?",
+            "a": "Yes. FBR and PRA invoicing is built in, and the receipt prints FBR's invoice number and QR code."
+          },
+          {
+            "q": "Can I see my shop on my phone?",
+            "a": "Yes. Sign in at zappos.pk/account to see sales, shifts and stock for every branch. It installs like an app."
+          },
+          {
+            "q": "How much does ZAP POS cost?",
+            "a": "Dukaan Rs 2,499 a month (1 shop, 1 counter) and Brand Rs 6,999 a month per branch, both billed yearly with unlimited counters. Enterprise is custom."
+          }
+        ],
+        "ctaTitle": "See ZAP POS with the router off",
+        "ctaText": "Book a free demo. We will switch the router off and make a bill in front of you.",
+        "related": [
+          "cloud-pos-vs-offline-pos",
+          "offline-billing",
+          "pos-software-price-pakistan",
+          "pos-automatic-backup-copy",
+          "fbr-invoicing",
+          "multi-branch-pos",
+          "pos-mobile-app",
+          "best-pos-software-pakistan"
+        ],
+        "showVideo": true
       }
     ],
     "shortLabel": "Short answer",
