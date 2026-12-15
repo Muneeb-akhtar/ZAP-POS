@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-16 (new prices)
+- Owner decision: Dukaan monthly Rs 3,499 → **Rs 2,499**, yearly (per month) Rs 2,499 → **Rs 2,299**; Brand monthly Rs 8,999 → **Rs 5,499**, yearly (per month) Rs 6,999 → **Rs 5,199**. `annual` totals are now 27,588 and 62,388 (12 × the yearly per-month price). "Save up to 30% yearly" → **"save up to 8% yearly"** (the real best saving: Dukaan 8%, Brand 5.5%). All ZAP price mentions in `landing-content.json` (64 strings: pages, FAQs, compare tables) and the JSON-LD offers in `index.html` (2499 and 5499) changed to match. Mint POS prices (Rs 2,499 yearly, Rs 3,499 monthly) stay as they are, they are Mint's. Price-band text on the pricing page: Brand now sits in "About Rs 5,000 to 9,000 per branch". Same plan prices saved in the published content (Supabase `site_content`). Enterprise stays custom.
+
 ## 2026-12-16 (WhatsApp support on Enterprise)
 - Enterprise plan card: new line "WhatsApp support" before "Priority support"; comparison row "Support" for Enterprise now "WhatsApp + priority + account manager". Owner request. Same change saved in the published content. File: `landing-content.json`.
 
