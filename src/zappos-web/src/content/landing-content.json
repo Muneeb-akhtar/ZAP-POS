@@ -1310,6 +1310,10 @@
           {
             "label": "Get ZAP POS",
             "href": "/download"
+          },
+          {
+            "label": "Offline POS options",
+            "href": "/offline-pos-options-pakistan"
           }
         ]
       },
