@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-16 (click-rate descriptions)
+- Meta descriptions of `sales-tax-calculator` (now shows the answer: Rs 1,00,000 + 18% = Rs 1,18,000) and `fbr-invoice-verification` (the exact SMS steps) rewritten to win more clicks from results that already show our pages. File: `landing-content.json`.
+
 ## 2026-12-16 (links inside articles)
 - SEO audit follow-up: added 8 short paragraphs of in-text links (2 to 4 each, to the related FBR, verification, calculator, backup and offline-guide pages) inside the articles of `fbr-invoice-verification`, `sales-tax-calculator`, `fbr-invoicing`, `fbr-pos-integration-guide`, `tier-1-retailer-fbr`, `pos-automatic-backup-copy` and `offline-pos-options-pakistan`, so Google sees links in the article text and not only in the menus and lists. File: `landing-content.json`.
 
