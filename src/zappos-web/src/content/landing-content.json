@@ -5499,7 +5499,7 @@
             {
               "f": "Mint POS",
               "a": "Retail and restaurants billing from Windows PCs, offline-first.",
-              "b": "Rs 2,299 a month, billed yearly (Rs 2,499 if paid monthly)."
+              "b": "Rs 2,499 a month, billed yearly (Rs 3,499 if paid monthly), per mintpos.pk."
             },
             {
               "f": "HisaabPOS",
@@ -5626,7 +5626,7 @@
           {
             "icon": "box",
             "title": "About Rs 2,000 to 5,000: one shop",
-            "text": "Nosh Starter Rs 1,999 per branch, ZAP POS Dukaan from Rs 2,299 (billed yearly), Mint POS from Rs 2,299 (billed yearly), Amanat POS Rs 4,999 per user. ZAP POS Dukaan sits here, with offline billing, inventory, purchases, reports and a daily cloud backup."
+            "text": "Nosh Starter Rs 1,999 per branch, ZAP POS Dukaan from Rs 2,299 (billed yearly), Mint POS from Rs 2,499 (billed yearly), Amanat POS Rs 4,999 per user. ZAP POS Dukaan sits here, with offline billing, inventory, purchases, reports and a daily cloud backup."
           },
           {
             "icon": "layers",

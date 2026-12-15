@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-16 (Mint price fix)
+- Fixed a mistake in the new-price change: Mint POS's own price in the "best POS software" table and the pricing-guide price band was wrongly changed to Rs 2,299; both are back to Mint's Rs 2,499 (yearly) / Rs 3,499 (monthly). Only ZAP prices change when ZAP prices change. File: `landing-content.json`.
+
 ## 2026-12-16 (save label 15%)
 - Owner decision: "save up to 8% yearly" → "save up to 15% yearly". The owner will set the yearly prices to match; until then the real saving on the cards is 8% (Dukaan) and 5.5% (Brand). File: `landing-content.json` and the published content.
 
