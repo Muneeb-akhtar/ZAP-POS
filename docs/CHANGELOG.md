@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-16 (FBR pages and new features)
+- FBR pages now say what ZAP POS 1.9.157 added that touches them (all facts from the desktop CHANGELOG): `fbr-invoicing` gets 4 FAQs (card payments with the card machine, exchanges, business types, sales from the phone); `fbr-pos-integration-guide` gets a card-payment FAQ; `tier-1-retailer-fbr` gets a several-branches FAQ. Their `updated` date is 2026-12-16 (feeds `dateModified` and the FAQ structured data).
+- Two titles sharpened from Search Console (12 Dec and 16 Dec exports): `fbr-invoice-verification` (129 impressions, 0.8% click rate) now "How to Verify an FBR POS Invoice: App, QR or SMS 9966"; `sales-tax-calculator` (309 impressions, no clicks) now "Sales Tax Calculator Pakistan 2026: Add or Remove 18% GST".
+- Files: `src/content/landing-content.json`. Live content has no `pages` key, so pushing is enough. Build passes; sitemap still 95 addresses.
+
+
 ## 2026-12-15 (feature pages)
 - 12 new pages for the 13 features in ZAP POS 1.9.157 (all published releases): `pos-loyalty-points-software`, `delivery-rider-management-pos`, `pharmacy-batch-expiry-software`, `mobile-shop-imei-pos`, `weighing-scale-pos-pakistan`, `pos-accounting-trial-balance`, `pos-buying-list-software`, `pos-api-for-other-software`, `shop-type-setup-pos`, `pos-automatic-backup-copy`, `pos-card-machine-payment`, `clothing-shoe-exchange-pos`. Each has a short answer, features, FAQ and the Urdu summary box. Wording only says what the app does (card machine page says it depends on the bank's gateway).
 - Old lines that were no longer true now match the app: mobile accessories FAQ (IMEI), Corn POS and Nosh comparison rows (loyalty, rider cash), TransactFlow pharmacy row and FAQ (batches, salt search). Phone app page gets add product, change price, fix stock, bill a sale, buying list. KOT page explains receipt at the counter and slip at the kitchen. Daily closing FAQ mentions the WhatsApp summary. `zap-pos-facts` lists the new features (feeds `llms.txt`). Related links added from the shop-type and guide pages.

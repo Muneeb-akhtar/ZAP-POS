@@ -1740,6 +1740,22 @@
           {
             "q": "Does FBR charge a fee on each bill?",
             "a": "FBR's Rs 1 service fee is added to each bill automatically while sending to FBR is switched on."
+          },
+          {
+            "q": "Can I take card payments and still report to FBR?",
+            "a": "Yes. In Settings, Business tools, Card machine, you enter your bank's gateway address. A bill then closes as a card payment only when the machine approves it, and ZAP POS uses the card tax rate you set for FBR. Without a card machine, the cashier types the bank's approval code, as before."
+          },
+          {
+            "q": "Can a customer exchange an item?",
+            "a": "Yes. The Return window has an Exchange option. The returned item is recorded as cash out, and the new item is then billed at its full price as a normal bill, with its own FBR invoice number when sending to FBR is on."
+          },
+          {
+            "q": "Does it work for restaurants, pharmacies and other kinds of shop?",
+            "a": "Yes. At setup you choose your type of business (shop, restaurant, pharmacy, mobile shop, clothing and more) and ZAP POS shows the features that suit it. The FBR settings are in the same place for every type. Some provinces have their own tax authority for restaurants and similar businesses, so check with your tax office which one you report to."
+          },
+          {
+            "q": "Can I follow my sales from my phone?",
+            "a": "Yes. Sign in at zappos.pk/account on your phone and you see today's sales, bills and cash for every branch, with your plan and invoices. Billing and FBR reporting keep running on the counters whether or not the phone is connected."
           }
         ],
         "ctaTitle": "Want FBR set up on your counter?",
@@ -1790,7 +1806,7 @@
             ]
           }
         ],
-        "updated": "2026-12-12"
+        "updated": "2026-12-16"
       },
       {
         "slug": "fbr-pos-integration-guide",
@@ -1839,6 +1855,10 @@
           {
             "q": "Is Punjab's PRA system the same as FBR's?",
             "a": "No. Punjab Revenue Authority runs its own electronic invoice monitoring system for businesses such as restaurants and hotels in Punjab. FBR and provincial authorities have separate rules, so check which authority your business falls under."
+          },
+          {
+            "q": "Can ZAP POS take card payments and report them to FBR?",
+            "a": "Yes. ZAP POS connects to a bank card machine through its gateway address, closes a bill as card only when the machine approves it, and applies the card tax rate you set. Each bill still gets its FBR invoice number and QR code."
           }
         ],
         "ctaTitle": "Want to see FBR-ready billing?",
@@ -1949,13 +1969,13 @@
           "fbr-invoice-verification",
           "fbr-pos-id-registration"
         ],
-        "updated": "2026-12-13"
+        "updated": "2026-12-16"
       },
       {
         "slug": "sales-tax-calculator",
         "menu": "Sales tax calculator",
         "icon": "receipt",
-        "seoTitle": "Sales Tax Calculator Pakistan: Add or Remove 18% GST",
+        "seoTitle": "Sales Tax Calculator Pakistan 2026: Add or Remove 18% GST",
         "seoDescription": "Type a price and see the 18% sales tax and total, or take GST out of a price that already includes it. Free, instant, with the extra 4% for unregistered buyers.",
         "kicker": "Free tool",
         "title": "Pakistan sales tax calculator.",
@@ -2061,7 +2081,7 @@
         "slug": "fbr-invoice-verification",
         "menu": "Verify an FBR invoice",
         "icon": "scan",
-        "seoTitle": "FBR Invoice Verification: Tax Asaan App or SMS 9966",
+        "seoTitle": "How to Verify an FBR POS Invoice: App, QR or SMS 9966",
         "seoDescription": "Check if an FBR POS invoice is real in a minute: scan its QR code in the Tax Asaan app, or SMS INV, your CNIC and the FBR invoice number to 9966.",
         "kicker": "Guide · for shoppers and shop owners",
         "title": "How to verify an FBR invoice,",
@@ -2193,7 +2213,7 @@
           "pos-software-price-pakistan",
           "fbr-pos-id-registration"
         ],
-        "updated": "2026-12-09"
+        "updated": "2026-12-16"
       },
       {
         "slug": "tier-1-retailer-fbr",
@@ -2268,6 +2288,10 @@
           {
             "q": "Can ZAP POS handle FBR integration?",
             "a": "Yes. ZAP POS reports each bill to FBR and prints the FBR invoice number and QR code on the receipt, and bills keep printing when the internet drops."
+          },
+          {
+            "q": "Can one POS run several branches of a Tier-1 retailer?",
+            "a": "Yes. ZAP POS shows every branch's sales together for the owner, and each counter keeps billing and reporting to FBR even if the internet drops. Each counter needs its own POS ID from FBR."
           }
         ],
         "ctaTitle": "Need FBR POS for your outlets?",
@@ -2280,7 +2304,7 @@
           "multi-branch-pos",
           "fbr-pos-id-registration"
         ],
-        "updated": "2026-12-07"
+        "updated": "2026-12-16"
       },
       {
         "slug": "fbr-pos-id-registration",
