@@ -1806,7 +1806,8 @@
             "h": "What happens when the internet drops",
             "p": [
               "FBR's rules let an integrated shop keep issuing invoices offline, mark them as offline invoices and upload them within 24 hours of the connection coming back (Rule 150XC). ZAP POS does this by itself: the counter keeps billing, the receipt says the bill will be sent, and the bill goes to FBR once the internet returns. Pending bills show in Notifications with a Send again button.",
-              "A bill that got no answer is marked unsure and is sent again only when you choose, so one sale is never reported twice. A power cut also turns off the PC, so keep the main PC on a UPS. Read more on [offline billing](/offline-billing)."
+              "A bill that got no answer is marked unsure and is sent again only when you choose, so one sale is never reported twice. A power cut also turns off the PC, so keep the main PC on a UPS. Read more on [offline billing](/offline-billing).",
+              "Customers can check any invoice in under a minute: [how to verify an FBR invoice](/fbr-invoice-verification). For the rules, read the [FBR POS integration guide](/fbr-pos-integration-guide), and to work out the tax by hand use the [sales tax calculator](/sales-tax-calculator)."
             ]
           }
         ],
@@ -1946,7 +1947,8 @@
             "h": "Where ZAP POS fits",
             "p": [
               "ZAP POS is an FBR-licensed integrator, so the integration is built into the software and handled by us. You enter your own POS ID and token, and every receipt prints FBR's invoice number with a QR code. Returns are sent as credit notes against the original bill, each way of paying gets its own tax rate, and when the internet drops billing carries on and the bills are sent once the connection is back.",
-              "We set it up with you, so you do not need a separate integration tool. Ask us for a demo and we will show it on your own shop's settings."
+              "We set it up with you, so you do not need a separate integration tool. Ask us for a demo and we will show it on your own shop's settings.",
+              "Once you are integrated, customers can [verify your invoices](/fbr-invoice-verification), the [sales tax calculator](/sales-tax-calculator) helps with quick sums, and the [nightly cloud backup](/pos-automatic-backup-copy) protects your sales history."
             ]
           },
           {
@@ -2045,7 +2047,8 @@
           {
             "h": "What your POS should do",
             "p": [
-              "A shop that is on FBR's POS system should not work these sums by hand at the counter. The POS charges the right tax on each item and prints the tax on the bill with the FBR invoice number and QR code. See [FBR invoicing](/fbr-invoicing) for how ZAP POS does that."
+              "A shop that is on FBR's POS system should not work these sums by hand at the counter. The POS charges the right tax on each item and prints the tax on the bill with the FBR invoice number and QR code. See [FBR invoicing](/fbr-invoicing) for how ZAP POS does that.",
+              "ZAP POS does this sum on every bill and prints FBR's invoice number and QR code: see [FBR invoicing](/fbr-invoicing). Your customer can then check the printed invoice with [how to verify an FBR invoice](/fbr-invoice-verification). Before you start, read about [getting an FBR POS ID](/fbr-pos-id-registration)."
             ]
           }
         ],
@@ -2151,7 +2154,8 @@
             "h": "Why a brand-new invoice can show as unverified",
             "p": [
               "If the shop's internet was down when you paid, the POS keeps billing and sends the invoice to FBR later. FBR's rules (rule 150XC) say such offline invoices must be marked as offline and uploaded within 24 hours of the connection coming back. So an invoice that fails the check right after purchase is not always a fake: check again after a few hours, and if it is still unverified, ask the shop to show the bill's FBR status.",
-              "The reverse also holds: a receipt with no FBR invoice number and no QR code cannot be verified at all. Ask the shop why."
+              "The reverse also holds: a receipt with no FBR invoice number and no QR code cannot be verified at all. Ask the shop why.",
+              "Invoices made while the internet is down are sent to FBR when it returns; see [billing without internet](/offline-billing)."
             ]
           },
           {
@@ -2165,7 +2169,8 @@
             "h": "For shop owners: when a customer's check fails",
             "p": [
               "A failed check usually means the bill did not reach FBR, for example because the POS was not connected to FBR or the bill was printed without an FBR number. Your POS should show which bills were sent to FBR, which are still waiting and which failed, so you can resend them.",
-              "ZAP POS prints FBR's invoice number and QR code on the receipt and keeps a status for every bill sent to FBR: sent, waiting, unsure or failed, with the reason. See [FBR invoicing](/fbr-invoicing) for how it works."
+              "ZAP POS prints FBR's invoice number and QR code on the receipt and keeps a status for every bill sent to FBR: sent, waiting, unsure or failed, with the reason. See [FBR invoicing](/fbr-invoicing) for how it works.",
+              "If a check keeps failing on your own invoices, make sure your shop has its [FBR POS ID](/fbr-pos-id-registration) and see how [FBR invoicing works in ZAP POS](/fbr-invoicing). To know whether the rules apply to you, read the [FBR POS integration guide](/fbr-pos-integration-guide) and the [Tier-1 retailer rules](/tier-1-retailer-fbr)."
             ]
           }
         ],
@@ -2268,7 +2273,8 @@
           {
             "h": "If you are not sure",
             "p": [
-              "The tests and the thresholds change with each Finance Act and FBR notification, so confirm your own position with your tax advisor or your Regional Tax Office before you decide. This page explains the law in plain words; it is not tax advice."
+              "The tests and the thresholds change with each Finance Act and FBR notification, so confirm your own position with your tax advisor or your Regional Tax Office before you decide. This page explains the law in plain words; it is not tax advice.",
+              "Start with the [FBR POS integration guide](/fbr-pos-integration-guide), then [get your FBR POS ID](/fbr-pos-id-registration) and use the [sales tax calculator](/sales-tax-calculator) to check your bills."
             ]
           }
         ],
@@ -12299,7 +12305,8 @@
           {
             "h": "Cloud backup and the owner login",
             "p": [
-              "Your backups are tied to your branch and your owner login. Another shop cannot see them. If a PC is lost, ask us and we will restore your shop from the newest backup. See [how ZAP POS works](/how-it-works)."
+              "Your backups are tied to your branch and your owner login. Another shop cannot see them. If a PC is lost, ask us and we will restore your shop from the newest backup. See [how ZAP POS works](/how-it-works).",
+              "Backups also protect your sales history and FBR invoices; see [FBR invoicing](/fbr-invoicing). Comparing systems? Read [what to compare in an offline POS](/offline-pos-options-pakistan)."
             ]
           }
         ],
@@ -12612,7 +12619,8 @@
             "h": "Why \"works offline\" is not enough",
             "p": [
               "Almost every POS says it works offline. The difference is in the details: how long, for which tasks, and what happens to the data afterwards. Ask for a live test: switch the router off during the demo and make a bill.",
-              "In Pakistan the usual problem is the internet dropping during load shedding while the PC stays on a UPS. That is the case ZAP POS is built for. See [offline billing](/offline-billing). A power cut that turns the PC off is different, so keep the main PC and router on a UPS."
+              "In Pakistan the usual problem is the internet dropping during load shedding while the PC stays on a UPS. That is the case ZAP POS is built for. See [offline billing](/offline-billing). A power cut that turns the PC off is different, so keep the main PC and router on a UPS.",
+              "Offline billing must also cover tax: see how [FBR invoicing works when the internet drops](/fbr-invoicing)."
             ]
           },
           {

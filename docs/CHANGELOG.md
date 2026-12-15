@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-16 (links inside articles)
+- SEO audit follow-up: added 8 short paragraphs of in-text links (2 to 4 each, to the related FBR, verification, calculator, backup and offline-guide pages) inside the articles of `fbr-invoice-verification`, `sales-tax-calculator`, `fbr-invoicing`, `fbr-pos-integration-guide`, `tier-1-retailer-fbr`, `pos-automatic-backup-copy` and `offline-pos-options-pakistan`, so Google sees links in the article text and not only in the menus and lists. File: `landing-content.json`.
+
 ## 2026-12-16 (buyer's guide page)
 - New page `/offline-pos-options-pakistan` "Offline POS Options in Pakistan: What to Compare (2026)": a checklist of 8 questions to ask any offline POS vendor, with ZAP POS's answers (offline billing, backups incl. the new cloud backup, branches, FBR, owner app, staff control, price) and a "Where ZAP POS may not fit" section. Owner request: it must not name any competitor, so it is a checklist, not a head-to-head. In the sitemap; footer link added later the same day (owner OK); also linked from the `related` lists of `cloud-pos-vs-offline-pos` and `pos-software-price-pakistan`. File: `landing-content.json`.
 
