@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-16 (cloud backup pages)
+- ZAP POS 1.9.182 sends the nightly backup to ZAP's own cloud, so the page `pos-automatic-backup-copy` (same address, so its Google ranking stays) was rewritten: new title "POS Cloud Backup in Pakistan: Automatic Nightly Backup", description, stats, features, 7 FAQs (cloud, who can see it, 30 kept, internet down, second folder, switch, restore), short answer, Urdu text, article. The old "does not upload to ZAP's own cloud" answer is gone. Restore is still "ask us" (no restore screen yet).
+- Cloud mention added to the plan comparison (`best-pos-software-pakistan` buying tips), the "where is my data" FAQ, the Mint-style comparison row and the release list. File: `landing-content.json`.
+
 ## 2026-12-16 (FBR pages and new features)
 - FBR pages now say what ZAP POS 1.9.157 added that touches them (all facts from the desktop CHANGELOG): `fbr-invoicing` gets 4 FAQs (card payments with the card machine, exchanges, business types, sales from the phone); `fbr-pos-integration-guide` gets a card-payment FAQ; `tier-1-retailer-fbr` gets a several-branches FAQ. Their `updated` date is 2026-12-16 (feeds `dateModified` and the FAQ structured data).
 - Two titles sharpened from Search Console (12 Dec and 16 Dec exports): `fbr-invoice-verification` (129 impressions, 0.8% click rate) now "How to Verify an FBR POS Invoice: App, QR or SMS 9966"; `sales-tax-calculator` (309 impressions, no clicks) now "Sales Tax Calculator Pakistan 2026: Add or Remove 18% GST".

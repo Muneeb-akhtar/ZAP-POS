@@ -5615,7 +5615,7 @@
               "Per extra branch: Moneypex lists Rs 18,000 per additional branch. ZAP POS Brand is priced per branch, at the same Rs 6,999 a month billed yearly for each.",
               "Onboarding or setup: Nosh lists a one-time Rs 5,000 to Rs 15,000 depending on the plan. ZAP POS charges no setup fee; we set up the shop with you over WhatsApp.",
               "FBR integration: Moneypex lists Rs 2,000 for it. In ZAP POS, FBR integration is included in the price. FBR's own Rs 1 service fee per bill is separate and goes on the bill, as with any system.",
-              "Backup: ask whether your data is backed up, where, and how a restore works. ZAP POS takes a verified backup every night on the main PC and keeps the last two weeks.",
+              "Backup: ask whether your data is backed up, where, and how a restore works. ZAP POS takes a verified backup every night on the main PC and keeps the last two weeks, and from version 1.9.182 also sends each backup to ZAP's cloud.",
               "Dollar prices: international systems often charge in US dollars, so the rupee cost moves with the exchange rate. ZAP POS is priced in rupees.",
               "Hardware lock-in: some systems want their own printers. ZAP POS works with standard thermal receipt printers, USB barcode scanners, cash drawers and label printers you can buy anywhere; see [POS hardware](/pos-hardware).",
               "The fair way to compare is one number: the total for a full year, for your real number of counters, users and branches, with FBR switched on and setup included. Ask every company for that number in writing."
@@ -7096,7 +7096,7 @@
             },
             {
               "f": "Where the data lives",
-              "a": "On your own main PC in the shop, with a backup there every night, and sales sent to ZAP's cloud for the owner app and branch sync.",
+              "a": "On your own main PC in the shop, with a backup there every night (also sent to ZAP's cloud from 1.9.182), and sales sent to ZAP's cloud for the owner app and branch sync.",
               "b": "In the cloud, according to its site."
             }
           ],
@@ -8343,7 +8343,7 @@
         "faq": [
           {
             "q": "Where is my shop's data kept?",
-            "a": "On your main PC, in ZAP POS's own database, with a nightly backup on the same PC. A copy goes to the cloud when the internet is available."
+            "a": "On your main PC, in ZAP POS's own database, with a nightly backup on the same PC. From version 1.9.182 each nightly backup is also sent to ZAP's cloud, and a copy of sales goes there when the internet is available."
           },
           {
             "q": "Do counters need the internet?",
@@ -10470,7 +10470,7 @@
             "h": "What it does",
             "p": [
               "Billing by [barcode](/barcode-system-for-your-shop), search or product tiles, with holds, discounts, returns and quick sales. Stock with packs (dozen, carton, strip, box), items sold by weight, expiry dates that block sales, low-stock levels, purchases and supplier ledgers. Restaurant tables, takeaway, delivery and kitchen printers by station. Sales tax by payment method and sending bills to FBR with the invoice number and QR code on the receipt. Staff PIN logins, manager approvals, cash per shift, daily reports, barcode labels, nightly backups and automatic updates.",
-              "Also in the current release: a business type chosen at setup (13 types), loyalty points, delivery riders with a delivery board and rider cash, pharmacy batches with expiry and salt search, IMEI for phone sales, Kilo or Gram weighing with a scale on a COM port, an Exchange option in the Return window, a general ledger with a trial balance, API keys with read-only access, a buying list by vendor, a backup copy to a second folder, a card machine link that depends on the bank's gateway, and owner-phone actions: add a product, change a price, fix stock and bill a sale."
+              "Also in the current release: a nightly backup that is also sent to ZAP's cloud (1.9.182), a business type chosen at setup (13 types), loyalty points, delivery riders with a delivery board and rider cash, pharmacy batches with expiry and salt search, IMEI for phone sales, Kilo or Gram weighing with a scale on a COM port, an Exchange option in the Return window, a general ledger with a trial balance, API keys with read-only access, a buying list by vendor, a backup copy to a second folder, a card machine link that depends on the bank's gateway, and owner-phone actions: add a product, change a price, fix stock and bill a sale."
             ]
           },
           {
@@ -12162,18 +12162,22 @@
       },
       {
         "slug": "pos-automatic-backup-copy",
-        "menu": "Automatic backup copy",
+        "menu": "Cloud backup",
         "icon": "cloud",
-        "seoTitle": "POS Automatic Backup to Drive, OneDrive or USB | ZAP POS",
-        "seoDescription": "ZAP POS copies every backup to a second folder such as Google Drive, OneDrive or a USB drive, with a check that the copy is good. For shops in Pakistan.",
+        "seoTitle": "POS Cloud Backup in Pakistan: Automatic Nightly Backup | ZAP POS",
+        "seoDescription": "ZAP POS backs up your shop every night and sends a copy to ZAP's own cloud, plus a second folder on Google Drive, OneDrive or USB. Lose the PC, keep the shop.",
         "kicker": "For owners who worry about losing the data",
-        "title": "Every backup is copied to a second place,",
-        "titleHighlight": "not left on one PC.",
-        "description": "ZAP POS backs up the shop every night on the main PC. Every backup is also copied to a second folder, such as Google Drive, OneDrive or a USB drive, and the copy is checked.",
+        "title": "Every night your shop is backed up",
+        "titleHighlight": "in three places.",
+        "description": "ZAP POS backs up the shop every night on the main PC, sends a copy to ZAP's own cloud, and can also copy it to a Google Drive, OneDrive or USB folder. If the PC is stolen or the disk dies, your shop's data is not gone.",
         "stats": [
           {
             "value": "Every night",
             "label": "the main PC backs up the shop"
+          },
+          {
+            "value": "ZAP cloud",
+            "label": "newest 30 nightly backups kept"
           },
           {
             "value": "Second folder",
@@ -12181,85 +12185,88 @@
           },
           {
             "value": "Checked",
-            "label": "each copy is verified"
-          },
-          {
-            "value": "Tidy",
-            "label": "old copies are cleared out"
+            "label": "every copy is verified"
           }
         ],
         "problemsTitle": "Why a backup on the same PC is not enough",
         "problems": [
-          "The backup sits on the same PC that breaks.",
+          "The backup sits on the same PC that breaks or gets stolen.",
           "A USB copy is made by hand and forgotten.",
           "Nobody checks that a copy can be opened.",
-          "Old backups fill the disk."
+          "The internet is down at night, so the copy never leaves the shop."
         ],
-        "solvedLine": "ZAP POS copies each backup to a second place and checks the copy.",
-        "featuresTitle": "How the backup copy works",
+        "solvedLine": "ZAP POS backs up every night, sends the copy to ZAP's cloud, and tries again if the internet was down.",
+        "featuresTitle": "How the cloud backup works",
         "features": [
           {
             "icon": "server",
             "title": "Nightly backup",
-            "text": "The main PC backs up the shop every night and keeps the last two weeks."
+            "text": "The main PC backs up the shop every night at 03:30 and keeps the last two weeks on the PC."
           },
           {
             "icon": "cloud",
-            "title": "A second folder",
-            "text": "Pick a folder that Google Drive or OneDrive syncs, or a USB drive. Every backup is copied there."
+            "title": "Copy in ZAP's cloud",
+            "text": "After the backup, a copy goes to ZAP's own private cloud storage. ZAP keeps the newest 30 nightly backups for each branch."
+          },
+          {
+            "icon": "refresh",
+            "title": "Tries again",
+            "text": "No internet at night? ZAP POS tries again every 30 minutes. Billing is never held up."
           },
           {
             "icon": "check",
             "title": "Checked copy",
-            "text": "ZAP POS checks that each copy matches the original."
+            "text": "Each backup carries a check number, so a copy that does not match is never trusted."
           },
           {
-            "icon": "trash",
-            "title": "Old copies cleared",
-            "text": "Old copies are pruned so the folder does not fill up."
+            "icon": "cloud",
+            "title": "A second folder too",
+            "text": "Also pick a folder that Google Drive or OneDrive syncs, or a USB drive. Every backup is copied there as well."
           },
           {
             "icon": "settings",
-            "title": "Set in Settings",
-            "text": "Settings, Shop options."
-          },
-          {
-            "icon": "lock",
-            "title": "Nothing is deleted from the shop",
-            "text": "Backups protect the data. Orders and invoices are never removed from the shop's records."
+            "title": "Switch on or off",
+            "text": "In Settings, Shop options, \"Backup in ZAP's cloud\" shows when the last copy went and lets the owner turn it off."
           }
         ],
         "faqTitle": "Questions shop owners ask",
         "faq": [
           {
-            "q": "Does it upload to ZAP's own cloud?",
-            "a": "No. The copy goes to a folder you choose. If that folder is synced by Google Drive or OneDrive, the cloud service uploads it."
+            "q": "Does ZAP POS back up to the cloud?",
+            "a": "Yes. From ZAP POS 1.9.182, the nightly backup is also sent to ZAP's own cloud, as long as the shop is connected to ZAP's cloud and the plan is active."
           },
           {
-            "q": "Where do I set it?",
-            "a": "In Settings, Shop options."
+            "q": "Who can see my backup?",
+            "a": "Only your branch, using its own key, can send it, and only your owner login can ask for it. Other shops cannot. ZAP's team can also open it when you need help restoring."
           },
           {
-            "q": "How often?",
-            "a": "Every backup is copied. The main PC backs up every night."
+            "q": "How many backups are kept in the cloud?",
+            "a": "The newest 30 nightly backups for each branch. Older ones are removed."
           },
           {
-            "q": "Can I use a USB drive?",
-            "a": "Yes. Choose the USB drive's folder."
+            "q": "What if the internet is down at night?",
+            "a": "The backup is still made on the main PC. ZAP POS tries to send it to the cloud every 30 minutes until it goes through. Billing is never affected."
           },
           {
-            "q": "How do I restore?",
-            "a": "Ask us. We will help you restore the shop from a backup."
+            "q": "Can I still copy to Google Drive, OneDrive or USB?",
+            "a": "Yes. Choose a second folder in Settings, Shop options. Every backup is copied there as well."
+          },
+          {
+            "q": "Where do I switch it on or off?",
+            "a": "In Settings, Shop options, under Backup in ZAP's cloud."
+          },
+          {
+            "q": "How do I restore on a new PC?",
+            "a": "Ask us. The backup is in the cloud under your owner login, and we will help you restore the shop. A restore screen inside the app is planned."
           }
         ],
-        "ctaTitle": "Want your backups in a second place?",
-        "ctaText": "Book a free demo. We will show where to set the second folder.",
-        "published": "2026-12-15",
-        "shortAnswer": "ZAP POS backs up the shop every night on the main PC and keeps the last two weeks. Every backup is also copied to a second folder you choose (Google Drive or OneDrive synced folder, or a USB drive), the copy is checked, and old copies are cleared. It does not upload to ZAP's own cloud. It is set in Settings, Shop options.",
+        "ctaTitle": "Want your shop backed up every night?",
+        "ctaText": "Book a free demo. We will show the cloud backup and where to set the second folder.",
+        "shortAnswer": "ZAP POS backs up the shop every night at 03:30 on the main PC. From version 1.9.182 the backup is also sent to ZAP's own cloud, where the newest 30 nightly backups per branch are kept, and it tries again every 30 minutes if the internet is down. You can also copy each backup to a Google Drive, OneDrive or USB folder. It is set in Settings, Shop options.",
         "urdu": {
           "title": "Urdu mein · اردو میں",
-          "roman": "Har raat ka backup doosri jagah bhi copy hota hai, Google Drive, OneDrive ya USB ke folder mein. Copy check hoti hai aur purani copies saaf ho jati hain.",
-          "ur": "ہر رات کا بیک اپ دوسری جگہ بھی کاپی ہوتا ہے، گوگل ڈرائیو، ون ڈرائیو یا یو ایس بی کے فولڈر میں۔ کاپی چیک ہوتی ہے اور پرانی کاپیاں صاف ہو جاتی ہیں۔"
+          "roman": "Har raat ka backup main PC par banta hai aur ZAP ke apne cloud mein bhi jata hai. Internet band ho to ZAP POS har 30 minute baad dobara koshish karta hai. Google Drive, OneDrive ya USB ke folder mein bhi copy ho sakti hai.",
+          "ur": "ہر رات کا بیک اپ مین پی سی پر بنتا ہے اور زیپ کے اپنے کلاؤڈ میں بھی جاتا ہے۔ انٹرنیٹ بند ہو تو زیپ پی او ایس ہر 30 منٹ بعد دوبارہ کوشش کرتا ہے۔ گوگل ڈرائیو، ون ڈرائیو یا یو ایس بی کے فولڈر میں بھی کاپی ہو سکتی ہے۔"
         },
         "related": [
           "offline-billing",
@@ -12271,13 +12278,27 @@
         ],
         "article": [
           {
-            "h": "Two places are safer than one",
+            "h": "Three places are safer than one",
             "p": [
-              "A backup that sits on the same PC as the data does not help if that PC fails. ZAP POS copies each backup to a second folder you choose.",
-              "The copy is checked, and old copies are cleared so the folder does not fill up."
+              "A backup that sits on the same PC as the data does not help if that PC fails or is stolen. ZAP POS backs up the shop every night, sends a copy to ZAP's own cloud, and can copy it to a second folder you choose.",
+              "Each backup is checked, ZAP keeps the newest 30 nightly backups per branch in the cloud, and old copies on the PC are cleared so the disk does not fill up."
+            ]
+          },
+          {
+            "h": "What happens when the internet is down",
+            "p": [
+              "The backup is always made on the main PC first. The cloud copy goes after it, in small parts, and ZAP POS tries again every 30 minutes until it is sent. Billing never waits for a backup. See [offline billing](/offline-billing)."
+            ]
+          },
+          {
+            "h": "Cloud backup and the owner login",
+            "p": [
+              "Your backups are tied to your branch and your owner login. Another shop cannot see them. If a PC is lost, ask us and we will restore your shop from the newest backup. See [how ZAP POS works](/how-it-works)."
             ]
           }
-        ]
+        ],
+        "updated": "2026-12-16",
+        "published": "2026-12-15"
       },
       {
         "slug": "pos-card-machine-payment",
