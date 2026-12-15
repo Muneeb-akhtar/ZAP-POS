@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15 (feature pages)
+- 12 new pages for the 13 features in ZAP POS 1.9.157 (all published releases): `pos-loyalty-points-software`, `delivery-rider-management-pos`, `pharmacy-batch-expiry-software`, `mobile-shop-imei-pos`, `weighing-scale-pos-pakistan`, `pos-accounting-trial-balance`, `pos-buying-list-software`, `pos-api-for-other-software`, `shop-type-setup-pos`, `pos-automatic-backup-copy`, `pos-card-machine-payment`, `clothing-shoe-exchange-pos`. Each has a short answer, features, FAQ and the Urdu summary box. Wording only says what the app does (card machine page says it depends on the bank's gateway).
+- Old lines that were no longer true now match the app: mobile accessories FAQ (IMEI), Corn POS and Nosh comparison rows (loyalty, rider cash), TransactFlow pharmacy row and FAQ (batches, salt search). Phone app page gets add product, change price, fix stock, bill a sale, buying list. KOT page explains receipt at the counter and slip at the kitchen. Daily closing FAQ mentions the WhatsApp summary. `zap-pos-facts` lists the new features (feeds `llms.txt`). Related links added from the shop-type and guide pages.
+- Files: `src/content/landing-content.json` (94 pages now). The live `site_content` row (id `landing`) has no `pages` key, so the live site reads all extra pages from this JSON file; pushing is enough. Build passes; sitemap has 95 addresses.
+
 ## 2026-12-15 (later)
 - Google sign-in switched on: `account.googleLogin` is now `true` in `landing-content.json`. Supabase Google provider is enabled and the Redirect URLs (`https://zappos.pk/account/`, `http://127.0.0.1:47321/`, `http://127.0.0.1:47322/`) are saved. Files: `src/content/landing-content.json`.
 

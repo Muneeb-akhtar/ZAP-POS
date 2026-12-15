@@ -2777,9 +2777,11 @@
           "multi-branch-pos",
           "pos-software-islamabad",
           "pos-software-lahore",
-          "zap-pos-vs-hulm"
+          "zap-pos-vs-hulm",
+          "pharmacy-batch-expiry-software",
+          "shop-type-setup-pos"
         ],
-        "updated": "2026-12-13"
+        "updated": "2026-12-15"
       },
       {
         "slug": "restaurant-pos",
@@ -2903,7 +2905,11 @@
           "pos-software-islamabad",
           "zap-pos-vs-nosh",
           "zap-pos-vs-corn-pos",
-          "zap-pos-vs-foodnerd"
+          "zap-pos-vs-foodnerd",
+          "delivery-rider-management-pos",
+          "pos-loyalty-points-software",
+          "pos-card-machine-payment",
+          "shop-type-setup-pos"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
@@ -2950,7 +2956,7 @@
             ]
           }
         ],
-        "updated": "2026-12-13"
+        "updated": "2026-12-15"
       },
       {
         "slug": "supermarket-pos",
@@ -3056,14 +3062,18 @@
           "how-to-count-stock-in-a-shop",
           "pos-hardware",
           "pos-software-karachi",
-          "billing-software-pakistan"
+          "billing-software-pakistan",
+          "weighing-scale-pos-pakistan",
+          "pos-buying-list-software",
+          "pos-loyalty-points-software"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
           "alt": "ZAP POS billing screen with product tiles, stock counts, and an open bill with the total in rupees",
           "width": 840,
           "height": 442
-        }
+        },
+        "updated": "2026-12-15"
       },
       {
         "slug": "kiryana-store-pos",
@@ -3169,14 +3179,17 @@
           "offline-billing",
           "pos-vs-register-excel",
           "pos-software-rawalpindi",
-          "billing-software-pakistan"
+          "billing-software-pakistan",
+          "weighing-scale-pos-pakistan",
+          "pos-buying-list-software"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
           "alt": "ZAP POS billing screen with product tiles, stock counts and a quick sale button",
           "width": 840,
           "height": 442
-        }
+        },
+        "updated": "2026-12-15"
       },
       {
         "slug": "bakery-pos",
@@ -3276,14 +3289,16 @@
           "pos-hardware",
           "offline-billing",
           "fbr-invoicing",
-          "pos-software-peshawar"
+          "pos-software-peshawar",
+          "weighing-scale-pos-pakistan"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
           "alt": "ZAP POS billing screen with product tiles and prices, and an open bill ready to print",
           "width": 840,
           "height": 442
-        }
+        },
+        "updated": "2026-12-15"
       },
       {
         "slug": "clothing-store-pos",
@@ -3414,8 +3429,11 @@
           "pos-software-faisalabad",
           "pos-software-lahore",
           "zap-pos-vs-candela-rms",
-          "retail-pos-software-pakistan"
-        ]
+          "retail-pos-software-pakistan",
+          "clothing-shoe-exchange-pos",
+          "pos-loyalty-points-software"
+        ],
+        "updated": "2026-12-15"
       },
       {
         "slug": "shoe-store-pos",
@@ -3520,8 +3538,10 @@
           "multi-branch-pos",
           "branch-stock-transfer",
           "fbr-invoicing",
-          "pos-software-faisalabad"
-        ]
+          "pos-software-faisalabad",
+          "clothing-shoe-exchange-pos"
+        ],
+        "updated": "2026-12-15"
       },
       {
         "slug": "cosmetics-store-pos",
@@ -3697,6 +3717,11 @@
             "icon": "plus",
             "title": "Quick sale",
             "text": "Sell something not in your list by typing a name and price."
+          },
+          {
+            "icon": "phone",
+            "title": "IMEI on the bill",
+            "text": "Record each phone's IMEI when you receive it, and the counter asks for it again when the phone is sold."
           }
         ],
         "showVideo": true,
@@ -3704,7 +3729,7 @@
         "faq": [
           {
             "q": "Does ZAP POS track IMEI or serial numbers?",
-            "a": "Not yet. ZAP POS tracks each item by barcode, colour and size, but it does not record an IMEI or serial number per phone. It suits accessories and general electronics."
+            "a": "Yes, for phones. In Inventory, Add phone numbers records each phone's IMEI, and the counter asks for the IMEI when a phone is sold. Accessories are tracked by barcode, colour and size."
           },
           {
             "q": "Can I keep each colour of a case as its own item?",
@@ -3732,8 +3757,10 @@
           "pos-hardware",
           "offline-billing",
           "pos-software-lahore",
-          "pos-software-peshawar"
-        ]
+          "pos-software-peshawar",
+          "mobile-shop-imei-pos"
+        ],
+        "updated": "2026-12-15"
       },
       {
         "slug": "hardware-store-pos",
@@ -4016,8 +4043,10 @@
           "pos-software-price-pakistan",
           "how-it-works",
           "fbr-invoicing",
-          "offline-billing"
-        ]
+          "offline-billing",
+          "shop-type-setup-pos"
+        ],
+        "updated": "2026-12-15"
       },
       {
         "slug": "billing-software-pakistan",
@@ -6196,7 +6225,7 @@
             },
             {
               "f": "Pharmacies",
-              "a": "Checks expiry before a medicine reaches the bill, and sells by strip or box from one stock.",
+              "a": "Checks expiry before a medicine reaches the bill, receives stock by batch with its own expiry date, searches by salt, and sells by strip or box from one stock.",
               "b": "Lists expiry alerts, batch tracking, and selling by box, strip or loose tablet."
             },
             {
@@ -6229,7 +6258,7 @@
           },
           {
             "q": "Does TransactFlow handle pharmacies?",
-            "a": "It lists expiry alerts, batch tracking and DRAP compliance. ZAP POS checks expiry before a medicine reaches the bill and sells by strip or box. See a demo of each with your own products."
+            "a": "It lists expiry alerts, batch tracking and DRAP compliance. ZAP POS checks expiry before a medicine reaches the bill, receives stock by batch with its own expiry date, searches by salt, and sells by strip or box. See a demo of each with your own products."
           },
           {
             "q": "Can I try both?",
@@ -6260,7 +6289,8 @@
         ],
         "ctaTitle": "See ZAP POS with the router off",
         "ctaText": "Book a free demo and compare it with whatever you are using now.",
-        "published": "2026-11-24"
+        "published": "2026-11-24",
+        "updated": "2026-12-15"
       },
       {
         "slug": "zap-pos-vs-loyverse",
@@ -6737,7 +6767,7 @@
             },
             {
               "f": "Online orders and delivery",
-              "a": "Takeaway and delivery bills at the counter. No online ordering website or rider app.",
+              "a": "Takeaway and delivery bills at the counter, plus a delivery board that sends orders out with a rider and tracks each rider's cash. No online ordering website or rider app.",
               "b": "Online ordering website, delivery and rider management, call center and foodpanda integration (some on Pro only)."
             },
             {
@@ -6793,7 +6823,8 @@
           "plans",
           "zap-pos-vs-corn-pos",
           "zap-pos-vs-foodnerd"
-        ]
+        ],
+        "updated": "2026-12-15"
       },
       {
         "slug": "zap-pos-vs-candela-rms",
@@ -6930,7 +6961,7 @@
             },
             {
               "f": "Ordering and loyalty",
-              "a": "No online ordering or loyalty points.",
+              "a": "No online ordering website. Loyalty points are built in: points on the customer, used at payment and printed on the receipt.",
               "b": "White-label Android and iPhone app, orders from your website or app straight to the POS, loyalty and reward points."
             },
             {
@@ -6983,7 +7014,8 @@
           "offline-billing",
           "pos-software-price-pakistan",
           "plans"
-        ]
+        ],
+        "updated": "2026-12-15"
       },
       {
         "slug": "zap-pos-vs-hulm",
@@ -7737,8 +7769,12 @@
           "pharmacy-pos",
           "retail-pos-software-pakistan",
           "pos-vs-register-excel",
-          "low-stock-alert-software"
-        ]
+          "low-stock-alert-software",
+          "pos-buying-list-software",
+          "weighing-scale-pos-pakistan",
+          "pharmacy-batch-expiry-software"
+        ],
+        "updated": "2026-12-15"
       },
       {
         "slug": "daily-cash-closing-shop",
@@ -7771,6 +7807,10 @@
           {
             "q": "Can I check the closing from home?",
             "a": "The ZAP POS owner app on Android and iPhone shows each branch's sales and cash drawers and lets you open or close a shift. You still need someone at the counter to count the physical cash."
+          },
+          {
+            "q": "Can I send the day's summary on WhatsApp?",
+            "a": "Yes. ZAP POS makes a short summary of the day that you can send on WhatsApp."
           }
         ],
         "ctaTitle": "Want to see the shift report?",
@@ -7843,8 +7883,10 @@
           "what-is-pos-software",
           "pos-hardware",
           "about",
-          "dukan-ka-hisab-kaise-rakhein"
-        ]
+          "dukan-ka-hisab-kaise-rakhein",
+          "pos-accounting-trial-balance"
+        ],
+        "updated": "2026-12-15"
       },
       {
         "slug": "pos-software-kya-hai",
@@ -8418,14 +8460,16 @@
           "multi-counter-pos",
           "fbr-invoicing",
           "plans",
-          "pos-cloud-sync"
+          "pos-cloud-sync",
+          "pos-automatic-backup-copy"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
           "alt": "ZAP POS billing screen showing the main PC connected, a synced status, and an open bill",
           "width": 840,
           "height": 442
-        }
+        },
+        "updated": "2026-12-15"
       },
       {
         "slug": "pos-cloud-sync",
@@ -8979,6 +9023,10 @@
           {
             "q": "Does it need the internet?",
             "a": "No. Kitchen tickets, bills and receipts run on your shop network. If the internet drops, nothing changes in the kitchen; the cloud catches up later."
+          },
+          {
+            "q": "Can the receipt and the kitchen slip print at the same time on two printers?",
+            "a": "Yes. The customer receipt prints at the counter printer, and the kitchen slip prints at the station's own printer."
           }
         ],
         "ctaTitle": "Want to see a ticket print?",
@@ -9015,6 +9063,13 @@
               "Food that was cooked and then taken off the bill is one of the common ways money leaves a restaurant. In ZAP POS a cashier cannot do it alone: removing an item or cancelling an order after it went to the kitchen needs a manager's PIN and a reason. Nothing is deleted; the cancelled order or removed item stays on record with who did it, who approved it and the amount.",
               "The owner's daily control report lists cancelled bills, removed items, discounts and reprints for the day, so a pattern on one shift or one cashier shows up quickly."
             ]
+          },
+          {
+            "h": "Receipt at the counter, slip in the kitchen",
+            "p": [
+              "One order can print two slips. The customer's receipt prints at the counter printer, and the kitchen slip goes to the printer at the station that makes the food.",
+              "When a food shop is set up, ZAP POS creates a Kitchen station for it. You type the kitchen printer's address in Settings."
+            ]
           }
         ],
         "urdu": {
@@ -9029,9 +9084,11 @@
           "pos-hardware",
           "offline-billing",
           "multi-counter-pos",
-          "daily-cash-closing-shop"
+          "daily-cash-closing-shop",
+          "delivery-rider-management-pos",
+          "shop-type-setup-pos"
         ],
-        "updated": "2026-12-13"
+        "updated": "2026-12-15"
       },
       {
         "slug": "restaurant-table-management",
@@ -9312,8 +9369,10 @@
           "pos-sales-reports",
           "how-to-count-stock-in-a-shop",
           "pharmacy-pos",
-          "pos-mobile-app"
-        ]
+          "pos-mobile-app",
+          "pos-buying-list-software"
+        ],
+        "updated": "2026-12-15"
       },
       {
         "slug": "expense-tracking-software",
@@ -9452,8 +9511,10 @@
           "daily-cash-closing-shop",
           "dukan-ka-hisab-kaise-rakhein",
           "cashier-roles-manager-approval",
-          "pos-vs-register-excel"
-        ]
+          "pos-vs-register-excel",
+          "pos-accounting-trial-balance"
+        ],
+        "updated": "2026-12-15"
       },
       {
         "slug": "pos-sales-reports",
@@ -9593,8 +9654,11 @@
           "daily-cash-closing-shop",
           "pos-mobile-app",
           "cashier-roles-manager-approval",
-          "multi-branch-pos"
-        ]
+          "multi-branch-pos",
+          "pos-accounting-trial-balance",
+          "pos-api-for-other-software"
+        ],
+        "updated": "2026-12-15"
       },
       {
         "slug": "cashier-roles-manager-approval",
@@ -9812,6 +9876,31 @@
             "icon": "lock",
             "title": "Open or close a shift",
             "text": "Open or close a counter's shift from the app. Someone still counts the cash at the counter."
+          },
+          {
+            "icon": "plus",
+            "title": "Add a product",
+            "text": "Add a new product from your phone, with its price and category."
+          },
+          {
+            "icon": "edit",
+            "title": "Change a price",
+            "text": "Change a price from the Stock tab without going to the shop."
+          },
+          {
+            "icon": "box",
+            "title": "Fix or write off stock",
+            "text": "Correct a stock count or write off damaged stock from the phone."
+          },
+          {
+            "icon": "cart",
+            "title": "Bill a sale",
+            "text": "Bill a sale from an open shift on your phone."
+          },
+          {
+            "icon": "receipt",
+            "title": "Buying list by vendor",
+            "text": "See what is low or out and who to order it from, grouped by vendor."
           }
         ],
         "stepsTitle": "Installing it",
@@ -9850,6 +9939,14 @@
           {
             "q": "Does it work on a computer?",
             "a": "The phone app installs on phones only. On a computer, open zappos.pk/account in the browser to see the same figures."
+          },
+          {
+            "q": "Can I bill a sale from my phone?",
+            "a": "Yes, from an open shift. Editing a bill after it is paid stays a manager job at the counter."
+          },
+          {
+            "q": "Do the new phone features need an update on the main PC?",
+            "a": "Yes. The main PC needs ZAP POS 1.9.157 or newer. On an older main PC the app says the feature is unknown and nothing is harmed."
           }
         ],
         "ctaTitle": "Want to see your shop from your phone?",
@@ -9860,9 +9957,11 @@
           "how-it-works",
           "branch-stock-transfer",
           "daily-cash-closing-shop",
-          "plans"
+          "plans",
+          "pos-buying-list-software",
+          "pos-api-for-other-software"
         ],
-        "updated": "2026-12-12"
+        "updated": "2026-12-15"
       },
       {
         "slug": "pos-hardware",
@@ -10346,7 +10445,8 @@
           {
             "h": "What it does",
             "p": [
-              "Billing by [barcode](/barcode-system-for-your-shop), search or product tiles, with holds, discounts, returns and quick sales. Stock with packs (dozen, carton, strip, box), items sold by weight, expiry dates that block sales, low-stock levels, purchases and supplier ledgers. Restaurant tables, takeaway, delivery and kitchen printers by station. Sales tax by payment method and sending bills to FBR with the invoice number and QR code on the receipt. Staff PIN logins, manager approvals, cash per shift, daily reports, barcode labels, nightly backups and automatic updates."
+              "Billing by [barcode](/barcode-system-for-your-shop), search or product tiles, with holds, discounts, returns and quick sales. Stock with packs (dozen, carton, strip, box), items sold by weight, expiry dates that block sales, low-stock levels, purchases and supplier ledgers. Restaurant tables, takeaway, delivery and kitchen printers by station. Sales tax by payment method and sending bills to FBR with the invoice number and QR code on the receipt. Staff PIN logins, manager approvals, cash per shift, daily reports, barcode labels, nightly backups and automatic updates.",
+              "Also in the current release: a business type chosen at setup (13 types), loyalty points, delivery riders with a delivery board and rider cash, pharmacy batches with expiry and salt search, IMEI for phone sales, Kilo or Gram weighing with a scale on a COM port, an Exchange option in the Return window, a general ledger with a trial balance, API keys with read-only access, a buying list by vendor, a backup copy to a second folder, a card machine link that depends on the bank's gateway, and owner-phone actions: add a product, change a price, fix stock and bill a sale."
             ]
           },
           {
@@ -10412,8 +10512,21 @@
           "plans",
           "offline-billing",
           "fbr-invoicing",
-          "pos-software-lahore"
-        ]
+          "pos-software-lahore",
+          "shop-type-setup-pos",
+          "pos-loyalty-points-software",
+          "delivery-rider-management-pos",
+          "pharmacy-batch-expiry-software",
+          "mobile-shop-imei-pos",
+          "weighing-scale-pos-pakistan",
+          "pos-accounting-trial-balance",
+          "pos-buying-list-software",
+          "pos-api-for-other-software",
+          "pos-automatic-backup-copy",
+          "pos-card-machine-payment",
+          "clothing-shoe-exchange-pos"
+        ],
+        "updated": "2026-12-15"
       },
       {
         "slug": "pos-software-sawal-jawab",
@@ -10591,7 +10704,7 @@
         "ctaTitle": "Want to see a refund done properly?",
         "ctaText": "Book a free demo and we'll show a return with a manager's PIN, the credit note slip and the stock going back.",
         "published": "2026-12-13",
-        "updated": "2026-12-13",
+        "updated": "2026-12-15",
         "shortAnswer": "In ZAP POS a customer return is a refund made from the original bill. A manager enters their PIN, the refund gets its own credit note number, a returned shop product can go back into stock, and a cash refund comes out of the open shift. The original bill is never edited, and a refund can't be more than what was sold, counting earlier refunds.",
         "article": [
           {
@@ -10634,7 +10747,8 @@
           "fbr-invoicing",
           "pos-sales-reports",
           "offline-billing",
-          "how-to-count-stock-in-a-shop"
+          "how-to-count-stock-in-a-shop",
+          "clothing-shoe-exchange-pos"
         ]
       },
       {
@@ -10891,7 +11005,8 @@
           "purchase-management-software",
           "branch-stock-transfer",
           "pos-mobile-app",
-          "barcode-system-for-your-shop"
+          "barcode-system-for-your-shop",
+          "pos-buying-list-software"
         ],
         "article": [
           {
@@ -10927,6 +11042,1453 @@
             "p": [
               "ZAP POS shows the list; the buying is still your decision. Export the product list to Excel or CSV if you want to take it to a supplier. When the goods arrive, enter the bill in [Purchases](/purchase-management-software): stock goes up, the cost price updates and the supplier's book shows what you owe.",
               "If the shelf and the screen disagree, do a count. See [how to count stock in a shop](/how-to-count-stock-in-a-shop)."
+            ]
+          }
+        ],
+        "updated": "2026-12-15"
+      },
+      {
+        "slug": "pos-loyalty-points-software",
+        "menu": "Loyalty points",
+        "icon": "star",
+        "seoTitle": "Loyalty Points POS for Shops in Pakistan | ZAP POS",
+        "seoDescription": "Give regular customers points on every bill and let them use points to pay. ZAP POS shows points on the bill and prints them on the receipt.",
+        "kicker": "For shops with regular customers",
+        "title": "Reward regular customers,",
+        "titleHighlight": "with points that work at the counter.",
+        "description": "ZAP POS keeps loyalty points for each customer. The cashier sees the points on the bill, the customer can use them to pay, and the receipt shows the points used and earned.",
+        "stats": [
+          {
+            "value": "Per customer",
+            "label": "points are kept on the customer's own record"
+          },
+          {
+            "value": "On the bill",
+            "label": "the cashier sees the points before payment"
+          },
+          {
+            "value": "On the receipt",
+            "label": "points used and earned are printed"
+          },
+          {
+            "value": "Safe to repeat",
+            "label": "a retried payment never takes points twice"
+          }
+        ],
+        "problemsTitle": "Why a paper card or memory does not work",
+        "problems": [
+          "A loyalty card gets lost and nobody can say how many points it had.",
+          "Two cashiers give points in two different ways.",
+          "A customer asks \"mere kitne points hain?\" and nobody knows.",
+          "Points are used twice because a bill was sent again."
+        ],
+        "solvedLine": "In ZAP POS the points sit with the customer, and the counter does the adding and the taking.",
+        "featuresTitle": "How loyalty points work in ZAP POS",
+        "features": [
+          {
+            "icon": "user",
+            "title": "Points on the customer",
+            "text": "Each customer has their own points. They are looked after for you when you pick the customer on the bill."
+          },
+          {
+            "icon": "cart",
+            "title": "Seen on the bill",
+            "text": "The cashier sees the customer's points on the bill screen before payment."
+          },
+          {
+            "icon": "card",
+            "title": "Use points to pay",
+            "text": "The customer can use points as part of payment. A bill that is sent twice does not take the points twice."
+          },
+          {
+            "icon": "receipt",
+            "title": "Printed on the receipt",
+            "text": "The receipt shows the points used and the points earned on that bill."
+          },
+          {
+            "icon": "settings",
+            "title": "Set in Settings",
+            "text": "The owner switches loyalty on and sets how it works in Settings."
+          },
+          {
+            "icon": "wifi",
+            "title": "Works offline",
+            "text": "Billing carries on when the internet is down, and the points follow when the connection is back."
+          }
+        ],
+        "faqTitle": "Questions shop owners ask",
+        "faq": [
+          {
+            "q": "Does every customer get points automatically?",
+            "a": "Points go to customers the cashier picks on the bill. A walk-in customer with no record does not collect points."
+          },
+          {
+            "q": "Can a customer pay with points?",
+            "a": "Yes. The customer can use their points as part of the payment, and the receipt shows how many were used."
+          },
+          {
+            "q": "Will points be counted twice if the network drops?",
+            "a": "No. Every payment has its own number, so a bill that is sent again is not counted again."
+          },
+          {
+            "q": "Where does the owner switch loyalty on?",
+            "a": "In Settings. The owner chooses how it works for the shop."
+          },
+          {
+            "q": "Can I print a loyalty card?",
+            "a": "Yes. The label designer has a loyalty card size for the customer's name, phone and ID."
+          }
+        ],
+        "ctaTitle": "Want loyalty points in your shop?",
+        "ctaText": "Book a free demo. We will switch it on and show what the cashier and the customer see.",
+        "published": "2026-12-15",
+        "shortAnswer": "ZAP POS keeps loyalty points for each customer. The cashier sees the points on the bill, the customer can use points to pay, and the receipt prints the points used and earned. A payment that is sent twice does not take points twice, and billing keeps working offline.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Har customer ke points uski apni record mein rehte hain. Bill par points nazar aate hain, customer unse payment kar sakta hai, aur receipt par istemal aur kamaye hue points likhe hote hain.",
+          "ur": "ہر کسٹمر کے پوائنٹس اس کی اپنی ریکارڈ میں رہتے ہیں۔ بل پر پوائنٹس نظر آتے ہیں، کسٹمر ان سے ادائیگی کر سکتا ہے، اور رسید پر استعمال اور کمائے ہوئے پوائنٹس لکھے ہوتے ہیں۔"
+        },
+        "related": [
+          "pos-sales-reports",
+          "cashier-roles-manager-approval",
+          "pos-refund-return-credit-note",
+          "pos-discount-control",
+          "restaurant-pos",
+          "pos-software-price-pakistan"
+        ],
+        "article": [
+          {
+            "h": "Why points bring customers back",
+            "p": [
+              "A small reward for coming back is one of the cheapest ways to keep a customer. The trouble in a shop is keeping count: a paper card gets lost, and a cashier cannot remember who has how many points.",
+              "In ZAP POS the points are on the customer's record. When the cashier picks the customer on the bill, the points show on the screen. At payment the customer can use them, and the receipt prints what was used and what was earned."
+            ]
+          },
+          {
+            "h": "Safe when the network drops",
+            "p": [
+              "Each payment in ZAP POS carries its own number. If a bill is sent twice because the network dropped, the points are not taken or given twice."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "delivery-rider-management-pos",
+        "menu": "Delivery riders",
+        "icon": "pin",
+        "seoTitle": "Delivery Rider Management for Restaurants | ZAP POS",
+        "seoDescription": "Send a delivery order out with a rider, mark it delivered or not, and see which riders owe cash. A delivery board for restaurants in Pakistan.",
+        "kicker": "For restaurants and shops that deliver",
+        "title": "Know which rider has which order,",
+        "titleHighlight": "and who owes you cash.",
+        "description": "ZAP POS has a delivery board. The cashier sends an order out with a rider, marks it delivered or not delivered, and the owner sees each rider's cash and what was handed in.",
+        "stats": [
+          {
+            "value": "Board",
+            "label": "one screen for every order on the road"
+          },
+          {
+            "value": "Rider",
+            "label": "each order goes out with a named rider"
+          },
+          {
+            "value": "Result",
+            "label": "delivered or not delivered, marked"
+          },
+          {
+            "value": "Cash",
+            "label": "what each rider owes and has handed in"
+          }
+        ],
+        "problemsTitle": "Where delivery goes wrong",
+        "problems": [
+          "Nobody can say which rider took which order.",
+          "A rider collects cash and it is only counted at the end of the week.",
+          "A customer says the food never came and there is nothing to check.",
+          "Cash from riders is mixed into the counter cash."
+        ],
+        "solvedLine": "ZAP POS records the rider on the order and tracks the cash that rider is carrying.",
+        "featuresTitle": "How the delivery board works",
+        "features": [
+          {
+            "icon": "pin",
+            "title": "Send out with a rider",
+            "text": "Pick the order, pick the rider, and send it out. The order shows as on the road."
+          },
+          {
+            "icon": "check",
+            "title": "Delivered or not",
+            "text": "When the rider is back, the order is marked delivered or not delivered."
+          },
+          {
+            "icon": "users",
+            "title": "Your riders",
+            "text": "Keep a list of riders. Each rider has their own cash record."
+          },
+          {
+            "icon": "cart",
+            "title": "Cash owed",
+            "text": "See how much cash each rider is carrying for orders they delivered."
+          },
+          {
+            "icon": "card",
+            "title": "Cash handed in",
+            "text": "When a rider hands the cash in, it is recorded, and what they owe goes down."
+          },
+          {
+            "icon": "printer",
+            "title": "Kitchen and counter",
+            "text": "Delivery orders sit with takeaway and table orders. Kitchen slips print at the kitchen station."
+          }
+        ],
+        "faqTitle": "Questions shop owners ask",
+        "faq": [
+          {
+            "q": "Can I see which orders are still out?",
+            "a": "Yes. The delivery board shows the orders that are out with a rider and the ones that are done."
+          },
+          {
+            "q": "What if the order was not delivered?",
+            "a": "The cashier marks it not delivered, so the record is clear."
+          },
+          {
+            "q": "How do I know how much a rider owes?",
+            "a": "Each rider shows the cash they owe for delivered orders, and the cash they have handed in is taken off."
+          },
+          {
+            "q": "Where is it?",
+            "a": "In Settings under Business tools."
+          },
+          {
+            "q": "Does it work if the internet is down?",
+            "a": "Billing keeps working offline. Everything syncs when the connection returns."
+          }
+        ],
+        "ctaTitle": "Want a delivery board for your restaurant?",
+        "ctaText": "Book a free demo. We will show the board and a rider's cash record.",
+        "published": "2026-12-15",
+        "shortAnswer": "ZAP POS has a delivery board for shops and restaurants. The cashier sends an order out with a rider, marks it delivered or not delivered, and the owner sees the cash each rider owes and the cash handed in. It is in Settings under Business tools and works with offline billing.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Order rider ke saath bheja jata hai, wapas aane par delivered ya not delivered likha jata hai. Har rider ke paas kitna cash hai aur kitna jama karaya, sab record mein hai.",
+          "ur": "آرڈر رائیڈر کے ساتھ بھیجا جاتا ہے، واپس آنے پر ڈیلیور ہوا یا نہیں لکھا جاتا ہے۔ ہر رائیڈر کے پاس کتنا کیش ہے اور کتنا جمع کرایا، سب ریکارڈ میں ہے۔"
+        },
+        "related": [
+          "restaurant-pos",
+          "kitchen-order-ticket-kot",
+          "restaurant-table-management",
+          "daily-cash-closing-shop",
+          "offline-billing",
+          "bakery-pos"
+        ],
+        "article": [
+          {
+            "h": "Delivery needs a record of its own",
+            "p": [
+              "A delivery order leaves the building, and so does the cash. Without a record, it is hard to say which rider took what, or what came back.",
+              "The delivery board in ZAP POS ties each order to a rider. The cashier sends the order out, and the rider's result is recorded as delivered or not delivered."
+            ]
+          },
+          {
+            "h": "Cash from riders",
+            "p": [
+              "Riders often collect cash. ZAP POS adds up what each rider owes from the orders they delivered, and takes off what they hand in, so the owner can see who has what."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "pharmacy-batch-expiry-software",
+        "menu": "Batches and expiry",
+        "icon": "calendar",
+        "seoTitle": "Pharmacy Batch and Expiry Software in Pakistan | ZAP POS",
+        "seoDescription": "Receive medicine by batch with its own expiry date, and search by salt name at the counter. Pharmacy POS software for Pakistan from ZAP POS.",
+        "kicker": "For pharmacies and medical stores",
+        "title": "Every batch with its own expiry,",
+        "titleHighlight": "and medicines found by salt name.",
+        "description": "In ZAP POS a pharmacy receives stock by batch, each with its own expiry date, and the cashier can search medicines by salt as well as by name.",
+        "stats": [
+          {
+            "value": "Per batch",
+            "label": "each delivery gets its own expiry date"
+          },
+          {
+            "value": "Salt search",
+            "label": "find a medicine by its salt name"
+          },
+          {
+            "value": "Warnings",
+            "label": "expiry warnings before the date"
+          },
+          {
+            "value": "Offline",
+            "label": "billing continues without internet"
+          }
+        ],
+        "problemsTitle": "Why one expiry date per product is not enough",
+        "problems": [
+          "Two deliveries of the same medicine arrive with different expiry dates.",
+          "The older strips should be sold first, but nobody can tell which are which.",
+          "A customer asks for a medicine by salt, not by brand.",
+          "Expired stock is found on the shelf, not on the screen."
+        ],
+        "solvedLine": "ZAP POS holds the expiry on the batch, so the dates match the strips on the shelf.",
+        "featuresTitle": "Batches and salt search in ZAP POS",
+        "features": [
+          {
+            "icon": "box",
+            "title": "Receive a batch",
+            "text": "In Inventory, Receive a batch records the medicine, the quantity and that batch's expiry date."
+          },
+          {
+            "icon": "calendar",
+            "title": "Expiry on each batch",
+            "text": "The expiry date belongs to the batch, not to the whole product."
+          },
+          {
+            "icon": "search",
+            "title": "Search by salt",
+            "text": "At the counter the cashier can search by salt name and see the medicines that contain it."
+          },
+          {
+            "icon": "tag",
+            "title": "Expiry warnings",
+            "text": "The pharmacy page shows warnings before the date, and an expired item cannot be sold."
+          },
+          {
+            "icon": "layers",
+            "title": "Strips, boxes and cartons",
+            "text": "Sell a strip, a box or a carton from the same product."
+          },
+          {
+            "icon": "receipt",
+            "title": "FBR and PRA invoicing",
+            "text": "Pharmacy bills carry the real invoice number and QR code."
+          }
+        ],
+        "faqTitle": "Questions shop owners ask",
+        "faq": [
+          {
+            "q": "Does each batch have its own expiry date?",
+            "a": "Yes. When you receive stock you record the batch and its expiry date."
+          },
+          {
+            "q": "Can the cashier find a medicine by its salt?",
+            "a": "Yes. The counter search works with the salt name as well as the brand name."
+          },
+          {
+            "q": "Will it stop an expired medicine from being sold?",
+            "a": "The pharmacy features stop the sale of an expired item and warn before the date."
+          },
+          {
+            "q": "Where do I receive a batch?",
+            "a": "In Inventory, under Receive a batch."
+          },
+          {
+            "q": "Does it work offline?",
+            "a": "Yes. Billing carries on when the internet is down and syncs later."
+          }
+        ],
+        "ctaTitle": "Want batch and expiry control in your pharmacy?",
+        "ctaText": "Book a free demo. We will receive a batch with you and show the salt search at the counter.",
+        "published": "2026-12-15",
+        "shortAnswer": "ZAP POS lets a pharmacy receive stock by batch, each batch with its own expiry date, and search medicines by salt name at the counter. Expiry warnings come before the date and an expired item cannot be sold. Billing works offline.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Har delivery ka apna batch aur apni expiry date hoti hai. Counter par dawai salt ke naam se bhi mil jati hai. Expiry se pehle warning aati hai.",
+          "ur": "ہر ڈیلیوری کا اپنا بیچ اور اپنی ایکسپائری ڈیٹ ہوتی ہے۔ کاؤنٹر پر دوائی سالٹ کے نام سے بھی مل جاتی ہے۔ ایکسپائری سے پہلے وارننگ آتی ہے۔"
+        },
+        "related": [
+          "pharmacy-pos",
+          "low-stock-alert-software",
+          "inventory-software-pakistan",
+          "how-to-count-stock-in-a-shop",
+          "fbr-invoicing",
+          "purchase-management-software"
+        ],
+        "article": [
+          {
+            "h": "Batches match the shelf",
+            "p": [
+              "A pharmacy rarely gets one delivery of a medicine. Strips from different deliveries sit side by side with different expiry dates. If the system keeps one date per product, it cannot tell them apart.",
+              "ZAP POS keeps the expiry date on each batch, so what the screen says matches what is on the shelf."
+            ]
+          },
+          {
+            "h": "Search by salt",
+            "p": [
+              "Customers often ask for a salt, and the counter has several brands. With the salt search the cashier types the salt and sees the medicines that contain it."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "mobile-shop-imei-pos",
+        "menu": "IMEI on mobile bills",
+        "icon": "phone",
+        "seoTitle": "Mobile Shop POS with IMEI Tracking in Pakistan | ZAP POS",
+        "seoDescription": "Record the IMEI of every phone you receive and ask for it at the counter on every phone sale. POS for mobile shops in Pakistan.",
+        "kicker": "For mobile phone shops",
+        "title": "Know the IMEI of every phone you sold,",
+        "titleHighlight": "and put it on the bill.",
+        "description": "ZAP POS records the IMEI numbers of phones you receive. When the cashier sells a phone, the counter asks for the IMEI, so the sale shows which handset it was.",
+        "stats": [
+          {
+            "value": "IMEI",
+            "label": "stored for each phone you receive"
+          },
+          {
+            "value": "At the sale",
+            "label": "the counter asks for each IMEI"
+          },
+          {
+            "value": "Per handset",
+            "label": "the bill shows which phone left"
+          },
+          {
+            "value": "Offline",
+            "label": "billing continues without internet"
+          }
+        ],
+        "problemsTitle": "Why mobile shops need IMEI on the bill",
+        "problems": [
+          "A customer comes back with a warranty claim and nobody knows which phone it was.",
+          "Two phones of the same model look alike in the stock list.",
+          "IMEI numbers are written in a notebook and lost.",
+          "A returned phone cannot be matched to its sale."
+        ],
+        "solvedLine": "ZAP POS stores the IMEI when you receive the phone and asks for it again when you sell it.",
+        "featuresTitle": "IMEI tracking in ZAP POS",
+        "features": [
+          {
+            "icon": "phone",
+            "title": "Add phone numbers",
+            "text": "In Inventory, Add phone numbers records the IMEI of each phone you receive."
+          },
+          {
+            "icon": "scan",
+            "title": "Asked at the sale",
+            "text": "After a phone is added to the bill, the counter asks for each IMEI."
+          },
+          {
+            "icon": "receipt",
+            "title": "On the bill",
+            "text": "The sale records which handset was sold."
+          },
+          {
+            "icon": "swap",
+            "title": "Returns",
+            "text": "A returned phone can be matched to the sale it came from."
+          },
+          {
+            "icon": "box",
+            "title": "Accessories too",
+            "text": "Cases, chargers and screen guards sell with barcodes in the same bill."
+          },
+          {
+            "icon": "wifi",
+            "title": "Works offline",
+            "text": "Billing continues when the internet is down."
+          }
+        ],
+        "faqTitle": "Questions shop owners ask",
+        "faq": [
+          {
+            "q": "Where do I enter IMEI numbers?",
+            "a": "In Inventory, under Add phone numbers."
+          },
+          {
+            "q": "Does the cashier have to type the IMEI?",
+            "a": "The counter asks for each IMEI after a phone is added to the bill."
+          },
+          {
+            "q": "Can I sell accessories in the same bill?",
+            "a": "Yes. Accessories sell with barcodes like any other product."
+          },
+          {
+            "q": "Does this work for second-hand phones?",
+            "a": "The IMEI is recorded for any phone you add, new or used."
+          },
+          {
+            "q": "Does it work offline?",
+            "a": "Yes. Billing carries on without internet and syncs later."
+          }
+        ],
+        "ctaTitle": "Want IMEI tracking in your mobile shop?",
+        "ctaText": "Book a free demo. We will add a phone and show the IMEI prompt at the counter.",
+        "published": "2026-12-15",
+        "shortAnswer": "ZAP POS records the IMEI of each phone received (Inventory, Add phone numbers) and asks for the IMEI at the counter when a phone is sold, so every sale shows which handset it was. Accessories sell with barcodes in the same bill, and billing works offline.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Har phone ka IMEI mobile aate hi record ho jata hai. Phone bechte waqt counter IMEI poochhta hai, to bill par saaf hota hai ke kaun sa phone gaya.",
+          "ur": "ہر فون کا آئی ایم ای آئی موبائل آتے ہی ریکارڈ ہو جاتا ہے۔ فون بیچتے وقت کاؤنٹر آئی ایم ای آئی پوچھتا ہے، تو بل پر صاف ہوتا ہے کہ کون سا فون گیا۔"
+        },
+        "related": [
+          "mobile-accessories-shop-pos",
+          "pos-refund-return-credit-note",
+          "barcode-system-for-your-shop",
+          "inventory-software-pakistan",
+          "pos-hardware",
+          "pos-software-price-pakistan"
+        ],
+        "article": [
+          {
+            "h": "The bill should name the phone",
+            "p": [
+              "Phones are the one item in a shop where two products of the same model are not the same. The IMEI says which handset it is, and it is what a warranty claim or a return depends on.",
+              "ZAP POS records the IMEI when the phone is received, and the counter asks for it again at the sale."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "weighing-scale-pos-pakistan",
+        "menu": "Weighing scale",
+        "icon": "scan",
+        "seoTitle": "Weighing Scale POS for Kiryana and Grocery | ZAP POS",
+        "seoDescription": "Sell loose items by kilo or gram, pick a quick weight, or read the weight from a scale connected to the PC. POS for Pakistani kiryana shops.",
+        "kicker": "For kiryana, grocery and sweet shops",
+        "title": "Sell loose items by weight,",
+        "titleHighlight": "in kilo or gram.",
+        "description": "ZAP POS lets the cashier sell loose items by kilo or gram, tap a quick weight from 100 g to 2 kg, or read the weight straight from a scale connected to a COM port.",
+        "stats": [
+          {
+            "value": "Kilo or gram",
+            "label": "choose the unit when weighing"
+          },
+          {
+            "value": "Quick weights",
+            "label": "100 g up to 2 kg in one tap"
+          },
+          {
+            "value": "Read from scale",
+            "label": "weight comes from the scale itself"
+          },
+          {
+            "value": "Labels",
+            "label": "a 58 by 40 mm scale label size"
+          }
+        ],
+        "problemsTitle": "Why weighing loose items is slow",
+        "problems": [
+          "The cashier reads the scale and types the weight, and sometimes mistypes it.",
+          "Grams and kilos get mixed up on the bill.",
+          "Customers wait while the cashier does the sum.",
+          "Price labels for loose items are written by hand."
+        ],
+        "solvedLine": "ZAP POS takes the weight and works out the price on the bill.",
+        "featuresTitle": "Weighing in ZAP POS",
+        "features": [
+          {
+            "icon": "scan",
+            "title": "Kilo or Gram",
+            "text": "Pick Kilo or Gram when weighing loose items."
+          },
+          {
+            "icon": "zap",
+            "title": "Quick weights",
+            "text": "Tap 100 g, 250 g, 500 g, 1 kg or 2 kg instead of typing."
+          },
+          {
+            "icon": "monitor",
+            "title": "Read from scale",
+            "text": "If a scale is set on a COM port, a button reads the weight from the scale."
+          },
+          {
+            "icon": "settings",
+            "title": "Set it up once",
+            "text": "In Settings, Business tools, Weighing scale."
+          },
+          {
+            "icon": "tag",
+            "title": "Shelf and scale labels",
+            "text": "The label designer has a 58 by 40 mm size for weighing scale labels."
+          },
+          {
+            "icon": "wifi",
+            "title": "Works offline",
+            "text": "Billing continues when the internet is down."
+          }
+        ],
+        "faqTitle": "Questions shop owners ask",
+        "faq": [
+          {
+            "q": "Can I sell in grams and kilos?",
+            "a": "Yes. The cashier picks Kilo or Gram when weighing."
+          },
+          {
+            "q": "Does it connect to my scale?",
+            "a": "If the scale connects to the PC through a COM port, you can set it in Settings, Business tools, Weighing scale. Check with us for your scale model first."
+          },
+          {
+            "q": "Can I still type the weight?",
+            "a": "Yes. Quick weights and typing both work."
+          },
+          {
+            "q": "Is the price worked out automatically?",
+            "a": "Yes. The bill works out the price from the weight."
+          },
+          {
+            "q": "Does it work offline?",
+            "a": "Yes. Billing continues without internet."
+          }
+        ],
+        "ctaTitle": "Want to bill loose items faster?",
+        "ctaText": "Book a free demo. Tell us your scale model and we will tell you whether it connects.",
+        "published": "2026-12-15",
+        "shortAnswer": "In ZAP POS the cashier can sell loose items by kilo or gram, tap a quick weight from 100 g to 2 kg, or press Read from scale when a scale is connected through a COM port. The price is worked out from the weight. Set it in Settings, Business tools, Weighing scale.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Khula saman kilo ya gram mein bechein. 100 gram se 2 kilo tak ek tap par weight lag jata hai, ya scale se seedha parhein. Bill par qeemat khud nikalti hai.",
+          "ur": "کھلا سامان کلو یا گرام میں بیچیں۔ 100 گرام سے 2 کلو تک ایک ٹیپ پر وزن لگ جاتا ہے، یا سکیل سے سیدھا پڑھیں۔ بل پر قیمت خود نکلتی ہے۔"
+        },
+        "related": [
+          "kiryana-store-pos",
+          "supermarket-pos",
+          "barcode-system-for-your-shop",
+          "pos-hardware",
+          "inventory-software-pakistan",
+          "bakery-pos"
+        ],
+        "article": [
+          {
+            "h": "Weight should not be typed twice",
+            "p": [
+              "At a busy counter the cashier reads a number off the scale and types it in. That is where errors creep in.",
+              "With ZAP POS the cashier picks a unit and taps a quick weight, or reads the weight from the scale when it is connected."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "pos-accounting-trial-balance",
+        "menu": "Accounts and trial balance",
+        "icon": "chart",
+        "seoTitle": "POS with Accounting and Trial Balance | ZAP POS",
+        "seoDescription": "See a trial balance, put a day's sales into the books, and add your own journal entries. Entries are reversed, never deleted. For Pakistani shops.",
+        "kicker": "For owners who want their books",
+        "title": "Put the day's sales in the books,",
+        "titleHighlight": "and see a trial balance.",
+        "description": "ZAP POS has a general ledger. The owner can put a day's sales into the books in one step, see a trial balance, and add an entry between two accounts. A wrong entry is reversed, never deleted.",
+        "stats": [
+          {
+            "value": "Trial balance",
+            "label": "debits and credits side by side"
+          },
+          {
+            "value": "One step",
+            "label": "put a day's sales in the books"
+          },
+          {
+            "value": "Own entries",
+            "label": "two accounts and an amount"
+          },
+          {
+            "value": "Reverse",
+            "label": "nothing is deleted"
+          }
+        ],
+        "problemsTitle": "Why shop books fall behind",
+        "problems": [
+          "Sales are in the POS and the accounts are in a separate register.",
+          "The accountant waits for a month before the books are ready.",
+          "A wrong entry is rubbed out and the trail is lost.",
+          "The owner cannot see the accounts at a glance."
+        ],
+        "solvedLine": "ZAP POS keeps the sales and the books close, and every correction leaves a trail.",
+        "featuresTitle": "The books in ZAP POS",
+        "features": [
+          {
+            "icon": "chart",
+            "title": "Trial balance",
+            "text": "See each account with its debits and credits."
+          },
+          {
+            "icon": "calendar",
+            "title": "Put a day in the books",
+            "text": "One step takes that day's sales into the ledger."
+          },
+          {
+            "icon": "edit",
+            "title": "Your own entries",
+            "text": "Write an entry with two accounts and an amount."
+          },
+          {
+            "icon": "refresh",
+            "title": "Reverse, do not delete",
+            "text": "A wrong entry is reversed. The original stays on record."
+          },
+          {
+            "icon": "receipt",
+            "title": "Latest entries",
+            "text": "See the most recent entries with a Reverse option."
+          },
+          {
+            "icon": "lock",
+            "title": "Owner tools",
+            "text": "Found in Settings, Business tools."
+          }
+        ],
+        "faqTitle": "Questions shop owners ask",
+        "faq": [
+          {
+            "q": "Do I need to know accounting?",
+            "a": "The trial balance and the entries use standard debit and credit accounts. Your accountant will recognise them."
+          },
+          {
+            "q": "Can I delete an entry?",
+            "a": "No. An entry is reversed, so the original and the correction are both on record."
+          },
+          {
+            "q": "Does one step really put the day in the books?",
+            "a": "Yes. Use Put a day in the books and the day's sales go into the ledger."
+          },
+          {
+            "q": "Is this tax or FBR filing?",
+            "a": "No. It is a ledger and trial balance. Tax filing stays with your tax adviser."
+          },
+          {
+            "q": "Where is it?",
+            "a": "In Settings, Business tools."
+          }
+        ],
+        "ctaTitle": "Want your sales and books in one place?",
+        "ctaText": "Book a free demo. We will show a trial balance from a real day of sales.",
+        "published": "2026-12-15",
+        "shortAnswer": "ZAP POS has a general ledger with a trial balance. The owner can put a day's sales into the books in one step, write an entry between two accounts, and reverse a wrong entry. Nothing is deleted. It is in Settings, Business tools. It is a ledger, not tax filing.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Din ki sales ek step mein hisab ki kitab mein chali jati hain. Trial balance dekh sakte hain. Galat entry delete nahi hoti, reverse hoti hai.",
+          "ur": "دن کی سیلز ایک قدم میں حساب کی کتاب میں چلی جاتی ہیں۔ ٹرائل بیلنس دیکھ سکتے ہیں۔ غلط انٹری ڈیلیٹ نہیں ہوتی، ریورس ہوتی ہے۔"
+        },
+        "related": [
+          "pos-sales-reports",
+          "expense-tracking-software",
+          "daily-cash-closing-shop",
+          "purchase-management-software",
+          "cashier-roles-manager-approval",
+          "pos-software-price-pakistan"
+        ],
+        "article": [
+          {
+            "h": "A ledger that keeps its trail",
+            "p": [
+              "A shop's books go wrong when an entry is rubbed out. ZAP POS never deletes. If an entry is wrong, you reverse it, and both the original and the correction stay on record.",
+              "This is a ledger and trial balance for the owner and the accountant. It is not tax filing."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "pos-buying-list-software",
+        "menu": "Buying list",
+        "icon": "cart",
+        "seoTitle": "Buying List Software: What to Order, by Vendor | ZAP POS",
+        "seoDescription": "See what is low or out of stock, how much to order, and from which vendor. Set a usual vendor per product. POS stock software for Pakistan.",
+        "kicker": "For owners who order stock every month",
+        "title": "See what to buy,",
+        "titleHighlight": "and who to buy it from.",
+        "description": "ZAP POS makes a buying list from what is low or out of stock. Each product can have a usual vendor, so the list is grouped by vendor, and the owner can see it on the phone.",
+        "stats": [
+          {
+            "value": "Low or out",
+            "label": "items that need ordering"
+          },
+          {
+            "value": "By vendor",
+            "label": "grouped under the usual vendor"
+          },
+          {
+            "value": "Usual vendor",
+            "label": "set on each product"
+          },
+          {
+            "value": "On the phone",
+            "label": "see it in the owner app"
+          }
+        ],
+        "problemsTitle": "Why ordering takes so long",
+        "problems": [
+          "Someone walks the shelves with a notebook to see what is finished.",
+          "The same item is bought from three different vendors.",
+          "Nobody remembers which vendor supplies which product.",
+          "Items run out because the order was forgotten."
+        ],
+        "solvedLine": "ZAP POS builds the list from your stock and names the vendor on every line.",
+        "featuresTitle": "How the buying list works",
+        "features": [
+          {
+            "icon": "box",
+            "title": "From your stock",
+            "text": "Items that are low or out come onto the list."
+          },
+          {
+            "icon": "users",
+            "title": "A usual vendor per product",
+            "text": "Set the vendor you normally buy each product from."
+          },
+          {
+            "icon": "layers",
+            "title": "Grouped by vendor",
+            "text": "The list is grouped by vendor, so one phone call covers one vendor."
+          },
+          {
+            "icon": "phone",
+            "title": "On the owner app",
+            "text": "See the buying list on your phone, grouped by vendor."
+          },
+          {
+            "icon": "tag",
+            "title": "Last price",
+            "text": "The last buying price helps when you place the order."
+          },
+          {
+            "icon": "wifi",
+            "title": "Works offline",
+            "text": "Stock and billing continue without internet."
+          }
+        ],
+        "faqTitle": "Questions shop owners ask",
+        "faq": [
+          {
+            "q": "Where does the list come from?",
+            "a": "From your stock. Items that are low or out of stock come onto the list."
+          },
+          {
+            "q": "Can I set a vendor for each product?",
+            "a": "Yes. Each product can have a usual vendor."
+          },
+          {
+            "q": "What if a product has no vendor?",
+            "a": "The list uses the vendor of the last purchase for that product."
+          },
+          {
+            "q": "Can I see it on my phone?",
+            "a": "Yes. The owner app shows the buying list grouped by vendor."
+          },
+          {
+            "q": "Does it place the order?",
+            "a": "No. It tells you what to order and from whom. You place the order."
+          }
+        ],
+        "ctaTitle": "Want a buying list for your shop?",
+        "ctaText": "Book a free demo. We will set a usual vendor on a few products and show the list.",
+        "published": "2026-12-15",
+        "shortAnswer": "ZAP POS builds a buying list from stock that is low or out. Each product can have a usual vendor, and if none is set the list uses the vendor of the last purchase. The list is grouped by vendor and can be seen in the owner app on a phone. It tells you what to order; you place the order.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Jo cheez kam ya khatam hai, woh list mein aa jati hai, vendor ke hisab se. Har product ka apna usual vendor hota hai. List owner app par phone mein bhi dikhti hai.",
+          "ur": "جو چیز کم یا ختم ہے، وہ لسٹ میں آ جاتی ہے، وینڈر کے حساب سے۔ ہر پروڈکٹ کا اپنا معمول کا وینڈر ہوتا ہے۔ لسٹ اونر ایپ پر فون میں بھی دکھتی ہے۔"
+        },
+        "related": [
+          "purchase-management-software",
+          "low-stock-alert-software",
+          "inventory-software-pakistan",
+          "how-to-count-stock-in-a-shop",
+          "pos-mobile-app",
+          "supermarket-pos"
+        ],
+        "article": [
+          {
+            "h": "From low stock to an order",
+            "p": [
+              "The buying list starts where the low stock alert ends. It takes what is low or out and shows how much to order.",
+              "Each line names the vendor. You set a usual vendor on the product, and if there is none, ZAP POS uses the vendor of the last purchase."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "pos-api-for-other-software",
+        "menu": "API for other software",
+        "icon": "server",
+        "seoTitle": "POS API for Other Software in Pakistan | ZAP POS",
+        "seoDescription": "Give another program read-only access to your ZAP POS products, sales and buying list with a key you make and can switch off.",
+        "kicker": "For shops with their own tools",
+        "title": "Let other software read your data,",
+        "titleHighlight": "with a key you control.",
+        "description": "ZAP POS can make API keys. A key gives another program read-only access to products, sales and the buying list. You make the key in Settings and can switch it off.",
+        "stats": [
+          {
+            "value": "Read only",
+            "label": "the key cannot change anything"
+          },
+          {
+            "value": "Keys you make",
+            "label": "listed in Settings, Business tools"
+          },
+          {
+            "value": "Switch off",
+            "label": "turn a key off at any time"
+          },
+          {
+            "value": "Shown once",
+            "label": "a key is copied when it is made"
+          }
+        ],
+        "problemsTitle": "When another program needs your numbers",
+        "problems": [
+          "Your accountant wants sales in their own software.",
+          "A dashboard needs the product list.",
+          "Someone copies numbers by hand every week.",
+          "You do not want to hand over your password."
+        ],
+        "solvedLine": "ZAP POS gives each program its own read-only key, which you can turn off.",
+        "featuresTitle": "How API keys work",
+        "features": [
+          {
+            "icon": "key",
+            "title": "Make a key",
+            "text": "In Settings, Business tools, make a key and give it a name."
+          },
+          {
+            "icon": "lock",
+            "title": "Read only",
+            "text": "A key can read products, sales and the buying list. It cannot change them."
+          },
+          {
+            "icon": "edit",
+            "title": "Copied once",
+            "text": "The key is shown when it is made. Copy it then."
+          },
+          {
+            "icon": "trash",
+            "title": "Switch off",
+            "text": "Turn a key off and the program loses access."
+          },
+          {
+            "icon": "layers",
+            "title": "A key per program",
+            "text": "Make one key for each program so you can stop one without stopping the others."
+          },
+          {
+            "icon": "server",
+            "title": "From your server",
+            "text": "The API runs on your main PC, the ZAP Server."
+          }
+        ],
+        "faqTitle": "Questions shop owners ask",
+        "faq": [
+          {
+            "q": "Can another program change my data?",
+            "a": "No. The API is read only."
+          },
+          {
+            "q": "What can it read?",
+            "a": "Products, sales and the buying list."
+          },
+          {
+            "q": "How do I stop a program?",
+            "a": "Switch its key off in Settings, Business tools."
+          },
+          {
+            "q": "Is my password shared?",
+            "a": "No. The program uses its own key."
+          },
+          {
+            "q": "Do I need a developer?",
+            "a": "The program that reads the data needs to be set up by someone who can use an API."
+          }
+        ],
+        "ctaTitle": "Need your data in another tool?",
+        "ctaText": "Tell us what the other program needs and we will tell you whether the read-only API covers it.",
+        "published": "2026-12-15",
+        "shortAnswer": "ZAP POS can make API keys in Settings, Business tools. A key gives another program read-only access to products, sales and the buying list. It cannot change data, it is shown once when made, and the owner can switch it off at any time.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Kisi aur software ko apna data parhne ke liye alag key den. Key sirf parh sakti hai, kuch badal nahi sakti, aur jab chahein band kar sakte hain.",
+          "ur": "کسی اور سافٹ ویئر کو اپنا ڈیٹا پڑھنے کے لیے الگ کی دیں۔ کی صرف پڑھ سکتی ہے، کچھ بدل نہیں سکتی، اور جب چاہیں بند کر سکتے ہیں۔"
+        },
+        "related": [
+          "pos-sales-reports",
+          "cashier-roles-manager-approval",
+          "pos-cloud-sync",
+          "how-it-works",
+          "pos-mobile-app",
+          "zap-pos-facts"
+        ],
+        "article": [
+          {
+            "h": "A key for each program",
+            "p": [
+              "Each program gets its own key. If you stop using a program, you switch its key off and the rest keep working.",
+              "The key can only read products, sales and the buying list, so it cannot alter a bill."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "shop-type-setup-pos",
+        "menu": "Made for your shop type",
+        "icon": "grid",
+        "seoTitle": "POS Software Set Up for Your Shop Type | ZAP POS",
+        "seoDescription": "Choose restaurant, pharmacy, kiryana, mobile or another shop type at setup. ZAP POS uses your shop's words and starter categories. Nothing is locked.",
+        "kicker": "For every kind of shop",
+        "title": "Pick your shop type once,",
+        "titleHighlight": "and ZAP POS speaks your shop's language.",
+        "description": "After the licence is activated, ZAP POS asks what kind of shop you run. It then uses that shop's own words, starter categories and receipt closing line. You can change it later in Settings, and no feature is locked.",
+        "stats": [
+          {
+            "value": "13",
+            "label": "shop types to choose from"
+          },
+          {
+            "value": "3 groups",
+            "label": "food, pharmacy and retail shops"
+          },
+          {
+            "value": "Changeable",
+            "label": "change it in Settings later"
+          },
+          {
+            "value": "Nothing locked",
+            "label": "every feature stays one tap away"
+          }
+        ],
+        "problemsTitle": "Why one screen does not fit every shop",
+        "problems": [
+          "A restaurant sees a Menu, a pharmacy sees Medicines, but the software says Products for everyone.",
+          "A new restaurant starts with an empty list of categories.",
+          "The receipt ends with a line that does not suit the shop.",
+          "Features a shop never uses crowd the screen."
+        ],
+        "solvedLine": "ZAP POS asks once and sets up the words, categories and receipt for your trade.",
+        "featuresTitle": "What the shop type changes",
+        "features": [
+          {
+            "icon": "grid",
+            "title": "One choice at setup",
+            "text": "After the licence step you pick a card: Food, Health or Shops. One tap, and a line under the cards says what it sets up."
+          },
+          {
+            "icon": "edit",
+            "title": "Your shop's own words",
+            "text": "The same feature is called what your trade calls it, such as Menu for a restaurant and Medicines for a pharmacy."
+          },
+          {
+            "icon": "layers",
+            "title": "Starter categories",
+            "text": "Sample categories are filled in for your trade, so you do not start from empty."
+          },
+          {
+            "icon": "receipt",
+            "title": "Receipt closing line",
+            "text": "The receipt ends with a line that suits the shop type."
+          },
+          {
+            "icon": "printer",
+            "title": "Kitchen station for food shops",
+            "text": "A food shop starts with a Kitchen station. You type the kitchen printer's address in Settings."
+          },
+          {
+            "icon": "settings",
+            "title": "Change it any time",
+            "text": "Settings, Shop options. The choice is yours and is never locked."
+          }
+        ],
+        "faqTitle": "Questions shop owners ask",
+        "faq": [
+          {
+            "q": "Which shop types are there?",
+            "a": "Restaurant, cafe and bakery for food; pharmacy; and supermarket, kiryana, cosmetics, hardware, mobile, books, clothing, shoes and other for retail."
+          },
+          {
+            "q": "Am I limited to the features of my type?",
+            "a": "No. Nothing is locked. A restaurant that keeps cheese and meat with expiry dates can still use stock and expiry. Every feature stays one tap away."
+          },
+          {
+            "q": "When does it ask?",
+            "a": "Once, in setup, after the licence is activated."
+          },
+          {
+            "q": "Can I change it later?",
+            "a": "Yes, in Settings. It is only a choice of how things are shown and named."
+          },
+          {
+            "q": "Does the type change prices, tax or invoice numbers?",
+            "a": "No. The shop type does not change any business rule."
+          }
+        ],
+        "ctaTitle": "Want ZAP POS set up for your trade?",
+        "ctaText": "Book a free demo and tell us your shop type. We will show the words, categories and receipt for it.",
+        "published": "2026-12-15",
+        "shortAnswer": "ZAP POS asks once, after the licence is activated, what kind of shop you run: 13 types in food, pharmacy and retail. It then uses that trade's words, starter categories and receipt closing line. The choice can be changed in Settings and nothing is locked. It changes how things look and are named, not prices, tax or invoice numbers.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Setup mein ek baar shop ki kism chunein. Phir ZAP POS aap ke karobar ke alfaz, shuruaati categories aur receipt ki aakhri line lagata hai. Koi feature band nahi hota.",
+          "ur": "سیٹ اپ میں ایک بار دکان کی قسم چنیں۔ پھر زیپ پی او ایس آپ کے کاروبار کے الفاظ، شروعاتی کیٹیگریز اور رسید کی آخری لائن لگاتا ہے۔ کوئی فیچر بند نہیں ہوتا۔"
+        },
+        "related": [
+          "industries",
+          "restaurant-pos",
+          "pharmacy-pos",
+          "kiryana-store-pos",
+          "mobile-accessories-shop-pos",
+          "how-it-works"
+        ],
+        "article": [
+          {
+            "h": "Set up for your trade",
+            "p": [
+              "Every shop sells in its own words. A restaurant talks about a menu and a kitchen, a pharmacy about medicines and expiry. ZAP POS asks what you run when you set it up, then uses those words and fills in sample categories.",
+              "Nothing is locked by the choice. If a restaurant also wants stock counting or expiry dates for cheese and meat, they are one tap away."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "pos-automatic-backup-copy",
+        "menu": "Automatic backup copy",
+        "icon": "cloud",
+        "seoTitle": "POS Automatic Backup to Drive, OneDrive or USB | ZAP POS",
+        "seoDescription": "ZAP POS copies every backup to a second folder such as Google Drive, OneDrive or a USB drive, with a check that the copy is good. For shops in Pakistan.",
+        "kicker": "For owners who worry about losing the data",
+        "title": "Every backup is copied to a second place,",
+        "titleHighlight": "not left on one PC.",
+        "description": "ZAP POS backs up the shop every night on the main PC. Every backup is also copied to a second folder, such as Google Drive, OneDrive or a USB drive, and the copy is checked.",
+        "stats": [
+          {
+            "value": "Every night",
+            "label": "the main PC backs up the shop"
+          },
+          {
+            "value": "Second folder",
+            "label": "Google Drive, OneDrive or USB"
+          },
+          {
+            "value": "Checked",
+            "label": "each copy is verified"
+          },
+          {
+            "value": "Tidy",
+            "label": "old copies are cleared out"
+          }
+        ],
+        "problemsTitle": "Why a backup on the same PC is not enough",
+        "problems": [
+          "The backup sits on the same PC that breaks.",
+          "A USB copy is made by hand and forgotten.",
+          "Nobody checks that a copy can be opened.",
+          "Old backups fill the disk."
+        ],
+        "solvedLine": "ZAP POS copies each backup to a second place and checks the copy.",
+        "featuresTitle": "How the backup copy works",
+        "features": [
+          {
+            "icon": "server",
+            "title": "Nightly backup",
+            "text": "The main PC backs up the shop every night and keeps the last two weeks."
+          },
+          {
+            "icon": "cloud",
+            "title": "A second folder",
+            "text": "Pick a folder that Google Drive or OneDrive syncs, or a USB drive. Every backup is copied there."
+          },
+          {
+            "icon": "check",
+            "title": "Checked copy",
+            "text": "ZAP POS checks that each copy matches the original."
+          },
+          {
+            "icon": "trash",
+            "title": "Old copies cleared",
+            "text": "Old copies are pruned so the folder does not fill up."
+          },
+          {
+            "icon": "settings",
+            "title": "Set in Settings",
+            "text": "Settings, Shop options."
+          },
+          {
+            "icon": "lock",
+            "title": "Nothing is deleted from the shop",
+            "text": "Backups protect the data. Orders and invoices are never removed from the shop's records."
+          }
+        ],
+        "faqTitle": "Questions shop owners ask",
+        "faq": [
+          {
+            "q": "Does it upload to ZAP's own cloud?",
+            "a": "No. The copy goes to a folder you choose. If that folder is synced by Google Drive or OneDrive, the cloud service uploads it."
+          },
+          {
+            "q": "Where do I set it?",
+            "a": "In Settings, Shop options."
+          },
+          {
+            "q": "How often?",
+            "a": "Every backup is copied. The main PC backs up every night."
+          },
+          {
+            "q": "Can I use a USB drive?",
+            "a": "Yes. Choose the USB drive's folder."
+          },
+          {
+            "q": "How do I restore?",
+            "a": "Ask us. We will help you restore the shop from a backup."
+          }
+        ],
+        "ctaTitle": "Want your backups in a second place?",
+        "ctaText": "Book a free demo. We will show where to set the second folder.",
+        "published": "2026-12-15",
+        "shortAnswer": "ZAP POS backs up the shop every night on the main PC and keeps the last two weeks. Every backup is also copied to a second folder you choose (Google Drive or OneDrive synced folder, or a USB drive), the copy is checked, and old copies are cleared. It does not upload to ZAP's own cloud. It is set in Settings, Shop options.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Har raat ka backup doosri jagah bhi copy hota hai, Google Drive, OneDrive ya USB ke folder mein. Copy check hoti hai aur purani copies saaf ho jati hain.",
+          "ur": "ہر رات کا بیک اپ دوسری جگہ بھی کاپی ہوتا ہے، گوگل ڈرائیو، ون ڈرائیو یا یو ایس بی کے فولڈر میں۔ کاپی چیک ہوتی ہے اور پرانی کاپیاں صاف ہو جاتی ہیں۔"
+        },
+        "related": [
+          "offline-billing",
+          "how-it-works",
+          "pos-cloud-sync",
+          "daily-cash-closing-shop",
+          "zap-pos-facts",
+          "pos-hardware"
+        ],
+        "article": [
+          {
+            "h": "Two places are safer than one",
+            "p": [
+              "A backup that sits on the same PC as the data does not help if that PC fails. ZAP POS copies each backup to a second folder you choose.",
+              "The copy is checked, and old copies are cleared so the folder does not fill up."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "pos-card-machine-payment",
+        "menu": "Card machine payment",
+        "icon": "card",
+        "seoTitle": "POS Card Machine Payment in Pakistan | ZAP POS",
+        "seoDescription": "Send the amount to the bank's card machine and close the bill only when the card is approved. Depends on the gateway your bank gives you.",
+        "kicker": "For shops that take card payments",
+        "title": "Close the bill only when",
+        "titleHighlight": "the card machine approves.",
+        "description": "ZAP POS can send the bill amount to a bank card machine and close the bill only when the machine approves. It depends on the gateway address that your bank gives the shop.",
+        "stats": [
+          {
+            "value": "Amount sent",
+            "label": "the bill amount goes to the machine"
+          },
+          {
+            "value": "On approval",
+            "label": "the bill closes as card only when approved"
+          },
+          {
+            "value": "Reference",
+            "label": "the approval carries a reference"
+          },
+          {
+            "value": "Fallback",
+            "label": "or the cashier types the approval code"
+          }
+        ],
+        "problemsTitle": "The usual card payment problem",
+        "problems": [
+          "The cashier types the amount into the card machine and a number is mistyped.",
+          "The bill says card but the machine declined.",
+          "The approval code is written on a slip and lost.",
+          "The cashier closes the bill before the card goes through."
+        ],
+        "solvedLine": "ZAP POS waits for the machine, so a declined card never closes as paid.",
+        "featuresTitle": "How card payment works",
+        "features": [
+          {
+            "icon": "card",
+            "title": "Amount goes to the machine",
+            "text": "The cashier picks Card and ZAP sends the amount and bill number to the machine."
+          },
+          {
+            "icon": "check",
+            "title": "Closes on approval",
+            "text": "The bill closes as card only on a clear approval with a reference."
+          },
+          {
+            "icon": "lock",
+            "title": "No guessing",
+            "text": "If the machine does not approve, the bill stays open."
+          },
+          {
+            "icon": "edit",
+            "title": "Or type the code",
+            "text": "Without a machine link, the cashier types the approval code as before."
+          },
+          {
+            "icon": "settings",
+            "title": "Set in Settings",
+            "text": "Settings, Business tools, Card machine takes the address your bank gives."
+          },
+          {
+            "icon": "receipt",
+            "title": "Safe to repeat",
+            "text": "Each payment carries its own number, so a repeated send does not charge twice."
+          }
+        ],
+        "faqTitle": "Questions shop owners ask",
+        "faq": [
+          {
+            "q": "Which card machines work?",
+            "a": "It depends on whether your bank's machine has a gateway you can send the amount to. Ask us before you buy or switch, and we will tell you whether yours can be linked."
+          },
+          {
+            "q": "What do I need from the bank?",
+            "a": "The address of the machine's gateway. You type it in Settings, Business tools, Card machine."
+          },
+          {
+            "q": "What if I have no link?",
+            "a": "The cashier types the approval code from the machine, as before."
+          },
+          {
+            "q": "Can a declined card close the bill?",
+            "a": "No. The bill closes only on a clear approval."
+          },
+          {
+            "q": "Does the bank charge for card sales?",
+            "a": "Yes. The bank sets its own commission on card sales. ZAP POS does not take a cut."
+          }
+        ],
+        "ctaTitle": "Want card payments tied to the bill?",
+        "ctaText": "Book a free demo and tell us your bank. We will tell you whether its machine can be linked.",
+        "published": "2026-12-15",
+        "shortAnswer": "ZAP POS can send the amount to a bank card machine and close the bill as card only when the machine approves with a reference. It depends on the gateway address that your bank gives the shop; ask us before you rely on it. Without a link, the cashier types the approval code as before.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Bill ki raqam bank ki card machine ko jati hai aur bill tabhi band hota hai jab machine approve kare. Link na ho to cashier approval code khud likh deta hai.",
+          "ur": "بل کی رقم بینک کی کارڈ مشین کو جاتی ہے اور بل تبھی بند ہوتا ہے جب مشین منظور کرے۔ لنک نہ ہو تو کیشیئر اپروول کوڈ خود لکھ دیتا ہے۔"
+        },
+        "related": [
+          "pos-hardware",
+          "restaurant-pos",
+          "fbr-invoicing",
+          "cashier-roles-manager-approval",
+          "daily-cash-closing-shop",
+          "pos-software-price-pakistan"
+        ],
+        "article": [
+          {
+            "h": "The bill should wait for the card",
+            "p": [
+              "When the cashier types an amount into a separate card machine, the two can differ, and the bill can say card when the card was declined. ZAP POS sends the amount to the machine and closes the bill only on approval.",
+              "This depends on the gateway your bank provides, so check your machine with us first."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "clothing-shoe-exchange-pos",
+        "menu": "Exchange in one step",
+        "icon": "swap",
+        "seoTitle": "Exchange Software for Clothing and Shoe Shops | ZAP POS",
+        "seoDescription": "Take back a wrong size and bill the new one in the same step. An Exchange option in the Return window for clothing and shoe shops in Pakistan.",
+        "kicker": "For clothing and shoe shops",
+        "title": "Wrong size? Exchange it",
+        "titleHighlight": "without two separate bills.",
+        "description": "ZAP POS has an Exchange option in the Return window. The return is recorded, and the new item is billed at full price in the same visit.",
+        "stats": [
+          {
+            "value": "Exchange",
+            "label": "one option in the Return window"
+          },
+          {
+            "value": "Recorded",
+            "label": "the return is recorded as cash out"
+          },
+          {
+            "value": "New item",
+            "label": "billed at full price"
+          },
+          {
+            "value": "Stock",
+            "label": "the returned item goes back"
+          }
+        ],
+        "problemsTitle": "Why exchanges are messy",
+        "problems": [
+          "The cashier makes a return, then a new sale, and the two do not match.",
+          "Cash goes in and out of the drawer without a clear trail.",
+          "A returned pair is not put back in stock.",
+          "Customers wait while the cashier works out the difference."
+        ],
+        "solvedLine": "ZAP POS records the return and bills the new item from the same window.",
+        "featuresTitle": "How exchange works",
+        "features": [
+          {
+            "icon": "swap",
+            "title": "Exchange in the Return window",
+            "text": "Open the Return window and choose Exchange."
+          },
+          {
+            "icon": "receipt",
+            "title": "The return is recorded",
+            "text": "The return is recorded as cash out against the original bill."
+          },
+          {
+            "icon": "cart",
+            "title": "The new item at full price",
+            "text": "The new item is billed at full price."
+          },
+          {
+            "icon": "box",
+            "title": "Sizes and colours",
+            "text": "Each size and colour is its own item, so the right pair goes back and the right pair goes out."
+          },
+          {
+            "icon": "lock",
+            "title": "Manager approval",
+            "text": "Returns follow the shop's approval rules."
+          },
+          {
+            "icon": "wifi",
+            "title": "Works offline",
+            "text": "Billing continues when the internet is down."
+          }
+        ],
+        "faqTitle": "Questions shop owners ask",
+        "faq": [
+          {
+            "q": "Is an exchange different from a return?",
+            "a": "An exchange is a return plus a new sale in one flow from the Return window."
+          },
+          {
+            "q": "How is the new item priced?",
+            "a": "At full price."
+          },
+          {
+            "q": "What happens to the returned item?",
+            "a": "It goes back into stock under its size and colour."
+          },
+          {
+            "q": "Do I still need a manager?",
+            "a": "Returns follow your shop's approval rules."
+          },
+          {
+            "q": "Does it work offline?",
+            "a": "Yes. Billing continues without internet."
+          }
+        ],
+        "ctaTitle": "Want easy exchanges at your counter?",
+        "ctaText": "Book a free demo. We will take back a pair and bill the new one with you.",
+        "published": "2026-12-15",
+        "shortAnswer": "ZAP POS has an Exchange option in the Return window: the return is recorded as cash out, and the new item is billed at full price in the same flow. The returned item goes back to stock under its size and colour, and billing works offline.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Return window mein Exchange ka option hai. Wapas aayi cheez record hoti hai aur nayi cheez poori qeemat par usi waqt bill ho jati hai.",
+          "ur": "ریٹرن ونڈو میں ایکسچینج کا آپشن ہے۔ واپس آئی چیز ریکارڈ ہوتی ہے اور نئی چیز پوری قیمت پر اسی وقت بل ہو جاتی ہے۔"
+        },
+        "related": [
+          "clothing-store-pos",
+          "shoe-store-pos",
+          "pos-refund-return-credit-note",
+          "pos-discount-control",
+          "barcode-system-for-your-shop",
+          "cosmetics-store-pos"
+        ],
+        "article": [
+          {
+            "h": "Return and new sale in one flow",
+            "p": [
+              "In a clothing or shoe shop most returns are really exchanges for another size. ZAP POS handles it from the Return window so the cashier does not make two unrelated bills.",
+              "The return is recorded as cash out and the new item is billed at full price."
             ]
           }
         ]
