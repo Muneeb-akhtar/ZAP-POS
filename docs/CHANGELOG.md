@@ -2,6 +2,11 @@
 
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
+## 2026-12-15: Continue with Google (switched off until Google is set up)
+- `account/SignInFlow.jsx`: Log in and Register screens get an "or" line and a **Continue with Google** button (`supabase.auth.signInWithOAuth`, back to `/account/`). It shows only when `account.googleLogin` is `true` in `landing-content.json` (default `false`). Turn it on only after the Google provider is enabled in Supabase (Authentication, Providers) and `https://zappos.pk/account/` is a Redirect URL; otherwise the button would fail.
+- A Google sign-in is the same Supabase user as an email one: the shop is linked by the Google email (`link_signup()`), or by licence key (`claim_shop()`).
+- New `account` keys: `googleLogin`, `googleButton`, `orText`, `googleFailed`. CSS: `.sf-google`, `.sf-or` in `admin/admin.css`.
+
 ## 2026-12-15: Sell from the phone
 - `account/PhoneConsole.jsx`: each open shift on the Shifts tab has a **Sell** button. It opens a sheet to search products, set quantities, pick the payment method and an optional discount, then sends a `quick_sale` command to the main PC (same channel as price/stock fixes). The exact total is worked out by the main PC.
 - `content/landing-content.json`: new `account.app` keys `sellButton`, `sellTitle`, `removeLine`, `saleAbout`, `saleMethod`, `saleDiscount`, `saleButton`, `saleHelp`.

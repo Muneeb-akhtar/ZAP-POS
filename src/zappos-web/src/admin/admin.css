@@ -1224,6 +1224,9 @@ td .adm-kind + .adm-bill { margin-left: 6px; }
 .sf-btn { width: 100%; min-height: 56px; border: 1px solid var(--ink); border-radius: 10px; background: var(--ink); color: var(--surface); font: 600 15px var(--font); cursor: pointer; }
 .sf-btn:disabled { opacity: .6; cursor: wait; }
 .sf-btn-line { background: transparent; color: var(--ink); }
+.sf-google { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 10px; }
+.sf-or { display: flex; align-items: center; gap: 12px; margin: 14px 0 0; color: var(--ink-3, #64748B); font-size: 13px; }
+.sf-or::before, .sf-or::after { content: ""; flex: 1; height: 1px; background: currentColor; opacity: .25; }
 .sf-link { margin-top: 14px; font-size: 14px; font-weight: 600; color: var(--brand-600); text-decoration: underline; }
 .sf-form { display: flex; flex-direction: column; flex: 1; width: 100%; max-width: 420px; margin: 0 auto; }
 .sf-back { width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); display: grid; place-items: center; cursor: pointer; }
