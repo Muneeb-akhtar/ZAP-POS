@@ -1141,7 +1141,7 @@
     "welcomeLogin": "Log in",
     "welcomeRegister": "Register",
     "demoLink": "Book a free demo on WhatsApp",
-    "googleLogin": false,
+    "googleLogin": true,
     "googleButton": "Continue with Google",
     "orText": "or",
     "googleFailed": "Google sign-in did not start. Try again, or use your email and password.",

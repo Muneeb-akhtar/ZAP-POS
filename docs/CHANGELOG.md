@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-15 (later)
+- Google sign-in switched on: `account.googleLogin` is now `true` in `landing-content.json`. Supabase Google provider is enabled and the Redirect URLs (`https://zappos.pk/account/`, `http://127.0.0.1:47321/`, `http://127.0.0.1:47322/`) are saved. Files: `src/content/landing-content.json`.
+
 Newest first. Every change gets an entry (see CLAUDE.md rule 10). Format: date, what changed and why, files touched.
 
 ## 2026-12-15: Continue with Google (switched off until Google is set up)
