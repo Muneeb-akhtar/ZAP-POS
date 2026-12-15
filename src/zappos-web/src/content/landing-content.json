@@ -427,7 +427,11 @@
           ],
           [
             "✓",
-            "Nightly backup"
+            "Daily cloud backup"
+          ],
+          [
+            "✓",
+            "FBR invoicing included"
           ]
         ]
       },
@@ -476,6 +480,10 @@
           [
             "✓",
             "Every branch's stock in the owner app"
+          ],
+          [
+            "✓",
+            "Branch stock transfers"
           ],
           [
             "✓",
@@ -558,6 +566,14 @@
         ]
       },
       {
+        "label": "FBR invoicing",
+        "values": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
         "label": "Barcode scanner & thermal printer",
         "values": [
           true,
@@ -609,6 +625,14 @@
         ]
       },
       {
+        "label": "Branch stock transfers",
+        "values": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
         "label": "Manager approvals & activity log",
         "values": [
           false,
@@ -636,7 +660,7 @@
         "group": "Cloud & support"
       },
       {
-        "label": "Nightly backup",
+        "label": "Daily cloud backup",
         "values": [
           true,
           true,

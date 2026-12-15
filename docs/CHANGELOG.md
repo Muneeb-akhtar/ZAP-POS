@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-16 (plan lines)
+- Plan cards: Dukaan "Nightly backup" → "Daily cloud backup" (the cloud upload exists from ZAP POS 1.9.182) and a new line "FBR invoicing included"; Brand gets "Branch stock transfers" (the app has it). Same changes in the comparison table (new rows "FBR invoicing" and "Branch stock transfers"). Not added on purpose: live stock sync and fraud alerts (not built). The live site reads the published admin content, so the same lines must be saved in Admin → Pricing. File: `landing-content.json`.
+
 ## 2026-12-16 (Roman Urdu page links)
 - `/pos-software-kya-hai` (target for "pos kya hota hai") now has a footer link ("POS kya hota hai?" in Explore) and one in-text link from seven related guides, and links back to the offline POS guide. File: `landing-content.json`.
 
