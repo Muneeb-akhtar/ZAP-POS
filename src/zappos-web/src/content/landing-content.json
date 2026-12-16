@@ -5854,6 +5854,10 @@
             "a": "Teen alag cheezein hain: POS software ki fee jo company ko jati hai, FBR ki Rs 1 service fee jo FBR se bill bhejte waqt lagti hai, aur bank ki card machine ka commission jo har card sale par bank leta hai. Har ek ko alag poochein."
           },
           {
+            "q": "What are card POS machine charges in Pakistan?",
+            "a": "A bank's card machine is separate from POS software. The bank keeps a small cut of each card sale, called the merchant discount rate (MDR). The State Bank of Pakistan set it at 1.5% to 2.5% in January 2020 and removed the 1.5% minimum in March 2023, so banks can now quote anything up to 2.5%; ask your bank for its rate and any machine rent. Fuel stations have a special cap of Re 1 per litre until 31 January 2027. ZAP POS takes no cut of your sales: you pay only the plan price."
+          },
+          {
             "q": "Is the FBR POS integration fee extra?",
             "a": "PRAL must provide FBR integration free of charge when asked. Private integrators and POS vendors may charge, so ask your vendor what is included. FBR's Rs 1 service fee per bill is separate from any vendor charge."
           }
@@ -5871,7 +5875,7 @@
           "offline-pos-options-pakistan",
           "free-pos-software-pakistan"
         ],
-        "updated": "2026-12-12"
+        "updated": "2026-12-16"
       },
       {
         "slug": "pos-vs-register-excel",
