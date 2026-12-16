@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-17 (SEO audit actions, part 2)
+- `/best-pos-software-pakistan` title now says 2027 (audit's article list: "Best POS Software in Pakistan (2027)"); content unchanged.
+- `/zap-pos-customers` turned into a real case study with what exists: Quick ADD's and Hira Akhtar's own Google reviews quoted word for word in a new "In their own words" section, retitled "ZAP POS Customers: Two Cafe Chains and Their Own Words"; "About this page" and the FAQ updated (quotes are public Google reviews; still no sales figures). `updated` 2026-12-17.
+- Checked mobile performance: public pages carry their own content snapshot (home 38 KB gzipped HTML), JS about 75 KB gzipped; the 635 KB content chunk is only for admin/account. No change needed.
+- Backlink and listing plan for the owner written as a doc (outside the repo).
+
 ## 2026-12-17 (SEO audit actions)
 Owner asked to carry out an outside SEO audit in full.
 - Hero H1 is now the keyword headline "POS software in Pakistan / for retail shops, / pharmacies & restaurants." (`hero.rows`); the description opens with the old slogan and then the audit's supporting text (`hero.description`). Same change in the published Supabase content. Rows may wrap on phones (`.hr-row` white-space normal in the small-screen block, font min(8.4vw, 46px)); laptop size 3.3vw so the longest row fits the column. Right column untouched.

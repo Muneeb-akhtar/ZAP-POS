@@ -5376,7 +5376,7 @@
         "slug": "best-pos-software-pakistan",
         "menu": "Choosing a POS",
         "icon": "search",
-        "seoTitle": "Best POS Software in Pakistan 2026: 17 Systems Compared",
+        "seoTitle": "Best POS Software in Pakistan (2027): 17 Systems Compared",
         "seoDescription": "An honest comparison of 17 POS systems sold in Pakistan: offline billing, FBR, branches and PKR prices, with a source for each fact, plus 10 questions to ask.",
         "kicker": "Buyer's guide",
         "title": "Choosing POS software",
@@ -10717,8 +10717,8 @@
         "slug": "zap-pos-customers",
         "menu": "Our customers",
         "icon": "id",
-        "seoTitle": "ZAP POS Customers: Quick ADD and Hira, Two-Branch Shops",
-        "seoDescription": "Quick ADD and Hira are among the first shops to buy ZAP POS: the Brand plan for two branches, billed yearly, after an in-person demo. See what it includes.",
+        "seoTitle": "ZAP POS Customers: Two Cafe Chains and Their Own Words",
+        "seoDescription": "Quick ADD and Hira run cafe branches on ZAP POS's Brand plan. What they bought, how it runs across two branches, and what they wrote in their Google reviews.",
         "kicker": "Our customers",
         "title": "Shops that chose ZAP POS,",
         "titleHighlight": "two branches at a time.",
@@ -10738,6 +10738,15 @@
             ]
           },
           {
+            "h": "In their own words",
+            "p": [
+              "Both later left a review on our Google Business Profile. Quoted exactly as written:",
+              "Quick ADD: “Being able to check live sales across all my cafe branches right from my phone is a massive plus with Zappos. Setting up menu items, tracking daily stock, and training new cashiers takes almost no time. Great interface and genuinely patient customer support whenever I have a question ✨”",
+              "Hira Akhtar: “Managing multiple cafe locations used to be stressful until we switched to Zappos. It’s clean, dependable, and keeps our counter lines moving fast during peak hours. Whenever a question comes up, their support team is right there super responsive and always patient while walking me through things ☺️”",
+              "What stands out for a shop with two branches: checking both branches' sales from the phone instead of calling, staff learning the counter quickly, and help when a question comes up. See the [owner app](/pos-mobile-app) and [how to manage several branches](/how-to-manage-multiple-shop-branches)."
+            ]
+          },
+          {
             "h": "What the Brand plan gives a two-branch shop",
             "p": [
               "Unlimited counters in each branch, [stock that is right in every branch](/branch-stock-transfer), cashier logins with manager approval for discounts and cancelled bills, and an [owner view of every branch](/multi-branch-pos) on the phone and the web. Every bill can carry the FBR invoice number and QR code, and [billing keeps working when the internet drops](/offline-billing).",
@@ -10747,7 +10756,7 @@
           {
             "h": "About this page",
             "p": [
-              "This is a short note about who chose ZAP POS and what they bought, shared with their permission. It is not a review and has no quotes or sales figures. When a customer is happy to share their own words, we will add them here, named."
+              "This page says who chose ZAP POS and what they bought, shared with their permission. The quotes are their own public Google reviews, copied word for word. We don't publish their sales figures. When more customers are happy to share their story, we will add them here, named."
             ]
           }
         ],
@@ -10758,8 +10767,8 @@
             "a": "Quick ADD and Hira. Each saw a live demo in person and chose the Brand plan for two branches, billed yearly."
           },
           {
-            "q": "Is this a customer review?",
-            "a": "No. It states who bought which plan, with their permission. There are no quotes, ratings or sales numbers on it."
+            "q": "Are these real customer reviews?",
+            "a": "Yes. The quotes are the reviews Quick ADD and Hira Akhtar posted themselves on ZAP POS's Google Business Profile, copied word for word. There are no sales numbers on this page."
           },
           {
             "q": "Can I see ZAP POS running before I buy?",
@@ -10784,7 +10793,8 @@
           "plans",
           "offline-billing",
           "about"
-        ]
+        ],
+        "updated": "2026-12-17"
       },
       {
         "slug": "editorial-policy",
