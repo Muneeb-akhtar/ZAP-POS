@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-16 (white paper in dark mode)
+- Receipts, plan receipts and slips are now white in dark mode too (`--paper` dark value #f3eee2 → #ffffff; the dark `brightness()` dimming on `.paper` removed). Owner request. File: `styles.css`.
+
 ## 2026-12-16 (reviews: Google look, phone slider)
 - Reviews section reworked after Hulm's (owner request): Google "G" pill above the heading with the rating, small G on each avatar, blue tick by each name, green shop tag (`reviews[].tag`: Cafe chain, Cafe, Pharmacy, taken from the reviews' own words; Sohaib Awan none), review in quotes, card footer "Google Review" + "Verified customer", score card "From {n} Google reviews". New JSON fields `reviewsSection.badge`, `sourceLabel`, `verifiedLabel`; `kicker` and `reviews[].business` dropped. Published content updated the same way in Supabase so the tags show live.
 - Phones: the reviews slide (swipe row with scroll-snap, dots, auto-advance every 4.5 s while on screen, stops on touch).
