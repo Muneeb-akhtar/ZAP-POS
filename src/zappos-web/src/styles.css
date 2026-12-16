@@ -773,8 +773,8 @@ h2 .hl { display: block; }
 @media (prefers-reduced-motion: reduce) { .oa-week i { animation: none; } }
 
 /* ---------- Opening loader (markup in index.html; plays once per visit, CSS only so it can never get stuck) ---------- */
-/* First-visit intro: square settles, bolt draws then fills, a shine passes, the name slides out, bar loads (about 1 s) */
-.splash { position: fixed; inset: 0; z-index: 9999; display: grid; place-content: center; justify-items: center; gap: 24px; background: var(--bg); animation: splashOut .35s ease 1.15s forwards; }
+/* First-visit intro: square settles, bolt draws then fills, a shine passes, the name slides out (about 1 s) */
+.splash { position: fixed; inset: 0; z-index: 9999; display: grid; place-content: center; justify-items: center; background: var(--bg); animation: splashOut .35s ease 1.15s forwards; }
 .no-splash .splash { display: none; }
 .splash-brand { display: flex; align-items: center; }
 .splash-mark { position: relative; display: block; overflow: hidden; border-radius: 12px; animation: splashIn .45s cubic-bezier(.2,.8,.2,1) both; }
@@ -784,16 +784,12 @@ h2 .hl { display: block; }
 .splash-word { display: block; overflow: hidden; margin-left: 12px; }
 .splash-word b { display: block; font-family: var(--font-head); font-size: 28px; font-weight: 700; letter-spacing: -.02em; color: var(--ink); white-space: nowrap; transform: translateX(-105%); animation: splashWord .55s cubic-bezier(.2,.8,.2,1) .45s forwards; }
 .splash-word b span { color: var(--brand-500); }
-.splash-bar { position: relative; width: 150px; height: 2px; overflow: hidden; border-radius: 2px; background: var(--line); opacity: 0; animation: splashFade .3s ease .5s forwards; }
-.splash-bar::after { content: ''; position: absolute; inset: 0; background: var(--brand-500); transform: scaleX(0); transform-origin: left; animation: splashLoad .65s cubic-bezier(.4,0,.2,1) .5s forwards; }
 @keyframes splashOut { to { opacity: 0; visibility: hidden; } }
 @keyframes splashIn { from { opacity: 0; transform: scale(.82); } to { opacity: 1; transform: none; } }
 @keyframes splashDraw { to { stroke-dashoffset: 0; } }
 @keyframes splashFill { to { fill-opacity: 1; } }
 @keyframes splashShine { to { transform: translateX(120%); } }
 @keyframes splashWord { to { transform: none; } }
-@keyframes splashFade { to { opacity: 1; } }
-@keyframes splashLoad { to { transform: scaleX(1); } }
 @media (prefers-reduced-motion: reduce) { .splash { display: none; } }
 
 /* ---------- Hardware stickers ---------- */

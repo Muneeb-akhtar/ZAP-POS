@@ -1,7 +1,7 @@
 # Changelog
 
 ## 2026-12-16 (loading screen: brand intro)
-- The first-visit loading screen is a short brand intro (about 1.1 s): the logo square settles in, the lightning bolt draws itself then fills, a light shine passes over the logo, "ZAP POS" slides out from behind it, and a thin blue bar loads. The old yellow lightning strike and glow are gone. Still once per visit, never with reduced motion. Files: `index.html` (`.splash` markup), `styles.css` (`.splash*` and `splash*` keyframes).
+- The first-visit loading screen is a short brand intro (about 1.1 s): the logo square settles in, the lightning bolt draws itself then fills, a light shine passes over the logo, "ZAP POS" slides out from behind it (loading bar removed, owner request). The old yellow lightning strike and glow are gone. Still once per visit, never with reduced motion. Files: `index.html` (`.splash` markup), `styles.css` (`.splash*` and `splash*` keyframes).
 
 ## 2026-12-16 (SEO: six pages, Amanat price fix)
 - New pages in `landing-content.json` (`pages.items`, built from the same templates as the earlier city/shop pages): city pages `/pos-software-sahiwal`, `/pos-software-rahim-yar-khan`, `/pos-software-gujrat`, `/pos-software-sheikhupura` (Punjab, PRA); shop page `/fast-food-pos` (takeaway, kitchen tickets, add-ons, riders, cash/card tax; only features the restaurant page already states); buyer's guide `/free-pos-software-pakistan` (what free plans usually leave out; ZAP POS is not free but every plan has a free trial).
