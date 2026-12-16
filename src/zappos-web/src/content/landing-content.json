@@ -1469,6 +1469,22 @@
           {
             "label": "POS in Sukkur",
             "href": "/pos-software-sukkur"
+          },
+          {
+            "label": "POS in Sahiwal",
+            "href": "/pos-software-sahiwal"
+          },
+          {
+            "label": "POS in Rahim Yar Khan",
+            "href": "/pos-software-rahim-yar-khan"
+          },
+          {
+            "label": "POS in Gujrat",
+            "href": "/pos-software-gujrat"
+          },
+          {
+            "label": "POS in Sheikhupura",
+            "href": "/pos-software-sheikhupura"
           }
         ]
       },
@@ -2986,6 +3002,7 @@
           "ur": "ٹیبل، ٹیک اوے اور ڈیلیوری آرڈرز لیں، ہر آئٹم صحیح کچن پرنٹر پر بھیجیں، اور صحیح ٹیکس لگائیں۔"
         },
         "related": [
+          "fast-food-pos",
           "restaurant-table-management",
           "kitchen-order-ticket-kot",
           "fbr-pos-integration-guide",
@@ -4108,13 +4125,13 @@
           {
             "h": "POS by city",
             "p": [
-              "ZAP POS is set up and supported from Lahore for shops across Pakistan. Find your city: [Lahore](/pos-software-lahore), [Karachi](/pos-software-karachi), [Islamabad](/pos-software-islamabad), [Rawalpindi](/pos-software-rawalpindi), [Faisalabad](/pos-software-faisalabad), [Multan](/pos-software-multan), [Peshawar](/pos-software-peshawar), [Sialkot](/pos-software-sialkot), [Gujranwala](/pos-software-gujranwala), [Quetta](/pos-software-quetta), [Hyderabad](/pos-software-hyderabad), [Bahawalpur](/pos-software-bahawalpur), [Sargodha](/pos-software-sargodha), [Sukkur](/pos-software-sukkur)."
+              "ZAP POS is set up and supported from Lahore for shops across Pakistan. Find your city: [Lahore](/pos-software-lahore), [Karachi](/pos-software-karachi), [Islamabad](/pos-software-islamabad), [Rawalpindi](/pos-software-rawalpindi), [Faisalabad](/pos-software-faisalabad), [Multan](/pos-software-multan), [Peshawar](/pos-software-peshawar), [Sialkot](/pos-software-sialkot), [Gujranwala](/pos-software-gujranwala), [Quetta](/pos-software-quetta), [Hyderabad](/pos-software-hyderabad), [Bahawalpur](/pos-software-bahawalpur), [Sargodha](/pos-software-sargodha), [Sukkur](/pos-software-sukkur), [Sahiwal](/pos-software-sahiwal), [Rahim Yar Khan](/pos-software-rahim-yar-khan), [Gujrat](/pos-software-gujrat), [Sheikhupura](/pos-software-sheikhupura)."
             ]
           },
           {
             "h": "More shop types",
             "p": [
-              "Other shops use ZAP POS too: [auto parts shops](/auto-parts-shop-pos) and [stationery and book shops](/stationery-bookshop-pos)."
+              "Other shops use ZAP POS too: [auto parts shops](/auto-parts-shop-pos), [stationery and book shops](/stationery-bookshop-pos) and [fast food and takeaway counters](/fast-food-pos)."
             ]
           }
         ],
@@ -5508,7 +5525,8 @@
           "about",
           "pos-software-price-pakistan",
           "zap-pos-vs-hulm",
-          "zap-pos-vs-candela-rms"
+          "zap-pos-vs-candela-rms",
+          "free-pos-software-pakistan"
         ],
         "updated": "2026-12-07",
         "compare": {
@@ -5653,7 +5671,7 @@
           {
             "icon": "box",
             "title": "About Rs 2,000 to 5,000: one shop",
-            "text": "Nosh Starter Rs 1,999 per branch, ZAP POS Dukaan from Rs 2,299 (billed yearly), Mint POS from Rs 2,499 (billed yearly), Amanat POS Rs 4,999 per user. ZAP POS Dukaan sits here, with offline billing, inventory, purchases, reports and a daily cloud backup."
+            "text": "Nosh Starter Rs 1,999 per branch, ZAP POS Dukaan from Rs 2,299 (billed yearly), Mint POS from Rs 2,499 (billed yearly), Amanat POS Rs 4,999 per location. ZAP POS Dukaan sits here, with offline billing, inventory, purchases, reports and a daily cloud backup."
           },
           {
             "icon": "layers",
@@ -5677,7 +5695,7 @@
               "Nosh (restaurants): Starter Rs 1,999 a month per branch for up to 5 team members, Growth Rs 4,999 a month per branch for up to 15, Pro on custom pricing. One-time onboarding of Rs 5,000, Rs 10,000 or Rs 15,000 depending on the plan; prices exclude taxes (noshpk.com/pricing). See the full [ZAP POS vs Nosh comparison](/zap-pos-vs-nosh).",
               "Mint POS: from Rs 2,499 a month, billed yearly (mintpos.pk).",
               "ZAP POS: Dukaan Rs 2,299 a month for one shop and one counter, Brand Rs 5,199 a month per branch (both billed yearly) with as many counters as you need, Enterprise custom for 4 or more branches. See [our plans](/plans).",
-              "Amanat POS: Retail edition Rs 4,999 a month per user, Restaurant edition Rs 5,999 a month per user (as listed on GetApp).",
+              "Amanat POS: Retail edition Rs 4,999 a month, Restaurant edition Rs 5,999 a month, each subscription for one location (amanatpos.pk/pricing, read 16 Dec 2026).",
               "HysabOne: POS from Rs 6,563 a month, billed yearly (hysabone.com).",
               "Moneypex: lists add-on charges on its pharmacy page of Rs 2,500 a month per extra user, Rs 500 per terminal, Rs 18,000 per additional branch and Rs 2,000 for FBR integration (moneypex.com)."
             ]
@@ -5686,7 +5704,7 @@
             "h": "Hidden costs to ask about",
             "p": [
               "The headline price is rarely the whole bill. These are the extra charges companies publish, and how ZAP POS handles each one.",
-              "Per user: some systems charge for each login (Amanat POS lists its prices per user; Moneypex lists Rs 2,500 a month per extra user). ZAP POS is not priced per user: a Brand branch has unlimited counters and cashier logins.",
+              "Per user: some systems charge for each login (Moneypex lists Rs 2,500 a month per extra user). ZAP POS is not priced per user: a Brand branch has unlimited counters and cashier logins.",
               "Per counter or terminal: Moneypex lists Rs 500 per terminal. ZAP POS Dukaan is one counter; when you need more, Brand covers as many counters as the branch needs for one price.",
               "Per extra branch: Moneypex lists Rs 18,000 per additional branch. ZAP POS Brand is priced per branch, at the same Rs 5,199 a month billed yearly for each.",
               "Onboarding or setup: Nosh lists a one-time Rs 5,000 to Rs 15,000 depending on the plan. ZAP POS charges no setup fee; we set up the shop with you over WhatsApp.",
@@ -5768,7 +5786,8 @@
           "zap-pos-vs-moneypex",
           "zap-pos-vs-nosh",
           "fbr-invoicing",
-          "offline-pos-options-pakistan"
+          "offline-pos-options-pakistan",
+          "free-pos-software-pakistan"
         ],
         "updated": "2026-12-12"
       },
@@ -13842,6 +13861,538 @@
           "height": 442
         },
         "updated": "2026-12-16"
+      },
+      {
+        "slug": "pos-software-sahiwal",
+        "menu": "POS in Sahiwal",
+        "icon": "receipt",
+        "seoTitle": "POS Software in Sahiwal | Offline Billing | ZAP POS",
+        "seoDescription": "POS software for shops, pharmacies and restaurants in Sahiwal: offline billing, FBR invoice number and QR code, many counters and branches. Free demo.",
+        "kicker": "POS in Sahiwal",
+        "title": "POS software for Sahiwal shops,",
+        "titleHighlight": "one counter or many, always billing.",
+        "description": "Sahiwal shops need quick bills and stock they can trust. ZAP POS is simple for your staff, bills without the internet, and we set it up with the owner over WhatsApp.",
+        "faqTitle": "Quick answers",
+        "faq": [
+          {
+            "q": "My shop bills on paper today. Is a POS too hard?",
+            "a": "The screens are simple, and a new cashier can bill on day one. Setup is done with you over WhatsApp."
+          },
+          {
+            "q": "Can I bring my item list across?",
+            "a": "Ask us about importing your items and prices before you start, so you do not type them all again."
+          },
+          {
+            "q": "Which authority applies in Sahiwal?",
+            "a": "Sahiwal is in Punjab: PRA for services such as restaurants, FBR for shops that sell goods."
+          },
+          {
+            "q": "I have a shop in Sahiwal and one in another town. Can I see both?",
+            "a": "Each branch runs its own main PC, so one shop's problem does not stop the other. The Brand plan adds the multi-branch dashboard, priced per branch from Rs 5,199 a month (billed yearly)."
+          },
+          {
+            "q": "What if my electricity goes off?",
+            "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          }
+        ],
+        "ctaTitle": "Want to see it in your Sahiwal shop?",
+        "ctaText": "Book a free demo and we will switch the router off and keep billing.",
+        "published": "2026-12-16",
+        "shortAnswer": "ZAP POS is offline-first POS software for shops, pharmacies and restaurants in Sahiwal. It bills without the internet, prints FBR's invoice number and QR code, and keeps several counters and branches in step.",
+        "article": [
+          {
+            "h": "Shops that use POS software in Sahiwal",
+            "p": [
+              "In Sahiwal, ZAP POS is used for the kind of shops you find across the city: bazaar shops, cloth and garment sellers, general stores and [kiryana](/kiryana-store-pos) shops, [pharmacies](/pharmacy-pos), [bakeries](/bakery-pos) and restaurants. The common problem is the same everywhere: a busy counter, a register that does not add up, and stock nobody is sure of."
+            ]
+          },
+          {
+            "h": "Tax and FBR in Sahiwal",
+            "p": [
+              "Punjab collects sales tax on services through the Punjab Revenue Authority. Hotels, restaurants, coffee shops and marriage halls there are expected to issue computerised receipts through PRA's Electronic Invoice Monitoring System, e-IMS, with a unique invoice number and a PRA QR code. Shops that sell goods report to FBR, and [Tier-1 retailer](/fbr-pos-integration-guide)s must integrate with FBR's system.",
+              "ZAP POS prints FBR's invoice number and QR code on the receipt, since it holds an [FBR integrator licence](/fbr-invoicing), and applies the tax rate you set for each way of paying. This is a summary, not tax advice, so confirm your own obligations with a tax consultant."
+            ]
+          },
+          {
+            "h": "How Sahiwal shops actually work",
+            "p": [
+              "Many Sahiwal shops are run by the owner with a few staff, and the internet at the shop is not always steady. ZAP POS bills on the main PC without the internet and syncs later, so a dropped connection does not stop a sale.",
+              "If you add a second counter for busy days, every counter shares the same stock and prices over your shop's network, so nobody sells the last piece twice."
+            ]
+          },
+          {
+            "h": "What to check before you choose in Sahiwal",
+            "p": [
+              "Start with how long your staff need to learn it. Ask a cashier to try the screen during the demo.",
+              "Ask how you bring across your items and prices, so you do not type everything again.",
+              "Check that the receipt prints your NTN and tax office, and that FBR numbers appear if you need them. If you run a restaurant, ask how receipts carry the PRA e-IMS invoice number and QR code, and test a bill yourself.",
+              "A PC on a UPS keeps billing when the power goes; one without a UPS switches off with the power. Switch the router off during the demo and make a bill, so you see it yourself.",
+              "The Dukaan plan is Rs 2,299 a month (billed yearly) for one shop and one counter, with a free trial. We set up every shop with the owner over WhatsApp, so no one needs to visit."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Sahiwal ki dukaanon ke liye tez bill aur sahi stock. Internet band ho tab bhi billing, FBR aur PRA receipts, aur owner ke saath WhatsApp par setup.",
+          "ur": "ساہیوال کی دکانوں کے لیے تیز بل اور صحیح اسٹاک۔ انٹرنیٹ بند ہو تب بھی بلنگ، ایف بی آر اور پی آر اے رسیدیں، اور مالک کے ساتھ واٹس ایپ پر سیٹ اپ۔"
+        },
+        "related": [
+          "kiryana-store-pos",
+          "pharmacy-pos",
+          "clothing-store-pos",
+          "offline-billing",
+          "pos-software-multan",
+          "fbr-pos-integration-guide"
+        ]
+      },
+      {
+        "slug": "pos-software-rahim-yar-khan",
+        "menu": "POS in Rahim Yar Khan",
+        "icon": "receipt",
+        "seoTitle": "POS Software in Rahim Yar Khan | Offline Billing | ZAP POS",
+        "seoDescription": "POS software for shops, pharmacies and restaurants in Rahim Yar Khan: offline billing, FBR invoice number and QR code, many counters and branches. Free demo.",
+        "kicker": "POS in Rahim Yar Khan",
+        "title": "POS software for Rahim Yar Khan shops,",
+        "titleHighlight": "billing that keeps going.",
+        "description": "Rahim Yar Khan shops need billing that keeps going and stock that is right. ZAP POS is simple for your staff, bills without the internet, and we set it up with the owner over WhatsApp.",
+        "faqTitle": "Quick answers",
+        "faq": [
+          {
+            "q": "My shop bills on paper today. Is a POS too hard?",
+            "a": "The screens are simple, and a new cashier can bill on day one. Setup is done with you over WhatsApp."
+          },
+          {
+            "q": "Can I bring my item list across?",
+            "a": "Ask us about importing your items and prices before you start, so you do not type them all again."
+          },
+          {
+            "q": "Which authority applies in Rahim Yar Khan?",
+            "a": "Rahim Yar Khan is in Punjab: PRA for services such as restaurants, FBR for shops that sell goods."
+          },
+          {
+            "q": "I have a shop in Rahim Yar Khan and one in another town. Can I see both?",
+            "a": "Each branch runs its own main PC, so one shop's problem does not stop the other. The Brand plan adds the multi-branch dashboard, priced per branch from Rs 5,199 a month (billed yearly)."
+          },
+          {
+            "q": "What if my electricity goes off?",
+            "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          }
+        ],
+        "ctaTitle": "Want to see it in your Rahim Yar Khan shop?",
+        "ctaText": "Book a free demo and we will switch the router off and keep billing.",
+        "published": "2026-12-16",
+        "shortAnswer": "ZAP POS is offline-first POS software for shops, pharmacies and restaurants in Rahim Yar Khan. It bills without the internet, prints FBR's invoice number and QR code, and keeps several counters and branches in step.",
+        "article": [
+          {
+            "h": "Shops that use POS software in Rahim Yar Khan",
+            "p": [
+              "In Rahim Yar Khan, ZAP POS is used for the kind of shops you find across the city: bazaar shops, cloth and garment sellers, general stores and [kiryana](/kiryana-store-pos) shops, [pharmacies](/pharmacy-pos), [bakeries](/bakery-pos) and restaurants. The common problem is the same everywhere: a busy counter, a register that does not add up, and stock nobody is sure of."
+            ]
+          },
+          {
+            "h": "Tax and FBR in Rahim Yar Khan",
+            "p": [
+              "Punjab collects sales tax on services through the Punjab Revenue Authority. Hotels, restaurants, coffee shops and marriage halls there are expected to issue computerised receipts through PRA's Electronic Invoice Monitoring System, e-IMS, with a unique invoice number and a PRA QR code. Shops that sell goods report to FBR, and [Tier-1 retailer](/fbr-pos-integration-guide)s must integrate with FBR's system.",
+              "ZAP POS prints FBR's invoice number and QR code on the receipt, since it holds an [FBR integrator licence](/fbr-invoicing), and applies the tax rate you set for each way of paying. This is a summary, not tax advice, so confirm your own obligations with a tax consultant."
+            ]
+          },
+          {
+            "h": "How Rahim Yar Khan shops actually work",
+            "p": [
+              "Many shops in Rahim Yar Khan are family businesses that have billed in a register for years. The move to a POS works best when setup is guided by the owner on a call, the screens are simple for existing staff, and the old items and prices can be brought across.",
+              "Each branch of ZAP POS runs its own main PC, so a problem in one shop does not stop another, and the Brand plan adds one place to see every branch."
+            ]
+          },
+          {
+            "h": "What to check before you choose in Rahim Yar Khan",
+            "p": [
+              "Start with how long your staff need to learn it. Ask a cashier to try the screen during the demo.",
+              "Ask how you bring across your items and prices, so you do not type everything again.",
+              "Check that the receipt prints your NTN and tax office, and that FBR numbers appear if you need them. If you run a restaurant, ask how receipts carry the PRA e-IMS invoice number and QR code, and test a bill yourself.",
+              "A PC on a UPS keeps billing when the power goes; one without a UPS switches off with the power. Switch the router off during the demo and make a bill, so you see it yourself.",
+              "The Dukaan plan is Rs 2,299 a month (billed yearly) for one shop and one counter, with a free trial. We set up every shop with the owner over WhatsApp, so no one needs to visit."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Rahim Yar Khan ki dukaanon ke liye billing jo rukti nahi. Internet band ho tab bhi bill, FBR aur PRA receipts, aur owner ke saath WhatsApp par setup.",
+          "ur": "رحیم یار خان کی دکانوں کے لیے ایسی بلنگ جو رکتی نہیں۔ انٹرنیٹ بند ہو تب بھی بل، ایف بی آر اور پی آر اے رسیدیں، اور مالک کے ساتھ واٹس ایپ پر سیٹ اپ۔"
+        },
+        "related": [
+          "kiryana-store-pos",
+          "pharmacy-pos",
+          "bakery-pos",
+          "offline-billing",
+          "pos-software-bahawalpur",
+          "fbr-pos-integration-guide"
+        ]
+      },
+      {
+        "slug": "pos-software-gujrat",
+        "menu": "POS in Gujrat",
+        "icon": "receipt",
+        "seoTitle": "POS Software in Gujrat | Offline Billing | ZAP POS",
+        "seoDescription": "POS software for shops, pharmacies and restaurants in Gujrat: offline billing, FBR invoice number and QR code, many counters and branches. Free demo.",
+        "kicker": "POS in Gujrat",
+        "title": "POS software for Gujrat shops,",
+        "titleHighlight": "fast bills, every branch in view.",
+        "description": "Gujrat shops often have more than one counter or branch. ZAP POS keeps every counter on the same stock, bills without the internet, and we set it up with the owner over WhatsApp.",
+        "faqTitle": "Quick answers",
+        "faq": [
+          {
+            "q": "My shop bills on paper today. Is a POS too hard?",
+            "a": "The screens are simple, and a new cashier can bill on day one. Setup is done with you over WhatsApp."
+          },
+          {
+            "q": "Can I bring my item list across?",
+            "a": "Ask us about importing your items and prices before you start, so you do not type them all again."
+          },
+          {
+            "q": "Which authority applies in Gujrat?",
+            "a": "Gujrat is in Punjab: PRA for services such as restaurants, FBR for shops that sell goods."
+          },
+          {
+            "q": "I have a shop in Gujrat and one in another town. Can I see both?",
+            "a": "Each branch runs its own main PC, so one shop's problem does not stop the other. The Brand plan adds the multi-branch dashboard, priced per branch from Rs 5,199 a month (billed yearly)."
+          },
+          {
+            "q": "What if my electricity goes off?",
+            "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          }
+        ],
+        "ctaTitle": "Want to see it in your Gujrat shop?",
+        "ctaText": "Book a free demo and we will switch the router off and keep billing.",
+        "published": "2026-12-16",
+        "shortAnswer": "ZAP POS is offline-first POS software for shops, pharmacies and restaurants in Gujrat. It bills without the internet, prints FBR's invoice number and QR code, and keeps several counters and branches in step.",
+        "article": [
+          {
+            "h": "Shops that use POS software in Gujrat",
+            "p": [
+              "In Gujrat, ZAP POS is used for the kind of shops you find across the city: bazaar shops, cloth and garment sellers, general stores and [kiryana](/kiryana-store-pos) shops, [pharmacies](/pharmacy-pos), [bakeries](/bakery-pos) and restaurants. The common problem is the same everywhere: a busy counter, a register that does not add up, and stock nobody is sure of."
+            ]
+          },
+          {
+            "h": "Tax and FBR in Gujrat",
+            "p": [
+              "Punjab collects sales tax on services through the Punjab Revenue Authority. Hotels, restaurants, coffee shops and marriage halls there are expected to issue computerised receipts through PRA's Electronic Invoice Monitoring System, e-IMS, with a unique invoice number and a PRA QR code. Shops that sell goods report to FBR, and [Tier-1 retailer](/fbr-pos-integration-guide)s must integrate with FBR's system.",
+              "ZAP POS prints FBR's invoice number and QR code on the receipt, since it holds an [FBR integrator licence](/fbr-invoicing), and applies the tax rate you set for each way of paying. This is a summary, not tax advice, so confirm your own obligations with a tax consultant."
+            ]
+          },
+          {
+            "h": "How Gujrat shops actually work",
+            "p": [
+              "Many Gujrat businesses run more than one shop, sometimes with the owner away for part of the year. The ZAP POS owner app shows every branch's sales, stock and cash drawers on the phone, wherever the owner is.",
+              "Each branch runs its own main PC and keeps billing when the internet drops, then syncs, so a bad connection in one shop does not stop the others."
+            ]
+          },
+          {
+            "h": "What to check before you choose in Gujrat",
+            "p": [
+              "Start with how long your staff need to learn it. Ask a cashier to try the screen during the demo.",
+              "Ask how you bring across your items and prices, so you do not type everything again.",
+              "Check that the receipt prints your NTN and tax office, and that FBR numbers appear if you need them. If you run a restaurant, ask how receipts carry the PRA e-IMS invoice number and QR code, and test a bill yourself.",
+              "A PC on a UPS keeps billing when the power goes; one without a UPS switches off with the power. Switch the router off during the demo and make a bill, so you see it yourself.",
+              "The Dukaan plan is Rs 2,299 a month (billed yearly) for one shop and one counter, with a free trial. We set up every shop with the owner over WhatsApp, so no one needs to visit."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Gujrat ki dukaanon ke liye tez bill aur har branch phone par. Internet band ho tab bhi billing, FBR aur PRA receipts.",
+          "ur": "گجرات کی دکانوں کے لیے تیز بل اور ہر برانچ فون پر۔ انٹرنیٹ بند ہو تب بھی بلنگ، ایف بی آر اور پی آر اے رسیدیں۔"
+        },
+        "related": [
+          "multi-branch-pos",
+          "pos-mobile-app",
+          "clothing-store-pos",
+          "offline-billing",
+          "pos-software-gujranwala",
+          "fbr-pos-integration-guide"
+        ]
+      },
+      {
+        "slug": "pos-software-sheikhupura",
+        "menu": "POS in Sheikhupura",
+        "icon": "receipt",
+        "seoTitle": "POS Software in Sheikhupura | Offline Billing | ZAP POS",
+        "seoDescription": "POS software for shops, pharmacies and restaurants in Sheikhupura: offline billing, FBR invoice number and QR code, many counters and branches. Free demo.",
+        "kicker": "POS in Sheikhupura",
+        "title": "POS software for Sheikhupura shops,",
+        "titleHighlight": "simple screens, steady billing.",
+        "description": "Sheikhupura shops need simple screens and billing that does not stop. ZAP POS bills without the internet, keeps stock right, and we set it up with the owner over WhatsApp.",
+        "faqTitle": "Quick answers",
+        "faq": [
+          {
+            "q": "My shop bills on paper today. Is a POS too hard?",
+            "a": "The screens are simple, and a new cashier can bill on day one. Setup is done with you over WhatsApp."
+          },
+          {
+            "q": "Can I bring my item list across?",
+            "a": "Ask us about importing your items and prices before you start, so you do not type them all again."
+          },
+          {
+            "q": "Which authority applies in Sheikhupura?",
+            "a": "Sheikhupura is in Punjab: PRA for services such as restaurants, FBR for shops that sell goods."
+          },
+          {
+            "q": "I have a shop in Sheikhupura and one in another town. Can I see both?",
+            "a": "Each branch runs its own main PC, so one shop's problem does not stop the other. The Brand plan adds the multi-branch dashboard, priced per branch from Rs 5,199 a month (billed yearly)."
+          },
+          {
+            "q": "What if my electricity goes off?",
+            "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          }
+        ],
+        "ctaTitle": "Want to see it in your Sheikhupura shop?",
+        "ctaText": "Book a free demo and we will switch the router off and keep billing.",
+        "published": "2026-12-16",
+        "shortAnswer": "ZAP POS is offline-first POS software for shops, pharmacies and restaurants in Sheikhupura. It bills without the internet, prints FBR's invoice number and QR code, and keeps several counters and branches in step.",
+        "article": [
+          {
+            "h": "Shops that use POS software in Sheikhupura",
+            "p": [
+              "In Sheikhupura, ZAP POS is used for the kind of shops you find across the city: bazaar shops, cloth and garment sellers, general stores and [kiryana](/kiryana-store-pos) shops, [pharmacies](/pharmacy-pos), [bakeries](/bakery-pos) and restaurants. The common problem is the same everywhere: a busy counter, a register that does not add up, and stock nobody is sure of."
+            ]
+          },
+          {
+            "h": "Tax and FBR in Sheikhupura",
+            "p": [
+              "Punjab collects sales tax on services through the Punjab Revenue Authority. Hotels, restaurants, coffee shops and marriage halls there are expected to issue computerised receipts through PRA's Electronic Invoice Monitoring System, e-IMS, with a unique invoice number and a PRA QR code. Shops that sell goods report to FBR, and [Tier-1 retailer](/fbr-pos-integration-guide)s must integrate with FBR's system.",
+              "ZAP POS prints FBR's invoice number and QR code on the receipt, since it holds an [FBR integrator licence](/fbr-invoicing), and applies the tax rate you set for each way of paying. This is a summary, not tax advice, so confirm your own obligations with a tax consultant."
+            ]
+          },
+          {
+            "h": "How Sheikhupura shops actually work",
+            "p": [
+              "Many Sheikhupura shops are close to Lahore's suppliers and move stock quickly. ZAP POS records purchases, keeps each supplier's ledger and warns you before an item runs out.",
+              "If you also have a shop in Lahore, each branch runs its own main PC and the Brand plan adds one place to see both."
+            ]
+          },
+          {
+            "h": "What to check before you choose in Sheikhupura",
+            "p": [
+              "Start with how long your staff need to learn it. Ask a cashier to try the screen during the demo.",
+              "Ask how you bring across your items and prices, so you do not type everything again.",
+              "Check that the receipt prints your NTN and tax office, and that FBR numbers appear if you need them. If you run a restaurant, ask how receipts carry the PRA e-IMS invoice number and QR code, and test a bill yourself.",
+              "A PC on a UPS keeps billing when the power goes; one without a UPS switches off with the power. Switch the router off during the demo and make a bill, so you see it yourself.",
+              "The Dukaan plan is Rs 2,299 a month (billed yearly) for one shop and one counter, with a free trial. We set up every shop with the owner over WhatsApp, so no one needs to visit."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Sheikhupura ki dukaanon ke liye aasaan screens aur rukne wali billing nahi. Supplier ka hisab, low stock warning, aur WhatsApp par setup.",
+          "ur": "شیخوپورہ کی دکانوں کے لیے آسان اسکرینز اور نہ رکنے والی بلنگ۔ سپلائر کا حساب، کم اسٹاک کی وارننگ، اور واٹس ایپ پر سیٹ اپ۔"
+        },
+        "related": [
+          "kiryana-store-pos",
+          "purchase-management-software",
+          "low-stock-alert-software",
+          "offline-billing",
+          "pos-software-lahore",
+          "fbr-pos-integration-guide"
+        ]
+      },
+      {
+        "slug": "fast-food-pos",
+        "menu": "Fast food & takeaway",
+        "icon": "receipt",
+        "seoTitle": "Fast Food POS Software in Pakistan | Takeaway & Delivery | ZAP POS",
+        "seoDescription": "POS for fast food, burger, pizza and takeaway shops in Pakistan: quick counter orders, kitchen tickets, add-ons, delivery riders, cash and card tax, and offline billing.",
+        "kicker": "For fast food & takeaway",
+        "title": "Order, kitchen, paid.",
+        "titleHighlight": "In under a minute.",
+        "description": "Take counter, takeaway and delivery orders fast, send each item to the right kitchen printer with its add-ons, hand deliveries to riders, and charge the right tax for cash or card. Counters keep billing when the internet drops.",
+        "stats": [
+          {
+            "value": "Takeaway",
+            "label": "and delivery"
+          },
+          {
+            "value": "Add-ons",
+            "label": "on the kitchen ticket"
+          },
+          {
+            "value": "Riders",
+            "label": "cash per rider"
+          },
+          {
+            "value": "Offline",
+            "label": "counters keep billing"
+          }
+        ],
+        "problemsTitle": "Rush hour problems we hear about",
+        "problems": [
+          "The queue grows while the cashier writes the order by hand.",
+          "Extra cheese never reaches the kitchen, and the order comes back.",
+          "Nobody knows how much cash each rider still has to hand in.",
+          "Card and cash need different tax, and the cashier guesses.",
+          "The internet drops on a Friday night and billing stops."
+        ],
+        "solvedLine": "ZAP POS keeps the counter, the kitchen and the riders in step.",
+        "featuresTitle": "Built for a fast counter",
+        "features": [
+          {
+            "icon": "receipt",
+            "title": "Takeaway and delivery",
+            "text": "Ring up a counter, takeaway or delivery order in a few taps and print the bill."
+          },
+          {
+            "icon": "printer",
+            "title": "Kitchen stations",
+            "text": "Each item goes to its station's printer. Items added later print as an add-on ticket, and a stopped printer's ticket waits for Reprint kitchen."
+          },
+          {
+            "icon": "edit",
+            "title": "Notes and add-ons",
+            "text": "Pick add-ons like extra cheese, with their price, or type a note like \"no onion\". They print under the item on the kitchen ticket."
+          },
+          {
+            "icon": "users",
+            "title": "Delivery riders",
+            "text": "Send an order out with a rider, mark it delivered or not, and see the cash each rider owes and has handed in."
+          },
+          {
+            "icon": "card",
+            "title": "Tax by payment method",
+            "text": "Set one rate for cash and another for card or wallets, as provinces require."
+          },
+          {
+            "icon": "wifi",
+            "title": "Keeps billing offline",
+            "text": "Bills and kitchen tickets work on your shop network without the internet, and the cloud catches up later."
+          }
+        ],
+        "showVideo": true,
+        "faqTitle": "Fast food questions",
+        "faq": [
+          {
+            "q": "Can the kitchen see add-ons like extra cheese?",
+            "a": "Yes. Add-ons and notes print under the item on that station's kitchen ticket, and add-ons carry their own price on the bill."
+          },
+          {
+            "q": "Can I track my delivery riders' cash?",
+            "a": "Yes. The delivery board shows which orders each rider took out, which were delivered, and the cash each rider owes and has handed in."
+          },
+          {
+            "q": "Can I charge different tax for cash and card?",
+            "a": "Yes. Each payment method has its own rate, and you can change them when the rules change."
+          },
+          {
+            "q": "What if the internet goes down on a busy night?",
+            "a": "Billing doesn't depend on the internet. Bills, kitchen tickets and receipts all work on your shop network, and the cloud catches up later."
+          },
+          {
+            "q": "Do sales after midnight count for the next day?",
+            "a": "Yes. Sales after 12 AM count for the next calendar day, so a late night stays out of the day before's report."
+          }
+        ],
+        "ctaTitle": "Put your fast food counter on ZAP POS",
+        "ctaText": "Book a free demo and we will help you add your menu and kitchen printers.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Burger, pizza aur takeaway ke liye tez order, kitchen ticket par add-ons, rider ka cash hisab, aur internet band ho tab bhi billing.",
+          "ur": "برگر، پیزا اور ٹیک اوے کے لیے تیز آرڈر، کچن ٹکٹ پر ایڈ آنز، رائیڈر کے کیش کا حساب، اور انٹرنیٹ بند ہو تب بھی بلنگ۔"
+        },
+        "related": [
+          "restaurant-pos",
+          "kitchen-order-ticket-kot",
+          "delivery-rider-management-pos",
+          "offline-billing",
+          "pos-card-machine-payment",
+          "bakery-pos",
+          "pos-software-lahore",
+          "pos-software-karachi"
+        ],
+        "image": {
+          "src": "/media/zap-pos-billing-screen.jpg",
+          "alt": "ZAP POS billing screen for a restaurant: dishes with prices, an open bill, and a Pay and print button",
+          "width": 840,
+          "height": 442
+        },
+        "updated": "2026-12-16"
+      },
+      {
+        "slug": "free-pos-software-pakistan",
+        "menu": "Free POS software?",
+        "icon": "check",
+        "seoTitle": "Free POS Software in Pakistan: What Free Really Costs (2026)",
+        "seoDescription": "Looking for free POS or billing software in Pakistan? What free plans usually leave out (FBR, offline billing, support, backups) and what a paid plan costs in rupees.",
+        "kicker": "Buyer's guide",
+        "title": "Free POS software in Pakistan,",
+        "titleHighlight": "what free really costs.",
+        "description": "Free POS apps exist, and for a stall or a tiny shop they can be enough. Here is what free plans usually leave out, and when paying a small monthly fee saves you money.",
+        "shortAnswer": "Free POS software exists, usually as a free basic plan from a foreign app or a free download with no support. What it usually leaves out matters in Pakistan: FBR invoice numbers and QR codes, billing when the internet drops, rupee pricing, local setup help and safe backups. ZAP POS is not free, but every plan starts with a free trial and no card, then costs Rs 2,299 a month (billed yearly) for one shop and one counter.",
+        "published": "2026-12-16",
+        "updated": "2026-12-16",
+        "article": [
+          {
+            "h": "Where free POS software comes from",
+            "p": [
+              "Free POS software usually comes in three forms: a free basic plan of a foreign app, where reports, more devices or support cost extra in dollars; an old free download that nobody updates or supports; or a free trial of a paid system. Each can be fine for the right shop, but they are not the same thing."
+            ]
+          },
+          {
+            "h": "What free plans usually leave out",
+            "p": [
+              "FBR invoicing: a receipt with FBR's invoice number and QR code needs an integrated POS. Foreign free apps do not connect to FBR.",
+              "Billing when the internet drops: many free apps run in a browser or need the internet to sync before they bill. During load shedding the router goes off and the counter waits.",
+              "Local help: when the printer stops at 8 PM on a Saturday, a support email in another time zone does not help.",
+              "Backups: if the PC or tablet dies, is your sales history anywhere else? Ask before you put a year of bills into it.",
+              "Several counters and branches: free plans are usually one device. A second counter or branch is where the bill starts."
+            ]
+          },
+          {
+            "h": "When paying a small fee saves money",
+            "p": [
+              "One wrong total a day, one item sold below cost, or one day of billing stopped by a dropped internet connection can cost more than a month of a paid POS. Count what a register or free app already costs you in mistakes and lost time.",
+              "ZAP POS costs Rs 2,299 a month (billed yearly) for one shop and one counter, and Rs 5,199 a month per branch with as many counters as you need. See [our plans](/plans) and [what POS software costs in Pakistan](/pos-software-price-pakistan)."
+            ]
+          },
+          {
+            "h": "Try before you pay",
+            "p": [
+              "Every ZAP POS plan starts with a free trial and no card. [Download it](/download), switch the router off during the trial and make a bill, so you see offline billing yourself."
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "Is ZAP POS free?",
+            "a": "No, but every plan starts with a free trial and no card is required. After that, Dukaan is Rs 2,299 a month (billed yearly) for one shop and one counter."
+          },
+          {
+            "q": "Is a free POS enough for my shop?",
+            "a": "For a stall with a few items and no tax registration, maybe. If you need FBR invoices, several counters, stock you can trust or billing when the internet drops, check those before you rely on a free plan."
+          },
+          {
+            "q": "Can I try ZAP POS before I pay?",
+            "a": "Yes. Download it, use the free trial, and we help you set it up over WhatsApp."
+          },
+          {
+            "q": "What happens to my data if I stop paying?",
+            "a": "Your data stays on your own PC in the shop. Ask us before you stop, and we will tell you how to keep a copy."
+          }
+        ],
+        "ctaTitle": "Try ZAP POS free first",
+        "ctaText": "Start the free trial, no card needed. We help you set it up over WhatsApp.",
+        "related": [
+          "pos-software-price-pakistan",
+          "best-pos-software-pakistan",
+          "offline-pos-options-pakistan",
+          "pos-vs-register-excel",
+          "billing-software-pakistan",
+          "plans",
+          "download"
+        ],
+        "showVideo": true,
+        "faqTitle": "Quick answers",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Free POS milta hai, lekin aksar FBR, internet ke baghair billing, local support aur backup nahi hote. ZAP POS free nahi, lekin har plan free trial se shuru hota hai.",
+          "ur": "فری پی او ایس ملتا ہے، لیکن اکثر ایف بی آر، انٹرنیٹ کے بغیر بلنگ، مقامی سپورٹ اور بیک اپ نہیں ہوتے۔ زیپ پی او ایس فری نہیں، لیکن ہر پلان فری ٹرائل سے شروع ہوتا ہے۔"
+        }
       }
     ],
     "shortLabel": "Short answer",

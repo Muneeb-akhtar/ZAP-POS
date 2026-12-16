@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-16 (SEO: six pages, Amanat price fix)
+- New pages in `landing-content.json` (`pages.items`, built from the same templates as the earlier city/shop pages): city pages `/pos-software-sahiwal`, `/pos-software-rahim-yar-khan`, `/pos-software-gujrat`, `/pos-software-sheikhupura` (Punjab, PRA); shop page `/fast-food-pos` (takeaway, kitchen tickets, add-ons, riders, cash/card tax; only features the restaurant page already states); buyer's guide `/free-pos-software-pakistan` (what free plans usually leave out; ZAP POS is not free but every plan has a free trial).
+- Linked from the footer "POS by city" group, the Shop types page, and the `related` lists of the restaurant, price and best-POS pages.
+- Fix: Amanat POS prices are per location (one location per subscription, amanatpos.pk/pricing, read 16 Dec 2026), not per user; corrected on `pos-software-price-pakistan` (three places).
+- Build: home + 111 pages, sitemap 112 addresses, no broken internal links.
+
 ## 2026-12-16 (Day section: faster on phones)
 - On phones the Day window moves on every 4.2 s instead of 7 s, its little animations run about twice as fast, and each screen slides in from the side like a slide, so a new visitor who scrolls quickly still sees all five moments (owner request). Computer unchanged. Reduced motion: still nothing moves on its own. Files: `components/Day.jsx` (`FAST_DWELL`, `FAST_BEATS`, `pane()`), `styles.css` (900 px block + a reduced-motion guard).
 
