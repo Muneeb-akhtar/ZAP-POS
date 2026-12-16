@@ -2589,7 +2589,9 @@
           "multi-branch-pos",
           "best-pos-software-pakistan",
           "zap-pos-vs-oscar-pos",
-          "pos-software-price-pakistan"
+          "pos-software-price-pakistan",
+          "pos-setup-onboarding-support",
+          "pos-for-retail-chains-pakistan"
         ],
         "stepsTitle": "Which plan fits you: from a small shop to a big brand",
         "steps": [
@@ -8898,7 +8900,9 @@
           "pos-software-lahore",
           "plans",
           "how-it-works",
-          "pos-mobile-app"
+          "pos-mobile-app",
+          "pos-for-retail-chains-pakistan",
+          "owner-web-portal"
         ]
       },
       {
@@ -9001,7 +9005,8 @@
           "clothing-store-pos",
           "shoe-store-pos",
           "plans",
-          "how-it-works"
+          "how-it-works",
+          "pos-for-retail-chains-pakistan"
         ]
       },
       {
@@ -9877,7 +9882,8 @@
           "multi-counter-pos",
           "kitchen-order-ticket-kot",
           "restaurant-pos",
-          "pos-discount-control"
+          "pos-discount-control",
+          "pos-activity-log-staff-tracking"
         ]
       },
       {
@@ -10037,7 +10043,8 @@
           "daily-cash-closing-shop",
           "plans",
           "pos-buying-list-software",
-          "pos-api-for-other-software"
+          "pos-api-for-other-software",
+          "owner-web-portal"
         ],
         "updated": "2026-12-15"
       },
@@ -12724,6 +12731,532 @@
           "best-pos-software-pakistan"
         ],
         "showVideo": true
+      },
+      {
+        "slug": "owner-web-portal",
+        "menu": "Owner web portal",
+        "icon": "monitor",
+        "seoTitle": "Owner Web Portal for POS: See Every Branch on a Computer | ZAP POS",
+        "seoDescription": "Open zappos.pk/account in any browser to see every branch's sales today, each branch, your plan, invoices and payments. Same login as ZAP POS, no extra software.",
+        "kicker": "Owner web portal · any browser",
+        "title": "Every branch on your computer.",
+        "titleHighlight": "No extra software.",
+        "description": "The ZAP POS owner web portal is zappos.pk/account, opened in any browser. It shows every branch's sales today and each branch on its own, plus your plan, invoices and payments, with the same login you use in ZAP POS.",
+        "stats": [
+          {
+            "value": "Any browser",
+            "label": "Chrome, Edge, Safari"
+          },
+          {
+            "value": "Every branch",
+            "label": "on one screen"
+          },
+          {
+            "value": "Same login",
+            "label": "as ZAP POS"
+          },
+          {
+            "value": "Brand + Enterprise",
+            "label": "plans"
+          }
+        ],
+        "shortLabel": "Short answer",
+        "shortAnswer": "Yes. Sign in at zappos.pk/account in any browser on a computer or phone with your ZAP POS login. You see today's sales for every branch, each branch on its own, and your plan, invoices and payments. The portal is for watching your shops; billing happens on the shop's counters. It is part of the Brand and Enterprise plans.",
+        "urdu": {
+          "title": "Mukhtasar jawab",
+          "roman": "Haan. Computer ya phone ke browser mein zappos.pk/account kholein aur apne ZAP POS login se sign in karein. Har branch ki aaj ki sale, har branch alag se, aur apna plan, invoices aur payments nazar aate hain. Billing dukaan ke counter par hoti hai.",
+          "ur": "جی ہاں۔ کمپیوٹر یا فون کے براؤزر میں zappos.pk/account کھولیں اور اپنے زیپ پوس لاگ ان سے سائن ان کریں۔ ہر برانچ کی آج کی سیل، ہر برانچ الگ سے، اور اپنا پلان، انوائسز اور ادائیگیاں نظر آتی ہیں۔ بلنگ دکان کے کاؤنٹر پر ہوتی ہے۔"
+        },
+        "problemsTitle": "Why owners want it",
+        "problems": [
+          "You are at your desk and have to call each branch to ask how the day is going.",
+          "You want one screen for all branches, not a report from each manager.",
+          "You need to find an invoice or a payment record without asking ZAP.",
+          "You do not want to install another program on your computer."
+        ],
+        "solvedLine": "The web portal shows all of it in a browser tab.",
+        "featuresTitle": "What the portal shows",
+        "features": [
+          {
+            "icon": "chart",
+            "title": "Today's sales, every branch",
+            "text": "The day's sales for all your branches together, so you know how the day is going without calling anyone."
+          },
+          {
+            "icon": "server",
+            "title": "Each branch on its own",
+            "text": "Open one branch to see its own figures. Each branch is a separate shop with its own main PC."
+          },
+          {
+            "icon": "receipt",
+            "title": "Plan, invoices and payments",
+            "text": "See which plan you are on and until when, the invoices ZAP made for you and the payments recorded."
+          },
+          {
+            "icon": "lock",
+            "title": "Your own login",
+            "text": "You sign in with the same email and password you use in ZAP POS, and you see only your own branches."
+          },
+          {
+            "icon": "phone",
+            "title": "The same on your phone",
+            "text": "The same address opens on a phone and installs as the [owner app](/pos-mobile-app) on Android and iPhone."
+          },
+          {
+            "icon": "cloud",
+            "title": "Kept up to date by each branch",
+            "text": "Each branch's main PC sends its figures whenever it has internet, so the portal shows the latest figures it received."
+          }
+        ],
+        "stepsTitle": "Getting started",
+        "steps": [
+          {
+            "title": "Connect each branch once",
+            "text": "On the branch's main PC, open Settings, Sign-in and PINs, then ZAP cloud. Sign in with your ZAP account and type your licence key."
+          },
+          {
+            "title": "Open zappos.pk/account",
+            "text": "Use any browser on your computer or phone."
+          },
+          {
+            "title": "Sign in",
+            "text": "Use the same login as ZAP POS. Your branches show up after their first sync."
+          }
+        ],
+        "faqTitle": "Web portal questions",
+        "faq": [
+          {
+            "q": "Is the web portal a separate program?",
+            "a": "No. It is a page at zappos.pk/account that opens in your browser. There is nothing to install on the computer."
+          },
+          {
+            "q": "Can I bill a sale from the web portal?",
+            "a": "No. Bills are made on the shop's counters, which keep working without internet. The portal is for watching your branches and your account."
+          },
+          {
+            "q": "Which plans include the web portal?",
+            "a": "The Brand plan, priced per branch, and the Enterprise plan for 4 or more branches. See the [plans](/plans) page for prices."
+          },
+          {
+            "q": "Do I need internet in the shop for the portal to show sales?",
+            "a": "The counters bill without internet. A branch's main PC sends its figures when it has internet, so the portal shows what it last received."
+          },
+          {
+            "q": "Can my staff see the portal?",
+            "a": "Only someone who signs in with the owner's ZAP POS login sees your branches there. Cashiers and managers use their own PINs on the counters."
+          },
+          {
+            "q": "Is there an app for the phone as well?",
+            "a": "Yes. The same address installs as an owner app on Android and iPhone. See [the owner app](/pos-mobile-app)."
+          }
+        ],
+        "ctaTitle": "Want to see every branch from one screen?",
+        "ctaText": "Book a free demo and we will show you the web portal with branch figures.",
+        "related": [
+          "pos-mobile-app",
+          "multi-branch-pos",
+          "pos-sales-reports",
+          "plans",
+          "how-it-works",
+          "pos-for-retail-chains-pakistan"
+        ],
+        "updated": "2026-12-16"
+      },
+      {
+        "slug": "pos-activity-log-staff-tracking",
+        "menu": "Activity log",
+        "icon": "users",
+        "seoTitle": "POS Activity Log: Who Did What at the Counter | ZAP POS",
+        "seoDescription": "ZAP POS records who made every bill, discount, reprint and drawer opening, and each manager approval. Nothing is deleted, and the owner reads a daily control report.",
+        "kicker": "Activity log · staff accountability",
+        "title": "Know who did what.",
+        "titleHighlight": "At every counter.",
+        "description": "Every person logs in with their own PIN, so ZAP POS records who made each bill, discount, reprint, refund and drawer opening, and which manager approved what. Nothing is deleted, and the owner reads a daily control report with names.",
+        "stats": [
+          {
+            "value": "Own PIN",
+            "label": "for every person"
+          },
+          {
+            "value": "Every action",
+            "label": "has a name on it"
+          },
+          {
+            "value": "Nothing deleted",
+            "label": "voided, never removed"
+          },
+          {
+            "value": "Daily report",
+            "label": "for the owner"
+          }
+        ],
+        "shortLabel": "Short answer",
+        "shortAnswer": "ZAP POS keeps an activity record of who did what. Each person has their own 4-digit PIN, and every bill, discount, reprint, refund and no-sale drawer opening is saved with their name. Risky steps need a manager's PIN, and the approval is saved too. Bills and payments are voided or reversed, never deleted. ZAP POS does not send alerts: the owner reads the daily control report.",
+        "urdu": {
+          "title": "Mukhtasar jawab",
+          "roman": "ZAP POS har kaam ke saath naam likhta hai. Har banda apne PIN se login karta hai, aur har bill, discount, reprint, refund aur drawer kholna uske naam par save hota hai. Bara kaam manager ke PIN se hota hai. Bill delete nahi hote, sirf void ya reverse hote hain. Alert nahi aate, owner roz ki control report parhta hai.",
+          "ur": "زیپ پوس ہر کام کے ساتھ نام لکھتا ہے۔ ہر بندہ اپنے پن سے لاگ ان کرتا ہے، اور ہر بل، ڈسکاؤنٹ، ری پرنٹ، ری فنڈ اور دراز کھولنا اس کے نام پر محفوظ ہوتا ہے۔ بڑا کام مینیجر کے پن سے ہوتا ہے۔ بل ڈیلیٹ نہیں ہوتے، صرف کینسل یا ریورس ہوتے ہیں۔ الرٹ نہیں آتے، مالک روز کی کنٹرول رپورٹ پڑھتا ہے۔"
+        },
+        "problemsTitle": "Why shop owners need it",
+        "problems": [
+          "The day's cash does not match the sales and nobody knows why.",
+          "A discount was given and the cashier says the owner allowed it.",
+          "A bill disappeared from the register and nobody remembers it.",
+          "A staff member left and you cannot tell which of their actions to check."
+        ],
+        "solvedLine": "With a name on every action, these questions have an answer.",
+        "featuresTitle": "What gets recorded",
+        "features": [
+          {
+            "icon": "users",
+            "title": "A name on every action",
+            "text": "Each person logs in with their own PIN. Every bill, discount, reprint and drawer opening records who did it."
+          },
+          {
+            "icon": "lock",
+            "title": "Manager approvals, saved",
+            "text": "Refunds, discounts above the limit, cash pay-outs and big price changes need a manager's PIN. The approval is for one action, once, and it is saved with the manager's name."
+          },
+          {
+            "icon": "receipt",
+            "title": "Nothing is deleted",
+            "text": "Bills, payments and refunds are voided or reversed with a reason. The original stays on record with its number."
+          },
+          {
+            "icon": "chart",
+            "title": "Daily control report",
+            "text": "Each morning the owner sees voids, cancels, reprints, no-sale drawer openings, discounts, price changes, refunds and cash differences, with names."
+          },
+          {
+            "icon": "settings",
+            "title": "Switch a person off",
+            "text": "When a staff member leaves, switch their login off once. It stops on every counter, and their past actions stay under their name."
+          },
+          {
+            "icon": "server",
+            "title": "Checked by the main PC",
+            "text": "Manager and owner PINs are checked on the main PC and are never saved on a counter."
+          }
+        ],
+        "stepsTitle": "Setting it up",
+        "steps": [
+          {
+            "title": "Add your staff",
+            "text": "In Settings, Manage staff, add each person with their role: owner, manager, cashier or waiter."
+          },
+          {
+            "title": "Set your limits",
+            "text": "In Settings, Discounts, choose the largest discount a cashier may give alone. Anything more asks for a manager."
+          },
+          {
+            "title": "Read the report",
+            "text": "Open the daily control report each morning and check the names next to anything unusual."
+          }
+        ],
+        "faqTitle": "Activity log questions",
+        "faq": [
+          {
+            "q": "Does ZAP POS send me an alert when something looks wrong?",
+            "a": "No. It records everything with names and shows it in the daily control report. The owner reads the report; nothing is sent to your phone as an alert."
+          },
+          {
+            "q": "Can a cashier delete a bill?",
+            "a": "No. A bill can be voided or reversed with a reason, and it stays on record with its number. See [cashier roles and manager approvals](/cashier-roles-manager-approval)."
+          },
+          {
+            "q": "Does the log work when the internet is down?",
+            "a": "Yes. Billing and its records are kept on the shop's own PCs, so they do not need internet."
+          },
+          {
+            "q": "Who can see the activity?",
+            "a": "The owner sees the control report. Managers and cashiers see only what their role allows."
+          },
+          {
+            "q": "Does it include discounts?",
+            "a": "Yes. Discounts, price changes and the manager who approved a larger discount are recorded. See [discount control](/pos-discount-control)."
+          },
+          {
+            "q": "Which plans include manager approvals and the activity log?",
+            "a": "The Brand and Enterprise plans. See the [plans](/plans) page."
+          }
+        ],
+        "ctaTitle": "Want a name on every action in your shop?",
+        "ctaText": "Book a free demo and we will show you the control report.",
+        "related": [
+          "cashier-roles-manager-approval",
+          "pos-discount-control",
+          "daily-cash-closing-shop",
+          "pos-refund-return-credit-note",
+          "plans",
+          "multi-branch-pos"
+        ],
+        "updated": "2026-12-16"
+      },
+      {
+        "slug": "pos-for-retail-chains-pakistan",
+        "menu": "Retail chains",
+        "icon": "layers",
+        "seoTitle": "POS Software for Retail Chains in Pakistan: 4+ Branches | ZAP POS",
+        "seoDescription": "ZAP POS for clothing, shoe and retail chains in Pakistan: every branch bills offline, stock moves between branches, you watch all branches in one app. Enterprise from 4 branches.",
+        "kicker": "Retail chains · 4 or more branches",
+        "title": "Built for chains.",
+        "titleHighlight": "Each branch keeps billing.",
+        "description": "For clothing chains, shoe brands and retail groups, ZAP POS gives every branch its own main PC that keeps billing without internet, moves stock between branches, and shows all branches to the owner in one app. From 4 branches the Enterprise plan is priced on your branch count.",
+        "stats": [
+          {
+            "value": "4+",
+            "label": "branches on Enterprise"
+          },
+          {
+            "value": "Custom",
+            "label": "priced on your branches"
+          },
+          {
+            "value": "Offline",
+            "label": "every branch bills alone"
+          },
+          {
+            "value": "1 app",
+            "label": "for all branches"
+          }
+        ],
+        "shortLabel": "Short answer",
+        "shortAnswer": "ZAP POS runs a chain as separate shops: each branch has its own main PC and counters and keeps billing when its internet drops. The owner sees all branches in one app and on the web, and stock moves between branches with a record on both sides. Up to 3 branches use the Brand plan, priced per branch. From 4 branches the Enterprise plan is a custom price that adds a central warehouse, custom reports, on-site setup and training, priority support and a dedicated account manager.",
+        "urdu": {
+          "title": "Mukhtasar jawab",
+          "roman": "ZAP POS chain ko alag alag dukanon ki tarah chalata hai: har branch ka apna main PC hota hai aur internet band hone par bhi bill banta hai. Owner ek app mein saari branches dekhta hai. 3 branches tak Brand plan hai, 4 ya zyada par Enterprise ki custom qeemat hai.",
+          "ur": "زیپ پوس چین کو الگ الگ دکانوں کی طرح چلاتا ہے: ہر برانچ کا اپنا مین پی سی ہوتا ہے اور انٹرنیٹ بند ہونے پر بھی بل بنتا ہے۔ مالک ایک ایپ میں ساری برانچیں دیکھتا ہے۔ تین برانچوں تک برانڈ پلان ہے، چار یا زیادہ پر انٹرپرائز کی خاص قیمت ہے۔"
+        },
+        "problemsTitle": "What chains struggle with",
+        "problems": [
+          "One branch's internet problem stops its billing.",
+          "Stock sits in one branch while another has sold out.",
+          "The owner learns the day's numbers only from phone calls.",
+          "Every branch has its own way of working and nobody can compare them."
+        ],
+        "solvedLine": "A chain needs each branch to stand on its own and the owner to see them all.",
+        "featuresTitle": "What a chain gets",
+        "features": [
+          {
+            "icon": "wifiOff",
+            "title": "Each branch bills alone",
+            "text": "Every branch has its own main PC and counters on its own network. A branch's internet dropping never stops its billing."
+          },
+          {
+            "icon": "box",
+            "title": "Stock transfers between branches",
+            "text": "A branch sends stock to another branch, which counts it in. Both keep a record, and any shortfall is recorded, never hidden. See [branch stock transfer](/branch-stock-transfer)."
+          },
+          {
+            "icon": "phone",
+            "title": "All branches in one app",
+            "text": "The [owner app](/pos-mobile-app) and the [web portal](/owner-web-portal) show every branch's sales, bills, cash and stock."
+          },
+          {
+            "icon": "users",
+            "title": "Staff roles and approvals",
+            "text": "Owner, manager, cashier and waiter roles with manager PINs for risky steps. See the [activity log](/pos-activity-log-staff-tracking)."
+          },
+          {
+            "icon": "layers",
+            "title": "Central warehouse and custom reports",
+            "text": "On the Enterprise plan, a central warehouse and custom reports are built for your chain. They are set up for you, not a standard screen in the app."
+          },
+          {
+            "icon": "call",
+            "title": "People who set it up with you",
+            "text": "Enterprise includes on-site setup and training, priority support and a dedicated account manager."
+          }
+        ],
+        "stepsTitle": "How a chain starts",
+        "steps": [
+          {
+            "title": "Tell us your branches",
+            "text": "Message us on WhatsApp with how many branches you have and what you sell."
+          },
+          {
+            "title": "Get a quote",
+            "text": "From 4 branches the price is custom, based on your actual branch count. Up to 3 branches use the Brand plan, priced per branch."
+          },
+          {
+            "title": "Start with one branch",
+            "text": "Each branch has its own main PC, so you can start with one branch and add the others one at a time."
+          }
+        ],
+        "faqTitle": "Chain questions",
+        "faq": [
+          {
+            "q": "How many branches can ZAP POS handle?",
+            "a": "Each branch is its own shop with its own main PC, so a chain grows one branch at a time. Chains of 4 or more branches use the Enterprise plan, priced on the branch count."
+          },
+          {
+            "q": "What if a branch loses internet?",
+            "a": "It keeps billing. The counters bill on the branch's own network and the main PC sends its figures when the internet returns."
+          },
+          {
+            "q": "Can I see all branches in one place?",
+            "a": "Yes, in the owner app and the web portal at zappos.pk/account."
+          },
+          {
+            "q": "Is there a central warehouse?",
+            "a": "On Enterprise, a central warehouse is built for your chain. It is set up for you, not a standard screen in the app."
+          },
+          {
+            "q": "Can stock move between branches?",
+            "a": "Yes. One branch sends it and the other counts it in, and both keep a record."
+          },
+          {
+            "q": "What does Enterprise cost?",
+            "a": "It is a custom price based on your branch count. Up to 3 branches use the Brand plan; see the [plans](/plans) page."
+          }
+        ],
+        "ctaTitle": "Running 4 or more branches?",
+        "ctaText": "Message us on WhatsApp for a custom quote and a demo.",
+        "related": [
+          "multi-branch-pos",
+          "branch-stock-transfer",
+          "pos-mobile-app",
+          "owner-web-portal",
+          "plans",
+          "clothing-store-pos",
+          "shoe-store-pos",
+          "pos-setup-onboarding-support"
+        ],
+        "updated": "2026-12-16"
+      },
+      {
+        "slug": "pos-setup-onboarding-support",
+        "menu": "Setup and support",
+        "icon": "call",
+        "seoTitle": "POS Setup and Support in Pakistan: What You Get | ZAP POS",
+        "seoDescription": "How ZAP POS is set up on your main PC and counters, how to get help on WhatsApp or from inside the app, and what support each plan includes.",
+        "kicker": "Setup · onboarding · support",
+        "title": "Set up in an afternoon.",
+        "titleHighlight": "Help when you need it.",
+        "description": "ZAP POS installs on the shop's main PC, you add your products, pair your counters and start billing. Help comes by WhatsApp and from inside the app, and the Brand and Enterprise plans add dedicated onboarding and support.",
+        "stats": [
+          {
+            "value": "4 steps",
+            "label": "install to first bill"
+          },
+          {
+            "value": "WhatsApp",
+            "label": "Brand and Enterprise"
+          },
+          {
+            "value": "In the app",
+            "label": "send diagnostics"
+          },
+          {
+            "value": "On-site",
+            "label": "on Enterprise"
+          }
+        ],
+        "shortLabel": "Short answer",
+        "shortAnswer": "You install ZAP POS on the main PC, add your products (you can import a list saved from Excel as CSV), pair your counters and start billing. If something goes wrong, the app has a Support screen with a Send diagnostics button, and Brand and Enterprise customers get WhatsApp support. Brand adds dedicated support and onboarding, and Enterprise adds on-site setup and training, priority support and an account manager.",
+        "urdu": {
+          "title": "Mukhtasar jawab",
+          "roman": "ZAP POS main PC par install hota hai, phir products add karte hain (Excel se CSV bana kar import bhi ho sakta hai), counters pair karte hain aur billing shuru. Masla ho to app mein Support screen aur Send diagnostics ka button hai. Brand aur Enterprise ko WhatsApp support milta hai.",
+          "ur": "زیپ پوس مین پی سی پر انسٹال ہوتا ہے، پھر پروڈکٹس شامل کرتے ہیں (ایکسل سے سی ایس وی بنا کر امپورٹ بھی ہو سکتا ہے)، کاؤنٹرز پئیر کرتے ہیں اور بلنگ شروع۔ مسئلہ ہو تو ایپ میں سپورٹ اسکرین اور سینڈ ڈائگنوسٹکس کا بٹن ہے۔ برانڈ اور انٹرپرائز کو واٹس ایپ سپورٹ ملتی ہے۔"
+        },
+        "problemsTitle": "What owners worry about",
+        "problems": [
+          "Will my staff manage to use it on day one?",
+          "What if something breaks and nobody answers?",
+          "Do I need an IT person to install it?",
+          "How do I move my product list in?"
+        ],
+        "solvedLine": "Setup is short, and help is a message away.",
+        "featuresTitle": "What setup and support look like",
+        "features": [
+          {
+            "icon": "windows",
+            "title": "One installer for Windows",
+            "text": "ZAP POS is a single program for Windows PCs. The same program sets up the main PC and the counters."
+          },
+          {
+            "icon": "box",
+            "title": "Bring your product list",
+            "text": "Save your list from Excel as a CSV file and import it, instead of typing every item."
+          },
+          {
+            "icon": "printer",
+            "title": "Printers and scanners",
+            "text": "Connect your receipt printer and barcode scanner. See [POS hardware](/pos-hardware)."
+          },
+          {
+            "icon": "whatsapp",
+            "title": "WhatsApp support",
+            "text": "Brand and Enterprise customers get WhatsApp support. You can also message us from the website."
+          },
+          {
+            "icon": "settings",
+            "title": "Help inside the app",
+            "text": "The app's Support screen has a Send diagnostics button, which sends us what we need to find the problem."
+          },
+          {
+            "icon": "users",
+            "title": "Dedicated onboarding",
+            "text": "Brand includes dedicated support and onboarding. Enterprise includes on-site setup and training, priority support and a dedicated account manager."
+          }
+        ],
+        "stepsTitle": "From install to first bill",
+        "steps": [
+          {
+            "title": "Install on the main PC",
+            "text": "Run ZAP POS on the PC that will be the shop's server, and type your licence key."
+          },
+          {
+            "title": "Add your products",
+            "text": "Type them, scan them or import your list."
+          },
+          {
+            "title": "Pair your counters",
+            "text": "Each counter PC pairs with the main PC on the shop network."
+          },
+          {
+            "title": "Start billing",
+            "text": "Take the first bill and print the receipt. The [how it works](/how-it-works) page shows each step."
+          }
+        ],
+        "faqTitle": "Setup and support questions",
+        "faq": [
+          {
+            "q": "Do I need an IT person to install ZAP POS?",
+            "a": "No. It installs like a normal Windows program and guides you through setup. You need a Windows PC for the shop and your licence key."
+          },
+          {
+            "q": "How do I get help?",
+            "a": "Message us on WhatsApp from the website. Inside the app, the Support screen has a Send diagnostics button."
+          },
+          {
+            "q": "Which plans include WhatsApp support?",
+            "a": "The Brand and Enterprise plans. See the [plans](/plans) page for what each includes."
+          },
+          {
+            "q": "Is there on-site training?",
+            "a": "On the Enterprise plan, yes: on-site setup and training is part of it. The Brand plan includes dedicated support and onboarding. See the [plans](/plans) page for what each plan lists."
+          },
+          {
+            "q": "Can I try it first?",
+            "a": "Yes. Every plan has a free trial, no card required. See [download](/download)."
+          },
+          {
+            "q": "Can I move my product list from Excel?",
+            "a": "Yes. Save the list from Excel as a CSV file and import it."
+          }
+        ],
+        "ctaTitle": "Want help setting up your shop?",
+        "ctaText": "Message us on WhatsApp and we will plan your setup with you.",
+        "related": [
+          "how-it-works",
+          "download",
+          "plans",
+          "pos-hardware",
+          "shop-type-setup-pos",
+          "pos-for-retail-chains-pakistan"
+        ],
+        "updated": "2026-12-16"
       }
     ],
     "shortLabel": "Short answer",

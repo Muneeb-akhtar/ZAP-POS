@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-16 (four new feature pages)
+- New extra pages for plan features that had none: `/owner-web-portal` (zappos.pk/account in a browser), `/pos-activity-log-staff-tracking` (who did what, daily control report; says plainly there are no alerts), `/pos-for-retail-chains-pakistan` (4+ branches, Enterprise; central warehouse and custom reports are built per customer), `/pos-setup-onboarding-support` (install steps, WhatsApp and in-app Support, what each plan lists). Only claims already on our own pages and plan cards; no response times, no invented process. Related lists of `pos-mobile-app`, `multi-branch-pos`, `cashier-roles-manager-approval`, `plans`, `branch-stock-transfer` link to them. File: `landing-content.json` (`pages.items`). Sitemap now 100 addresses.
+
 ## 2026-12-16 (Mint price fix)
 - Fixed a mistake in the new-price change: Mint POS's own price in the "best POS software" table and the pricing-guide price band was wrongly changed to Rs 2,299; both are back to Mint's Rs 2,499 (yearly) / Rs 3,499 (monthly). Only ZAP prices change when ZAP prices change. File: `landing-content.json`.
 
