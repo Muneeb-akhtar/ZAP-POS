@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-16 (reviews: Google look, phone slider)
+- Reviews section reworked after Hulm's (owner request): Google "G" pill above the heading with the rating, small G on each avatar, blue tick by each name, green shop tag (`reviews[].tag`: Cafe chain, Cafe, Pharmacy, taken from the reviews' own words; Sohaib Awan none), review in quotes, card footer "Google Review" + "Verified customer", score card "From {n} Google reviews". New JSON fields `reviewsSection.badge`, `sourceLabel`, `verifiedLabel`; `kicker` and `reviews[].business` dropped. Published content updated the same way in Supabase so the tags show live.
+- Phones: the reviews slide (swipe row with scroll-snap, dots, auto-advance every 4.5 s while on screen, stops on touch).
+- Files: `components/Reviews.jsx`, `styles.css` (`.rv-*`, dark twins, 900 px / small-screen rules), `content/landing-content.json`, `admin/sections.js`.
+
 ## 2026-12-16 (day section faster on desktop)
 - "A day at your counter" now moves to the next moment every 5 s on desktop (was 7 s); its in-window steps run at 0.7x speed so each moment still finishes (`components/Day.jsx`: `DWELL`, `DESK_BEATS`).
 

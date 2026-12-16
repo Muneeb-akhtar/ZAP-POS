@@ -763,34 +763,35 @@
     ]
   },
   "reviewsSection": {
-    "kicker": "Reviews",
+    "badge": "Google Customer Reviews",
     "title": "Notes from",
     "titleHighlight": "the counter.",
     "rating": "5.0",
-    "countLabel": "Based on {n} customer reviews",
+    "countLabel": "From {n} Google reviews",
     "googleLabel": "See us on Google",
-    "googleUrl": "https://maps.google.com/?cid=7831547452859924468"
+    "googleUrl": "https://maps.google.com/?cid=7831547452859924468",
+    "sourceLabel": "Google Review",
+    "verifiedLabel": "Verified customer"
   },
   "reviews": [
     {
       "name": "Quick ADD",
       "text": "Being able to check live sales across all my cafe branches right from my phone is a massive plus with Zappos. Setting up menu items, tracking daily stock, and training new cashiers takes almost no time. Great interface and genuinely patient customer support whenever I have a question ✨",
-      "business": "Google review"
+      "tag": "Cafe chain"
     },
     {
       "name": "Hira Akhtar",
       "text": "Managing multiple cafe locations used to be stressful until we switched to Zappos. It’s clean, dependable, and keeps our counter lines moving fast during peak hours. Whenever a question comes up, their support team is right there super responsive and always patient while walking me through things ☺️",
-      "business": "Google review"
+      "tag": "Cafe"
     },
     {
       "name": "Muneeb Khan",
       "text": "Great software for billing and pharmacy ✅",
-      "business": "Google review"
+      "tag": "Pharmacy"
     },
     {
       "name": "Sohaib Awan",
-      "text": "Good software",
-      "business": "Google review"
+      "text": "Good software"
     }
   ],
   "faq": {
