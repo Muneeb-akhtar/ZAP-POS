@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-17 (video markup only where the video is)
+- Structured-data check of the built pages: every JSON-LD block parses, every FAQ question is visible on its page, review markup only on the home page, home `offers` = Rs 2,499 / Rs 5,499. Found: the demo `VideoObject` was on all 116 pages but the video shows only on the home page and the 18 pages with `showVideo`. `scripts/prerender.mjs` now drops it from the other inner pages (19 pages keep it).
+
 ## 2026-12-17 (second SEO audit: fixes)
 - Home H1 read "…in Pakistanfor retail shops,pharmacies…" in the page text (rows are separate spans with no space): `Hero.jsx` now puts a real space after each row.
 - Every city and shop-type page now links to `/plans` (added to `related` where missing).
