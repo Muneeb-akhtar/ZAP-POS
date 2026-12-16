@@ -766,8 +766,10 @@
     "kicker": "Reviews",
     "title": "Notes from",
     "titleHighlight": "the counter.",
-    "note": "real shops, real counters, taking their business to the next level",
-    "rating": "5.0"
+    "rating": "5.0",
+    "countLabel": "Based on {n} customer reviews",
+    "googleLabel": "See us on Google",
+    "googleUrl": "https://maps.google.com/?cid=7831547452859924468"
   },
   "reviews": [
     {

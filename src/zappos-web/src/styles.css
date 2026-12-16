@@ -928,7 +928,24 @@ h2 .hl { display: block; }
 .barcode { display: block; width: 100%; height: 38px; fill: #111827; }
 .rp-thanks { display: block; text-align: center; font-size: 10px; letter-spacing: .1em; color: #64748b; margin-top: 8px; }
 .rp-cta { margin-top: 26px; }
-.stamp { position: absolute; z-index: 2; top: 10px; right: -22px; transform: rotate(14deg); font-family: var(--font-head); font-size: 15px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--brand-700); border: 3px solid var(--brand-700); border-radius: 10px; padding: 6px 12px; background: rgba(239,248,255,.6); box-shadow: inset 0 0 0 2px rgba(255,255,255,.7); opacity: .92; animation: stampIn .5s .3s cubic-bezier(.3,1.6,.5,1) backwards; }
+/* Each receipt prints out of a small thermal printer: Pricing.jsx adds .armed (paper inside) then .print (feed out) */
+.rp-printer { position: relative; z-index: 3; height: 44px; margin: 0 -14px -8px; border-radius: 16px 16px 10px 10px; background: linear-gradient(180deg, #2a3442, #121821); box-shadow: 0 14px 24px -14px rgba(15,23,42,.6), inset 0 1px 0 rgba(255,255,255,.1); }
+.rp-brand { position: absolute; left: 16px; top: 9px; font-family: var(--font-mono); font-size: 10px; font-weight: 700; letter-spacing: .18em; color: #64748b; }
+.rp-led { position: absolute; right: 18px; top: 12px; width: 7px; height: 7px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 6px #22c55e; }
+.rp-slot { position: absolute; left: 12px; right: 12px; bottom: 8px; height: 6px; border-radius: 4px; background: #05080d; box-shadow: inset 0 2px 3px rgba(0,0,0,.8); }
+.rp-feed { position: relative; display: flex; flex-direction: column; flex: 1; clip-path: inset(0 -80px -80px -80px); }
+.rplan .rp-feed .paper { flex: 1; }
+.rplans.armed .rp-feed .paper, .rplans.armed .rp-feed .stamp, .rplans.armed .rp-cta { visibility: hidden; }
+.rplans.armed .rp-feed .paper { transform: translateY(-100%); visibility: visible; }
+.rplans.print .rp-feed .paper { animation: rpFeed 1.6s cubic-bezier(.35,.05,.25,1) var(--d) both; }
+.rplans.print .rp-led { animation: rpLed .18s steps(2) var(--d) 9; }
+.rplans.print .rp-feed .stamp { animation: rpStamp .45s cubic-bezier(.3,1.6,.5,1) calc(var(--d) + 1.6s) both; }
+.rplans.print .rp-cta { animation: rpUp .5s ease calc(var(--d) + 1.4s) both; }
+@keyframes rpFeed { 0% { transform: translateY(-100%); } 70% { transform: translateY(-6%); } 100% { transform: none; } }
+@keyframes rpLed { 50% { background: #f59e0b; box-shadow: 0 0 8px #f59e0b; } }
+@keyframes rpStamp { from { opacity: 0; transform: rotate(14deg) scale(2); } to { opacity: 1; transform: rotate(14deg); } }
+@keyframes rpUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.stamp { position: absolute; z-index: 2; top: 22px; right: -22px; transform: rotate(14deg); font-family: var(--font-head); font-size: 15px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--brand-700); border: 3px solid var(--brand-700); border-radius: 10px; padding: 6px 12px; background: rgba(239,248,255,.6); box-shadow: inset 0 0 0 2px rgba(255,255,255,.7); opacity: .92; animation: stampIn .5s .3s cubic-bezier(.3,1.6,.5,1) backwards; }
 @keyframes stampIn { from { transform: rotate(14deg) scale(2.2); opacity: 0; } }
 
 .compare-wrap { max-width: 1080px; margin: 64px auto 0; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
@@ -952,9 +969,21 @@ h2 .hl { display: block; }
 /* ---------- Reviews: sticky notes ---------- */
 .reviews-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 30px; margin-bottom: 48px; }
 .reviews-head h2 { margin-top: 20px; }
-.rating-stamp { width: 124px; height: 124px; border-radius: 50%; border: 2.5px dashed var(--brand-500); display: grid; place-content: center; justify-items: center; gap: 4px; transform: rotate(-10deg); color: var(--brand-600); flex-shrink: 0; }
-.rating-stamp b { font-family: var(--font-head); font-size: 40px; line-height: 1; color: var(--ink); }
-.cork { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; padding: 64px 52px; border-radius: 32px; background: #f3f6fa; background-image: radial-gradient(#d5deea 1.2px, transparent 1.2px); background-size: 20px 20px; border: 1px solid var(--line); }
+/* Reviews as Google-style cards (Reviews.jsx); avatar colours by position a0–a5 */
+.rv-score { display: flex; align-items: center; gap: 16px; padding: 14px 18px; border-radius: 20px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-sm); }
+.rv-score > b { font-family: var(--font-head); font-size: 44px; line-height: 1; color: var(--ink); letter-spacing: -.03em; }
+.rv-score > div { display: grid; gap: 4px; }
+.rv-score small { font-size: 13px; color: var(--muted); }
+.rv-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; align-items: start; }
+.rv-col { display: grid; gap: 22px; align-content: start; }
+.rv-card { margin: 0; padding: 22px 22px 24px; display: grid; gap: 12px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 1px 2px rgba(15,23,42,.05), 0 12px 28px -18px rgba(15,23,42,.25); }
+.rv-card figcaption { display: flex; align-items: center; gap: 12px; }
+.rv-card figcaption > span:last-child { display: grid; gap: 1px; }
+.rv-card figcaption b { font-size: 15px; color: var(--ink); }
+.rv-card figcaption small { font-size: 12.5px; color: var(--muted); }
+.rv-av { flex: none; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; color: #fff; font-size: 14px; font-weight: 700; background: var(--av, #0b84f0); }
+.rv-card.a0 { --av: #0b84f0; } .rv-card.a1 { --av: #7c3aed; } .rv-card.a2 { --av: #16a34a; } .rv-card.a3 { --av: #ea580c; } .rv-card.a4 { --av: #db2777; } .rv-card.a5 { --av: #0d9488; }
+.rv-card blockquote { margin: 0; font-size: 15.5px; line-height: 1.65; color: var(--text); }
 .note { position: relative; padding: 34px 26px 24px; min-height: 250px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 18px 30px -18px rgba(15,23,42,.45), 0 2px 0 rgba(0,0,0,.04); transition: transform .25s; }
 .note:hover { transform: rotate(0) scale(1.03) !important; z-index: 1; }
 .note.yellow { background: #fff3b0; }
@@ -968,7 +997,6 @@ h2 .hl { display: block; }
 .note figcaption { display: grid; border-top: 1px dashed rgba(15,23,42,.18); padding-top: 10px; }
 .note figcaption b { color: var(--on-paper); font-size: 14px; }
 .note figcaption small { font-size: 12px; color: #475569; }
-.cork-note { display: flex; justify-content: center; margin-top: 18px; font-size: 22px; transform: rotate(-1deg); }
 
 /* ---------- FAQ as WhatsApp chat ---------- */
 .faq-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 64px; align-items: center; }
@@ -1320,9 +1348,11 @@ h2 .hl { display: block; }
   .cmp-cell.featured { background: transparent; }
   .cmp-group { padding-left: 18px; }
 
-  .cork { grid-template-columns: 1fr; padding: 48px 24px; gap: 34px; }
   .n1 { transform: rotate(1.8deg); }
-  .reviews-head { align-items: center; }
+  .reviews-head { flex-direction: column; align-items: flex-start; }
+  .rv-grid { grid-template-columns: 1fr; gap: 16px; }
+  .rv-col { gap: 16px; }
+  .rv-score { flex-wrap: wrap; }
 }
 
 @media (max-width: 720px) {
@@ -1490,6 +1520,8 @@ h2 .hl { display: block; }
   .sticker:hover svg { transform: scale(1.2); }
 
   /* Pricing receipts: lift, straighten, barcode gets scanned */
+  .rv-card { transition: transform .3s cubic-bezier(.2,.8,.2,1), box-shadow .3s; }
+  .rv-card:hover { transform: translateY(-4px); box-shadow: 0 2px 4px rgba(15,23,42,.06), 0 22px 40px -20px rgba(15,23,42,.35); }
   .rplan { transition: transform .4s cubic-bezier(.2,.8,.2,1); }
   .rplan:hover { transform: translateY(-10px) scale(1.035); z-index: 2; }
   .rplan .paper { transition: filter .4s; }
@@ -1513,8 +1545,6 @@ h2 .hl { display: block; }
   .note:hover { box-shadow: 0 30px 40px -20px rgba(15,23,42,.5); }
   .note:hover .tape { animation: flutter .6s ease; }
   @keyframes flutter { 30% { transform: rotate(-9deg) translateY(-2px); } 60% { transform: rotate(-1deg); } }
-  .rating-stamp { transition: transform .5s cubic-bezier(.3,1.6,.5,1); }
-  .rating-stamp:hover { transform: rotate(350deg) scale(1.06); }
 
   /* WhatsApp FAQ */
   .chat-chips button:hover:not(:disabled) { box-shadow: 0 6px 14px -8px rgba(11,132,240,.6); }
@@ -1609,12 +1639,10 @@ h2 .hl { display: block; }
 :root[data-theme="dark"] .cmp-cell .no { color: #33415c; }
 
 /* Reviews: notes pinned to a dark board */
-:root[data-theme="dark"] .cork { background-color: #0b1324; background-image: radial-gradient(#1a2640 1.2px, transparent 1.2px); border-color: var(--line); }
 :root[data-theme="dark"] .note { box-shadow: 0 24px 40px -18px rgba(0,0,0,.85); }
 :root[data-theme="dark"] .note.yellow { background: #f4e7a1; }
 :root[data-theme="dark"] .note.blue { background: #cfe2f8; }
 :root[data-theme="dark"] .note.mint { background: #cdeedb; }
-:root[data-theme="dark"] .rating-stamp { border-color: var(--brand-400); }
 
 /* FAQ: WhatsApp's own dark look */
 :root[data-theme="dark"] .chat { box-shadow: 0 0 0 1px rgba(255,255,255,.06), var(--shadow-lg); }
