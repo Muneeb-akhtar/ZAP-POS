@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-16 (plans printer rolled back, review cards aligned)
+- Plans: the printer and print-out animation are removed at the owner's request; the receipts are back as before (`components/Pricing.jsx`, printer rules removed from `styles.css`).
+- Reviews: the three columns now end on one line (`.rv-col` is a flex column and its last card stretches; `.rv-card` keeps its content at the top).
+
 ## 2026-12-16 (plans print out, Google-style reviews)
 - Plans: each receipt now hangs under a small black thermal printer and prints out of it when the plans first scroll into view (one after another, printer light blinks, "Most picked" stamp lands, buttons fade in). Receipt content unchanged. Without JS or with reduced motion the receipts are simply there. Files: `components/Pricing.jsx` (`rp-printer`, `rp-feed`, IntersectionObserver), `styles.css` (printer and feed rules after `.rp-cta`; stamp moved down 12 px).
 - Reviews: sticky notes on a cork board replaced by Google-style cards (initials avatar, name, source, stars, review text) packed in three columns, and a score card with "Based on {n} customer reviews" and a "See us on Google" button to the Business Profile (`reviewsSection.countLabel`, `googleLabel`, `googleUrl`; `note` removed). Click tracked as `reviews-google` (`admin/Analytics.jsx`). Old `.cork`, `.cork-note`, `.rating-stamp` CSS removed (`.note` stays for the extra pages).

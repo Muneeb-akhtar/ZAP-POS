@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useState } from 'react'
 import Icon from './Icons.jsx'
 import { Kicker, Barcode, Scribble, formatRs } from './Bits.jsx'
 
@@ -17,14 +17,12 @@ const bestSaving = (plans) => Math.max(0, ...plans
   .filter((p) => p.monthly && p.annual)
   .map((p) => Math.round((1 - p.annual / (p.monthly * 12)) * 100)))
 
-function ReceiptPlan({ p, annual, links, i }) {
+function ReceiptPlan({ p, annual, links }) {
   const amount = perMonth(p, annual)
   return (
-    <div className={`rplan ${p.featured ? 'featured' : ''}`} style={{ '--d': `${i * 0.35}s` }}>
-      <div className="rp-printer" aria-hidden="true"><span className="rp-brand">ZAP POS</span><span className="rp-led" /><span className="rp-slot" /></div>
-      <div className="rp-feed">
+    <div className={`rplan ${p.featured ? 'featured' : ''}`}>
       {p.featured && <span className="stamp">{p.tag}</span>}
-      <div className="paper zz">
+      <div className="paper zz zz-top">
         <div className="rp-head">
           <span className="rp-logo"><Icon name="zap" size={14} fill /></span>
           <b>ZAP POS</b>
@@ -48,7 +46,6 @@ function ReceiptPlan({ p, annual, links, i }) {
         <div className="scan"><Barcode seed={p.name} /><span className="laser" aria-hidden="true" /></div>
         <small className="rp-thanks">*** THANK YOU, COME AGAIN ***</small>
       </div>
-      </div>
       <a href={links.demo} data-track="demo" data-plan={p.name} className={`btn ${p.featured ? 'btn-primary' : 'btn-outline'} btn-block rp-cta`}>{p.cta} <Icon name="arrow" size={15} /></a>
     </div>
   )
@@ -57,19 +54,6 @@ function ReceiptPlan({ p, annual, links, i }) {
 export default function Pricing({ data, links }) {
   const [annual, setAnnual] = useState(true) // yearly shown first (owner request, 25 Nov 2026)
   const [open, setOpen] = useState(false)
-  // The receipts print out of their printers when the plans come into view: 'armed' hides the paper inside the printer
-  // (only once JS runs, so the page without JS still shows the plans), 'print' feeds it out. Reduced motion: no print.
-  const plansRef = useRef(null)
-  const [print, setPrint] = useState('')
-  useEffect(() => {
-    const el = plansRef.current
-    if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined
-    if (el.getBoundingClientRect().top < innerHeight * 0.75) return undefined
-    setPrint('armed')
-    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setPrint('print'); io.disconnect() } }, { threshold: 0.25 })
-    io.observe(el)
-    return () => io.disconnect()
-  }, [])
   const cell = (v) =>
     v === true ? <Icon name="check" size={16} className="yes" /> :
     v === false ? <Icon name="minus" size={16} className="no" /> : <span>{v}</span>
@@ -90,8 +74,8 @@ export default function Pricing({ data, links }) {
           </div>
         </div>
 
-        <div className={`rplans ${print}`} ref={plansRef}>
-          {data.plans.map((p, i) => <ReceiptPlan key={p.id} p={p} i={i} annual={annual} links={links} />)}
+        <div className="rplans">
+          {data.plans.map((p) => <ReceiptPlan key={p.id} p={p} annual={annual} links={links} />)}
         </div>
 
         <div className={`compare-wrap ${open ? 'open' : ''}`}>

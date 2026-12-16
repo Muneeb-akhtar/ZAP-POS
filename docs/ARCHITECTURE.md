@@ -74,8 +74,8 @@ Rendered by `App.jsx` in this order (plus `WhatsAppFloat.jsx`, the round WhatsAp
 | 6 | `Counters` | Counters.jsx | `counters` | `#counters` | Live multi-counter demo |
 | 7 | `Hardware` | Sections.jsx | `hardware` | n/a | Hardware stickers |
 | 7b | `Why` | Why.jsx | `why` | `#why` | Why ZAP POS: reasons list + a laptop and phone on a round hub with six coloured feature badges on a ring (badges light up in turn while on screen; class `w0`–`w5` sets each badge's colour, not `n0`… which the sticky notes use) |
-| 8 | `Pricing` | Pricing.jsx | `pricing` | `#pricing` | Pricing as receipts, each under a small thermal printer (`.rp-printer`); when the plans first come into view the receipts feed out one after another (`.rplans.armed` → `.print`, LED blinks, stamp lands, buttons fade in); skipped if the plans are already on screen at load or with reduced motion |
-| 9 | `Reviews` | Reviews.jsx | `reviewsSection`, `reviews` | `#reviews` | Reviews: Google-style cards (`.rv-*`; initials avatar coloured by position a0–a5, stars, the review word for word; three columns filled shortest-first so cards pack without gaps) and a score card (`rating`, `countLabel` with {n} = number of reviews, `googleUrl`/`googleLabel` button to the Google Business Profile, tracked as `reviews-google`) |
+| 8 | `Pricing` | Pricing.jsx | `pricing` | `#pricing` | Pricing as receipts |
+| 9 | `Reviews` | Reviews.jsx | `reviewsSection`, `reviews` | `#reviews` | Reviews: Google-style cards (`.rv-*`; initials avatar coloured by position a0–a5, stars, the review word for word; three columns filled shortest-first; the last card in each column stretches so all columns end on one line) and a score card (`rating`, `countLabel` with {n} = number of reviews, `googleUrl`/`googleLabel` button to the Google Business Profile, tracked as `reviews-google`) |
 | 10 | `Faq` | Faq.jsx | `faq`, `brand`, `links` | `#faq` | FAQ as WhatsApp chat |
 | 11 | `FinalCta` | Sections.jsx | `finalCta`, `links`, `brand` | n/a | Final CTA (night) |
 | 12 | `Footer` | Sections.jsx | `brand`, `footer`, `links` | `#contact` | Footer |
