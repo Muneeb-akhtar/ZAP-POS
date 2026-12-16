@@ -12,6 +12,7 @@ export const SECTIONS = [
   { id: 'counters', label: 'Counter demo', icon: 'monitor', keys: ['counters'], hint: 'The interactive "Sell one" demo with three counters.' },
   { id: 'ownerApp', label: 'Owner app', icon: 'phone', keys: ['ownerApp'], hint: 'The "Every branch, in your pocket" section: text on the left and the owner app\'s Home screen on a phone. All figures on the phone are example data (they are not real sales); change them here if you like. The button opens the owner app (Links → Portal login link).' },
   { id: 'hardware', label: 'Hardware', icon: 'printer', keys: ['hardware'], hint: 'The hardware stickers.' },
+  { id: 'why', label: 'Why ZAP POS', icon: 'check', keys: ['why'], hint: 'The "Why shops pick ZAP POS" section above the plans: a list of reasons on the left and six feature badges around the billing screen on the right. Keep every point true.' },
   { id: 'pricing', label: 'Pricing', icon: 'card', keys: ['pricing'], hint: 'Plans printed as receipts, prices and the comparison table. Prices are in PKR.' },
   { id: 'reviews', label: 'Reviews', icon: 'star', keys: ['reviewsSection', 'reviews'], hint: 'Only use real customer reviews. Remove all reviews to hide the section.' },
   { id: 'faq', label: 'FAQ', icon: 'whatsapp', keys: ['faq'], hint: 'Questions shown in the WhatsApp-style chat.' },
@@ -99,6 +100,9 @@ const LABELS = {
   ctaNote: 'Small line next to the button',
   week: 'Last 7 days (bar heights, 0 to 100; the last one is today)',
   sampleNote: 'Small note under the demo window',
+  listTitle: 'Title above the list',
+  nodes: 'Badges around the screen (6)',
+  imageAlt: 'Screen picture description (for screen readers)',
 }
 
 // Extra help under specific fields.

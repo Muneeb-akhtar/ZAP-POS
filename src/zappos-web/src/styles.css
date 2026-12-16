@@ -809,6 +809,90 @@ h2 .hl { display: block; }
 .hw-note { position: absolute; right: 10px; bottom: -6px; }
 .scribble.left.hw-note .arrow { transform: scaleY(-1) rotate(8deg) translateY(4px); }
 
+/* ---------- Why ZAP POS ----------
+   Reasons on the left; the real billing screen with six feature badges on a dashed ring on the right.
+   Theme tokens only, so light and dark both work. Hover lift is in the hover block at the end. */
+.why { padding: 120px 0 110px; }
+.why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+.why-copy h2 { margin: 18px 0 14px; }
+.why-lead { font-size: 17px; max-width: 520px; }
+.why-card { margin-top: 28px; padding: 26px 28px; border-radius: 24px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-sm); }
+.why-card h3 { font-size: 16px; color: var(--brand-600); margin-bottom: 14px; }
+.why-card ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 22px; }
+.why-card li { display: flex; align-items: flex-start; gap: 10px; font-size: 15px; font-weight: 500; color: var(--ink); line-height: 1.4; }
+.why-tick { flex: none; display: grid; place-items: center; width: 22px; height: 22px; margin-top: -1px; border-radius: 50%; border: 1.5px solid var(--brand-500); color: var(--brand-500); }
+.why-visual { position: relative; padding: 18px; border-radius: 28px; background: radial-gradient(closest-side, color-mix(in srgb, var(--brand-500) 10%, transparent), transparent), var(--bg-soft); border: 1px solid var(--line); }
+.why-orbit { --r: 41cqw; position: relative; width: min(100%, 540px); margin: 0 auto; aspect-ratio: 1; container-type: inline-size; }
+.why-spokes { position: absolute; inset: 0; width: 100%; height: 100%; }
+.why-spokes line { stroke: color-mix(in srgb, var(--brand-500) 22%, var(--line)); stroke-width: 1; stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; transition: stroke .5s; }
+.why-spokes line.on { stroke-dasharray: none; stroke-width: 2; }
+.why-ring { position: absolute; inset: 9%; border-radius: 50%; border: 1.5px dashed color-mix(in srgb, var(--brand-500) 45%, var(--line)); animation: whySpin 80s linear infinite; }
+.why-ring-in { inset: 24%; border-style: solid; border-width: 1px; border-color: color-mix(in srgb, var(--brand-500) 16%, var(--line)); animation: none; }
+@keyframes whySpin { to { rotate: 360deg; } }
+.why-dot { position: absolute; left: 50%; top: 50%; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; background: var(--brand-500); box-shadow: 0 0 0 5px color-mix(in srgb, var(--brand-500) 18%, transparent); transform: rotate(0deg) translateX(var(--r)); animation: whyOrbit 14s linear infinite; }
+@keyframes whyOrbit { to { transform: rotate(360deg) translateX(var(--r)); } }
+.why-hub { position: absolute; left: 50%; top: 50%; width: 46cqw; aspect-ratio: 1; border-radius: 50%; transform: translate(-50%, -50%); background: radial-gradient(circle at 50% 40%, color-mix(in srgb, var(--brand-500) 22%, var(--surface)), color-mix(in srgb, var(--brand-500) 6%, var(--surface)) 70%); box-shadow: 0 0 0 10px color-mix(in srgb, var(--brand-500) 6%, transparent), inset 0 0 0 1px color-mix(in srgb, var(--brand-500) 18%, transparent); }
+/* centre: a laptop with a small dashboard and a phone in front (sizes in cqw so they scale with the circle) */
+.why-devices { position: absolute; left: 50%; top: 50%; z-index: 1; width: 54cqw; transform: translate(-50%, -46%); font-size: 1.3cqw; color: #0b1220; }
+.wl-screen { padding: .9cqw; border-radius: 1.6cqw 1.6cqw .6cqw .6cqw; background: #0b1220; box-shadow: 0 3cqw 5cqw -2.5cqw rgba(15,23,42,.6); }
+.wl-top { display: flex; align-items: center; gap: .8cqw; height: 3.4cqw; padding: 0 1cqw; border-radius: .8cqw .8cqw 0 0; background: #fff; border-bottom: 1px solid #e4e9f0; }
+.wl-logo { display: grid; place-items: center; width: 2cqw; height: 2cqw; border-radius: .5cqw; background: #0b84f0; color: #ffd60a; }
+.wl-top b { font-size: 1.3cqw; }
+.wl-search { margin-left: auto; width: 13cqw; padding: .35cqw .9cqw; border-radius: 99px; background: #f1f5f9; color: #94a3b8; font-size: 1cqw; }
+.wl-av { width: 2cqw; height: 2cqw; border-radius: 50%; background: linear-gradient(135deg, #3aa0f5, #8b5cf6); }
+.wl-body { display: grid; grid-template-columns: 3.6cqw 1fr; height: 25cqw; border-radius: 0 0 .8cqw .8cqw; background: #f6f9fc; overflow: hidden; }
+.wl-side { display: grid; align-content: start; justify-items: center; gap: 1cqw; padding-top: 1.2cqw; background: #fff; border-right: 1px solid #e4e9f0; }
+.wl-side i { display: grid; place-items: center; width: 2.2cqw; height: 2.2cqw; border-radius: .6cqw; color: #94a3b8; }
+.wl-side i.on { background: #0b84f0; color: #fff; }
+.wl-main { padding: 1.2cqw; display: grid; gap: 1cqw; align-content: start; }
+.wl-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: .8cqw; }
+.wl-kpis div { padding: .8cqw; border-radius: .8cqw; background: #fff; border: 1px solid #e4e9f0; }
+.wl-kpis small, .wl-chart small, .wl-list small { display: block; font-size: .95cqw; color: #64748b; }
+.wl-kpis b { display: block; margin: .2cqw 0; font-size: 1.45cqw; letter-spacing: -.02em; }
+.wl-kpis em { font-style: normal; font-size: .9cqw; font-weight: 700; color: #16a34a; }
+.wl-row { display: grid; grid-template-columns: 1.35fr 1fr; gap: .8cqw; }
+.wl-chart, .wl-list { padding: .9cqw; border-radius: .8cqw; background: #fff; border: 1px solid #e4e9f0; }
+.wl-chart svg { display: block; width: 100%; height: 9.5cqw; margin-top: .6cqw; overflow: visible; }
+.wl-chart .a { fill: rgba(11,132,240,.12); }
+.wl-chart .l { fill: none; stroke: #0b84f0; stroke-width: 1.6; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.wl-list p { display: flex; justify-content: space-between; gap: .5cqw; margin: .55cqw 0 0; padding-top: .55cqw; border-top: 1px solid #eef2f6; font-size: .95cqw; white-space: nowrap; }
+.wl-list p span { overflow: hidden; text-overflow: ellipsis; color: #334155; }
+.wl-base { position: relative; width: 112%; height: 1.6cqw; margin-left: -6%; border-radius: 0 0 1.4cqw 1.4cqw; background: linear-gradient(180deg, #d5dde8, #aab6c6); box-shadow: 0 2cqw 3cqw -1.5cqw rgba(15,23,42,.45); }
+.wl-base::before { content: ''; position: absolute; left: 50%; top: 0; width: 16%; height: .6cqw; margin-left: -8%; border-radius: 0 0 .8cqw .8cqw; background: #9aa7b8; }
+.wp { position: absolute; left: -4cqw; bottom: -3cqw; width: 14cqw; padding: .7cqw; border-radius: 2.6cqw; background: #0b1220; box-shadow: 0 2.5cqw 4cqw -1.5cqw rgba(15,23,42,.6), 0 0 0 1px rgba(255,255,255,.08); }
+.wp-screen { position: relative; display: grid; gap: .3cqw; padding: 3cqw 1cqw 1.2cqw; border-radius: 2cqw; background: #fff; aspect-ratio: 9 / 18; align-content: start; }
+.wp-island { position: absolute; top: .9cqw; left: 50%; width: 4.5cqw; height: 1.2cqw; margin-left: -2.25cqw; border-radius: 99px; background: #0b1220; }
+.wp-screen small { font-size: .9cqw; color: #64748b; }
+.wp-screen > b { font-size: 1.55cqw; letter-spacing: -.02em; white-space: nowrap; }
+.wp-screen em { font-style: normal; font-size: .8cqw; font-weight: 700; color: #16a34a; }
+.wp-acts { display: flex; gap: .6cqw; margin: .6cqw 0; }
+.wp-acts i { display: grid; place-items: center; width: 2.4cqw; height: 2.4cqw; border-radius: .7cqw; background: #eff8ff; color: #0b84f0; }
+.wp-acts i:nth-child(2) { background: #f3e8ff; color: #7c3aed; } .wp-acts i:nth-child(3) { background: #dcfce7; color: #16a34a; }
+.wp-bars { display: flex; align-items: flex-end; gap: .35cqw; height: 6cqw; }
+.wp-bars i { flex: 1; border-radius: .3cqw .3cqw 0 0; background: #b9defd; }
+.wp-bars i:last-child { background: #0b84f0; }
+.why-visual.play .wl-chart .l { animation: whyDraw 1.6s ease-out both; }
+@keyframes whyDraw { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+.why-visual.play .wp-bars i { animation: whyGrow .9s cubic-bezier(.2,.8,.2,1) both; transform-origin: bottom; }
+@keyframes whyGrow { from { transform: scaleY(0); } }
+.why-nodes { list-style: none; margin: 0; padding: 0; }
+.why-node { position: absolute; left: 50%; top: 50%; z-index: 2; width: 132px; display: grid; justify-items: center; gap: 3px; text-align: center; transform: translate(-50%, -50%) rotate(var(--a)) translateX(var(--r)) rotate(calc(var(--a) * -1)); }
+/* each badge has its own colour, the same family as the menu tiles: --c1/--c2 gradient, --c text/glow */
+.why-node.w0, .why-spokes .w0 { --c1: #22c55e; --c2: #15803d; --c: #16a34a; }
+.why-node.w1, .why-spokes .w1 { --c1: #3aa0f5; --c2: #075fb3; --c: #0b84f0; }
+.why-node.w2, .why-spokes .w2 { --c1: #8b5cf6; --c2: #6d4ae0; --c: #7c3aed; }
+.why-node.w3, .why-spokes .w3 { --c1: #fb923c; --c2: #ea580c; --c: #ea580c; }
+.why-node.w4, .why-spokes .w4 { --c1: #f472b6; --c2: #be3a85; --c: #db2777; }
+.why-node.w5, .why-spokes .w5 { --c1: #2dd4bf; --c2: #0e9488; --c: #0d9488; }
+.why-node b { margin-top: 6px; padding: 4px 11px; border-radius: 999px; background: color-mix(in srgb, var(--c) 12%, var(--surface)); color: color-mix(in srgb, var(--c) 75%, var(--ink)); border: 1px solid color-mix(in srgb, var(--c) 28%, transparent); font-size: 12.5px; white-space: nowrap; transition: background .4s, color .4s, border-color .4s; }
+.why-node small { font-size: 11.5px; line-height: 1.3; color: var(--text); }
+.why-ic { position: relative; display: grid; place-items: center; width: 54px; height: 54px; border-radius: 16px; color: #fff; background: linear-gradient(145deg, var(--c1), var(--c2)); box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 12px 22px -10px var(--c), 0 0 0 5px color-mix(in srgb, var(--c) 12%, transparent); transition: box-shadow .4s, transform .4s; }
+.why-ic::after { content: ''; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(180deg, rgba(255,255,255,.28), transparent 55%); pointer-events: none; }
+.why-node.lit .why-ic { transform: translateY(-3px) scale(1.08); box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 16px 28px -10px var(--c), 0 0 0 8px color-mix(in srgb, var(--c) 22%, transparent); }
+.why-node.lit b { background: var(--c); color: #fff; border-color: var(--c); }
+.why-spokes line.on { stroke: var(--c); }
+@media (prefers-reduced-motion: reduce) { .why-ring, .why-dot, .why-visual.play .wl-chart .l, .why-visual.play .wp-bars i { animation: none; } .why-dot { display: none; } }
+
 /* ---------- Pricing as receipts ---------- */
 .pricing-sec { background: var(--tint); border-radius: 56px; margin: 0 12px; }
 .pricing-head { text-align: center; max-width: 680px; margin: 0 auto 70px; }
@@ -1162,6 +1246,16 @@ h2 .hl { display: block; }
   .day { padding: 90px 0 80px; }
   .day-head { grid-template-columns: 1fr; gap: 14px; margin-bottom: 32px; }
   .dw { grid-template-columns: 1fr; gap: 28px; }
+  .why { padding: 90px 0 80px; }
+  .why-grid { grid-template-columns: 1fr; gap: 36px; }
+  .why-card { padding: 22px 20px; }
+  .why-card ul { grid-template-columns: 1fr; }
+  .why-visual { padding: 6px; }
+  .why-orbit { --r: 39cqw; }
+  .why-node { width: 96px; }
+  .why-node small { display: none; }
+  .why-node b { font-size: 11px; padding: 3px 8px; }
+  .why-ic { width: 42px; height: 42px; border-radius: 13px; }
   .dw-stage { order: -1; }
   .dw-pane { transform: translateX(36px); transition: opacity .3s ease, transform .4s cubic-bezier(.2,.8,.2,1); }
   .dw-pane.was { transform: translateX(-36px); }
@@ -1370,6 +1464,9 @@ h2 .hl { display: block; }
   .ticker:hover .ticker-track { animation-play-state: paused; }
   .ticker-track span { transition: color .2s, transform .2s; }
   .ticker-track span:hover { color: var(--yellow); transform: translateY(-2px); }
+
+  /* Why ZAP POS: badges lift a little */
+  .why-node:hover .why-ic { transform: translateY(-3px); }
 
   /* Counter demo */
   .till { transition: transform .3s cubic-bezier(.2,.8,.2,1), box-shadow .3s, border-color .3s; }

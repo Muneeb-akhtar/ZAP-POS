@@ -73,6 +73,7 @@ Rendered by `App.jsx` in this order (plus `WhatsAppFloat.jsx`, the round WhatsAp
 | 5b | `OwnerApp` | OwnerApp.jsx | `ownerApp`, `links` | `#owner-app` | "Every branch, in your pocket": text + the owner app's Home screen on a phone |
 | 6 | `Counters` | Counters.jsx | `counters` | `#counters` | Live multi-counter demo |
 | 7 | `Hardware` | Sections.jsx | `hardware` | n/a | Hardware stickers |
+| 7b | `Why` | Why.jsx | `why` | `#why` | Why ZAP POS: reasons list + a laptop and phone on a round hub with six coloured feature badges on a ring (badges light up in turn while on screen; class `w0`–`w5` sets each badge's colour, not `n0`… which the sticky notes use) |
 | 8 | `Pricing` | Pricing.jsx | `pricing` | `#pricing` | Pricing as receipts |
 | 9 | `Reviews` | Reviews.jsx | `reviewsSection`, `reviews` | `#reviews` | Reviews: sticky notes |
 | 10 | `Faq` | Faq.jsx | `faq`, `brand`, `links` | `#faq` | FAQ as WhatsApp chat |
@@ -96,13 +97,14 @@ Shared building blocks:
 - **FinalCta**: `spin` set on click; cleared on `animationend` of `boltTap`. Background is `StarField` (7 hand-placed `STARS` that glow/dim + two `.shooting` stars that start when an IntersectionObserver adds `.final.in-view`).
 
 ## 4. Content schema (`landing-content.json`)
-Top-level keys: `_note, brand, nav, links, hero, ticker, day, video, counters, hardware, pricing, reviewsSection, reviews, faq, whatsappButton, finalCta, demoWhatsApp, footer`.
+Top-level keys: `_note, brand, nav, links, hero, ticker, day, video, counters, hardware, why, pricing, reviewsSection, reviews, faq, whatsappButton, finalCta, demoWhatsApp, footer`.
 - `brand`: `name, phone, email, address, about`
 - `links`: `demo` (`#demo` = open WhatsApp for a free demo; any other URL is followed normally), `portal, windowsInstaller, googlePlay, appStore` (the final section's "Owner app for Android / iPhone" buttons; until store apps exist they go to `/account/?install=android|iphone`, the install steps; text `finalCta.appSmall/android/iphone`), `whatsapp, social{linkedin,facebook,instagram,google (Maps listing),crunchbase,youtube}`
 - `whatsappButton`: `label` (text of the floating WhatsApp button; shown on hover and read by screen readers)
 - `demoWhatsApp`: `message, planMessage` (`{plan}` = the plan name) for the WhatsApp chat every demo button opens
 - `hero` also has `appSmall, android, iphone, whatsappSmall`: the row of Owner app (Android, iPhone) and WhatsApp number badges under the hero buttons (`.hero-stores`, reuses `.store`; number = `brand.phone`, shown as 0339 0035603)
 - `hero`: `kicker, rows[] {lead, accent}, description, primaryCta, secondaryCta, switchLabel, switchNote, offlineNote, syncedNote, trust[]`
+- `why`: `kicker, title, titleHighlight, description, listTitle, points[]` (the checklist; keep every point true), `imageAlt` (screen-reader text for the laptop and phone picture), `nodes[{icon,title,text}]` (six badges round the ring, in order from top-right; colours by position). The figures on the little laptop and phone are fixed samples in `Why.jsx`.
 - `day.sampleNote`: small line under the demo window (empty hides it).
 - `day.stops[]`: `time` (12-hour, "9:00 AM"; Day.jsx turns it into the hour that drives the clock and sky), `period, title, text, visual` (`visual` ∈ `open|counters|offline|stock|phone` picks the scene on the shop screen; the small demo numbers on that screen are fixed samples in Day.jsx)
 - `ownerApp`: `kicker, title, titleHighlight, description, points[{icon,title,text}], cta, ctaNote, phoneLabel, phone{title, branchLabel, greeting, name, cashDrawers, openShift, tiles[{icon,tone,label,value,sub}], weekTitle, today, week[{d,v}], recentTitle, seeAll, bills[{no,meta,amount,pay}], tabs[{icon,label}]}`. `week[].v` is a bar height (0 to 100, last = today). Edited in the admin under "Owner app".
@@ -120,7 +122,7 @@ Order of blocks (search the `/* ---------- Name ---------- */` headers):
 1. Tokens `:root` (colors, shadows, fonts), base, `h2 .hl` convention
 2. Buttons (`btn`, `btn-primary|outline|quiet|glass`, `btn-sm|lg|block`)
 3. Shared bits (kicker, scribble, stars, store button, `.paper` + `.zz`/`.zz-top` torn receipt edges, `.r-rule`)
-4. Navbar → Hero → Monitor frame + POS app UI → Ticker → Day → Counters → Hardware → Pricing → Reviews → FAQ → Final CTA → Footer
+4. Navbar → Hero → Monitor frame + POS app UI → Ticker → Day → Counters → Hardware → Why → Pricing → Reviews → FAQ → Final CTA → Footer
 5. Reduced motion (kills all animation)
 6. Responsive: `max-width: 1080px` (stack hero/heads), `900px` (mobile nav, single-column timeline/receipts/notes, compare table becomes stacked rows), `720px` (phone sizing)
 6b. **Lightning** (6 Dec 2026): hero bolt on every load (`.hero-bolt` on the right behind the scene, `.hero-bolt-sm` on phones landing on the kicker's "Pakistan"; `Hero.jsx`), final bolt strike on tap (`.final-strike`, `.final-flash`), button press flash (`.btn.zapped`, added by `lib/zapPress.js`); the `Strike` svg is in `Sections.jsx`

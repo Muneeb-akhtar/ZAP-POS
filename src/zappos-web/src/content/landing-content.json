@@ -390,6 +390,58 @@
       }
     ]
   },
+  "why": {
+    "kicker": "Why ZAP POS",
+    "title": "Why shops pick",
+    "titleHighlight": "ZAP POS.",
+    "description": "Honest pricing, setup with you on WhatsApp, and billing that keeps going when the internet drops. Built for single shops and multi-branch chains across Pakistan.",
+    "listTitle": "Key reasons shops choose ZAP POS",
+    "points": [
+      "From Rs 2,299 a month, billed yearly",
+      "Priced per shop, never per user",
+      "Free trial, no card required",
+      "Free setup help on WhatsApp",
+      "Keeps billing when the internet drops",
+      "FBR invoice number and QR on every receipt",
+      "Unlimited counters on the Brand plan",
+      "Every branch live on your phone",
+      "Nightly backup, with a copy in the cloud",
+      "Your data stays on your own PC"
+    ],
+    "imageAlt": "ZAP POS billing screen with products, a running bill and the Pay and print button",
+    "nodes": [
+      {
+        "icon": "receipt",
+        "title": "FBR invoicing",
+        "text": "Invoice number and QR printed"
+      },
+      {
+        "icon": "wifiOff",
+        "title": "Works offline",
+        "text": "Bills when the internet drops"
+      },
+      {
+        "icon": "monitor",
+        "title": "Many counters",
+        "text": "One stock on every counter"
+      },
+      {
+        "icon": "layers",
+        "title": "Multi-branch",
+        "text": "Every shop in one place"
+      },
+      {
+        "icon": "phone",
+        "title": "Owner app",
+        "text": "Live sales on your phone"
+      },
+      {
+        "icon": "cloud",
+        "title": "Nightly backup",
+        "text": "A copy kept in the cloud"
+      }
+    ]
+  },
   "pricing": {
     "kicker": "Pricing",
     "title": "Pricing that fits",

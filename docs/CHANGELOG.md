@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-16 (new section: Why ZAP POS, above the plans)
+- New section `Why` (`components/Why.jsx`, JSON key `why`, admin tab "Why ZAP POS" in `sections.js`), placed just above Pricing (owner request, modelled on a competitor's "why choose" block but only with claims the site already makes): a checklist of ten reasons (price from Rs 2,299 billed yearly, per shop not per user, free trial no card, free WhatsApp setup help, offline billing, FBR invoice number and QR, unlimited counters on Brand, every branch on the phone, nightly backup with a cloud copy, data on your own PC) and, on the right, a laptop showing a small ZAP POS dashboard and a phone with the owner app on a round hub, with six coloured feature badges (FBR invoicing, Works offline, Many counters, Multi-branch, Owner app, Nightly backup) on a ring. While on screen the badges light up in turn with their spoke, a dot travels the ring, the dashed ring turns slowly, the chart draws and the phone bars grow; nothing moves with reduced motion. Circle on phones too (badge names only).
+- CSS: "Why ZAP POS" block before Pricing (sizes in `cqw` inside `.why-orbit`), phone rules in the 900 px block, hover lift in the hover block. Badge colours via `w0`–`w5` (the `n0`… names are taken by the sticky notes and tilt elements).
+
 ## 2026-12-16 (SEO: shop-page synonyms, tax calculator answers)
 - Shop page titles now carry the other words Pakistani owners search with: "Clothing & Garments Store", "Supermarket & Grocery Store", "Kiryana & General Store", "Restaurant & Cafe", "Bakery & Sweet Shop" (each word was already in the page; "grocery" added to the supermarket description).
 - `sales-tax-calculator`: new section "18% sales tax on common amounts" (Rs 100 to Rs 1,00,000, total and tax for each) and two FAQs ("What is 18% of 11,000?", "18% GST kaise nikalte hain?"), because Search Console shows people reaching the page with exact-amount searches.
