@@ -168,7 +168,7 @@ h2 .hl { display: block; }
 .menu-btn { display: none; }
 
 /* ---------- Hero ---------- */
-.hero { position: relative; padding: 150px 0 64px; overflow: hidden; background: radial-gradient(900px 600px at 82% 30%, #dcefff 0%, transparent 65%), radial-gradient(600px 400px at 0% 100%, #fff7d1 0%, transparent 70%), var(--bg); transition: background .7s ease; }
+.hero { position: relative; padding: 150px 0 64px; overflow: hidden; background: radial-gradient(900px 600px at 82% 30%, #dcefff 0%, transparent 65%), var(--bg); transition: background .7s ease; }
 
 /* Headline = two "switch rows": Power [toggle] / Billing [toggle] */
 /* Left column: headline rows ("Sell at every counter." …) + Internet switch. Right column: the POS scene. */
@@ -1453,7 +1453,7 @@ h2 .hl { display: block; }
 :root[data-theme="dark"] .footer .brand-accent, :root[data-theme="dark"] .brand-accent { color: var(--brand-400); }
 
 /* Hero: blue glow behind the POS, faint warm glow bottom-left; offline glow turns amber */
-:root[data-theme="dark"] .hero { background: radial-gradient(900px 620px at 82% 30%, rgba(43,149,255,.20) 0%, transparent 62%), radial-gradient(600px 420px at 0% 100%, rgba(255,214,10,.07) 0%, transparent 70%), var(--bg); }
+:root[data-theme="dark"] .hero { background: radial-gradient(900px 620px at 82% 30%, rgba(43,149,255,.20) 0%, transparent 62%), var(--bg); }
 :root[data-theme="dark"] .hero::before { background: radial-gradient(900px 600px at 82% 30%, rgba(234,88,12,.22) 0%, transparent 62%), radial-gradient(500px 360px at 10% 90%, rgba(251,146,60,.10) 0%, transparent 70%); }
 :root[data-theme="dark"] .monitor-screen { box-shadow: 0 0 0 1px rgba(255,255,255,.07), 0 40px 90px -30px rgba(43,149,255,.35), var(--shadow-lg); }
 :root[data-theme="dark"] .monitor-neck { background: linear-gradient(90deg, #1a2336, #2a364e, #1a2336); }
