@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-17 (nav: Business)
+- Top menu item "Shops" (/industries) renamed "Business" with a new `briefcase` icon (owner request). Files: `content/landing-content.json` (`nav`), `components/Icons.jsx`; the published `nav` in Supabase updated the same way.
+
 ## 2026-12-16 (SEO: brand-first comparison titles)
 - Search Console (last 28 days) showed people search the other brand's name ("nosh pos", "cisepos", "posloyverse", "oscar pos", "corn pos", "transactflow") and our comparison pages show but get no clicks. The 11 "ZAP POS vs X: Honest Comparison (2026)" titles now lead with the other brand: "X Pakistan: Price, Features & Offline vs ZAP POS"; their descriptions start with the brand too ("X in Pakistan, compared with ZAP POS on …"). `/fbr-pos-id-registration` title now carries "POS Number Kya Hai?" (that query shows it at position 3 to 5). Page text unchanged. File: `content/landing-content.json` (`pages.items[].seoTitle`, `seoDescription`).
 - `/pos-software-price-pakistan`: new FAQ "What are card POS machine charges in Pakistan?" for the "pos charges / pos fee / pos machine lowest charges" searches it shows for (bank MDR: SBP PSD circular 1 of 2020 set 1.5% to 2.5%, the 1.5% floor removed March 2023, fuel stations Re 1 per litre until 31 Jan 2027 per SBP PSP&OD circular letter 1 of 2026; ZAP POS takes no cut). `updated` → 2026-12-16.
