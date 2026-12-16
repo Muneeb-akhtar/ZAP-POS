@@ -1452,6 +1452,22 @@
           {
             "label": "POS in Quetta",
             "href": "/pos-software-quetta"
+          },
+          {
+            "label": "POS in Hyderabad",
+            "href": "/pos-software-hyderabad"
+          },
+          {
+            "label": "POS in Bahawalpur",
+            "href": "/pos-software-bahawalpur"
+          },
+          {
+            "label": "POS in Sargodha",
+            "href": "/pos-software-sargodha"
+          },
+          {
+            "label": "POS in Sukkur",
+            "href": "/pos-software-sukkur"
           }
         ]
       },
@@ -3255,7 +3271,8 @@
           "pos-software-rawalpindi",
           "billing-software-pakistan",
           "weighing-scale-pos-pakistan",
-          "pos-buying-list-software"
+          "pos-buying-list-software",
+          "stationery-bookshop-pos"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
@@ -3939,7 +3956,8 @@
           "how-to-count-stock-in-a-shop",
           "barcode-system-for-your-shop",
           "offline-billing",
-          "plans"
+          "plans",
+          "auto-parts-shop-pos"
         ]
       },
       {
@@ -4089,7 +4107,13 @@
           {
             "h": "POS by city",
             "p": [
-              "ZAP POS is set up and supported from Lahore for shops across Pakistan. Find your city: [Lahore](/pos-software-lahore), [Karachi](/pos-software-karachi), [Islamabad](/pos-software-islamabad), [Rawalpindi](/pos-software-rawalpindi), [Faisalabad](/pos-software-faisalabad), [Multan](/pos-software-multan), [Peshawar](/pos-software-peshawar), [Sialkot](/pos-software-sialkot), [Gujranwala](/pos-software-gujranwala), [Quetta](/pos-software-quetta)."
+              "ZAP POS is set up and supported from Lahore for shops across Pakistan. Find your city: [Lahore](/pos-software-lahore), [Karachi](/pos-software-karachi), [Islamabad](/pos-software-islamabad), [Rawalpindi](/pos-software-rawalpindi), [Faisalabad](/pos-software-faisalabad), [Multan](/pos-software-multan), [Peshawar](/pos-software-peshawar), [Sialkot](/pos-software-sialkot), [Gujranwala](/pos-software-gujranwala), [Quetta](/pos-software-quetta), [Hyderabad](/pos-software-hyderabad), [Bahawalpur](/pos-software-bahawalpur), [Sargodha](/pos-software-sargodha), [Sukkur](/pos-software-sukkur)."
+            ]
+          },
+          {
+            "h": "More shop types",
+            "p": [
+              "Other shops use ZAP POS too: [auto parts shops](/auto-parts-shop-pos) and [stationery and book shops](/stationery-bookshop-pos)."
             ]
           }
         ],
@@ -13256,6 +13280,566 @@
           "shop-type-setup-pos",
           "pos-for-retail-chains-pakistan"
         ],
+        "updated": "2026-12-16"
+      },
+      {
+        "slug": "pos-software-hyderabad",
+        "menu": "POS in Hyderabad",
+        "icon": "receipt",
+        "seoTitle": "POS Software in Hyderabad | Offline Billing | ZAP POS",
+        "seoDescription": "POS software for shops, pharmacies and restaurants in Hyderabad: offline billing, FBR invoice number and QR code, many counters and branches. Free demo.",
+        "kicker": "POS in Hyderabad",
+        "title": "POS software for Hyderabad shops,",
+        "titleHighlight": "simple screens, billing that keeps going.",
+        "description": "Hyderabad shops range from small family stores to busy bazaar counters. ZAP POS is simple enough for existing staff, bills without the internet, and we set it up with the owner over WhatsApp.",
+        "faqTitle": "Quick answers",
+        "faq": [
+          {
+            "q": "My shop bills on paper today. Is a POS too hard?",
+            "a": "The screens are simple, and a new cashier can bill on day one. Setup is done with you over WhatsApp."
+          },
+          {
+            "q": "Can I bring my item list across?",
+            "a": "Ask us about importing your items and prices before you start, so you do not type them all again."
+          },
+          {
+            "q": "Which authority applies in Hyderabad?",
+            "a": "Hyderabad is in Sindh: SRB for services such as restaurants, FBR for shops that sell goods."
+          },
+          {
+            "q": "I have a shop in Hyderabad and one in another city. Can I see both?",
+            "a": "Each branch runs its own main PC, so one shop's problem does not stop the other. The Brand plan adds the multi-branch dashboard, priced per branch from Rs 5,199 a month (billed yearly)."
+          },
+          {
+            "q": "What if my electricity goes off?",
+            "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          }
+        ],
+        "ctaTitle": "Want to see it in your Hyderabad shop?",
+        "ctaText": "Book a free demo and we will switch the router off and keep billing.",
+        "published": "2026-12-16",
+        "shortAnswer": "ZAP POS is offline-first POS software for shops, pharmacies and restaurants in Hyderabad. It bills without the internet, prints FBR's invoice number and QR code, and keeps several counters and branches in step.",
+        "article": [
+          {
+            "h": "Shops that use POS software in Hyderabad",
+            "p": [
+              "In Hyderabad, ZAP POS is used for the kind of shops you find across the city: bazaar and market shops, cloth and garment sellers, general stores and [kiryana](/kiryana-store-pos) shops, [pharmacies](/pharmacy-pos), sweet shops and restaurants, and the shops in Latifabad and Qasimabad. The common problem is the same everywhere: bills must be fast, the stock must be right, and the counter must not stop when the internet does."
+            ]
+          },
+          {
+            "h": "Tax and FBR in Hyderabad",
+            "p": [
+              "Sindh collects sales tax on services through the Sindh Revenue Board, SRB, so restaurants and other service businesses in Hyderabad report to SRB, while shops that sell goods report to FBR. Check which one applies to you, then ask us how ZAP POS handles it. Your NTN, STRN and tax office print on every ZAP POS receipt.",
+              "ZAP POS prints FBR's invoice number and QR code on the receipt, since it holds an [FBR integrator licence](/fbr-invoicing), and applies the tax rate you set for each way of paying. This is a summary, not tax advice, so confirm your own obligations with a tax consultant."
+            ]
+          },
+          {
+            "h": "How Hyderabad shops actually work",
+            "p": [
+              "Many Hyderabad shops are family businesses where the owner is at the counter or close by. A POS works best when the screens are simple for existing staff, setup is guided by the owner on a call, and the old items and prices can be brought across.",
+              "If you have a second shop, each branch of ZAP POS runs its own main PC, so a problem in one shop does not stop the other, and the Brand plan adds one place to see every branch."
+            ]
+          },
+          {
+            "h": "What to check before you choose in Hyderabad",
+            "p": [
+              "Start with how long your staff need to learn it. Ask a cashier to try the screen during the demo.",
+              "Ask how you bring across your items and prices, so you do not type everything again.",
+              "Check that the receipt prints your NTN and tax office, and that FBR numbers appear if you need them. If you run a restaurant, ask how SRB receipts are handled, and test a bill yourself.",
+              "A PC on a UPS keeps billing when the power goes; one without a UPS switches off with the power. Switch the router off during the demo and make a bill, so you see it yourself.",
+              "The Dukaan plan is Rs 2,299 a month (billed yearly) for one shop and one counter, with a free trial. We set up every shop with the owner over WhatsApp, so no one needs to visit."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Hyderabad ki dukaanon ke liye aasaan screens. Internet band ho tab bhi billing, FBR aur SRB receipts, aur owner ke saath WhatsApp par setup.",
+          "ur": "حیدرآباد کی دکانوں کے لیے آسان اسکرینز۔ انٹرنیٹ بند ہو تب بھی بلنگ، ایف بی آر اور ایس آر بی رسیدیں، اور مالک کے ساتھ واٹس ایپ پر سیٹ اپ۔"
+        },
+        "related": [
+          "kiryana-store-pos",
+          "pharmacy-pos",
+          "clothing-store-pos",
+          "bakery-pos",
+          "offline-billing",
+          "fbr-pos-integration-guide"
+        ]
+      },
+      {
+        "slug": "pos-software-bahawalpur",
+        "menu": "POS in Bahawalpur",
+        "icon": "receipt",
+        "seoTitle": "POS Software in Bahawalpur | Offline Billing | ZAP POS",
+        "seoDescription": "POS software for shops, pharmacies and restaurants in Bahawalpur: offline billing, FBR invoice number and QR code, many counters and branches. Free demo.",
+        "kicker": "POS in Bahawalpur",
+        "title": "POS software for Bahawalpur shops,",
+        "titleHighlight": "billing that does not wait for the internet.",
+        "description": "Bahawalpur shops need billing that keeps going and stock that is right. ZAP POS is simple for your staff, bills without the internet, and we set it up with the owner over WhatsApp.",
+        "faqTitle": "Quick answers",
+        "faq": [
+          {
+            "q": "My shop bills on paper today. Is a POS too hard?",
+            "a": "The screens are simple, and a new cashier can bill on day one. Setup is done with you over WhatsApp."
+          },
+          {
+            "q": "Can I bring my item list across?",
+            "a": "Ask us about importing your items and prices before you start, so you do not type them all again."
+          },
+          {
+            "q": "Which authority applies in Bahawalpur?",
+            "a": "Bahawalpur is in Punjab: PRA for services such as restaurants, FBR for shops that sell goods."
+          },
+          {
+            "q": "I have a shop in Bahawalpur and one in another town. Can I see both?",
+            "a": "Each branch runs its own main PC, so one shop's problem does not stop the other. The Brand plan adds the multi-branch dashboard, priced per branch from Rs 5,199 a month (billed yearly)."
+          },
+          {
+            "q": "What if my electricity goes off?",
+            "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          }
+        ],
+        "ctaTitle": "Want to see it in your Bahawalpur shop?",
+        "ctaText": "Book a free demo and we will switch the router off and keep billing.",
+        "published": "2026-12-16",
+        "shortAnswer": "ZAP POS is offline-first POS software for shops, pharmacies and restaurants in Bahawalpur. It bills without the internet, prints FBR's invoice number and QR code, and keeps several counters and branches in step.",
+        "article": [
+          {
+            "h": "Shops that use POS software in Bahawalpur",
+            "p": [
+              "In Bahawalpur, ZAP POS is used for the kind of shops you find across the city: bazaar shops, cloth and garment sellers, general stores and [kiryana](/kiryana-store-pos) shops, [pharmacies](/pharmacy-pos), sweet shops and restaurants. The common problem is the same everywhere: bills must be fast, the stock must be right, and the counter must not stop when the internet does."
+            ]
+          },
+          {
+            "h": "Tax and FBR in Bahawalpur",
+            "p": [
+              "Punjab collects sales tax on services through the Punjab Revenue Authority. Hotels, restaurants, coffee shops and marriage halls there are expected to issue computerised receipts through PRA's Electronic Invoice Monitoring System, e-IMS, with a unique invoice number and a PRA QR code. Shops that sell goods report to FBR, and [Tier-1 retailer](/fbr-pos-integration-guide)s must integrate with FBR's system.",
+              "ZAP POS prints FBR's invoice number and QR code on the receipt, since it holds an [FBR integrator licence](/fbr-invoicing), and applies the tax rate you set for each way of paying. This is a summary, not tax advice, so confirm your own obligations with a tax consultant."
+            ]
+          },
+          {
+            "h": "How Bahawalpur shops actually work",
+            "p": [
+              "Many Bahawalpur shops are run by the owner and a few staff, and the internet at the shop is not always steady. ZAP POS bills on the main PC without the internet and syncs later, so a dropped connection does not stop a sale.",
+              "If you have another shop in a nearby town, each branch of ZAP POS runs its own main PC, and the Brand plan adds one place to see every branch."
+            ]
+          },
+          {
+            "h": "What to check before you choose in Bahawalpur",
+            "p": [
+              "Start with how long your staff need to learn it. Ask a cashier to try the screen during the demo.",
+              "Ask how you bring across your items and prices, so you do not type everything again.",
+              "Check that the receipt prints your NTN and tax office, and that FBR numbers appear if you need them. If you run a restaurant, ask how receipts carry the PRA e-IMS invoice number and QR code, and test a bill yourself.",
+              "A PC on a UPS keeps billing when the power goes; one without a UPS switches off with the power. Switch the router off during the demo and make a bill, so you see it yourself.",
+              "The Dukaan plan is Rs 2,299 a month (billed yearly) for one shop and one counter, with a free trial. We set up every shop with the owner over WhatsApp, so no one needs to visit."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Bahawalpur ki dukaanon ke liye billing jo internet ka intezar nahi karti. FBR aur PRA receipts, aur owner ke saath WhatsApp par setup.",
+          "ur": "بہاولپور کی دکانوں کے لیے ایسی بلنگ جو انٹرنیٹ کا انتظار نہیں کرتی۔ ایف بی آر اور پی آر اے رسیدیں، اور مالک کے ساتھ واٹس ایپ پر سیٹ اپ۔"
+        },
+        "related": [
+          "kiryana-store-pos",
+          "pharmacy-pos",
+          "clothing-store-pos",
+          "offline-billing",
+          "pos-software-multan",
+          "fbr-pos-integration-guide"
+        ]
+      },
+      {
+        "slug": "pos-software-sargodha",
+        "menu": "POS in Sargodha",
+        "icon": "receipt",
+        "seoTitle": "POS Software in Sargodha | Offline Billing | ZAP POS",
+        "seoDescription": "POS software for shops, pharmacies and restaurants in Sargodha: offline billing, FBR invoice number and QR code, many counters and branches. Free demo.",
+        "kicker": "POS in Sargodha",
+        "title": "POS software for Sargodha shops,",
+        "titleHighlight": "fast bills, right stock.",
+        "description": "Sargodha shops need fast bills and stock that matches the shelf. ZAP POS is simple for your staff, bills without the internet, and we set it up with the owner over WhatsApp.",
+        "faqTitle": "Quick answers",
+        "faq": [
+          {
+            "q": "My shop bills on paper today. Is a POS too hard?",
+            "a": "The screens are simple, and a new cashier can bill on day one. Setup is done with you over WhatsApp."
+          },
+          {
+            "q": "Can I bring my item list across?",
+            "a": "Ask us about importing your items and prices before you start, so you do not type them all again."
+          },
+          {
+            "q": "Which authority applies in Sargodha?",
+            "a": "Sargodha is in Punjab: PRA for services such as restaurants, FBR for shops that sell goods."
+          },
+          {
+            "q": "I have a shop in Sargodha and one in another city. Can I see both?",
+            "a": "Each branch runs its own main PC, so one shop's problem does not stop the other. The Brand plan adds the multi-branch dashboard, priced per branch from Rs 5,199 a month (billed yearly)."
+          },
+          {
+            "q": "What if my electricity goes off?",
+            "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          }
+        ],
+        "ctaTitle": "Want to see it in your Sargodha shop?",
+        "ctaText": "Book a free demo and we will switch the router off and keep billing.",
+        "published": "2026-12-16",
+        "shortAnswer": "ZAP POS is offline-first POS software for shops, pharmacies and restaurants in Sargodha. It bills without the internet, prints FBR's invoice number and QR code, and keeps several counters and branches in step.",
+        "article": [
+          {
+            "h": "Shops that use POS software in Sargodha",
+            "p": [
+              "In Sargodha, ZAP POS is used for the kind of shops you find across the city: bazaar shops, cloth and garment sellers, general stores and [kiryana](/kiryana-store-pos) shops, [pharmacies](/pharmacy-pos), sweet shops and restaurants. The common problem is the same everywhere: bills must be fast, the stock must be right, and the counter must not stop when the internet does."
+            ]
+          },
+          {
+            "h": "Tax and FBR in Sargodha",
+            "p": [
+              "Punjab collects sales tax on services through the Punjab Revenue Authority. Hotels, restaurants, coffee shops and marriage halls there are expected to issue computerised receipts through PRA's Electronic Invoice Monitoring System, e-IMS, with a unique invoice number and a PRA QR code. Shops that sell goods report to FBR, and [Tier-1 retailer](/fbr-pos-integration-guide)s must integrate with FBR's system.",
+              "ZAP POS prints FBR's invoice number and QR code on the receipt, since it holds an [FBR integrator licence](/fbr-invoicing), and applies the tax rate you set for each way of paying. This is a summary, not tax advice, so confirm your own obligations with a tax consultant."
+            ]
+          },
+          {
+            "h": "How Sargodha shops actually work",
+            "p": [
+              "Many Sargodha shops are family businesses that have billed on paper or in a register for years. The move to a POS works best when setup is guided by the owner on a call, the screens are simple enough for existing staff, and the old items and prices can be brought across.",
+              "Each branch of ZAP POS runs its own main PC, so a problem in one shop does not stop another, and the Brand plan adds one place to see every branch."
+            ]
+          },
+          {
+            "h": "What to check before you choose in Sargodha",
+            "p": [
+              "Start with how long your staff need to learn it. Ask a cashier to try the screen during the demo.",
+              "Ask how you bring across your items and prices, so you do not type everything again.",
+              "Check that the receipt prints your NTN and tax office, and that FBR numbers appear if you need them. If you run a restaurant, ask how receipts carry the PRA e-IMS invoice number and QR code, and test a bill yourself.",
+              "A PC on a UPS keeps billing when the power goes; one without a UPS switches off with the power. Switch the router off during the demo and make a bill, so you see it yourself.",
+              "The Dukaan plan is Rs 2,299 a month (billed yearly) for one shop and one counter, with a free trial. We set up every shop with the owner over WhatsApp, so no one needs to visit."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Sargodha ki dukaanon ke liye tez bill aur sahi stock. Internet band ho tab bhi billing, FBR aur PRA receipts, aur owner ke saath WhatsApp par setup.",
+          "ur": "سرگودھا کی دکانوں کے لیے تیز بل اور صحیح اسٹاک۔ انٹرنیٹ بند ہو تب بھی بلنگ، ایف بی آر اور پی آر اے رسیدیں، اور مالک کے ساتھ واٹس ایپ پر سیٹ اپ۔"
+        },
+        "related": [
+          "kiryana-store-pos",
+          "pharmacy-pos",
+          "bakery-pos",
+          "offline-billing",
+          "pos-software-faisalabad",
+          "fbr-pos-integration-guide"
+        ]
+      },
+      {
+        "slug": "pos-software-sukkur",
+        "menu": "POS in Sukkur",
+        "icon": "receipt",
+        "seoTitle": "POS Software in Sukkur | Offline Billing | ZAP POS",
+        "seoDescription": "POS software for shops, pharmacies and restaurants in Sukkur: offline billing, FBR invoice number and QR code, many counters and branches. Free demo.",
+        "kicker": "POS in Sukkur",
+        "title": "POS software for Sukkur shops,",
+        "titleHighlight": "billing that keeps going when the internet drops.",
+        "description": "Sukkur shops need billing that keeps going and stock that is right. ZAP POS is simple for your staff, bills without the internet, and we set it up with the owner over WhatsApp.",
+        "faqTitle": "Quick answers",
+        "faq": [
+          {
+            "q": "My shop bills on paper today. Is a POS too hard?",
+            "a": "The screens are simple, and a new cashier can bill on day one. Setup is done with you over WhatsApp."
+          },
+          {
+            "q": "Can I bring my item list across?",
+            "a": "Ask us about importing your items and prices before you start, so you do not type them all again."
+          },
+          {
+            "q": "Which authority applies in Sukkur?",
+            "a": "Sukkur is in Sindh: SRB for services such as restaurants, FBR for shops that sell goods."
+          },
+          {
+            "q": "I have a shop in Sukkur and one in another town. Can I see both?",
+            "a": "Each branch runs its own main PC, so one shop's problem does not stop the other. The Brand plan adds the multi-branch dashboard, priced per branch from Rs 5,199 a month (billed yearly)."
+          },
+          {
+            "q": "What if my electricity goes off?",
+            "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          }
+        ],
+        "ctaTitle": "Want to see it in your Sukkur shop?",
+        "ctaText": "Book a free demo and we will switch the router off and keep billing.",
+        "published": "2026-12-16",
+        "shortAnswer": "ZAP POS is offline-first POS software for shops, pharmacies and restaurants in Sukkur. It bills without the internet, prints FBR's invoice number and QR code, and keeps several counters and branches in step.",
+        "article": [
+          {
+            "h": "Shops that use POS software in Sukkur",
+            "p": [
+              "In Sukkur, ZAP POS is used for the kind of shops you find across the city: bazaar shops, cloth and garment sellers, general stores and [kiryana](/kiryana-store-pos) shops, [pharmacies](/pharmacy-pos), sweet shops and restaurants. The common problem is the same everywhere: bills must be fast, the stock must be right, and the counter must not stop when the internet does."
+            ]
+          },
+          {
+            "h": "Tax and FBR in Sukkur",
+            "p": [
+              "Sindh collects sales tax on services through the Sindh Revenue Board, SRB, so restaurants and other service businesses in Sukkur report to SRB, while shops that sell goods report to FBR. Check which one applies to you, then ask us how ZAP POS handles it. Your NTN, STRN and tax office print on every ZAP POS receipt.",
+              "ZAP POS prints FBR's invoice number and QR code on the receipt, since it holds an [FBR integrator licence](/fbr-invoicing), and applies the tax rate you set for each way of paying. This is a summary, not tax advice, so confirm your own obligations with a tax consultant."
+            ]
+          },
+          {
+            "h": "How Sukkur shops actually work",
+            "p": [
+              "Many Sukkur shops are run by the owner and a few staff, and the internet at the shop is not always steady. ZAP POS bills on the main PC without the internet and syncs later, so a dropped connection does not stop a sale.",
+              "If you have another shop in a nearby town, each branch of ZAP POS runs its own main PC, and the Brand plan adds one place to see every branch."
+            ]
+          },
+          {
+            "h": "What to check before you choose in Sukkur",
+            "p": [
+              "Start with how long your staff need to learn it. Ask a cashier to try the screen during the demo.",
+              "Ask how you bring across your items and prices, so you do not type everything again.",
+              "Check that the receipt prints your NTN and tax office, and that FBR numbers appear if you need them. If you run a restaurant, ask how SRB receipts are handled, and test a bill yourself.",
+              "A PC on a UPS keeps billing when the power goes; one without a UPS switches off with the power. Switch the router off during the demo and make a bill, so you see it yourself.",
+              "The Dukaan plan is Rs 2,299 a month (billed yearly) for one shop and one counter, with a free trial. We set up every shop with the owner over WhatsApp, so no one needs to visit."
+            ]
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Sukkur ki dukaanon ke liye billing jo internet band hone par bhi chalti rahe. FBR aur SRB receipts, aur owner ke saath WhatsApp par setup.",
+          "ur": "سکھر کی دکانوں کے لیے ایسی بلنگ جو انٹرنیٹ بند ہونے پر بھی چلتی رہے۔ ایف بی آر اور ایس آر بی رسیدیں، اور مالک کے ساتھ واٹس ایپ پر سیٹ اپ۔"
+        },
+        "related": [
+          "kiryana-store-pos",
+          "pharmacy-pos",
+          "clothing-store-pos",
+          "offline-billing",
+          "pos-software-hyderabad",
+          "fbr-pos-integration-guide"
+        ]
+      },
+      {
+        "slug": "auto-parts-shop-pos",
+        "menu": "Auto parts shops",
+        "icon": "tag",
+        "seoTitle": "Auto Parts Shop POS Software in Pakistan | ZAP POS",
+        "seoDescription": "POS for auto parts and spare parts shops: thousands of items with their own barcodes, search by name, supplier ledger, discounts that need a manager, works offline.",
+        "kicker": "For auto parts shops",
+        "title": "Thousands of parts,",
+        "titleHighlight": "found in seconds.",
+        "description": "Search by name, scan a barcode or tap a tile. Keep each supplier's ledger, set a lowest price and let only a manager approve a bigger discount. No internet needed at the counter.",
+        "stats": [
+          {
+            "value": "Search",
+            "label": "by part name"
+          },
+          {
+            "value": "Barcode",
+            "label": "on every part"
+          },
+          {
+            "value": "Supplier",
+            "label": "ledger"
+          },
+          {
+            "value": "Offline",
+            "label": "no internet needed"
+          }
+        ],
+        "problemsTitle": "Life with a register",
+        "problems": [
+          "Finding the right part in a long list takes the counter too long.",
+          "Nobody is sure how many of a part are left until a customer asks.",
+          "What you owe each supplier is scribbled in a notebook.",
+          "Staff give discounts the owner never agreed to."
+        ],
+        "solvedLine": "ZAP POS keeps the list, the stock and the dues, so you can serve the customer.",
+        "featuresTitle": "Built for a shop with many small items",
+        "features": [
+          {
+            "icon": "scan",
+            "title": "Fast billing",
+            "text": "Scan, search by name or tap a tile. The total and change are worked out for you."
+          },
+          {
+            "icon": "box",
+            "title": "Pieces and boxes",
+            "text": "Give a product its packs, each with its own barcode and price. Selling a box takes the right number of pieces off the stock."
+          },
+          {
+            "icon": "card",
+            "title": "Suppliers and dues",
+            "text": "Record purchases, add stock by scanning what arrived, and keep each supplier's ledger."
+          },
+          {
+            "icon": "lock",
+            "title": "Lowest allowed price",
+            "text": "Set a floor price. A discount below it needs a manager's PIN."
+          },
+          {
+            "icon": "plus",
+            "title": "Quick sale",
+            "text": "Sell an item that isn't in your list by typing a name and price."
+          },
+          {
+            "icon": "receipt",
+            "title": "FBR invoicing",
+            "text": "Each bill can go to FBR with its invoice number and QR code on the receipt."
+          }
+        ],
+        "showVideo": true,
+        "faqTitle": "Auto parts shops questions",
+        "faq": [
+          {
+            "q": "Can I put a barcode on every part?",
+            "a": "Yes. You can make your own barcodes and print labels. You can also search by name or tap a product tile."
+          },
+          {
+            "q": "Can I sell a part singly or by the box?",
+            "a": "Yes. Give a product its packs, each with its own barcode and price."
+          },
+          {
+            "q": "Can I stop staff giving big discounts?",
+            "a": "Yes. The owner sets the largest discount a cashier can give alone. A bigger one asks for a manager's PIN."
+          },
+          {
+            "q": "Do I need internet?",
+            "a": "Only for setup. Billing, stock and reports work without internet."
+          }
+        ],
+        "ctaTitle": "Put your auto parts shop on ZAP POS",
+        "ctaText": "Book a free demo and we'll help you add your parts.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Search ya scan karke purza dhoondein, har supplier ka hisab rakhein, aur bara discount sirf manager ke PIN se.",
+          "ur": "سرچ یا اسکین کر کے پرزہ ڈھونڈیں، ہر سپلائر کا حساب رکھیں، اور بڑا ڈسکاؤنٹ صرف مینیجر کے پن سے۔"
+        },
+        "related": [
+          "hardware-store-pos",
+          "inventory-software-pakistan",
+          "barcode-system-for-your-shop",
+          "pos-discount-control",
+          "purchase-management-software",
+          "offline-billing",
+          "pos-refund-return-credit-note",
+          "pos-software-lahore"
+        ],
+        "image": {
+          "src": "/media/zap-pos-billing-screen.jpg",
+          "alt": "ZAP POS billing screen with product tiles, stock counts and a quick sale button",
+          "width": 840,
+          "height": 442
+        },
+        "updated": "2026-12-16"
+      },
+      {
+        "slug": "stationery-bookshop-pos",
+        "menu": "Stationery & book shops",
+        "icon": "tag",
+        "seoTitle": "Stationery and Book Shop POS Software in Pakistan | ZAP POS",
+        "seoDescription": "POS for stationery, book and general shops: hundreds of small items, barcode labels, quick sale, low stock warnings, supplier dues, works offline.",
+        "kicker": "For stationery & book shops",
+        "title": "Hundreds of small items,",
+        "titleHighlight": "one quick bill.",
+        "description": "Scan, search or tap to bill pens, copies, books and gifts in seconds. See what is running low before the school rush, and keep track of what you owe your suppliers. No internet needed at the counter.",
+        "stats": [
+          {
+            "value": "Seconds",
+            "label": "per bill"
+          },
+          {
+            "value": "Barcode",
+            "label": "labels you print"
+          },
+          {
+            "value": "Low stock",
+            "label": "warnings"
+          },
+          {
+            "value": "Offline",
+            "label": "no internet needed"
+          }
+        ],
+        "problemsTitle": "Life with a register",
+        "problems": [
+          "Many cheap items make a long bill that is slow to total.",
+          "You find out a notebook or pen is finished when a customer asks.",
+          "The cash in the drawer does not match the day's sales.",
+          "Supplier dues are scribbled in a notebook."
+        ],
+        "solvedLine": "ZAP POS does the counting, so you can serve customers.",
+        "featuresTitle": "Made for fast counters with small items",
+        "features": [
+          {
+            "icon": "scan",
+            "title": "Fast billing",
+            "text": "Scan, search by name or tap a tile. The total and change are worked out for you."
+          },
+          {
+            "icon": "tag",
+            "title": "Your own barcode labels",
+            "text": "Make a barcode for items that have none and print labels."
+          },
+          {
+            "icon": "box",
+            "title": "Low stock warnings",
+            "text": "Set a low-stock level and see what to reorder before it runs out."
+          },
+          {
+            "icon": "plus",
+            "title": "Quick sale",
+            "text": "Sell an item that isn't in your list by typing a name and price."
+          },
+          {
+            "icon": "drawer",
+            "title": "Cash that adds up",
+            "text": "Each shift counts cash in and out, so the drawer and the sales match."
+          },
+          {
+            "icon": "card",
+            "title": "Suppliers and dues",
+            "text": "Record purchases and payments to see what you owe each supplier."
+          }
+        ],
+        "showVideo": true,
+        "faqTitle": "Stationery & book shops questions",
+        "faq": [
+          {
+            "q": "Can I print barcode labels for items without one?",
+            "a": "Yes. You can make your own barcodes and print labels."
+          },
+          {
+            "q": "Can I sell something that is not in my list?",
+            "a": "Yes, with a quick sale: type a name and price and add it to the bill."
+          },
+          {
+            "q": "Can I see what is running low?",
+            "a": "Yes. Set a low-stock level for a product and ZAP POS warns you before it runs out."
+          },
+          {
+            "q": "Do I need internet?",
+            "a": "Only for setup. Billing, stock and reports work without internet."
+          }
+        ],
+        "ctaTitle": "Put your stationery shop on ZAP POS",
+        "ctaText": "Book a free demo and we'll help you add your items.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Pen, copy, kitab aur gift chand second mein bill karein. Stock khatam hone se pehle dekhein aur supplier ka hisab rakhein.",
+          "ur": "قلم، کاپی، کتاب اور گفٹ چند سیکنڈ میں بل کریں۔ اسٹاک ختم ہونے سے پہلے دیکھیں اور سپلائر کا حساب رکھیں۔"
+        },
+        "related": [
+          "kiryana-store-pos",
+          "barcode-system-for-your-shop",
+          "low-stock-alert-software",
+          "how-to-count-stock-in-a-shop",
+          "daily-cash-closing-shop",
+          "offline-billing",
+          "pos-vs-register-excel",
+          "pos-software-lahore"
+        ],
+        "image": {
+          "src": "/media/zap-pos-billing-screen.jpg",
+          "alt": "ZAP POS billing screen with product tiles, stock counts and a quick sale button",
+          "width": 840,
+          "height": 442
+        },
         "updated": "2026-12-16"
       }
     ],

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-16 (SEO: four city pages, two shop-type pages)
+- New extra pages in `landing-content.json` (`pages.items`): city pages `/pos-software-hyderabad`, `/pos-software-bahawalpur`, `/pos-software-sargodha`, `/pos-software-sukkur` (same layout as the Multan page; Sindh cities name SRB, Punjab cities name PRA; no invented local facts) and shop-type pages `/auto-parts-shop-pos`, `/stationery-bookshop-pos` (same layout as the kiryana page; features only from what ZAP POS has). Why: Search Console shows a 5-day-old site, and the competitor ranks with city and shop-type page families.
+- Linked from the footer "POS by city" group, the Shop types page ("POS by city" paragraph and a new "More shop types" paragraph), and the `related` lists of the hardware and kiryana pages. The shop-type pages are not in the Shop types picture grid (it needs a photo for each card).
+- Build: home + 105 pages, sitemap 106 addresses. No code changed.
+
 ## 2026-12-16 (Outreach: add leads)
 - Outreach → Add prospects has a **From your Leads** panel: leads that left an email and are not on the list yet can be added by stage (new, contacted, demo, lost; customers off by default). They become prospects with source `Lead`, so they work with the same templates, send limit, unsubscribe link and rules as everyone else. Pasted emails that are also leads are no longer skipped. Files: `admin/Outreach.jsx`, `admin.css`.
 
