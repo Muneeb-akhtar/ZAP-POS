@@ -177,6 +177,8 @@ export default function Hero({ hero, brand, links, release }) {
               <span className="hr-row" key={r.accent}>
                 {r.lead} <span className="hl">{r.accent}</span>
                 {i === hero.rows.length - 1 && <Squiggle />}
+                {/* a real space between the lines, so Google and screen readers read "Pakistan for", not "Pakistanfor" */}
+                {i < hero.rows.length - 1 && ' '}
               </span>
             ))}
           </h1>

@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-17 (second SEO audit: fixes)
+- Home H1 read "…in Pakistanfor retail shops,pharmacies…" in the page text (rows are separate spans with no space): `Hero.jsx` now puts a real space after each row.
+- Every city and shop-type page now links to `/plans` (added to `related` where missing).
+- City pages: new FAQ on setup and support. Lahore: setup and support over WhatsApp and phone; other cities: no office there, set up remotely over WhatsApp and phone (owner: support is remote), so no page implies a local office.
+- `/best-pos-software-pakistan`: new section "How this comparison was made" (published by ZAP POS, one of the products compared; sources and dates; no ranking; editorial policy link; corrections on WhatsApp).
+- Accessibility (Lighthouse mobile, lab): review avatar colours darkened for white initials (a0 #0a6bc9, a2 #15803d, a3 #c2410c, a4 #be185d, a5 #0f766e), review dots are 24 px tap targets with the dot drawn in `::before`, footer note opacity .82, Why badge text 62% colour mix, green figures in the mockups #15803d, mockup search text #64748b. Home accessibility 93 → 96+, Lahore 100; SEO 100; performance about 80–84 (lab, slow 4G, gzip).
+- Not changed on purpose: no yearly totals on the price page (owner rule: show only the per-month yearly price); `/pos-software-kya-hai` (Roman Urdu) and `/what-is-pos-software` (English) kept as two pages for two audiences, linked to each other.
+
 ## 2026-12-17 (SEO audit actions, part 2)
 - `/best-pos-software-pakistan` title now says 2027 (audit's article list: "Best POS Software in Pakistan (2027)"); content unchanged.
 - `/zap-pos-customers` turned into a real case study with what exists: Quick ADD's and Hira Akhtar's own Google reviews quoted word for word in a new "In their own words" section, retitled "ZAP POS Customers: Two Cafe Chains and Their Own Words"; "About this page" and the FAQ updated (quotes are public Google reviews; still no sales figures). `updated` 2026-12-17.

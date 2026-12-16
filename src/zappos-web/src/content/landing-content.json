@@ -2969,7 +2969,8 @@
           "pos-software-lahore",
           "zap-pos-vs-hulm",
           "pharmacy-batch-expiry-software",
-          "shop-type-setup-pos"
+          "shop-type-setup-pos",
+          "plans"
         ],
         "updated": "2026-12-15"
       },
@@ -3100,7 +3101,8 @@
           "delivery-rider-management-pos",
           "pos-loyalty-points-software",
           "pos-card-machine-payment",
-          "shop-type-setup-pos"
+          "shop-type-setup-pos",
+          "plans"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
@@ -3256,7 +3258,8 @@
           "billing-software-pakistan",
           "weighing-scale-pos-pakistan",
           "pos-buying-list-software",
-          "pos-loyalty-points-software"
+          "pos-loyalty-points-software",
+          "plans"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
@@ -3373,7 +3376,8 @@
           "billing-software-pakistan",
           "weighing-scale-pos-pakistan",
           "pos-buying-list-software",
-          "stationery-bookshop-pos"
+          "stationery-bookshop-pos",
+          "plans"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
@@ -3482,7 +3486,8 @@
           "offline-billing",
           "fbr-invoicing",
           "pos-software-peshawar",
-          "weighing-scale-pos-pakistan"
+          "weighing-scale-pos-pakistan",
+          "plans"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
@@ -3624,7 +3629,8 @@
           "zap-pos-vs-candela-rms",
           "retail-pos-software-pakistan",
           "clothing-shoe-exchange-pos",
-          "pos-loyalty-points-software"
+          "pos-loyalty-points-software",
+          "plans"
         ],
         "updated": "2026-12-15"
       },
@@ -3733,7 +3739,8 @@
           "branch-stock-transfer",
           "fbr-invoicing",
           "pos-software-faisalabad",
-          "clothing-shoe-exchange-pos"
+          "clothing-shoe-exchange-pos",
+          "plans"
         ],
         "updated": "2026-12-15"
       },
@@ -3952,7 +3959,8 @@
           "offline-billing",
           "pos-software-lahore",
           "pos-software-peshawar",
-          "mobile-shop-imei-pos"
+          "mobile-shop-imei-pos",
+          "plans"
         ],
         "updated": "2026-12-15"
       },
@@ -4559,6 +4567,10 @@
           {
             "q": "I have a shop in Gulberg and a second one in a mall. Can I see both?",
             "a": "Each branch runs its own main PC, so one branch's problem does not stop the other. The Brand plan adds the multi-branch dashboard."
+          },
+          {
+            "q": "How do you set up and support a shop in Lahore?",
+            "a": "Setup is done with the owner over WhatsApp and phone: we help install ZAP POS on your PC, add your items and connect your printer. Support continues on WhatsApp and phone. Book a free demo to start."
           }
         ],
         "ctaTitle": "Want to see it in your Lahore shop?",
@@ -4618,7 +4630,8 @@
           "mobile-accessories-shop-pos",
           "pharmacy-pos",
           "pos-software-karachi",
-          "pos-software-islamabad"
+          "pos-software-islamabad",
+          "plans"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
@@ -4654,6 +4667,10 @@
           {
             "q": "Does ZAP POS have an SRB integration?",
             "a": "ZAP POS prints your tax office, including SRB, on every receipt. Ask us what is supported for SRB reporting before you buy."
+          },
+          {
+            "q": "Do you have an office in Karachi? How does setup work?",
+            "a": "No, ZAP POS is made in Lahore and we don't have an office in Karachi. We set up shops in Karachi remotely: we help install ZAP POS on your PC over WhatsApp and phone, add your items and connect your printer, and support continues the same way."
           }
         ],
         "ctaTitle": "Want to see it in your Karachi shop?",
@@ -4703,7 +4720,8 @@
           "clothing-store-pos",
           "offline-billing",
           "fbr-pos-integration-guide",
-          "pos-software-lahore"
+          "pos-software-lahore",
+          "plans"
         ]
       },
       {
@@ -4733,6 +4751,10 @@
           {
             "q": "Does the POS keep billing if the internet drops?",
             "a": "Yes. Bills made offline are queued and sent to FBR once the connection is back."
+          },
+          {
+            "q": "Do you have an office in Islamabad? How does setup work?",
+            "a": "No, ZAP POS is made in Lahore and we don't have an office in Islamabad. We set up shops in Islamabad remotely: we help install ZAP POS on your PC over WhatsApp and phone, add your items and connect your printer, and support continues the same way."
           }
         ],
         "ctaTitle": "Want to see it in your Islamabad shop?",
@@ -4780,7 +4802,8 @@
           "pharmacy-pos",
           "fbr-pos-integration-guide",
           "offline-billing",
-          "pos-software-lahore"
+          "pos-software-lahore",
+          "plans"
         ]
       },
       {
@@ -4810,6 +4833,10 @@
           {
             "q": "Do I need a special printer?",
             "a": "ZAP POS works with standard thermal receipt printers and USB barcode scanners."
+          },
+          {
+            "q": "Do you have an office in Rawalpindi? How does setup work?",
+            "a": "No, ZAP POS is made in Lahore and we don't have an office in Rawalpindi. We set up shops in Rawalpindi remotely: we help install ZAP POS on your PC over WhatsApp and phone, add your items and connect your printer, and support continues the same way."
           }
         ],
         "ctaTitle": "Want to see it in your Rawalpindi shop?",
@@ -4858,7 +4885,8 @@
           "pharmacy-pos",
           "offline-billing",
           "fbr-pos-integration-guide",
-          "pos-software-lahore"
+          "pos-software-lahore",
+          "plans"
         ]
       },
       {
@@ -4888,6 +4916,10 @@
           {
             "q": "Can I give a trader a different price?",
             "a": "ZAP POS supports bulk prices and customer accounts. Check the setup in a demo."
+          },
+          {
+            "q": "Do you have an office in Faisalabad? How does setup work?",
+            "a": "No, ZAP POS is made in Lahore and we don't have an office in Faisalabad. We set up shops in Faisalabad remotely: we help install ZAP POS on your PC over WhatsApp and phone, add your items and connect your printer, and support continues the same way."
           }
         ],
         "ctaTitle": "Want to see it in your Faisalabad shop?",
@@ -4936,7 +4968,8 @@
           "kiryana-store-pos",
           "offline-billing",
           "fbr-pos-integration-guide",
-          "pos-software-lahore"
+          "pos-software-lahore",
+          "plans"
         ]
       },
       {
@@ -4970,6 +5003,10 @@
           {
             "q": "What if my electricity goes off?",
             "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          },
+          {
+            "q": "Do you have an office in Multan? How does setup work?",
+            "a": "No, ZAP POS is made in Lahore and we don't have an office in Multan. We set up shops in Multan remotely: we help install ZAP POS on your PC over WhatsApp and phone, add your items and connect your printer, and support continues the same way."
           }
         ],
         "ctaTitle": "Want to see it in your Multan shop?",
@@ -5025,7 +5062,8 @@
           "bakery-pos",
           "clothing-store-pos",
           "offline-billing",
-          "fbr-pos-integration-guide"
+          "fbr-pos-integration-guide",
+          "plans"
         ]
       },
       {
@@ -5055,6 +5093,10 @@
           {
             "q": "Does billing stop when the internet drops?",
             "a": "No. The bill is saved and sent when the connection is back."
+          },
+          {
+            "q": "Do you have an office in Peshawar? How does setup work?",
+            "a": "No, ZAP POS is made in Lahore and we don't have an office in Peshawar. We set up shops in Peshawar remotely: we help install ZAP POS on your PC over WhatsApp and phone, add your items and connect your printer, and support continues the same way."
           }
         ],
         "ctaTitle": "Want to see it in your Peshawar shop?",
@@ -5103,7 +5145,8 @@
           "kiryana-store-pos",
           "offline-billing",
           "fbr-pos-integration-guide",
-          "pos-software-lahore"
+          "pos-software-lahore",
+          "plans"
         ]
       },
       {
@@ -5137,6 +5180,10 @@
           {
             "q": "What if my electricity goes off?",
             "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          },
+          {
+            "q": "Do you have an office in Sialkot? How does setup work?",
+            "a": "No, ZAP POS is made in Lahore and we don't have an office in Sialkot. We set up shops in Sialkot remotely: we help install ZAP POS on your PC over WhatsApp and phone, add your items and connect your printer, and support continues the same way."
           }
         ],
         "ctaTitle": "Want to see it in your Sialkot shop?",
@@ -5191,7 +5238,8 @@
           "restaurant-pos",
           "kiryana-store-pos",
           "offline-billing",
-          "fbr-pos-integration-guide"
+          "fbr-pos-integration-guide",
+          "plans"
         ]
       },
       {
@@ -5225,6 +5273,10 @@
           {
             "q": "What if my electricity goes off?",
             "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          },
+          {
+            "q": "Do you have an office in Gujranwala? How does setup work?",
+            "a": "No, ZAP POS is made in Lahore and we don't have an office in Gujranwala. We set up shops in Gujranwala remotely: we help install ZAP POS on your PC over WhatsApp and phone, add your items and connect your printer, and support continues the same way."
           }
         ],
         "ctaTitle": "Want to see it in your Gujranwala shop?",
@@ -5280,7 +5332,8 @@
           "kiryana-store-pos",
           "hardware-store-pos",
           "offline-billing",
-          "fbr-pos-integration-guide"
+          "fbr-pos-integration-guide",
+          "plans"
         ]
       },
       {
@@ -5314,6 +5367,10 @@
           {
             "q": "What if my electricity goes off?",
             "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          },
+          {
+            "q": "Do you have an office in Quetta? How does setup work?",
+            "a": "No, ZAP POS is made in Lahore and we don't have an office in Quetta. We set up shops in Quetta remotely: we help install ZAP POS on your PC over WhatsApp and phone, add your items and connect your printer, and support continues the same way."
           }
         ],
         "ctaTitle": "Want to see it in your Quetta shop?",
@@ -5369,7 +5426,8 @@
           "pharmacy-pos",
           "restaurant-pos",
           "offline-billing",
-          "fbr-pos-integration-guide"
+          "fbr-pos-integration-guide",
+          "plans"
         ]
       },
       {
@@ -5387,6 +5445,13 @@
             "h": "Start with how your shop really runs",
             "p": [
               "Before comparing features, write down three things: how many counters you bill from, how many branches you have or plan to open, and what you sell (packed goods with [barcode](/barcode-system-for-your-shop)s, loose items by weight, medicines with expiry dates, food that goes to a kitchen). Every question below is easier once you know this."
+            ]
+          },
+          {
+            "h": "How this comparison was made",
+            "p": [
+              "This guide is published by ZAP POS, which is one of the 17 products compared, so read it knowing that. Every fact about another product (price, offline billing, FBR, branches) comes from that company's own public website or listing, checked on the date shown, and we name the source next to it. Where a company doesn't publish something, we say so instead of guessing.",
+              "We don't rank the others or call any of them bad: each suits some shops better than others. Prices change, so confirm them with the seller before you buy. How we write and check pages is in our [editorial policy](/editorial-policy). Spotted something out of date? Message us on WhatsApp and we'll correct it."
             ]
           },
           {
@@ -13793,6 +13858,10 @@
           {
             "q": "What if my electricity goes off?",
             "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          },
+          {
+            "q": "Do you have an office in Hyderabad? How does setup work?",
+            "a": "No, ZAP POS is made in Lahore and we don't have an office in Hyderabad. We set up shops in Hyderabad remotely: we help install ZAP POS on your PC over WhatsApp and phone, add your items and connect your printer, and support continues the same way."
           }
         ],
         "ctaTitle": "Want to see it in your Hyderabad shop?",
@@ -13842,7 +13911,8 @@
           "clothing-store-pos",
           "bakery-pos",
           "offline-billing",
-          "fbr-pos-integration-guide"
+          "fbr-pos-integration-guide",
+          "plans"
         ]
       },
       {
@@ -13876,6 +13946,10 @@
           {
             "q": "What if my electricity goes off?",
             "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          },
+          {
+            "q": "Do you have an office in Bahawalpur? How does setup work?",
+            "a": "No, ZAP POS is made in Lahore and we don't have an office in Bahawalpur. We set up shops in Bahawalpur remotely: we help install ZAP POS on your PC over WhatsApp and phone, add your items and connect your printer, and support continues the same way."
           }
         ],
         "ctaTitle": "Want to see it in your Bahawalpur shop?",
@@ -13925,7 +13999,8 @@
           "clothing-store-pos",
           "offline-billing",
           "pos-software-multan",
-          "fbr-pos-integration-guide"
+          "fbr-pos-integration-guide",
+          "plans"
         ]
       },
       {
@@ -13959,6 +14034,10 @@
           {
             "q": "What if my electricity goes off?",
             "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          },
+          {
+            "q": "Do you have an office in Sargodha? How does setup work?",
+            "a": "No, ZAP POS is made in Lahore and we don't have an office in Sargodha. We set up shops in Sargodha remotely: we help install ZAP POS on your PC over WhatsApp and phone, add your items and connect your printer, and support continues the same way."
           }
         ],
         "ctaTitle": "Want to see it in your Sargodha shop?",
@@ -14008,7 +14087,8 @@
           "bakery-pos",
           "offline-billing",
           "pos-software-faisalabad",
-          "fbr-pos-integration-guide"
+          "fbr-pos-integration-guide",
+          "plans"
         ]
       },
       {
@@ -14042,6 +14122,10 @@
           {
             "q": "What if my electricity goes off?",
             "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          },
+          {
+            "q": "Do you have an office in Sukkur? How does setup work?",
+            "a": "No, ZAP POS is made in Lahore and we don't have an office in Sukkur. We set up shops in Sukkur remotely: we help install ZAP POS on your PC over WhatsApp and phone, add your items and connect your printer, and support continues the same way."
           }
         ],
         "ctaTitle": "Want to see it in your Sukkur shop?",
@@ -14091,7 +14175,8 @@
           "clothing-store-pos",
           "offline-billing",
           "pos-software-hyderabad",
-          "fbr-pos-integration-guide"
+          "fbr-pos-integration-guide",
+          "plans"
         ]
       },
       {
@@ -14198,7 +14283,8 @@
           "purchase-management-software",
           "offline-billing",
           "pos-refund-return-credit-note",
-          "pos-software-lahore"
+          "pos-software-lahore",
+          "plans"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
@@ -14312,7 +14398,8 @@
           "daily-cash-closing-shop",
           "offline-billing",
           "pos-vs-register-excel",
-          "pos-software-lahore"
+          "pos-software-lahore",
+          "plans"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
@@ -14353,6 +14440,10 @@
           {
             "q": "What if my electricity goes off?",
             "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          },
+          {
+            "q": "Do you have an office in Sahiwal? How does setup work?",
+            "a": "No, ZAP POS is made in Lahore and we don't have an office in Sahiwal. We set up shops in Sahiwal remotely: we help install ZAP POS on your PC over WhatsApp and phone, add your items and connect your printer, and support continues the same way."
           }
         ],
         "ctaTitle": "Want to see it in your Sahiwal shop?",
@@ -14402,7 +14493,8 @@
           "clothing-store-pos",
           "offline-billing",
           "pos-software-multan",
-          "fbr-pos-integration-guide"
+          "fbr-pos-integration-guide",
+          "plans"
         ]
       },
       {
@@ -14436,6 +14528,10 @@
           {
             "q": "What if my electricity goes off?",
             "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          },
+          {
+            "q": "Do you have an office in Rahim Yar Khan? How does setup work?",
+            "a": "No, ZAP POS is made in Lahore and we don't have an office in Rahim Yar Khan. We set up shops in Rahim Yar Khan remotely: we help install ZAP POS on your PC over WhatsApp and phone, add your items and connect your printer, and support continues the same way."
           }
         ],
         "ctaTitle": "Want to see it in your Rahim Yar Khan shop?",
@@ -14485,7 +14581,8 @@
           "bakery-pos",
           "offline-billing",
           "pos-software-bahawalpur",
-          "fbr-pos-integration-guide"
+          "fbr-pos-integration-guide",
+          "plans"
         ]
       },
       {
@@ -14519,6 +14616,10 @@
           {
             "q": "What if my electricity goes off?",
             "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          },
+          {
+            "q": "Do you have an office in Gujrat? How does setup work?",
+            "a": "No, ZAP POS is made in Lahore and we don't have an office in Gujrat. We set up shops in Gujrat remotely: we help install ZAP POS on your PC over WhatsApp and phone, add your items and connect your printer, and support continues the same way."
           }
         ],
         "ctaTitle": "Want to see it in your Gujrat shop?",
@@ -14568,7 +14669,8 @@
           "clothing-store-pos",
           "offline-billing",
           "pos-software-gujranwala",
-          "fbr-pos-integration-guide"
+          "fbr-pos-integration-guide",
+          "plans"
         ]
       },
       {
@@ -14602,6 +14704,10 @@
           {
             "q": "What if my electricity goes off?",
             "a": "A PC on a UPS keeps running, but a PC without one switches off with the power."
+          },
+          {
+            "q": "Do you have an office in Sheikhupura? How does setup work?",
+            "a": "No, ZAP POS is made in Lahore and we don't have an office in Sheikhupura. We set up shops in Sheikhupura remotely: we help install ZAP POS on your PC over WhatsApp and phone, add your items and connect your printer, and support continues the same way."
           }
         ],
         "ctaTitle": "Want to see it in your Sheikhupura shop?",
@@ -14651,7 +14757,8 @@
           "low-stock-alert-software",
           "offline-billing",
           "pos-software-lahore",
-          "fbr-pos-integration-guide"
+          "fbr-pos-integration-guide",
+          "plans"
         ]
       },
       {
@@ -14763,7 +14870,8 @@
           "pos-card-machine-payment",
           "bakery-pos",
           "pos-software-lahore",
-          "pos-software-karachi"
+          "pos-software-karachi",
+          "plans"
         ],
         "image": {
           "src": "/media/zap-pos-billing-screen.jpg",
