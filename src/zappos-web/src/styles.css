@@ -306,7 +306,7 @@ h2 .hl { display: block; }
 /* laptops (1101 to 1319px): a little less room for the headline, the column sits inside the stage so nothing is cut off */
 @media (min-width: 1101px) and (max-width: 1319px) {
   .hero-grid { grid-template-columns: .86fr 1.14fr; gap: 40px; }
-  .h-rows { font-size: 3.7vw; }
+  .h-rows { font-size: 3.3vw; }
   .hero .hero-stage { padding-right: 118px; }
   .hero-chip { right: 118px; }
 }
@@ -1386,7 +1386,8 @@ h2 .hl { display: block; }
   .lead { font-size: 16.5px; }
   .hero-actions .btn-primary { flex: 1 1 100%; }
   .hero-stage { padding: 40px 0 70px; }
-  .h-rows { font-size: min(9.4vw, 46px); }
+  .h-rows { font-size: min(8.4vw, 46px); }
+  .hr-row { white-space: normal; } /* the keyword headline is longer than one phone line */
   .scribble.left.net-note .arrow { transform: rotate(145deg); }
   .monitor-screen { padding: 6px; border-radius: 12px; aspect-ratio: auto; height: 260px; }
   .monitor-neck { height: 22px; }

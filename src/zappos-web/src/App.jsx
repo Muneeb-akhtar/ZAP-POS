@@ -61,6 +61,8 @@ export default function App({ initialContent, path = '/' }) {
     const click = (e) => {
       const tracked = e.target.closest?.('[data-track]')
       if (tracked) trackClick(tracked.dataset.track)
+      // a plan's button also counts which plan was picked (plan-Dukaan, plan-Brand, plan-Enterprise) next to the demo click
+      if (tracked?.dataset.plan) trackClick(`plan-${tracked.dataset.plan}`)
       const demo = e.target.closest?.('a[href="#demo"]')
       if (demo) { e.preventDefault(); window.open(demoRef.current(demo.dataset.plan ?? null), '_blank', 'noopener') }
     }

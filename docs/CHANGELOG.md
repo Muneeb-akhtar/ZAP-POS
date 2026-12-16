@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-17 (SEO audit actions)
+Owner asked to carry out an outside SEO audit in full.
+- Hero H1 is now the keyword headline "POS software in Pakistan / for retail shops, / pharmacies & restaurants." (`hero.rows`); the description opens with the old slogan and then the audit's supporting text (`hero.description`). Same change in the published Supabase content. Rows may wrap on phones (`.hr-row` white-space normal in the small-screen block, font min(8.4vw, 46px)); laptop size 3.3vw so the longest row fits the column. Right column untouched.
+- Four new guides (audit's article list; the other six already existed): `/how-to-calculate-shop-profit` (gross vs net, worked example marked as example figures), `/how-to-manage-multiple-shop-branches`, `/clothing-store-pos-guide` (buying checklist, no claims about other products), `/pharmacy-pos-software-guide`. Each lists only ZAP POS features already described on its feature pages. Linked from `/pos-guides` and from the related lists of their feature pages (pos-sales-reports, expense-tracking-software, dukan-ka-hisab, multi-branch-pos, branch-stock-transfer, pos-for-retail-chains-pakistan, clothing-store-pos, clothing-shoe-exchange-pos, shoe-store-pos, pharmacy-pos, pharmacy-batch-expiry-software). Their CTA text uses the audit's line "See ZAP POS working with your own products." Sitemap 116 addresses.
+- Plan picks tracked: a plan button click also records `plan-Dukaan` / `plan-Brand` / `plan-Enterprise` (App.jsx click handler, from `data-plan`), labelled in `admin/Analytics.jsx`; the demo click still counts.
+- Checked and already fine: home links to every key landing page, canonical/robots/sitemap/404, images sized with alt text.
+
 ## 2026-12-17 (yearly saving label corrected)
 - Plans switch said "save up to 15% yearly", but the real yearly saving is 8% on Dukaan (Rs 2,299 vs Rs 2,499) and 5.5% on Brand (Rs 5,199 vs Rs 5,499). `pricing.saveLabel` → "save up to 8% yearly" in `content/landing-content.json` and in the published Supabase content. Found during an outside SEO review; the same check confirmed no old ZAP prices remain (Rs 6,999 / 3,499 / 8,999 now appear only as Mint POS's own prices), canonical tags on all public pages, review markup only on the home page, 112-address sitemap.
 

@@ -55,19 +55,19 @@
     "kicker": "Built for every kind of business in Pakistan",
     "rows": [
       {
-        "lead": "Sell at",
-        "accent": "every counter."
+        "lead": "POS software",
+        "accent": "in Pakistan"
       },
       {
-        "lead": "Track",
-        "accent": "every item."
+        "lead": "for",
+        "accent": "retail shops,"
       },
       {
-        "lead": "See",
-        "accent": "every branch."
+        "lead": "pharmacies &",
+        "accent": "restaurants."
       }
     ],
-    "description": "ZAP POS is point of sale (POS) software in Pakistan for clothing stores, supermarkets, pharmacies and restaurants. Fast billing, barcode and printer support, inventory, multi-branch sync and live sales on your phone. And it keeps billing when the internet drops.",
+    "description": "Sell at every counter, track every item, see every branch. Manage billing, inventory, barcode scanning and multiple branches with ZAP POS. Keep billing offline when the internet drops, with FBR-integrated invoicing.",
     "primaryCta": "Download for Windows",
     "downloadNote": "Windows 10 or 11, 64-bit",
     "appSmall": "Owner app for",
@@ -2960,6 +2960,7 @@
           "ur": "زیپ پوس بل سے پہلے دوا کی ایکسپائری چیک کرتا ہے اور اسٹرپ یا ڈبے، دونوں طرح ایک ہی اسٹاک سے بیچنے دیتا ہے۔"
         },
         "related": [
+          "pharmacy-pos-software-guide",
           "offline-billing",
           "fbr-invoicing",
           "kiryana-store-pos",
@@ -3613,6 +3614,7 @@
           "ur": "زیپ پوس ہر سائز اور رنگ کا الگ اسٹاک رکھتا ہے اور ہر ایک کا بارکوڈ ٹیگ چھاپتا ہے، تاکہ کیشیئر کو صحیح چیز نظر آئے۔"
         },
         "related": [
+          "clothing-store-pos-guide",
           "shoe-store-pos",
           "cosmetics-store-pos",
           "barcode-system-for-your-shop",
@@ -3724,6 +3726,7 @@
           "ur": "کیشیئر کو بتاتا ہے کہ ہر سائز اور رنگ کے کتنے جوڑے بچے ہیں، تاکہ اسٹور روم تک جانا نہ پڑے۔"
         },
         "related": [
+          "clothing-store-pos-guide",
           "clothing-store-pos",
           "barcode-system-for-your-shop",
           "multi-branch-pos",
@@ -8098,6 +8101,355 @@
         "updated": "2026-12-15"
       },
       {
+        "slug": "how-to-calculate-shop-profit",
+        "menu": "Shop profit guide",
+        "icon": "chart",
+        "seoTitle": "How to Calculate Shop Profit in Pakistan (Gross and Net)",
+        "seoDescription": "Work out your shop's real profit: sales after returns, minus the cost of what you sold, minus rent, bills and salaries. With a worked example in rupees.",
+        "kicker": "Guide",
+        "title": "Sales are not profit.",
+        "titleHighlight": "Here's how to work it out.",
+        "description": "Many shop owners know today's sales but guess the profit. This guide shows the three numbers you need, a worked example in rupees, and how a POS keeps them right without a calculator.",
+        "shortAnswer": "Net profit = sales after returns − cost of the goods you sold − expenses (rent, bills, salaries). Gross profit is sales after returns minus the cost of goods sold. Use the cost you actually paid for each item, and count expenses for the same dates as the sales.",
+        "article": [
+          {
+            "h": "The three numbers you need",
+            "p": [
+              "To know profit you need three things for the same dates: what you sold (after returns), what those items cost you, and what it cost to run the shop. Sales minus the cost of goods sold is gross profit. Gross profit minus expenses is net profit, the money the shop really made."
+            ]
+          },
+          {
+            "h": "A worked example",
+            "p": [
+              "Example figures, not a real shop: in November a shop sells Rs 600,000 and gives Rs 20,000 back in returns, so sales after returns are Rs 580,000. The items it sold cost Rs 430,000 to buy. Gross profit is Rs 580,000 − Rs 430,000 = Rs 150,000, which is about 26% of sales.",
+              "Rent is Rs 60,000, electricity and other bills Rs 18,000, two salaries Rs 50,000 and other costs Rs 7,000: Rs 135,000 in expenses. Net profit is Rs 150,000 − Rs 135,000 = Rs 15,000. The month looked busy at Rs 600,000 of sales, but the shop kept Rs 15,000."
+            ]
+          },
+          {
+            "h": "Use the cost you really paid",
+            "p": [
+              "The most common mistake is using today's purchase price for everything sold this month. Prices change: if a carton cost Rs 2,000 last month and Rs 2,300 now, the units sold last month still cost Rs 2,000. ZAP POS saves the cost price on every sale line at the moment of the sale, so the [sales reports](/pos-sales-reports) follow what you actually paid, even when a new [supplier bill](/purchase-management-software) changes the cost."
+            ]
+          },
+          {
+            "h": "Count every expense",
+            "p": [
+              "Rent, electricity, salaries, transport, repairs and the money paid from the drawer for small things all reduce profit. If they live in a diary, they get missed. In ZAP POS each [expense](/expense-tracking-software) goes in one list with a category, and rent or fixed bills can repeat every month, so the report shows net profit, not just gross."
+            ]
+          },
+          {
+            "h": "Mistakes that hide losses",
+            "p": [
+              "Counting cash in the drawer as profit (it includes the cost of the stock you must buy again). Leaving out returns and discounts. Forgetting stock that expired, broke or went missing: it was paid for and never sold, so count your stock regularly (see [counting stock](/how-to-count-stock-in-a-shop)). Mixing the owner's own spending with the shop's."
+            ]
+          },
+          {
+            "h": "Check it every week, not every year",
+            "p": [
+              "Look at gross profit by category and by product. A best seller with a thin margin can make less than a slow item with a good one. In ZAP POS the analytics screen shows sales, cost of goods sold, gross profit, expenses and net profit for any dates, and the owner can hide costs and profit from staff. On the phone, the [owner app](/pos-mobile-app) shows today's sales for every branch."
+            ]
+          }
+        ],
+        "faqTitle": "Profit questions",
+        "faq": [
+          {
+            "q": "What is the difference between gross and net profit?",
+            "a": "Gross profit is sales after returns minus the cost of the goods sold. Net profit takes away the shop's expenses too: rent, bills, salaries and other costs. Net profit is what the shop really earned."
+          },
+          {
+            "q": "Is the cash in my drawer my profit?",
+            "a": "No. The drawer holds the full price of what you sold, including what the stock cost you. Most of it has to buy stock again. Profit is only what is left after the cost of goods and the expenses."
+          },
+          {
+            "q": "What is a good profit margin for a shop in Pakistan?",
+            "a": "It depends on the trade: groceries usually run on thin margins, while clothing and cosmetics are higher. Compare your own months and categories with each other rather than with a single number."
+          },
+          {
+            "q": "Can ZAP POS show my profit?",
+            "a": "Yes. Its reports show sales, cost of goods sold, gross profit, expenses and net profit for any dates you pick, and can be saved to Excel for your accountant."
+          }
+        ],
+        "ctaTitle": "See your real profit",
+        "ctaText": "See ZAP POS working with your own products. Book a free demo and we'll show you the profit report.",
+        "published": "2026-12-17",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Sale aur munafa ek cheez nahi. Asal munafa = sale (wapsi ke baad) − maal ki qeemat − kharche (kiraya, bill, tankhwah).",
+          "ur": "سیل اور منافع ایک چیز نہیں۔ اصل منافع = سیل (واپسی کے بعد) − مال کی قیمت − خرچے (کرایہ، بل، تنخواہ)۔"
+        },
+        "related": [
+          "pos-sales-reports",
+          "expense-tracking-software",
+          "dukan-ka-hisab-kaise-rakhein",
+          "daily-cash-closing-shop",
+          "how-to-count-stock-in-a-shop",
+          "purchase-management-software",
+          "pos-mobile-app",
+          "plans"
+        ]
+      },
+      {
+        "slug": "how-to-manage-multiple-shop-branches",
+        "menu": "Managing branches guide",
+        "icon": "server",
+        "seoTitle": "How to Manage Multiple Shop Branches in Pakistan",
+        "seoDescription": "Running two or more shops: one price list, stock per branch, transfers with a slip, cash closed per shift, and every branch's sales on your phone.",
+        "kicker": "Guide",
+        "title": "A second branch doubles the work.",
+        "titleHighlight": "Unless the system carries it.",
+        "description": "Opening a second shop is when phone calls, WhatsApp photos of registers and end-of-day guesses start. These are the habits and the setup that keep several branches under one owner's eye.",
+        "shortAnswer": "Keep one product list and price list for all branches, let each branch bill and keep its own stock, move stock between branches only with a numbered transfer slip, close cash per cashier shift, and check every branch's sales and low stock from one screen each day.",
+        "article": [
+          {
+            "h": "One product list, one set of prices",
+            "p": [
+              "If each branch types its own products, the same item gets three names and three prices. Keep one list and one price list, and let a branch differ only where you decide it should. In ZAP POS products and prices are set up once and reach every branch."
+            ]
+          },
+          {
+            "h": "Each branch keeps billing on its own",
+            "p": [
+              "A branch should never stop because the internet, another branch or the head office is down. In ZAP POS every branch has its own main PC with its own data and its own [invoice series](/multi-branch-pos), so it keeps billing and its bill numbers never clash with another branch. When the internet is back, it syncs."
+            ]
+          },
+          {
+            "h": "Stock moves with a slip, not a phone call",
+            "p": [
+              "The usual leak between branches is stock that leaves one shop and never arrives in the other's records. Send it with a numbered [transfer slip](/branch-stock-transfer): it leaves the sender at once, the receiving branch counts what arrived, and anything short is recorded. The owner sees every transfer that is on the way, received or short."
+            ]
+          },
+          {
+            "h": "Cash closes per cashier",
+            "p": [
+              "Do not wait for a single end-of-day total from each branch. Each cashier works in a shift, and the shift report shows sales by payment method, cash in and out, and the expected and counted cash. A difference above your limit needs a manager to close it. See [closing the day](/daily-cash-closing-shop)."
+            ]
+          },
+          {
+            "h": "Clear roles and approvals",
+            "p": [
+              "The branch manager and the cashier should not have the same powers. Discounts beyond a limit, refunds and cancelled bills should need a manager's PIN, and every action should carry a name. See [cashier roles and approvals](/cashier-roles-manager-approval) and the [activity log](/pos-activity-log-staff-tracking)."
+            ]
+          },
+          {
+            "h": "Check every branch from one screen",
+            "p": [
+              "Each morning, look at yesterday's sales, cash differences, low stock and transfers for all branches together, not by calling each one. ZAP POS shows every branch's sales today, top items and low stock on the [owner app](/pos-mobile-app) and the [owner web portal](/owner-web-portal)."
+            ]
+          }
+        ],
+        "faqTitle": "Branch questions",
+        "faq": [
+          {
+            "q": "Do all branches need internet to bill?",
+            "a": "Not with ZAP POS. Each branch bills on its own main PC and syncs when the internet is available. The owner's view of all branches needs the internet to update."
+          },
+          {
+            "q": "Can two branches print the same invoice number?",
+            "a": "No. Each branch has its own invoice series, so numbers never clash."
+          },
+          {
+            "q": "How do I stop stock going missing between branches?",
+            "a": "Move stock only with a numbered transfer slip. The receiving branch counts what arrived, and any shortage is recorded and shown to the owner."
+          },
+          {
+            "q": "What does ZAP POS cost for several branches?",
+            "a": "The Brand plan is priced per branch, for 1 to 3 branches. Four or more branches are on the Enterprise plan with custom pricing. See the plans page for current prices."
+          }
+        ],
+        "ctaTitle": "Run every branch from one place",
+        "ctaText": "See ZAP POS working with your own products. Book a free demo and we'll show you branches, transfers and the owner app.",
+        "published": "2026-12-17",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Ek se zyada branch? Ek product list, har branch ka apna stock aur billing, transfer slip ke saath maal bhejein, aur sab branches ki sale phone par dekhein.",
+          "ur": "ایک سے زیادہ برانچ؟ ایک پروڈکٹ لسٹ، ہر برانچ کا اپنا اسٹاک اور بلنگ، ٹرانسفر سلپ کے ساتھ مال بھیجیں، اور سب برانچوں کی سیل فون پر دیکھیں۔"
+        },
+        "related": [
+          "multi-branch-pos",
+          "branch-stock-transfer",
+          "owner-web-portal",
+          "pos-mobile-app",
+          "pos-for-retail-chains-pakistan",
+          "cashier-roles-manager-approval",
+          "daily-cash-closing-shop",
+          "plans"
+        ]
+      },
+      {
+        "slug": "clothing-store-pos-guide",
+        "menu": "Clothing store POS guide",
+        "icon": "tag",
+        "seoTitle": "Best POS for Clothing Stores in Pakistan: What to Check",
+        "seoDescription": "Buying a POS for a clothing shop in Pakistan? Test sizes and colours, barcode tags, exchanges, sale prices, offline billing and FBR in the demo.",
+        "kicker": "Buying guide",
+        "title": "Choosing a POS for a clothing shop?",
+        "titleHighlight": "Test these in the demo.",
+        "description": "A clothing shop sells one design in many sizes and colours, exchanges more than it refunds, and runs sales every season. A general POS often gets these wrong. Here is what to check before you buy any system.",
+        "shortAnswer": "For a clothing store, check that the POS keeps stock per size and colour, prints a barcode tag for each size, handles exchanges in one step, changes sale prices for all sizes at once, keeps billing when the internet drops, and, if you are a Tier-1 retailer, sends invoices to FBR or PRA.",
+        "article": [
+          {
+            "h": "Sizes and colours as real stock",
+            "p": [
+              "Ask the seller to add one shirt in S, M, L and two colours, then sell a Medium Navy. The stock of exactly that size and colour should drop, and the counter should stop you selling a size that has run out. If the system only knows 'shirt', your stock will never match the rail. ZAP POS makes every size and colour combination with its own stock (see [clothing store POS](/clothing-store-pos))."
+            ]
+          },
+          {
+            "h": "A barcode tag for every size",
+            "p": [
+              "Scanning should add the exact size, not just the design. Check that the POS can create barcodes and print price tags on a normal label printer, so stock you buy without barcodes can still be scanned. See [setting up barcodes](/barcode-system-for-your-shop)."
+            ]
+          },
+          {
+            "h": "Exchanges, not just refunds",
+            "p": [
+              "Most clothing returns are a size swap. Ask to exchange a Medium for a Large: the return should go back to stock under its own size and the new item should be billed in the same flow, with a manager's approval if you want it. See [exchanges for clothing and shoe shops](/clothing-shoe-exchange-pos)."
+            ]
+          },
+          {
+            "h": "Sale season without retyping prices",
+            "p": [
+              "When the 30% sale starts, you should change a design's price once and have every size follow, with tags that can show the old price crossed out. Also check that discounts above a limit need a manager, so a sale does not become a leak (see [discount limits](/pos-discount-control))."
+            ]
+          },
+          {
+            "h": "Offline billing and branches",
+            "p": [
+              "Eid and sale days are when the internet and the counters are busiest. A POS that needs the internet to bill will stop exactly then. Check what happens when you switch off the router during the demo. If you have more than one branch, check that you can see each branch's sales and move stock between them with a slip (see [managing branches](/how-to-manage-multiple-shop-branches))."
+            ]
+          },
+          {
+            "h": "FBR and the real price",
+            "p": [
+              "Large clothing retailers and those in malls are often Tier-1 and must report sales to FBR (see [who is Tier-1](/tier-1-retailer-fbr)). Ask whether FBR or PRA invoicing is included or extra, and get the full yearly cost in writing, including setup and support (see [POS software prices](/pos-software-price-pakistan))."
+            ]
+          }
+        ],
+        "faqTitle": "Clothing store POS questions",
+        "faq": [
+          {
+            "q": "What is the best POS for a clothing store in Pakistan?",
+            "a": "The one that passes the tests on this page in a live demo with your own products: stock per size and colour, barcode tags, quick exchanges, sale prices, offline billing and FBR if you need it. Ask every seller to show these, not just a feature list."
+          },
+          {
+            "q": "Can a POS handle sizes like waist and length?",
+            "a": "ZAP POS gives each product up to two options you can rename, such as Size and Colour or Waist and Length, and every combination has its own barcode, price and stock."
+          },
+          {
+            "q": "How does ZAP POS handle exchanges?",
+            "a": "From the Return window, choose Exchange: the return goes back to stock under its size and colour, and the new item is billed in the same flow. Returns follow the shop's approval rules."
+          },
+          {
+            "q": "Does it work during a sale rush if the internet goes down?",
+            "a": "Yes. ZAP POS bills on the shop's own PC and syncs when the internet is back, as long as the PC has power (for example on a UPS)."
+          }
+        ],
+        "ctaTitle": "Test it with your own stock",
+        "ctaText": "See ZAP POS working with your own products. Book a free demo and bring one design in all its sizes.",
+        "published": "2026-12-17",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Kapron ki dukaan ke liye POS lene se pehle demo mein yeh check karein: har size aur rang ka alag stock, barcode tag, exchange, sale price, internet ke baghair billing aur FBR.",
+          "ur": "کپڑوں کی دکان کے لیے POS لینے سے پہلے ڈیمو میں یہ چیک کریں: ہر سائز اور رنگ کا الگ اسٹاک، بارکوڈ ٹیگ، ایکسچینج، سیل پرائس، انٹرنیٹ کے بغیر بلنگ اور FBR۔"
+        },
+        "related": [
+          "clothing-store-pos",
+          "clothing-shoe-exchange-pos",
+          "shoe-store-pos",
+          "barcode-system-for-your-shop",
+          "best-pos-software-pakistan",
+          "pos-discount-control",
+          "tier-1-retailer-fbr",
+          "plans"
+        ]
+      },
+      {
+        "slug": "pharmacy-pos-software-guide",
+        "menu": "Pharmacy POS guide",
+        "icon": "receipt",
+        "seoTitle": "Pharmacy POS Software in Pakistan: Complete Guide",
+        "seoDescription": "What a medical store needs from POS software: expiry per batch, salt search, strips and boxes, price floors, supplier dues, FBR and offline billing.",
+        "kicker": "Complete guide",
+        "title": "A pharmacy is not a general store.",
+        "titleHighlight": "Its POS shouldn't be either.",
+        "description": "Medicines expire, come in batches, are asked for by salt, and are sold by the strip, the box and the carton. This guide covers what a pharmacy or medical store in Pakistan should expect from its POS, and what to test before buying.",
+        "shortAnswer": "Pharmacy POS software should keep an expiry date on each batch and refuse to sell expired stock, warn before items expire, find medicines by salt name, sell strips, boxes and cartons from one product, enforce a lowest price, keep supplier ledgers, print FBR invoices where required, and keep billing when the internet drops.",
+        "article": [
+          {
+            "h": "Expiry belongs to the batch",
+            "p": [
+              "The same medicine arrives in several deliveries, each with its own expiry date, sitting side by side on the shelf. One date per product cannot describe that. A pharmacy POS should record the expiry on each batch as it is received, warn you before dates come up, and refuse to sell an expired item at the counter. See [batch and expiry tracking](/pharmacy-batch-expiry-software)."
+            ]
+          },
+          {
+            "h": "Find medicines by salt",
+            "p": [
+              "Customers ask for a salt or a brand the shop does not stock. The cashier should be able to type the salt and see every medicine that contains it, instead of relying on memory. Test this in any demo with a common salt."
+            ]
+          },
+          {
+            "h": "Strips, boxes and cartons",
+            "p": [
+              "A box of ten strips should be sellable as a box or a strip from the same product, with the right amount taken off stock either way. Each pack can have its own barcode and price. Ask the seller to sell one strip and then one box and check the stock after each."
+            ]
+          },
+          {
+            "h": "Prices and discounts under control",
+            "p": [
+              "Medicines have printed prices and thin margins. Set a lowest allowed price so a discount below it needs a manager's PIN, and limit who can refund or cancel bills. See [discount limits](/pos-discount-control)."
+            ]
+          },
+          {
+            "h": "Suppliers, returns and dues",
+            "p": [
+              "Pharmacies buy from many distributors on credit and return near-expiry stock. Record each purchase by scanning what arrived, keep each supplier's ledger, and use the expiry warnings to return items in time. See [purchase management](/purchase-management-software)."
+            ]
+          },
+          {
+            "h": "FBR, offline billing and branches",
+            "p": [
+              "Large pharmacies and pharmacy chains are often Tier-1 retailers who must send their invoices to FBR (see [who is Tier-1](/tier-1-retailer-fbr) and [FBR invoicing](/fbr-invoicing)). Billing must not stop when the internet drops: ZAP POS bills on the shop's own PC and syncs later. With more than one branch, check you can see every branch's sales and low stock on your phone."
+            ]
+          }
+        ],
+        "faqTitle": "Pharmacy POS questions",
+        "faq": [
+          {
+            "q": "Can a POS stop the sale of expired medicine?",
+            "a": "ZAP POS refuses an item once its expiry date has passed, whether it is scanned or searched, and lists items expiring within 30 days so they can be returned in time."
+          },
+          {
+            "q": "Can I search medicines by salt name?",
+            "a": "Yes. In ZAP POS the cashier can type a salt name at the counter and see the medicines that contain it."
+          },
+          {
+            "q": "Can I sell a single strip from a box?",
+            "a": "Yes. A product can have strips, boxes and cartons, each with its own barcode and price, and selling a box takes the right number of strips off stock."
+          },
+          {
+            "q": "Does ZAP POS work for a medical store with no internet?",
+            "a": "Yes. Billing runs on the shop's own PC and syncs when the internet is back, as long as the PC has power, for example on a UPS."
+          }
+        ],
+        "ctaTitle": "See it with your own medicines",
+        "ctaText": "See ZAP POS working with your own products. Book a free demo and bring a few medicines with different batches.",
+        "published": "2026-12-17",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Medical store ke POS mein yeh zaroori hai: har batch ki expiry, expired dawai ki sale band, salt se search, patta aur dabba alag, aur internet ke baghair billing.",
+          "ur": "میڈیکل اسٹور کے POS میں یہ ضروری ہے: ہر بیچ کی ایکسپائری، ایکسپائرڈ دوائی کی سیل بند، سالٹ سے سرچ، پتّا اور ڈبّا الگ، اور انٹرنیٹ کے بغیر بلنگ۔"
+        },
+        "related": [
+          "pharmacy-pos",
+          "pharmacy-batch-expiry-software",
+          "low-stock-alert-software",
+          "purchase-management-software",
+          "fbr-invoicing",
+          "offline-billing",
+          "best-pos-software-pakistan",
+          "plans"
+        ]
+      },
+      {
         "slug": "pos-software-kya-hai",
         "menu": "POS software kya hai?",
         "icon": "monitor",
@@ -8314,6 +8666,7 @@
         "ctaTitle": "Hisab khud likhwana chahte hain?",
         "ctaText": "Free demo book karein, hum aap ke products ke saath ZAP POS dikhayenge.",
         "related": [
+          "how-to-calculate-shop-profit",
           "expense-tracking-software",
           "pos-software-kya-hai",
           "pos-software-sawal-jawab",
@@ -8379,7 +8732,9 @@
               "[Cloud vs offline POS](/cloud-pos-vs-offline-pos): A cloud-only POS keeps your data online and is easy to reach from anywhere, but billing depends on the internet.",
               "[Billing software](/billing-software-pakistan): Billing software makes the bill at the counter, takes the payment, prints the receipt and updates stock.",
               "[Retail shop POS](/retail-pos-software-pakistan): A retail POS in Pakistan should bill from barcodes, track stock and purchases, handle returns, give each cashier a login, print FBR receipts if you…",
-              "[Inventory software](/inventory-software-pakistan): Good inventory software for a small business in Pakistan takes stock off at the moment of every sale, adds it when you enter a supplier's bill, warns…"
+              "[Inventory software](/inventory-software-pakistan): Good inventory software for a small business in Pakistan takes stock off at the moment of every sale, adds it when you enter a supplier's bill, warns…",
+              "[Clothing store POS guide](/clothing-store-pos-guide): What to test before buying a POS for a clothing shop: stock per size and colour, barcode tags, exchanges, sale prices, offline billing and FBR.",
+              "[Pharmacy POS guide](/pharmacy-pos-software-guide): What a medical store needs from its POS: expiry on each batch, salt search, strips and boxes, price floors, supplier dues and FBR."
             ]
           },
           {
@@ -8390,7 +8745,9 @@
               "[Stock counting guide](/how-to-count-stock-in-a-shop): Record every purchase and return, count one section of the shop at a time instead of everything at once, compare the count with the system, and…",
               "[Barcode set-up guide](/barcode-system-for-your-shop): Use the manufacturer's barcode where a product has one.",
               "[Billing in load shedding](/billing-during-load-shedding): Load shedding causes two problems that need two fixes.",
-              "[Printers & scanners](/pos-hardware): ZAP POS works with standard thermal receipt printers, USB barcode scanners, cash drawers and label printers sold across Pakistan."
+              "[Printers & scanners](/pos-hardware): ZAP POS works with standard thermal receipt printers, USB barcode scanners, cash drawers and label printers sold across Pakistan.",
+              "[Shop profit](/how-to-calculate-shop-profit): Net profit is sales after returns, minus the cost of the goods sold, minus rent, bills and salaries. A worked example in rupees.",
+              "[Managing branches](/how-to-manage-multiple-shop-branches): One product list, stock that moves with a slip, cash closed per cashier, and every branch on one screen."
             ]
           },
           {
@@ -9023,6 +9380,7 @@
           "ur": "ہر برانچ اپنے مین پی سی پر چلتی ہے، اس لیے ایک برانچ کا مسئلہ یا انٹرنیٹ بند ہونا باقی برانچوں کو نہیں روکتا۔ مالک سب برانچیں ایک جگہ دیکھتا ہے۔"
         },
         "related": [
+          "how-to-manage-multiple-shop-branches",
           "pos-sales-reports",
           "branch-stock-transfer",
           "multi-counter-pos",
@@ -9130,6 +9488,7 @@
           "ur": "مینیجر دوسری برانچ اور پروڈکٹس چنتا ہے، اور زیپ پوس اسٹاک فوراً کم کر کے ٹرانسفر سلپ چھاپتا ہے۔"
         },
         "related": [
+          "how-to-manage-multiple-shop-branches",
           "multi-branch-pos",
           "how-to-count-stock-in-a-shop",
           "clothing-store-pos",
@@ -9719,6 +10078,7 @@
           "ur": "کرایہ، بجلی کا بل، تنخواہ اور سپلائر کی ادائیگی: ہر خرچہ زیپ پی او ایس میں ایک جگہ لکھا جاتا ہے، رسید کی تصویر کے ساتھ، اور سیلز کے ساتھ نظر آتا ہے۔"
         },
         "related": [
+          "how-to-calculate-shop-profit",
           "pos-sales-reports",
           "purchase-management-software",
           "daily-cash-closing-shop",
@@ -9861,6 +10221,7 @@
           "ur": "زیپ پی او ایس ہر بل سے رپورٹ بناتا ہے: کتنی سیل ہوئی، مال کی لاگت، خرچے نکال کر اصل منافع، سب سے زیادہ بکنے والی چیزیں، اور ہر کیشیئر کی شفٹ کا حساب۔"
         },
         "related": [
+          "how-to-calculate-shop-profit",
           "expense-tracking-software",
           "pos-refund-return-credit-note",
           "purchase-management-software",
@@ -11614,6 +11975,7 @@
           "ur": "ہر ڈیلیوری کا اپنا بیچ اور اپنی ایکسپائری ڈیٹ ہوتی ہے۔ کاؤنٹر پر دوائی سالٹ کے نام سے بھی مل جاتی ہے۔ ایکسپائری سے پہلے وارننگ آتی ہے۔"
         },
         "related": [
+          "pharmacy-pos-software-guide",
           "pharmacy-pos",
           "low-stock-alert-software",
           "inventory-software-pakistan",
@@ -12713,6 +13075,7 @@
           "ur": "ریٹرن ونڈو میں ایکسچینج کا آپشن ہے۔ واپس آئی چیز ریکارڈ ہوتی ہے اور نئی چیز پوری قیمت پر اسی وقت بل ہو جاتی ہے۔"
         },
         "related": [
+          "clothing-store-pos-guide",
           "clothing-store-pos",
           "shoe-store-pos",
           "pos-refund-return-credit-note",
@@ -13243,6 +13606,7 @@
         "ctaTitle": "Running 4 or more branches?",
         "ctaText": "Message us on WhatsApp for a custom quote and a demo.",
         "related": [
+          "how-to-manage-multiple-shop-branches",
           "multi-branch-pos",
           "branch-stock-transfer",
           "pos-mobile-app",
