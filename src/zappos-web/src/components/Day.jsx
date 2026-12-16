@@ -8,7 +8,8 @@ import { Kicker } from './Bits.jsx'
 // Reduced motion: nothing advances on its own. Texts come from content.day; the figures inside the window are
 // fixed sample data.
 
-const DWELL = 7000
+// desktop: 5 s a moment (owner request, 16 Dec 2026); the beats inside a moment run at 0.7x so all of them show in time
+const DWELL = 5000, DESK_BEATS = 0.7
 // phones: new visitors scroll past quickly, so each moment is shorter and its little beats run faster
 const FAST_DWELL = 4200, FAST_BEATS = 0.55
 const DAY_FROM = 6, DAY_TO = 24
@@ -79,7 +80,7 @@ export default function Day({ data }) {
     const beats = BEATS[scene] ?? []
     if (reduced) { setStep(beats.length); return undefined }
     setStep(0)
-    const timers = beats.map((ms, i) => setTimeout(() => setStep(i + 1), fast ? ms * FAST_BEATS : ms))
+    const timers = beats.map((ms, i) => setTimeout(() => setStep(i + 1), ms * (fast ? FAST_BEATS : DESK_BEATS)))
     return () => timers.forEach(clearTimeout)
   }, [scene, active, reduced, fast])
 

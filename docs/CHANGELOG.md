@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-16 (day section faster on desktop)
+- "A day at your counter" now moves to the next moment every 5 s on desktop (was 7 s); its in-window steps run at 0.7x speed so each moment still finishes (`components/Day.jsx`: `DWELL`, `DESK_BEATS`).
+
 ## 2026-12-16 (plans printer rolled back, review cards aligned)
 - Plans: the printer and print-out animation are removed at the owner's request; the receipts are back as before (`components/Pricing.jsx`, printer rules removed from `styles.css`).
 - Reviews: the three columns now end on one line (`.rv-col` is a flex column and its last card stretches; `.rv-card` keeps its content at the top).
