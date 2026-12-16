@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-16 (SEO: titles matched to real Search Console searches)
+- From Search Console (last 28 days, via Windsor.ai): retitled the pages that already show near the top of page one but get no clicks, so the title matches the words people type. Home: "ZAP POS | POS & Billing Software in Pakistan, Works Offline" (was "Best POS Software…", `index.html` title, og and twitter); `fbr-invoice-verification` "FBR POS Invoice Verification: Check by QR, App or SMS 9966" (40 impressions, position 8.8); `pos-software-price-pakistan` "POS Software Price & Charges in Pakistan 2026 (PKR)" (searches for POS fee/charges at 8 to 9.5); `fbr-pos-id-registration` "FBR POS ID (POS Number): How to Get One, Step by Step" (POS number kya hota hai at 3.7).
+- Shortened four titles over 62 characters (`owner-web-portal`, `fast-food-pos`, `pos-for-retail-chains-pakistan`, `pos-automatic-backup-copy`) and two long descriptions, so Google shows them whole.
+
 ## 2026-12-16 (loading screen: brand intro)
 - The first-visit loading screen is a short brand intro (about 1.1 s): the logo square settles in, the lightning bolt draws itself then fills, a light shine passes over the logo, "ZAP POS" slides out from behind it (loading bar removed, owner request). The old yellow lightning strike and glow are gone. Still once per visit, never with reduced motion. Files: `index.html` (`.splash` markup), `styles.css` (`.splash*` and `splash*` keyframes).
 
