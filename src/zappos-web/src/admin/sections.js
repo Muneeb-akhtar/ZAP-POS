@@ -98,6 +98,7 @@ const LABELS = {
   phoneLabel: 'Phone picture description (for screen readers)',
   ctaNote: 'Small line next to the button',
   week: 'Last 7 days (bar heights, 0 to 100; the last one is today)',
+  sampleNote: 'Small note under the demo window',
 }
 
 // Extra help under specific fields.

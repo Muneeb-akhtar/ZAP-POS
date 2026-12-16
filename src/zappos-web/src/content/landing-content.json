@@ -149,6 +149,7 @@
     "title": "From shutter up",
     "titleHighlight": "to lights out.",
     "description": "Every feature in ZAP POS exists because of a real moment in a shopkeeper's day.",
+    "sampleNote": "Sample figures, shown for illustration.",
     "stops": [
       {
         "time": "9:00 AM",
