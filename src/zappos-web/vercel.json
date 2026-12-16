@@ -21,7 +21,11 @@
       "destination": "/invoice/index.html"
     },
     {
-      "source": "/:slug((?!admin$|account$|invoice$|assets$|media$)[a-z0-9-]+)",
+      "source": "/unsubscribe",
+      "destination": "/unsubscribe/index.html"
+    },
+    {
+      "source": "/:slug((?!admin$|account$|invoice$|unsubscribe$|assets$|media$)[a-z0-9-]+)",
       "destination": "/:slug/index.html"
     }
   ],
@@ -57,7 +61,7 @@
       ]
     },
     {
-      "source": "/(admin|account|invoice)(.*)",
+      "source": "/(admin|account|invoice|unsubscribe)(.*)",
       "headers": [
         {
           "key": "X-Robots-Tag",

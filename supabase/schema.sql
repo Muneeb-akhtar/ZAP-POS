@@ -1270,3 +1270,114 @@ create trigger plan_codes_short before insert on public.plan_codes for each row 
 
 update public.plan_codes set short_code = public.make_short_code() where short_code is null;
 create unique index if not exists plan_codes_short_code on public.plan_codes (short_code);
+
+
+-- ============================================================
+-- 27) Email outreach (admin → Outreach, 16 Dec 2026, owner request): a list of shops to email, message templates,
+--     a send log, and an unsubscribe link in every email. Admin only; a visitor can do one thing: unsubscribe by the
+--     private token in their own email (outreach_unsubscribe, flood-limited).
+--     Owner-style rules kept in the database: one row per email address (no duplicates); the same template is never sent
+--     to the same person twice (outreach_log_once); an address that unsubscribed or bounced can never be mailed again
+--     (outreach_log_guard) and can't be switched back on (outreach_keep_unsubscribed); nothing in the send log is deleted.
+--     Emails are sent by the edge function send-outreach through Resend (secret RESEND_API_KEY), as the signed-in admin.
+-- ============================================================
+create table if not exists public.outreach_prospects (
+  id uuid primary key default gen_random_uuid(),
+  created_at timestamptz not null default now(),
+  email text not null constraint outreach_prospects_email_key unique,
+  name text, shop text, city text, source text, notes text,
+  status text not null default 'new' check (status in ('new', 'sent', 'replied', 'interested', 'not_interested', 'unsubscribed', 'bounced')),
+  unsub_token text not null default replace(gen_random_uuid()::text, '-', '') unique,
+  sent_count int not null default 0,
+  last_sent_at timestamptz,
+  unsubscribed_at timestamptz,
+  constraint outreach_prospects_email_shape check (email = lower(btrim(email)) and email ~ '^[^@[:space:]]+@[^@[:space:]]+\.[^@[:space:]]+$')
+);
+
+create table if not exists public.outreach_templates (
+  id uuid primary key default gen_random_uuid(),
+  created_at timestamptz not null default now(),
+  name text not null,
+  subject text not null,
+  body text not null
+);
+
+create table if not exists public.outreach_log (
+  id uuid primary key default gen_random_uuid(),
+  created_at timestamptz not null default now(),
+  prospect_id uuid not null references public.outreach_prospects (id) on delete restrict,
+  template_id uuid not null references public.outreach_templates (id) on delete restrict,
+  subject text not null,
+  status text not null default 'sending' check (status in ('sending', 'sent', 'failed')),
+  provider_id text,
+  error text,
+  sent_by uuid default auth.uid()
+);
+create unique index if not exists outreach_log_once on public.outreach_log (prospect_id, template_id) where status in ('sending', 'sent');
+create index if not exists outreach_log_recent on public.outreach_log (created_at desc);
+
+alter table public.outreach_prospects enable row level security;
+alter table public.outreach_templates enable row level security;
+alter table public.outreach_log enable row level security;
+revoke all on public.outreach_prospects, public.outreach_templates, public.outreach_log from anon;
+drop policy if exists "Admins manage prospects" on public.outreach_prospects;
+create policy "Admins manage prospects" on public.outreach_prospects for all to authenticated using (public.is_admin()) with check (public.is_admin());
+drop policy if exists "Admins manage templates" on public.outreach_templates;
+create policy "Admins manage templates" on public.outreach_templates for all to authenticated using (public.is_admin()) with check (public.is_admin());
+drop policy if exists "Admins read send log" on public.outreach_log;
+create policy "Admins read send log" on public.outreach_log for select to authenticated using (public.is_admin());
+drop policy if exists "Admins add to send log" on public.outreach_log;
+create policy "Admins add to send log" on public.outreach_log for insert to authenticated with check (public.is_admin());
+drop policy if exists "Admins update send log" on public.outreach_log;
+create policy "Admins update send log" on public.outreach_log for update to authenticated using (public.is_admin()) with check (public.is_admin());
+
+-- never mail someone who unsubscribed or whose address bounced
+create or replace function public.outreach_log_guard() returns trigger language plpgsql security definer set search_path = public as $$
+begin
+  if exists (select 1 from public.outreach_prospects p where p.id = new.prospect_id and p.status in ('unsubscribed', 'bounced')) then
+    raise exception 'outreach_log_guard: this address unsubscribed or bounced and is never emailed again' using errcode = 'P0001';
+  end if;
+  return new;
+end $$;
+revoke all on function public.outreach_log_guard() from public, anon, authenticated;
+drop trigger if exists outreach_log_guard on public.outreach_log;
+create trigger outreach_log_guard before insert on public.outreach_log for each row execute function public.outreach_log_guard();
+
+-- an unsubscribe is final
+create or replace function public.outreach_keep_unsubscribed() returns trigger language plpgsql security definer set search_path = public as $$
+begin
+  if old.status = 'unsubscribed' and new.status <> 'unsubscribed' then
+    raise exception 'outreach_keep_unsubscribed: this person unsubscribed and cannot be switched back on' using errcode = 'P0001';
+  end if;
+  if new.status = 'unsubscribed' and new.unsubscribed_at is null then new.unsubscribed_at := now(); end if;
+  return new;
+end $$;
+revoke all on function public.outreach_keep_unsubscribed() from public, anon, authenticated;
+drop trigger if exists outreach_keep_unsubscribed on public.outreach_prospects;
+create trigger outreach_keep_unsubscribed before update on public.outreach_prospects for each row execute function public.outreach_keep_unsubscribed();
+
+-- a delivered email counts on the prospect (first email moves "new" to "sent"; replied / interested stay as they are)
+create or replace function public.outreach_log_sent() returns trigger language plpgsql security definer set search_path = public as $$
+begin
+  if new.status = 'sent' and (tg_op = 'INSERT' or old.status is distinct from 'sent') then
+    update public.outreach_prospects
+       set sent_count = sent_count + 1, last_sent_at = now(), status = case when status = 'new' then 'sent' else status end
+     where id = new.prospect_id;
+  end if;
+  return new;
+end $$;
+revoke all on function public.outreach_log_sent() from public, anon, authenticated;
+drop trigger if exists outreach_log_sent on public.outreach_log;
+create trigger outreach_log_sent after insert or update of status on public.outreach_log for each row execute function public.outreach_log_sent();
+
+-- the private link in every email: <site>/unsubscribe/?t=<token>. True when the token belongs to someone.
+create or replace function public.outreach_unsubscribe(p_token text)
+returns boolean language plpgsql security definer set search_path = public as $$
+begin
+  if coalesce(length(p_token), 0) <> 32 then return false; end if;
+  if not public.rate_ok('outreach_unsub', 30, 2000) then raise exception 'Too many requests. Please try again later.' using errcode = 'P0429'; end if;
+  update public.outreach_prospects set status = 'unsubscribed' where unsub_token = p_token and status <> 'unsubscribed';
+  return exists (select 1 from public.outreach_prospects where unsub_token = p_token);
+end $$;
+revoke all on function public.outreach_unsubscribe(text) from public;
+grant execute on function public.outreach_unsubscribe(text) to anon, authenticated;

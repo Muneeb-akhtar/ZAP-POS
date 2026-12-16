@@ -10,6 +10,7 @@ import { BizContext, customersOf, supabase, timeAgo, useBizStore } from './biz.j
 import { PageBar, ToastContext, Toasts } from './ui.jsx'
 import Dashboard from './Dashboard.jsx'
 import Leads, { LeadSheet } from './Leads.jsx'
+import Outreach from './Outreach.jsx'
 import Payments, { PaymentSheet } from './Payments.jsx'
 import Analytics from './Analytics.jsx'
 import Plans, { PlanCodeSheet } from './PlanCodes.jsx'
@@ -138,6 +139,7 @@ function ContentPage({ section, draft, setDraft, saved, dirty, published, update
 const BUSINESS = [
   { id: 'dashboard', label: 'Dashboard', icon: 'grid' },
   { id: 'leads', label: 'Leads', icon: 'users' },
+  { id: 'outreach', label: 'Outreach', icon: 'mail' },
   { id: 'customers', label: 'Customers', icon: 'cart' },
   { id: 'team', label: 'Team', icon: 'id' },
   { id: 'plans', label: 'Plans', icon: 'lock' },
@@ -285,6 +287,7 @@ function Panel({ session }) {
             <main className="adm-main">
               {current === 'dashboard' && <Dashboard content={draft} published={published} updatedAt={updatedAt} go={go} onAddLead={addLead} onPay={pay} onOpenLead={openLead} />}
               {current === 'leads' && <Leads key={param ?? 'list'} focus={param} plans={plans.map((p) => p.name)} onPay={pay} />}
+              {current === 'outreach' && <Outreach />}
               {(current === 'payments' || current === 'customers') && (
                 <Payments tab={current} go={go} onPay={pay} onEditPayment={(p) => setSheet({ type: 'payment', value: p })} onOpenLead={openLead} onPlanCode={(id) => setSheet({ type: 'plancode', value: id })} />
               )}

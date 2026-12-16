@@ -1279,3 +1279,22 @@ td .adm-kind + .adm-bill { margin-left: 6px; }
 @media (prefers-reduced-motion: reduce) {
   .sf *, .sf-loading, .sf-loading * { animation: none !important; }
 }
+
+/* Outreach (email prospects, templates, send) */
+.out-tabs { margin: 18px 0 14px; }
+.out-paste { font-family: var(--font-mono); font-size: 13px; }
+.out-plan { color: var(--text); }
+.out-row-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; align-items: center; }
+.out-status { padding: 4px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font: inherit; font-size: 13px; }
+.out-templates { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.out-subject { margin: 0 0 6px; }
+.out-body { margin: 0; white-space: pre-wrap; color: var(--muted, var(--text)); font-size: 14px; }
+.out-preview { margin: 4px 0 8px; padding: 12px 14px; border: 1px dashed var(--line); border-radius: 12px; background: var(--surface); }
+.out-preview small { display: block; opacity: .7; margin-bottom: 4px; }
+.out-preview p { margin: 6px 0 0; white-space: pre-wrap; font-size: 14px; }
+.out-send .adm-grid { margin-bottom: 10px; }
+.out-result { margin-top: 14px; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); }
+.out-result p { margin: 4px 0 0; font-size: 13px; }
+.out-result.good { border-color: #1a9d57; }
+.out-result.bad { border-color: #d64545; }
+.out-err { color: #d64545; }
