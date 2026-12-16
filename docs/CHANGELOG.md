@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-16 (SEO: shop-page synonyms, tax calculator answers)
+- Shop page titles now carry the other words Pakistani owners search with: "Clothing & Garments Store", "Supermarket & Grocery Store", "Kiryana & General Store", "Restaurant & Cafe", "Bakery & Sweet Shop" (each word was already in the page; "grocery" added to the supermarket description).
+- `sales-tax-calculator`: new section "18% sales tax on common amounts" (Rs 100 to Rs 1,00,000, total and tax for each) and two FAQs ("What is 18% of 11,000?", "18% GST kaise nikalte hain?"), because Search Console shows people reaching the page with exact-amount searches.
+- Not added: an udhaar/khata page. The desktop app refuses new udhaar bills since migration 0016, so a page selling credit sales would not be true.
+
 ## 2026-12-16 (SEO: titles matched to real Search Console searches)
 - From Search Console (last 28 days, via Windsor.ai): retitled the pages that already show near the top of page one but get no clicks, so the title matches the words people type. Home: "ZAP POS | POS & Billing Software in Pakistan, Works Offline" (was "Best POS Software…", `index.html` title, og and twitter); `fbr-invoice-verification` "FBR POS Invoice Verification: Check by QR, App or SMS 9966" (40 impressions, position 8.8); `pos-software-price-pakistan` "POS Software Price & Charges in Pakistan 2026 (PKR)" (searches for POS fee/charges at 8 to 9.5); `fbr-pos-id-registration` "FBR POS ID (POS Number): How to Get One, Step by Step" (POS number kya hota hai at 3.7).
 - Shortened four titles over 62 characters (`owner-web-portal`, `fast-food-pos`, `pos-for-retail-chains-pakistan`, `pos-automatic-backup-copy`) and two long descriptions, so Google shows them whole.
