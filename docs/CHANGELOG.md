@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-17 (yearly saving label corrected)
+- Plans switch said "save up to 15% yearly", but the real yearly saving is 8% on Dukaan (Rs 2,299 vs Rs 2,499) and 5.5% on Brand (Rs 5,199 vs Rs 5,499). `pricing.saveLabel` → "save up to 8% yearly" in `content/landing-content.json` and in the published Supabase content. Found during an outside SEO review; the same check confirmed no old ZAP prices remain (Rs 6,999 / 3,499 / 8,999 now appear only as Mint POS's own prices), canonical tags on all public pages, review markup only on the home page, 112-address sitemap.
+
 ## 2026-12-17 (nav: Business)
 - Top menu item "Shops" (/industries) renamed "Business" with a new `briefcase` icon (owner request). Files: `content/landing-content.json` (`nav`), `components/Icons.jsx`; the published `nav` in Supabase updated the same way.
 
