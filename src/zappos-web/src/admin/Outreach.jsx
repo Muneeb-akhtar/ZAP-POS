@@ -56,28 +56,44 @@ function parseProspects(text) {
   })
 }
 
-function AddSheet({ existing, leadEmails, onClose, onDone }) {
+const LEAD_STAGES = { new: 'New', contacted: 'Contacted', demo: 'Demo', lost: 'Lost', won: 'Customers' }
+
+function AddSheet({ existing, leads, onClose, onDone }) {
   const notify = useNotify()
   const [text, setText] = useState('')
   const [source, setSource] = useState('')
   const [busy, setBusy] = useState(false)
+  const [stages, setStages] = useState(['new', 'contacted', 'demo', 'lost'])
   const plan = useMemo(() => {
     const seen = new Set()
-    const out = { fresh: [], invalid: 0, repeated: 0, inList: 0, isLead: 0 }
+    const out = { fresh: [], invalid: 0, repeated: 0, inList: 0 }
     for (const r of parseProspects(text)) {
       if (!EMAIL.test(r.email)) { out.invalid++; continue }
       if (seen.has(r.email)) { out.repeated++; continue }
       seen.add(r.email)
       if (existing.has(r.email)) out.inList++
-      else if (leadEmails.has(r.email)) out.isLead++
       else out.fresh.push(r)
     }
     return out
-  }, [text, existing, leadEmails])
+  }, [text, existing])
+  // leads who left an email, by stage, not yet on the list (one row per address)
+  const fromLeads = useMemo(() => {
+    const seen = new Set()
+    return leads.flatMap((l) => {
+      const email = l.email?.trim().toLowerCase()
+      if (!email || !EMAIL.test(email) || existing.has(email) || seen.has(email)) return []
+      seen.add(email)
+      return [{ email, name: l.name, shop: l.shop, city: l.city, stage: l.status }]
+    })
+  }, [leads, existing])
+  const picked = fromLeads.filter((l) => stages.includes(l.stage))
+  const toggle = (k) => setStages((cur) => (cur.includes(k) ? cur.filter((x) => x !== k) : [...cur, k]))
   const readFile = async (e) => { const f = e.target.files?.[0]; if (f) setText(await f.text()); e.target.value = '' }
-  const save = async () => {
+  const save = async (fromLead = false) => {
     setBusy(true)
-    const rows = plan.fresh.map((r) => ({ email: r.email, name: r.name?.trim() || null, shop: r.shop?.trim() || null, city: r.city?.trim() || null, source: source.trim() || null }))
+    const rows = fromLead
+      ? picked.map((r) => ({ email: r.email, name: r.name?.trim() || null, shop: r.shop?.trim() || null, city: r.city?.trim() || null, source: 'Lead' }))
+      : plan.fresh.map((r) => ({ email: r.email, name: r.name?.trim() || null, shop: r.shop?.trim() || null, city: r.city?.trim() || null, source: source.trim() || null }))
     const { error } = await supabase.from('outreach_prospects').upsert(rows, { onConflict: 'email', ignoreDuplicates: true })
     setBusy(false)
     if (error) { notify(friendly(error.message), 'error'); return }
@@ -86,6 +102,18 @@ function AddSheet({ existing, leadEmails, onClose, onDone }) {
   return (
     <Sheet title="Add prospects" onClose={onClose}>
       <div className="adm-form">
+        <div className="out-leads">
+          <b>From your Leads</b>
+          {fromLeads.length ? (
+            <>
+              <p className="adm-hint">{fromLeads.length} lead{fromLeads.length === 1 ? '' : 's'} with an email, not on the list yet. Choose which stages to add:</p>
+              <div className="adm-chips">
+                {Object.entries(LEAD_STAGES).map(([k, v]) => <button type="button" key={k} className={stages.includes(k) ? 'on' : ''} aria-pressed={stages.includes(k)} onClick={() => toggle(k)}>{v} <em>{fromLeads.filter((l) => l.stage === k).length}</em></button>)}
+              </div>
+              <button type="button" className="btn btn-outline btn-sm" onClick={() => save(true)} disabled={busy || !picked.length}>{busy ? 'Adding…' : `Add ${picked.length} lead${picked.length === 1 ? '' : 's'} to the list`}</button>
+            </>
+          ) : <p className="adm-hint">Every lead that has an email is already on the list, or no lead has left an email yet.</p>}
+        </div>
         <Field label="Paste emails" wide hint="One per line: email, name, shop, city. Or a CSV with a header line (email, name, shop, city). You can also choose a CSV file below.">
           <textarea rows={8} className="out-paste" value={text} onChange={(e) => setText(e.target.value)} placeholder={'ali@alistore.pk, Ali, Ali General Store, Lahore\nsara@shoes.pk, Sara, Sara Shoes, Karachi'} />
         </Field>
@@ -97,15 +125,14 @@ function AddSheet({ existing, leadEmails, onClose, onDone }) {
           <p className="adm-hint out-plan">
             <b>{plan.fresh.length}</b> new to add
             {plan.inList > 0 && <> · {plan.inList} already on the list</>}
-            {plan.isLead > 0 && <> · {plan.isLead} already a lead or customer (skipped)</>}
             {plan.repeated > 0 && <> · {plan.repeated} repeated</>}
             {plan.invalid > 0 && <> · {plan.invalid} not a valid email</>}
           </p>
         )}
-        <p className="adm-hint">Only add businesses that publish their email for enquiries. Everyone you email gets an unsubscribe link, and anyone who uses it is never emailed again.</p>
+        <p className="adm-hint">Leads asked us about ZAP POS, so a promotion is fair. For pasted emails, only add businesses that publish their email for enquiries. Everyone gets an unsubscribe link, and anyone who uses it is never emailed again.</p>
         <div className="adm-form-actions">
           <button type="button" className="btn btn-quiet" onClick={onClose}>Cancel</button>
-          <button type="button" className="btn btn-primary" onClick={save} disabled={busy || !plan.fresh.length}>{busy ? 'Adding…' : `Add ${plan.fresh.length || ''} prospect${plan.fresh.length === 1 ? '' : 's'}`}</button>
+          <button type="button" className="btn btn-primary" onClick={() => save(false)} disabled={busy || !plan.fresh.length}>{busy ? 'Adding…' : `Add ${plan.fresh.length || ''} prospect${plan.fresh.length === 1 ? '' : 's'}`}</button>
         </div>
       </div>
     </Sheet>
@@ -177,7 +204,6 @@ export default function Outreach() {
   useEffect(() => { load() }, [load])
 
   const existing = useMemo(() => new Set((prospects ?? []).map((p) => p.email)), [prospects])
-  const leadEmails = useMemo(() => new Set(leads.map((l) => l.email?.toLowerCase()).filter(Boolean)), [leads])
   const count = (s) => (prospects ?? []).filter((p) => p.status === s).length
   const since = Date.now() - 24 * 3600 * 1000
   const usedToday = log.filter((l) => l.status !== 'failed' && new Date(l.created_at).getTime() > since).length
@@ -373,7 +399,7 @@ export default function Outreach() {
         )}
       </div>
 
-      {sheet?.type === 'add' && <AddSheet existing={existing} leadEmails={leadEmails} onClose={() => setSheet(null)} onDone={load} />}
+      {sheet?.type === 'add' && <AddSheet existing={existing} leads={leads} onClose={() => setSheet(null)} onDone={load} />}
       {sheet?.type === 'template' && <TemplateSheet tpl={sheet.value} onClose={() => setSheet(null)} onDone={load} />}
     </>
   )

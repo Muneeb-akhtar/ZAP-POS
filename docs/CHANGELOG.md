@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-16 (Outreach: add leads)
+- Outreach → Add prospects has a **From your Leads** panel: leads that left an email and are not on the list yet can be added by stage (new, contacted, demo, lost; customers off by default). They become prospects with source `Lead`, so they work with the same templates, send limit, unsubscribe link and rules as everyone else. Pasted emails that are also leads are no longer skipped. Files: `admin/Outreach.jsx`, `admin.css`.
+
 ## 2026-12-16 (admin: Outreach, email to prospects)
 - New admin page **Outreach** (`admin/Outreach.jsx`): a prospect list (paste or CSV, no duplicates, skips people already in Leads), templates with `{name}` `{shop}` `{city}`, a Send tab (test to yourself, two-step send, 15 a call, day limit 50) and a History tab. Sending is the new edge function `send-outreach` (Resend; needs the secrets `RESEND_API_KEY` and `OUTREACH_FROM`). Schema §27 (applied to Supabase): `outreach_prospects`, `outreach_templates`, `outreach_log`, admin-only RLS; the database refuses a second send of the same template to the same person, any email to an unsubscribed or bounced address, and switching an unsubscribed person back on. Tested with a rollback script and as anon and as a signed-in non-admin. Every email carries an unsubscribe link to the new public page `/unsubscribe/?t=` (a button does the unsubscribe; RPC `outreach_unsubscribe`, flood-limited). Files: `supabase/schema.sql`, `supabase/functions/send-outreach/index.ts`, `src/admin/Outreach.jsx`, `AdminApp.jsx`, `admin.css`, `unsubscribe/index.html`, `src/unsubscribe/*`, `vite.config.js`, `vercel.json` (rewrite, noindex and CSP headers). Not built: finding emails automatically, bounce tracking.
 

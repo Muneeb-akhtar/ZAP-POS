@@ -1298,3 +1298,7 @@ td .adm-kind + .adm-bill { margin-left: 6px; }
 .out-result.good { border-color: #1a9d57; }
 .out-result.bad { border-color: #d64545; }
 .out-err { color: #d64545; }
+
+.out-leads { display: grid; gap: 10px; padding: 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.out-leads p { margin: 0; }
+.out-leads .adm-chips { justify-self: start; }
