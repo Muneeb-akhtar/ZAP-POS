@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-16 (Day section: faster on phones)
+- On phones the Day window moves on every 4.2 s instead of 7 s, its little animations run about twice as fast, and each screen slides in from the side like a slide, so a new visitor who scrolls quickly still sees all five moments (owner request). Computer unchanged. Reduced motion: still nothing moves on its own. Files: `components/Day.jsx` (`FAST_DWELL`, `FAST_BEATS`, `pane()`), `styles.css` (900 px block + a reduced-motion guard).
+
 ## 2026-12-16 (hero: no yellow glow)
 - Removed the pale yellow glow at the bottom-left of the hero background (light and dark), owner request. Only the blue glow stays. File: `styles.css` (`.hero` and its dark twin).
 

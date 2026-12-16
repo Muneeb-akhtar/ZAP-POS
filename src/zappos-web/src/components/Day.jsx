@@ -9,6 +9,8 @@ import { Kicker } from './Bits.jsx'
 // fixed sample data.
 
 const DWELL = 7000
+// phones: new visitors scroll past quickly, so each moment is shorter and its little beats run faster
+const FAST_DWELL = 4200, FAST_BEATS = 0.55
 const DAY_FROM = 6, DAY_TO = 24
 const hourOf = (t) => { const [hm, ap] = t.split(' '); const [h, m] = hm.split(':').map(Number); return (h % 12) + (ap === 'PM' ? 12 : 0) + m / 60 }
 
@@ -52,31 +54,34 @@ export default function Day({ data }) {
   const [playing, setPlaying] = useState(true)
   const [inView, setInView] = useState(false)
   const [reduced, setReduced] = useState(false)
+  const [fast, setFast] = useState(false)
   const [hover, setHover] = useState(false) // mouse over the list: hovered moment shows, play waits
   const [step, setStep] = useState(0) // quiet beats inside a scene (0, 1, 2, …)
   const scene = stops[active]?.visual
 
   useEffect(() => {
     setReduced(matchMedia('(prefers-reduced-motion: reduce)').matches)
+    setFast(matchMedia('(max-width: 900px)').matches)
     const io = new IntersectionObserver(([e]) => setInView(e.isIntersecting), { threshold: 0.35 })
     io.observe(ref.current)
     return () => io.disconnect()
   }, [])
 
   const running = playing && inView && !reduced && !hover
+  const dwell = fast ? FAST_DWELL : DWELL
   useEffect(() => {
     if (!running) return undefined
-    const t = setTimeout(() => setActive((a) => (a + 1) % stops.length), DWELL)
+    const t = setTimeout(() => setActive((a) => (a + 1) % stops.length), dwell)
     return () => clearTimeout(t)
-  }, [running, active, stops.length])
+  }, [running, active, stops.length, dwell])
 
   useEffect(() => {
     const beats = BEATS[scene] ?? []
     if (reduced) { setStep(beats.length); return undefined }
     setStep(0)
-    const timers = beats.map((ms, i) => setTimeout(() => setStep(i + 1), ms))
+    const timers = beats.map((ms, i) => setTimeout(() => setStep(i + 1), fast ? ms * FAST_BEATS : ms))
     return () => timers.forEach(clearTimeout)
-  }, [scene, active, reduced])
+  }, [scene, active, reduced, fast])
 
   const opening = useCount(5000, scene === 'open' ? `o${active}` : '', reduced, 1400)
   const zSales = useCount(412600, scene === 'phone' ? `z${active}` : '', reduced, 1400)
@@ -91,6 +96,8 @@ export default function Day({ data }) {
     if (step < 4 && SALES[step] === i) return 'billing'
     return SALES.slice(0, Math.min(step, 3)).includes(i) ? 'sold' : 'idle'
   }
+  const order = stops.map((x) => x.visual)
+  const pane = (v) => (v === scene ? 'on' : order.indexOf(v) < active ? 'was' : '')
   const pick = (i) => { setActive(i); setPlaying(false) }
   // pointer devices only: hovering a moment opens it; leaving the list lets the day play on from there
   const peek = (i) => { if (matchMedia('(hover: hover) and (pointer: fine)').matches) { setHover(true); setActive(i) } }
@@ -119,7 +126,7 @@ export default function Day({ data }) {
                   <span className="dw-ttl"><small>{s.time} · {s.period}</small>{s.title}</span>
                 </button>
                 <div className="dw-body"><div><p>{s.text}</p></div></div>
-                {i === active && <i className={`dw-prog ${running ? 'run' : ''}`} key={`${active}-${running}`} style={{ animationDuration: `${DWELL}ms` }} />}
+                {i === active && <i className={`dw-prog ${running ? 'run' : ''}`} key={`${active}-${running}`} style={{ animationDuration: `${dwell}ms` }} />}
               </li>
             ))}
           </ol>
@@ -143,7 +150,7 @@ export default function Day({ data }) {
                     </div>
                     <div className="dw-panes">
 
-                      <div className={`dw-pane ${scene === 'open' ? 'on' : ''}`}>
+                      <div className={`dw-pane ${pane('open')}`}>
                         <div className="dw-ph"><div><b>Open shift</b><small>Counter 01 · Cashier 1</small></div><span className="dw-chip">Today</span></div>
                         <table className="dw-t">
                           <thead><tr><th>Note</th><th>Count</th><th>Amount</th></tr></thead>
@@ -158,7 +165,7 @@ export default function Day({ data }) {
                         {scene === 'open' && !reduced && <span className="dw-cursor" key={active}><svg viewBox="0 0 16 20" width="16" height="20"><path d="M1 1v15l4-4 3 7 3-1.4-3-6.6h6z" /></svg></span>}
                       </div>
 
-                      <div className={`dw-pane ${scene === 'counters' ? 'on' : ''}`}>
+                      <div className={`dw-pane ${pane('counters')}`}>
                         <div className="dw-ph"><div><b>Shop network</b><small>3 counters · one shared stock</small></div><span className="dw-chip good">All connected</span></div>
                         <div className="dw-net">
                           <div className={`dw-hub ${left === 0 ? 'out' : ''}`}>
@@ -184,7 +191,7 @@ export default function Day({ data }) {
                         </div>
                       </div>
 
-                      <div className={`dw-pane ${scene === 'offline' ? 'on' : ''}`}>
+                      <div className={`dw-pane ${pane('offline')}`}>
                         <div className="dw-ph"><div><b>Today's bills</b><small>{offline ? 'Saved on this PC, will sync' : 'Back online at 4:10 PM'}</small></div><span className={`dw-chip ${waiting ? 'warn' : 'good'}`}>{waiting ? `${waiting} to sync` : 'All synced'}</span></div>
                         <table className="dw-t dw-q">
                           <thead><tr><th>Bill</th><th>Time</th><th>Rs</th><th>Cloud</th></tr></thead>
@@ -195,7 +202,7 @@ export default function Day({ data }) {
                         <p className={`dw-note ${step >= 1 ? 'on' : ''}`}>Billing never stopped. The counter PC stayed on its UPS.</p>
                       </div>
 
-                      <div className={`dw-pane ${scene === 'stock' ? 'on' : ''}`}>
+                      <div className={`dw-pane ${pane('stock')}`}>
                         <div className="dw-ph"><div><b>Sneakers</b><small>Main Branch · reorder at 10</small></div><span className={`dw-chip ${step >= 1 ? 'warn' : ''}`}>{step >= 1 ? '3 left' : 'Stock today'}</span></div>
                         <div className="dw-chart">
                           <svg viewBox="0 0 400 112" preserveAspectRatio="none">
@@ -221,7 +228,7 @@ export default function Day({ data }) {
                         </div>
                       </div>
 
-                      <div className={`dw-pane ${scene === 'phone' ? 'on' : ''}`}>
+                      <div className={`dw-pane ${pane('phone')}`}>
                         <div className="dw-ph"><div><b>Day closed</b><small>Z report · Counter 01</small></div><span className="dw-chip">11:00 PM</span></div>
                         <table className="dw-t dw-z">
                           <tbody>

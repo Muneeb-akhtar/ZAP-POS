@@ -1158,6 +1158,12 @@ h2 .hl { display: block; }
   .day-head { grid-template-columns: 1fr; gap: 14px; margin-bottom: 32px; }
   .dw { grid-template-columns: 1fr; gap: 28px; }
   .dw-stage { order: -1; }
+  .dw-pane { transform: translateX(36px); transition: opacity .3s ease, transform .4s cubic-bezier(.2,.8,.2,1); }
+  .dw-pane.was { transform: translateX(-36px); }
+  .dw-pane.on { transform: none; }
+  .dw-cursor { animation-duration: 1s; }
+  .dw-cursor::after { animation-delay: .8s; }
+  .dw-pane.on .dw-chart .line, .dw-pane.on .dw-chart .area { animation-duration: .9s; }
   .dw-list li:not(.on) { display: none; }
   .dw-list { border-top: 0; }
   .dw-list li.on { border-bottom: 0; }
@@ -1471,6 +1477,7 @@ h2 .hl { display: block; }
 :root[data-theme="dark"] .hero-chip.synced { background: #0d1f17; border-color: rgba(74,222,128,.4); }
 :root[data-theme="dark"] .sync-bar { background: #11305a; }
 
+@media (max-width: 900px) and (prefers-reduced-motion: reduce) { .dw-pane, .dw-pane.was { transition: none; transform: none; } }
 /* Day: status colors readable on the dark window */
 :root[data-theme="dark"] .day { --dw-good: #4ade80; --dw-warn: #fbbf24; }
 :root[data-theme="dark"] .dw-win { box-shadow: 0 0 0 1px var(--line), 0 30px 60px -30px rgba(0,0,0,.7); }
