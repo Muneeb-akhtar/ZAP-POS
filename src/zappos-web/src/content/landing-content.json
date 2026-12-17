@@ -4462,7 +4462,7 @@
             "slug": "cosmetics-store-pos",
             "title": "Cosmetics shops",
             "text": "Expiry dates, sizes and shades, each with its own barcode and stock.",
-            "img": "/media/shops/cosmetics-store-pos.jpg",
+            "img": "/media/shops/cosmetics.webp",
             "alt": "Picture of a cosmetics shops counter running ZAP POS",
             "points": [
               "Expiry dates that stop the sale",

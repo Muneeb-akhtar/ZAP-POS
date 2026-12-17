@@ -4,7 +4,7 @@
 - Pharmacy photo with the ZAP POS screen added (`shops/pharmacy.webp`); the home "Tell us what you sell" grid has Pharmacy again instead of Hardware (the owner's original six: kiryana, pharmacy, clothing, restaurant, supermarket, mobile).
 
 ## 2026-12-18: Shop types page: 3D pictures removed, real photos used
-- The ten 3D drawings in `public/media/industries/` are deleted. On `/industries` the cards for kiryana, hardware, clothing, restaurant, supermarket, mobile, fast food, auto parts, bakery, stationery and shoe now show the owner's shop photos with the ZAP POS screen on the monitor (`public/media/shops/*.webp`; new `fast-food.webp`, `auto-parts.webp`, `bakery.webp`, `stationery.webp`, `shoe.webp`, `pharmacy.webp`). Only cosmetics has no photo yet, so they show the real app screenshot (`public/media/shops/<slug>.jpg`). Send a photo and it replaces the screenshot.
+- The ten 3D drawings in `public/media/industries/` are deleted. On `/industries` the cards for kiryana, hardware, clothing, restaurant, supermarket, mobile, fast food, auto parts, bakery, stationery and shoe now show the owner's shop photos with the ZAP POS screen on the monitor (`public/media/shops/*.webp`; new `fast-food.webp`, `auto-parts.webp`, `bakery.webp`, `stationery.webp`, `shoe.webp`, `pharmacy.webp`, `cosmetics.webp`). Every card now has a photo (cosmetics added last), so they show the real app screenshot (`public/media/shops/<slug>.jpg`). Send a photo and it replaces the screenshot.
 - Files: `landing-content.json` (`pages` > industries > `shops[].img`), the images.
 
 ## 2026-12-18: Shop types: real shop photos with the ZAP POS screen
