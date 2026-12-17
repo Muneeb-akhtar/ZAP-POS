@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-18: "Press Sell" hint highlighted in the counters demo
+- Until the first sale, the line "Press Sell on any counter." is blue and bold, and the three Sell buttons give a slow soft ring (stops after the first tap; off for reduced motion). Class `.lan.idle` in `Counters.jsx` / `styles.css`.
+
 ## 2026-12-18: "Sell on one counter" demo on phones
 - On a phone the demo was three tall, identical cards stacked on top of each other, which made little sense. It now keeps the laptop picture: the Master PC on top, the wires, and the three counters side by side (counter name and status, stock number, Sell button). The product (Denim Jeans, Rs 3,450) is shown once in a small chip above the Master PC instead of three times.
 - Later the same day: the three narrow cards side by side still looked cramped on a phone, so on phones the counters are now one plain list (a table-like card): each row has the counter name and status, the stock number and a Sell button; the product line sits above the list. The wires are hidden on phones (laptops still show them). This replaces the "side by side" layout described just below.

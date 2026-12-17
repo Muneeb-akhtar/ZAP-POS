@@ -27,7 +27,7 @@ export default function Counters({ data }) {
           <p>{data.description}</p>
         </div>
 
-        <div className="lan">
+        <div className={`lan ${last ? '' : 'idle'}`}>
           <p className="lan-prod"><b>{data.product}</b> · Rs 3,450</p>
 
           <div className={`lan-master ${last ? 'ping' : ''}`} key={last ? `m${last.n}` : 'm'}>
