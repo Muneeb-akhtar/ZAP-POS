@@ -1097,6 +1097,9 @@ td .adm-kind + .adm-bill { margin-left: 6px; }
 .pa-form input, .pa-form select { width: 100%; min-height: 48px; padding: 10px 12px; border-radius: 13px; border: 1px solid var(--line); background: var(--bg-soft); color: var(--ink); font: 600 16px var(--font); color-scheme: light dark; }
 .pa-form .pa-sheet-p { margin: 0; font-size: 13.5px; }
 .pa-form .pa-receipt { margin: 0; }
+.pa-inline { display: flex; gap: 10px; align-items: center; }
+.pa-inline select { flex: 1; min-width: 0; }
+.pa-link { flex: none; min-height: 48px; padding: 0 6px; border: 0; background: none; color: var(--brand-600); font: 700 15px var(--font); cursor: pointer; }
 .pa-mini { margin-top: 4px; padding: 5px 11px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--brand-600); font: 700 12px var(--font); cursor: pointer; }
 .pa-cmd { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; padding: 14px; border-radius: 14px; background: var(--bg-soft); color: var(--text); font-size: 14.5px; line-height: 1.45; }
 .pa-cmd.done { background: #eafaf0; color: #15803d; } .pa-cmd.refused, .pa-cmd.error { background: #fdecec; color: #b91c1c; } .pa-cmd.expired, .pa-cmd.slow { background: #fff7e6; color: #92400e; }

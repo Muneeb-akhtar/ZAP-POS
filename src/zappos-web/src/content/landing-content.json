@@ -1220,7 +1220,21 @@
         "cmdRefused": "The main PC said no:",
         "cmdExpired": "The main PC didn't pick it up within 10 minutes (no internet there?), so nothing was done. Try again when it's online.",
         "cmdSlow": "Still waiting. The main PC may be offline; it will do it if it comes online within 10 minutes. Check Shifts & cash later.",
-        "cmdError": "Couldn't send:"
+        "cmdError": "Couldn't send:",
+        "productCategory": "Category (optional)",
+        "noCategory": "No category",
+        "newCategoryShort": "+ New",
+        "addCategory": "Add category",
+        "newCategory": "New category",
+        "categoryName": "Category name",
+        "categoryUnder": "Under (optional)",
+        "mainCategory": "None, a main category",
+        "addCategoryButton": "Send to the shop",
+        "addCategoryHelp": "The branch's main PC adds it within about a minute. Then it shows on every counter and here. A name already used under the same main category is refused.",
+        "cmdCategoryAdded": "Added. It's ready to use on this phone now and shows on the counters.",
+        "backToProduct": "Use it for the product",
+        "toBuyN": "{n} items to buy: see the buying list",
+        "cmdUpdatePc": "This branch's main PC needs ZAP POS 1.9.188 or newer for this. Update it, then try again."
       }
     },
     "introName": "ZAP POS",

@@ -89,7 +89,9 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
   const [openForm, setOpenForm] = useState(null)    // { branchId, code, cash } while the Open shift sheet is up
   const [closeForm, setCloseForm] = useState(null)  // { shift, cash } while the Close shift sheet is up
   const [editForm, setEditForm] = useState(null)  // { x (the product row), branchId, price, change, reason, note } while the Edit product sheet is up
-  const [prodForm, setProdForm] = useState(null)  // { branchId, name, price, cost, barcode, stock } while the Add product sheet is up
+  const [prodForm, setProdForm] = useState(null)  // { branchId, name, category, price, cost, barcode, stock } while the Add product sheet is up
+  const [catForm, setCatForm] = useState(null)    // { branchId, name, parent, forProduct } while the New category sheet is up
+  const [newCats, setNewCats] = useState([])      // categories added from this phone, shown until the main PC's next sync lists them
   const [cmd, setCmd] = useState(null)              // the command just sent: { id, status, result, error }
   const [prodQ, setProdQ] = useState('')
   const [prodQd, setProdQd] = useState('')          // the search, a moment after typing stops
@@ -133,6 +135,16 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
   const monthStart = `${today.slice(0, 8)}01`
   const [purchases, reloadPurchases] = useRpc('my_purchases', { p_from: buyAll ? null : monthStart, p_to: null, p_branch: pick, p_limit: 200 }, `${buyAll}|${pick}`, online && sub === 'purchases')
   const [categories, reloadCategories] = useRpc('my_categories', { p_branch: pick }, `${pick}`, online && sub === 'categories')
+  // one branch's categories with their ids, for the Add product and New category forms (ids belong to that branch's main PC)
+  const catBranch = catForm?.branchId ?? prodForm?.branchId ?? null
+  const [branchCats] = useRpc('my_branch_categories', { p_branch: catBranch }, `${catBranch}`, online && !!catBranch)
+  const catOptions = (bid) => {
+    const list = [...(branchCats?.data ?? [])]
+    for (const c of newCats) if (c.branchId === bid && !list.some((x) => x.id === c.id)) list.push(c)
+    const byId = Object.fromEntries(list.map((c) => [c.id, c]))
+    return list.map((c) => ({ id: c.id, parentId: c.parentId, label: c.parentId && byId[c.parentId] ? `${byId[c.parentId].name} › ${c.name}` : c.name }))
+      .sort((p, q) => p.label.localeCompare(q.label))
+  }
 
   // A command to a branch's main PC (open or close a shift). The main PC picks it up at its next sync (within about 30 s),
   // so the sheet watches its status for up to 2 minutes, then refreshes the drawers.
@@ -151,6 +163,13 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
     }
     setTimeout(poll, 3000)
   }
+
+  // a category the main PC just added is listed in the forms at once (the cloud lists it after the next sync)
+  useEffect(() => {
+    if (cmd?.status !== 'done' || !cmd.result?.category || !catForm) return
+    const c = { id: cmd.result.category, name: cmd.result.name ?? catForm.name.trim(), parentId: catForm.parent || null, branchId: catForm.branchId }
+    setNewCats((list) => list.some((x) => x.id === c.id) ? list : [...list, c])
+  }, [cmd, catForm])
 
   const refreshAll = useCallback(() => Promise.all([refresh(), reloadSales(), reloadRecent(), reloadAllTime(), reloadShifts(), reloadSupport(), reloadLicence(),
     reloadProducts(), reloadParties(), reloadLedger(), reloadPurchases(), reloadCategories()]),
@@ -176,7 +195,9 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
     const free = counterList.find((c) => !c.open && (!pick || c.branchId === pick)) ?? counterList[0]
     setOpenForm({ branchId: free?.branchId ?? branches[0]?.id, code: free?.code ?? '', cash: '' })
   }
-  const startProduct = () => { setCmd(null); setProdForm({ branchId: pick ?? branches[0]?.id, name: '', price: '', cost: '', barcode: '', stock: '' }) }
+  const startProduct = () => { setCmd(null); setProdForm({ branchId: pick ?? branches[0]?.id, name: '', category: '', price: '', cost: '', barcode: '', stock: '' }) }
+  const startCategory = (forProduct) => { setCmd(null); setCatForm({ branchId: (forProduct ? prodForm?.branchId : pick) ?? branches[0]?.id, name: '', parent: '', forProduct }) }
+  const buyCount = products?.data?.total ? Number(products.data.low ?? 0) + Number(products.data.out ?? 0) : outN + lowN
   const startEdit = (x) => { setCmd(null); setEditForm({ x, branchId: branches.find((b) => b.name === x.branch)?.id ?? branches[0]?.id, price: String(x.price ?? ''), change: '', reason: 'adjust', note: '' }) }
   const balance = (n) => { const v = Number(n ?? 0); return v === 0 ? a.settled : fill(v > 0 ? a.owesYou : a.youOwe, { amt: rs(Math.abs(v)) }) }
 
@@ -304,10 +325,15 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
       </>
     )
   } else if (sub === 'categories') {
-    body = !online ? needNet : !categories ? <div className="pa-wait"><i /><i /></div> : categories.data?.length ? (
-      <div className="pa-card pa-list">{categories.data.map((c) => (
-        <div key={c.name} className="pa-shift"><span><b>{c.name}</b>{branches.length > 1 && <small>{c.branches.join(', ')}</small>}</span><span className="pa-chip">{fill(a.productsN, { n: c.products })}</span></div>
-      ))}</div>) : <Empty icon="layers" title={a.noCategoriesTitle} text={a.noUpdateText} />
+    body = !online ? needNet : (
+      <>
+        <button className="pa-action wide" onClick={() => startCategory(false)}><Icon name="plus" size={18} /> {a.addCategory}</button>
+        {!categories ? <div className="pa-wait"><i /><i /></div> : categories.data?.length ? (
+          <div className="pa-card pa-list">{categories.data.map((c) => (
+            <div key={c.name} className="pa-shift"><span><b>{c.name}</b>{branches.length > 1 && <small>{c.branches.join(', ')}</small>}</span><span className="pa-chip">{fill(a.productsN, { n: c.products })}</span></div>
+          ))}</div>) : <Empty icon="layers" title={a.noCategoriesTitle} text={a.noUpdateText} />}
+      </>
+    )
   } else if (sub === 'transfers') {
     const chip = (x) => x.status === 'sent' ? <span className="pa-chip low">{o.trSent}</span>
       : x.status === 'received' ? (Number(x.units) - Number(x.received) > 0 ? <span className="pa-chip out">{fill(o.trShort, { n: qty(Number(x.units) - Number(x.received)) })}</span> : <span className="pa-chip ok">{o.trReceived}</span>)
@@ -414,7 +440,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
           <button className={`pa-stat amber${prodStock === 'low' ? ' sel' : ''}`} onClick={() => setProdStock(prodStock === 'low' ? null : 'low')}><small>{a.low}</small><b>{res ? res.low : '–'}</b></button>
           <button className={`pa-stat red${prodStock === 'out' ? ' sel' : ''}`} onClick={() => setProdStock(prodStock === 'out' ? null : 'out')}><small>{a.out}</small><b>{res ? res.out : '–'}</b></button>
         </div>
-        {online && <button className="pa-action wide" onClick={() => setBuyOpen(true)}><Icon name="box" size={18} /> {a.buyingList}</button>}
+        {online && <button className="pa-action wide" onClick={() => setBuyOpen(true)}><Icon name="box" size={18} /> {a.buyingList}{buyCount > 0 ? ` (${buyCount})` : ''}</button>}
         {online && <button className="pa-action wide" onClick={startProduct}><Icon name="plus" size={18} /> {a.addProduct}</button>}
         <label className="pa-search"><Icon name="search" size={18} /><input type="search" value={prodQ} onChange={(e) => setProdQ(e.target.value)} placeholder={a.search} /></label>
         <div className="pa-pills">{a.types.map((f, i) => <button key={f} className={prodType === i ? 'on' : ''} onClick={() => setProdType(i)}>{f}</button>)}</div>
@@ -522,6 +548,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
             <b>{support?.data ? waiting : '–'}</b><small>{a.waitingWord}</small>
           </button>
         </div>
+        {online && buyCount > 0 && <button className="pa-action wide" onClick={() => { go('stock'); setBuyOpen(true) }}><Icon name="box" size={18} /> {fill(a.toBuyN, { n: buyCount })}</button>}
         {weekCard(bs)}
         <div className="pa-h-row"><h3 className="pa-h">{a.recent}</h3>{recent?.data?.bills.length > 0 && <button onClick={() => { setRange(0); go('sales') }}>{a.seeAll}</button>}</div>
         {!online ? <p className="pa-note">{a.needsNet}</p> : !recent ? <div className="pa-wait"><i /></div>
@@ -534,7 +561,8 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
   const cmdState = cmd && (
     <div className={`pa-cmd ${cmd.status}`} role="status">
       {cmd.status === 'sending' || cmd.status === 'waiting' ? <><i className="pa-spin" />{a.cmdWaiting}</>
-        : cmd.status === 'done' ? <><Icon name="check" size={18} />{cmd.result?.alreadyOpen ? a.cmdAlreadyOpen : cmd.result?.alreadyClosed ? a.cmdAlreadyClosed : cmd.result?.alreadyAdded || cmd.result?.alreadyDone ? a.cmdAlreadyAdded : cmd.result?.new !== undefined || cmd.result?.change !== undefined ? a.cmdChanged : cmd.result?.item ? a.cmdProductAdded : a.cmdDone}</>
+        : cmd.status === 'done' ? <><Icon name="check" size={18} />{cmd.result?.alreadyOpen ? a.cmdAlreadyOpen : cmd.result?.alreadyClosed ? a.cmdAlreadyClosed : cmd.result?.alreadyAdded || cmd.result?.alreadyDone ? a.cmdAlreadyAdded : cmd.result?.new !== undefined || cmd.result?.change !== undefined ? a.cmdChanged : cmd.result?.item ? a.cmdProductAdded : cmd.result?.category ? a.cmdCategoryAdded : a.cmdDone}</>
+        : cmd.status === 'refused' && /unknown command/i.test(cmd.result?.message ?? '') ? <span>{a.cmdUpdatePc}</span>
         : cmd.status === 'refused' ? <span>{a.cmdRefused} {cmd.result?.message}{cmd.result?.next ? `. ${cmd.result.next}` : ''}</span>
         : cmd.status === 'expired' ? <span>{a.cmdExpired}</span>
         : cmd.status === 'slow' ? <span>{a.cmdSlow}</span>
@@ -702,27 +730,63 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
           )}
         </Sheet>
       )}
-      {prodForm && (
+      {prodForm && !catForm && (
         <Sheet title={a.addProduct} onClose={() => setProdForm(null)}>
           {cmd ? <>{cmdState}<button className="btn btn-outline btn-block" onClick={() => { setProdForm(null); setCmd(null) }}>{a.close}</button></> : (
             <form className="pa-form" onSubmit={(e) => {
               e.preventDefault()
               const num = (v) => (v === '' ? undefined : Number(v))
-              send('save_product', prodForm.branchId, { name: prodForm.name.trim(), price: Number(prodForm.price || 0), cost: num(prodForm.cost), barcode: prodForm.barcode.trim() || undefined, openingStock: num(prodForm.stock) })
+              send('save_product', prodForm.branchId, { name: prodForm.name.trim(), price: Number(prodForm.price || 0), cost: num(prodForm.cost), barcode: prodForm.barcode.trim() || undefined, openingStock: num(prodForm.stock), category: prodForm.category || undefined })
             }}>
               {branches.length > 1 && (
                 <label><span>{a.branchLabel}</span>
-                  <select value={prodForm.branchId} onChange={(e) => setProdForm({ ...prodForm, branchId: e.target.value })}>
+                  <select value={prodForm.branchId} onChange={(e) => setProdForm({ ...prodForm, branchId: e.target.value, category: '' })}>
                     {branches.map((b) => <option key={b.id} value={b.id}>{b.name}</option>)}
                   </select></label>
               )}
               <label><span>{a.productName}</span><input required maxLength={120} value={prodForm.name} onChange={(e) => setProdForm({ ...prodForm, name: e.target.value })} /></label>
+              <label><span>{a.productCategory}</span>
+                <span className="pa-inline">
+                  <select value={prodForm.category} onChange={(e) => setProdForm({ ...prodForm, category: e.target.value })}>
+                    <option value="">{a.noCategory}</option>
+                    {catOptions(prodForm.branchId).map((c) => <option key={c.id} value={c.id}>{c.label}</option>)}
+                  </select>
+                  <button type="button" className="pa-link" onClick={() => startCategory(true)}>{a.newCategoryShort}</button>
+                </span></label>
               <label><span>{a.productPrice}</span><input required inputMode="decimal" value={prodForm.price} onChange={(e) => setProdForm({ ...prodForm, price: e.target.value.replace(/[^0-9.]/g, '') })} placeholder="0" /></label>
               <label><span>{a.productCost}</span><input inputMode="decimal" value={prodForm.cost} onChange={(e) => setProdForm({ ...prodForm, cost: e.target.value.replace(/[^0-9.]/g, '') })} /></label>
               <label><span>{a.productBarcode}</span><input value={prodForm.barcode} onChange={(e) => setProdForm({ ...prodForm, barcode: e.target.value })} maxLength={40} /></label>
               <label><span>{a.productStock}</span><input inputMode="decimal" value={prodForm.stock} onChange={(e) => setProdForm({ ...prodForm, stock: e.target.value.replace(/[^0-9.]/g, '') })} placeholder="0" /></label>
               <p className="pa-sheet-p">{a.addProductHelp}</p>
               <button className="btn btn-primary btn-block" disabled={!online}>{a.addProductButton}</button>
+            </form>
+          )}
+        </Sheet>
+      )}
+      {catForm && (
+        <Sheet title={a.newCategory} onClose={() => { setCatForm(null); setCmd(null) }}>
+          {cmd ? <>{cmdState}
+            {cmd.status === 'done' && catForm.forProduct
+              ? <button className="btn btn-primary btn-block" onClick={() => { setProdForm((f) => ({ ...f, category: cmd.result?.category ?? f.category })); setCatForm(null); setCmd(null) }}>{a.backToProduct}</button>
+              : <button className="btn btn-outline btn-block" onClick={() => { setCatForm(null); setCmd(null) }}>{a.close}</button>}</> : (
+            <form className="pa-form" onSubmit={(e) => {
+              e.preventDefault()
+              send('save_category', catForm.branchId, { name: catForm.name.trim(), parent: catForm.parent || undefined })
+            }}>
+              {branches.length > 1 && !catForm.forProduct && (
+                <label><span>{a.branchLabel}</span>
+                  <select value={catForm.branchId} onChange={(e) => setCatForm({ ...catForm, branchId: e.target.value, parent: '' })}>
+                    {branches.map((b) => <option key={b.id} value={b.id}>{b.name}</option>)}
+                  </select></label>
+              )}
+              <label><span>{a.categoryName}</span><input required maxLength={60} value={catForm.name} onChange={(e) => setCatForm({ ...catForm, name: e.target.value })} /></label>
+              <label><span>{a.categoryUnder}</span>
+                <select value={catForm.parent} onChange={(e) => setCatForm({ ...catForm, parent: e.target.value })}>
+                  <option value="">{a.mainCategory}</option>
+                  {catOptions(catForm.branchId).filter((c) => !c.parentId).map((c) => <option key={c.id} value={c.id}>{c.label}</option>)}
+                </select></label>
+              <p className="pa-sheet-p">{a.addCategoryHelp}</p>
+              <button className="btn btn-primary btn-block" disabled={!online}>{a.addCategoryButton}</button>
             </form>
           )}
         </Sheet>

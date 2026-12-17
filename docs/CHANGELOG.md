@@ -2,6 +2,12 @@
 
 
 
+
+## 2026-12-17: Categories from the owner's phone, buying-list count
+- Owner request (preview approved): the phone's Add product form has a Category choice (one branch's categories with their ids from the new `my_branch_categories()`, sub-categories as "Main › Sub") and a "+ New" link; Me → Categories has "+ Add category". The New category sheet (branch, name, optional main category) sends the `save_category` command (cloud 0013, applied; desktop 1.9.188 migration 0055 runs it with the usual category rules). A category made from the add-product form is picked for that product at once ("Use it for the product"), and new categories show in the forms before the next sync. A main PC older than 1.9.188 answers "unknown command"; the phone says to update it.
+- Buying list: the Stock tab button shows how many items are low or out ("Buying list (8)"), and Home shows "8 items to buy: see the buying list" when there are any.
+- Files: `src/account/PhoneConsole.jsx`, `src/admin/admin.css` (`.pa-inline`, `.pa-link`), `content/landing-content.json` (`account.owner.app`: category and buying-list strings, `cmdUpdatePc`).
+
 ## 2026-12-17: New home demo video ("every kind of shop")
 - Owner asked to replace the home demo with the new video: 1:47, 1920x1080 (8.6 MB, H.264 + AAC, faststart), Urdu voice (TTSMaker, Rohan, enhanced), soft original music. It shows 13 shop types with their screens (restaurant, cafe & fast food, mobile shop, pharmacy, supermarket with a barcode scanner shot, kiryana, bakery, clothing, shoes, cosmetics, hardware, auto parts, books & stationery), then offline billing, counters and branches, the owner app on an iPhone (branches and live sales) and the FBR receipt with a real QR code. Example data throughout. The mobile shop part shows desktop 1.9.187 features (owner chose to go live with it).
 - Same file names (`public/media/zap-pos-demo.mp4`, `zap-pos-demo-poster.jpg`). Video section text updated (`video` key: title "See ZAP POS for every kind of shop.", description, play note, points, poster alt). Home `VideoObject` in `index.html`: new name, description, upload date, duration PT1M47S; the YouTube `embedUrl` is removed (that upload is the old video).
