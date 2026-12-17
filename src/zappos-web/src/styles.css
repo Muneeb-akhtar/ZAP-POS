@@ -639,7 +639,8 @@ h2 .hl { display: block; }
 .sh-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
 .sh-tabs button { padding: 9px 16px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); font: inherit; font-size: 14.5px; font-weight: 600; cursor: pointer; white-space: nowrap; transition: background .2s, color .2s, border-color .2s; }
 .sh-tabs button.on { background: var(--ink); border-color: var(--ink); color: var(--bg); }
-.sh-body { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 56px; align-items: center; animation: shIn .4s ease; }
+.sh-card { display: none; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 56px; align-items: center; }
+.sh-card.on { display: grid; animation: shIn .4s ease; }
 @keyframes shIn { from { opacity: 0; transform: translateY(6px); } }
 .sh-stage { padding: 28px; border-radius: 16px; border: 1px solid var(--line); background: var(--bg-soft); }
 .sh-win { overflow: hidden; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); font-size: 13px; color: var(--ink); }
@@ -668,9 +669,10 @@ h2 .hl { display: block; }
 .sh-points li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; align-items: start; }
 .sh-points svg { margin-top: 3px; color: var(--brand-500); }
 .sh-points span { display: block; font-size: 15px; line-height: 1.55; color: var(--muted); }
+.sh-points em { font-style: normal; }
 .sh-points b { display: block; margin-bottom: 2px; font-family: var(--font-head); font-size: 17px; color: var(--ink); }
 .sh-more { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--brand-600); }
-@media (prefers-reduced-motion: reduce) { .sh-body, .sh-lines li { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .sh-card.on, .sh-lines li { animation: none; } }
 .counters-head { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: end; margin-bottom: 64px; }
 .counters-head h2 { margin-top: 20px; }
 .counters-head p { font-size: 17px; padding-bottom: 8px; }
@@ -1314,12 +1316,35 @@ h2 .hl { display: block; }
   .day { padding: 90px 0 80px; }
   .day-head { grid-template-columns: 1fr; gap: 14px; margin-bottom: 32px; }
   .dw { grid-template-columns: minmax(0, 1fr); gap: 28px; }
-  .shops-head { grid-template-columns: 1fr; gap: 14px; margin-bottom: 26px; }
-  .sh-tabs { flex-wrap: nowrap; overflow-x: auto; margin: 0 -16px 22px; padding: 0 16px 2px; scrollbar-width: none; }
+  /* Phone: the cards sit in a row you swipe; the chips above follow; a peek of the next card shows there is more */
+  .shops-head { grid-template-columns: 1fr; gap: 12px; margin-bottom: 22px; }
+  .shops-head p { font-size: 15.5px; padding-bottom: 0; }
+  .shops-head h2 { margin-top: 14px; font-size: 29px; }
+  .sh-pick { gap: 5px; margin-bottom: 10px; }
+  .sh-pick small { font-size: 11.5px; }
+  .sh-opt { padding: 3px 9px; font-size: 12px; }
+  .sh-screen { padding: 10px 12px 12px; }
+  .sh-lines small { font-size: 11.5px; }
+  .sh-lines li { padding: 7px 0; }
+  .sh-row.tot { padding-top: 9px; }
+  .sh-tabs { flex-wrap: nowrap; overflow-x: auto; margin: 0 -16px 16px; padding: 0 16px 2px; scrollbar-width: none; }
   .sh-tabs::-webkit-scrollbar { display: none; }
-  .sh-body { grid-template-columns: minmax(0, 1fr); gap: 26px; }
-  .sh-stage { padding: 12px; border-radius: 14px; }
-  .sh-screen { min-height: 0; padding: 14px 14px 16px; }
+  .sh-tabs button { padding: 8px 14px; font-size: 13.5px; }
+  .sh-track { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -16px; padding: 4px 16px 8px; scroll-padding: 0 16px; scrollbar-width: none; overscroll-behavior-x: contain; }
+  .sh-track::-webkit-scrollbar { display: none; }
+  .sh-card, .sh-card.on { display: flex; flex-direction: column; align-items: stretch; flex: 0 0 88%; scroll-snap-align: center; gap: 0; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); overflow: hidden; animation: none; }
+  .sh-stage { padding: 10px; border: 0; border-radius: 0; background: var(--bg-soft); }
+  .sh-win { box-shadow: var(--shadow-sm); }
+  .sh-screen { min-height: 0; padding: 12px 14px 14px; }
+  .sh-lines li { padding: 8px 0; }
+  .sh-note { margin-top: 12px; }
+  .sh-sample { margin: 8px 2px 0; font-size: 11.5px; }
+  .sh-side { padding: 16px 16px 18px; }
+  .sh-points { gap: 10px; margin-bottom: 14px; }
+  .sh-points li { grid-template-columns: 20px 1fr; gap: 8px; }
+  .sh-points svg { margin-top: 2px; }
+  .sh-points b { margin: 0; font-size: 15px; }
+  .sh-points em { display: none; }
   .why { padding: 90px 0 80px; }
   .why-grid { grid-template-columns: 1fr; gap: 36px; }
   .why-card { padding: 22px 20px; }
