@@ -12299,10 +12299,30 @@
         },
         "showVideo": true,
         "image": {
-          "src": "/media/zap-pos-billing-screen.jpg",
-          "alt": "ZAP POS billing screen with product tiles, an open bill and a Pay and print button",
-          "width": 840,
-          "height": 442
+          "src": "/media/zap-pos-mobile-shop-imei.jpg",
+          "alt": "ZAP POS Mobile shop screen: IMEI search showing a sold Samsung phone with its supplier, cost, bill, customer and warranty (example data)",
+          "width": 1366,
+          "height": 768
+        },
+        "video": {
+          "title": "Mobile shop software in",
+          "titleHighlight": "30 seconds.",
+          "description": "The Mobile shop screens in ZAP POS: IMEI search, phones in stock, trade-ins and installments.",
+          "src": "/media/zap-pos-mobile-shop.mp4",
+          "poster": "/media/zap-pos-mobile-shop-poster.jpg",
+          "videoLabel": "ZAP POS mobile shop video",
+          "playLabel": "Play mobile shop video",
+          "playNote": "30 seconds · no sound",
+          "posterAlt": "ZAP POS IMEI search screen with a caption: Scan the IMEI",
+          "points": [
+            "Every phone by IMEI",
+            "Trade-ins and installments",
+            "Profit on each phone"
+          ],
+          "ldName": "ZAP POS mobile shop software: IMEI, stock, trade-in, installments",
+          "ldDescription": "A 30-second look at the Mobile shop screens in ZAP POS: IMEI search with warranty, phones in stock with their own cost, trade-ins and installment plans.",
+          "uploadDate": "2026-12-17T14:00:00+05:00",
+          "duration": "PT33S"
         }
       },
       {
