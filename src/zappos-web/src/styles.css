@@ -1414,19 +1414,21 @@ h2 .hl { display: block; }
   .lan-prod img { width: 24px; height: 24px; border-radius: 7px; }
   .lan-prod b { color: var(--ink); font-weight: 600; }
   .lan-row { gap: 8px; }
-  .till { padding: 10px 8px; gap: 8px; border-radius: 16px; justify-items: center; text-align: center; }
-  .till-top { flex-direction: column; gap: 5px; font-size: 12px; }
+  .till { padding: 12px 8px 10px; gap: 8px; border-radius: 12px; justify-items: center; text-align: center; box-shadow: var(--shadow-sm); }
+  .lan { border-radius: 20px; }
+  .lan-master { border-radius: 14px; }
+  .till-top { flex-direction: column; gap: 6px; font-size: 12px; letter-spacing: .01em; }
   .till-top svg { display: none; }
-  .till-flag { font-size: 10.5px; padding: 2px 8px; }
+  .till-flag { font-size: 10px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; padding: 2px 8px; border-radius: 6px; }
   .till-item { display: none; }
   .till-stock { flex-direction: column; align-items: center; gap: 2px; }
   .till-stock small { font-size: 11.5px; }
-  .till-stock b { font-size: 36px; }
-  .till .btn { width: 100%; justify-content: center; gap: 5px; padding: 9px 4px; font-size: 13px; }
+  .till-stock b { font-size: 30px; font-weight: 600; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+  .till .btn { width: 100%; justify-content: center; gap: 5px; padding: 8px 4px; font-size: 12.5px; border-radius: 8px; box-shadow: none; }
   .till .btn svg { width: 13px; height: 13px; }
   .till.synced, .till.synced .till-stock b { animation-delay: 0s; }
   .restock { bottom: 14px; right: 14px; }
-  .lan-note { bottom: 18px; left: 18px; transform: rotate(-2deg); font-size: 21px; }
+  .lan-note { bottom: 18px; left: 18px; transform: rotate(-2deg); font-size: 17px; }
   .pricing-sec { margin: 0; border-radius: 36px; }
   .stickers { gap: 12px 10px; }
   .sticker { font-size: 14px; padding: 9px 14px; }
