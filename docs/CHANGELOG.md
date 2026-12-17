@@ -1,5 +1,8 @@
 # Changelog
 
+## (to publish with ZAP POS 1.9.187) Mobile shop page rebuilt
+- `/mobile-shop-imei-pos` (same address) rebuilt as a landing page: H1 "Mobile Shop Management System in Pakistan", title "Mobile Shop Software Pakistan: IMEI, Trade-in, Installments", problems, 8 features (IMEI search, warranty, new/used/refurbished stock, trade-in, trade-in on the new bill, installments, profit per phone, accessories), a 4-step phone swap, a notebook vs ZAP POS comparison, 10 FAQs (mobile shop software, IMEI tracking, used phones, trade-ins, installments), refreshed article (earlier IMEI text kept), demo video and the real billing screen. Every claim matches desktop 1.9.187 (migrations 0053, 0054). Kept on branch `mobile-shop-page` until 1.9.187 is published. File: `content/landing-content.json`.
+
 ## 2026-12-17 (mobile shops)
 - `/mobile-shop-imei-pos` is now the main mobile-shop page: title "Mobile Shop POS Software in Pakistan (IMEI + Accessories)", new section on the rest of a mobile shop (business type Mobile at setup, supplier ledgers, each IMEI kept once and never sold twice per desktop migration 0050, profit reports, branches, offline), FAQs on the best mobile shop software, duplicate IMEIs and warranties (no separate warranty tracker; the bill keeps IMEI and date). No new URL (an outside audit suggested `/mobile-shop-pos-software`, which would compete with this page). `/mobile-accessories-shop-pos` now links to it first.
 
