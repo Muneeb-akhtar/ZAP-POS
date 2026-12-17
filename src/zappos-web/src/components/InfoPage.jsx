@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import Icon from './Icons.jsx'
 import { Kicker, Scribble, Squiggle, Barcode } from './Bits.jsx'
 import Pricing from './Pricing.jsx'
@@ -81,6 +82,10 @@ const Head = ({ title, text }) => (
 )
 
 export default function InfoPage({ page, pages, pricing, video, finalCta, brand, links, release }) {
+  // Shop-type cards after the first `shopsShown` stay in the page (so the links are there for search engines) but are
+  // hidden until the visitor presses "View more".
+  const [moreShops, setMoreShops] = useState(false)
+  const shopsShown = page.shopsShown ?? page.shops?.length ?? 0
   // Up to 6 other pages, starting after this one, so links are spread across the whole site.
   const at = pages.items.findIndex((p) => p.slug === page.slug)
   const pick = page.related?.map((slug) => pages.items.find((p) => p.slug === slug)).filter(Boolean)
@@ -102,9 +107,9 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
         <section className="ip-block">
           <div className="container">
             <Head title={page.shopsTitle} />
-            <div className="ip-shops">
-              {page.shops.map((sh) => (
-                <a key={sh.slug} href={`/${sh.slug}`} className="ip-shop">
+            <div className={`ip-shops${moreShops ? ' is-open' : ''}`}>
+              {page.shops.map((sh, i) => (
+                <a key={sh.slug} href={`/${sh.slug}`} className={`ip-shop${i >= shopsShown ? ' ip-shop-more' : ''}`}>
                   <img src={sh.img} alt={sh.alt} width="640" height="400" loading="lazy" decoding="async" />
                   <div className="ip-shop-body">
                     <h3>{sh.title}</h3>
@@ -115,6 +120,11 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
                 </a>
               ))}
             </div>
+            {page.shops.length > shopsShown && !moreShops && (
+              <div className="ip-shops-more">
+                <button type="button" className="btn btn-outline" onClick={() => setMoreShops(true)} data-track="shop-types-more">{page.shopsMore}<Icon name="arrow" size={16} /></button>
+              </div>
+            )}
           </div>
         </section>
       )}

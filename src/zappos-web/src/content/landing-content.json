@@ -4292,7 +4292,7 @@
         "title": "POS software for every kind of shop",
         "titleHighlight": "in Pakistan.",
         "description": "Every shop counts differently: sizes and colours, expiry dates, loose items, tables and kitchens. Pick your shop type to see how ZAP POS handles it, then book a free demo with your own items.",
-        "shortAnswer": "ZAP POS runs ten kinds of shop today: pharmacies, restaurants and cafes, supermarkets, kiryana stores, bakeries, clothing stores, shoe stores, cosmetics shops, mobile accessories shops and hardware stores. Each has its own page showing how billing, stock and FBR invoicing work for that shop.",
+        "shortAnswer": "ZAP POS runs thirteen kinds of shop today: pharmacies, restaurants and cafes, supermarkets, kiryana stores, bakeries, clothing stores, shoe stores, cosmetics shops, mobile accessories shops, hardware stores, fast food and takeaway, auto parts shops, and stationery and book shops. Each has its own page showing how billing, stock and FBR invoicing work for that shop.",
         "shopsTitle": "Pick your shop type",
         "shops": [
           {
@@ -4414,6 +4414,42 @@
               "Fast billing",
               "Suppliers and dues"
             ]
+          },
+          {
+            "slug": "fast-food-pos",
+            "title": "Fast food & takeaway",
+            "text": "Counter, takeaway and delivery orders, each item sent to the right kitchen printer with its add-ons.",
+            "img": "/media/shops/fast-food-pos.jpg",
+            "alt": "ZAP POS billing screen for fast food & takeaway (example data)",
+            "points": [
+              "Kitchen stations",
+              "Delivery riders",
+              "Tax by payment method"
+            ]
+          },
+          {
+            "slug": "auto-parts-shop-pos",
+            "title": "Auto parts shops",
+            "text": "Find a part by name or barcode, keep each supplier's ledger and let only a manager give a bigger discount.",
+            "img": "/media/shops/auto-parts-shop-pos.jpg",
+            "alt": "ZAP POS billing screen for auto parts shops (example data)",
+            "points": [
+              "Pieces and boxes",
+              "Suppliers and dues",
+              "Lowest allowed price"
+            ]
+          },
+          {
+            "slug": "stationery-bookshop-pos",
+            "title": "Stationery & book shops",
+            "text": "Bill pens, copies and books in seconds, print your own barcode labels and see what runs low before the school rush.",
+            "img": "/media/shops/stationery-bookshop-pos.jpg",
+            "alt": "ZAP POS billing screen for stationery & book shops (example data)",
+            "points": [
+              "Your own barcode labels",
+              "Low stock warnings",
+              "Suppliers and dues"
+            ]
           }
         ],
         "article": [
@@ -4466,7 +4502,9 @@
           "offline-billing",
           "shop-type-setup-pos"
         ],
-        "updated": "2026-12-15"
+        "updated": "2026-12-17",
+        "shopsShown": 10,
+        "shopsMore": "View more shop types"
       },
       {
         "slug": "billing-software-pakistan",

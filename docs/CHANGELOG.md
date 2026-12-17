@@ -1,6 +1,9 @@
 # Changelog
 
 
+## 2026-12-17: "View more shop types" on the Business page
+- Owner asked for a "View more" option on the Business page (`/industries`, nav "Business") so visitors reach every shop page. The page now shows 10 shop cards and a **View more shop types** button that reveals fast food & takeaway, auto parts shops and stationery & book shops (new cards, pictures from `public/media/shops/`). Hidden cards are still in the HTML for search engines. New page fields `shopsShown`, `shopsMore` (`InfoPage.jsx`, CSS `.ip-shop-more`, `.ip-shops-more`); click label `shop-types-more` in `admin/Analytics.jsx`. Short answer now says thirteen kinds of shop.
+
 ## 2026-12-17: Own screens and video on 12 shop pages
 - Owner asked for each shop type to show its own screens instead of the billing picture and the home demo. Pages: pharmacy, restaurant, fast food & cafe, supermarket, kiryana, hardware, bakery, clothing, shoes, cosmetics, auto parts, stationery & books.
 - Each page gets a counter screen as its picture (`public/media/shops/<slug>.jpg`) and a 33-second video (`<slug>.mp4` + `-poster.jpg`) of four screens with captions and an original upbeat background track (piano, pad, bass, soft drums, bell; made from scratch in `music.py`, each page in its own key; no voice-over). Screens are drawn in the approved app look (desktop `docs/design/home-v2-approved.png`) with example data, and show only what the app does for that business type (`Zap.Core.BusinessTypes`: table map, kitchen tickets, expiry list, batch and expiry on purchases, loose items by kg, sizes and colours, exchanges with credit note and manager PIN, parties and udhaar, labels, analytics). Alt text says "example data".
