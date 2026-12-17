@@ -83,10 +83,12 @@ for (const p of merged.pages.items) {
         { '@type': 'ListItem', position: 2, name: p.menu, item: address },
       ] },
       ...(p.article?.length ? [{ '@type': 'Article', headline: p.seoTitle, description: p.seoDescription, mainEntityOfPage: { '@id': `${address}#page` }, author: merged.pages.author?.name ? { '@type': 'Person', name: merged.pages.author.name, jobTitle: merged.pages.author.role, worksFor: { '@id': `${site}/#organization` } } : { '@id': `${site}/#organization` }, publisher: { '@id': `${site}/#organization` }, ...(p.published ? { datePublished: p.published } : {}), ...(p.updated ? { dateModified: p.updated } : {}) }] : []),
+      // A page with its own video (p.video) describes that one, not the home page's demo.
+      ...(p.showVideo && p.video ? [{ '@type': 'VideoObject', '@id': `${address}#video`, name: p.video.ldName, description: p.video.ldDescription, thumbnailUrl: `${site}${p.video.poster}`, uploadDate: p.video.uploadDate, duration: p.video.duration, contentUrl: `${site}${p.video.src}`, publisher: { '@id': `${site}/#organization` } }] : []),
       ...(p.faq?.length ? [{ '@type': 'FAQPage', mainEntity: p.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
     ],
   }
-  let html = p.showVideo ? innerTemplate : noVideoTemplate
+  let html = p.showVideo && !p.video ? innerTemplate : noVideoTemplate
   if (p.lang) html = html.replace('<html lang="en">', `<html lang="${attr(p.lang)}">`)
   html = swap(html, /(<title>)[^<]*(<\/title>)/, p.seoTitle)
   html = swap(html, /(<meta name="description" content=")[^"]*(")/, p.seoDescription)

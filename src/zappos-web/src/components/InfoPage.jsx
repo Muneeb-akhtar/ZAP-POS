@@ -208,7 +208,7 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
       )}
 
       {/* the same one-minute demo as the home page: the real app running, downloaded only when played */}
-      {page.showVideo && video && <DemoVideo data={video} links={links} />}
+      {page.showVideo && video && <DemoVideo data={page.video ? { ...video, ...page.video } : video} links={links} />}
 
       {page.steps?.length > 0 && (
         <section className="ip-block">

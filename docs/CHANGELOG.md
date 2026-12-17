@@ -1,5 +1,11 @@
 # Changelog
 
+
+## 2026-12-17: Own screens and video on 12 shop pages
+- Owner asked for each shop type to show its own screens instead of the billing picture and the home demo. Pages: pharmacy, restaurant, fast food & cafe, supermarket, kiryana, hardware, bakery, clothing, shoes, cosmetics, auto parts, stationery & books.
+- Each page gets a counter screen as its picture (`public/media/shops/<slug>.jpg`) and a 33-second video (`<slug>.mp4` + `-poster.jpg`) of four screens with captions and original background music (no voice yet). Screens are drawn in the approved app look (desktop `docs/design/home-v2-approved.png`) with example data, and show only what the app does for that business type (`Zap.Core.BusinessTypes`: table map, kitchen tickets, expiry list, batch and expiry on purchases, loose items by kg, sizes and colours, exchanges with credit note and manager PIN, parties and udhaar, labels, analytics). Alt text says "example data".
+- New optional page field `video` (merged over the home `video` in `InfoPage.jsx`); `scripts/prerender.mjs` writes that page's own `VideoObject` and drops the home demo's there. Generator: `scripts/shop-media/` (Python, Playwright, OpenCV, ffmpeg; dev-only).
+
 ## 2026-12-17 (weekly SEO: toy shops, sizes and colours)
 - New shop page `/toy-shop-pos` (Hulm has a toy store page; ZAP POS fits as a retail shop): barcode billing, own price tags, packs, low stock and buying list by vendor before Eid, discount limit and returns with a manager PIN, offline billing. Only features already described on the feature pages.
 - New feature page `/size-colour-inventory-software` (from the weekly feature list): how sizes and colours work per desktop 1.9.147 / migration 0036 (Make the list, Make missing barcodes, Tag per size, own price or same price, own stock and warn-at level, size picker, scan a size's tag, up to 200 per product, removed sizes switched off, offline lines without a size flagged not refused).

@@ -2972,7 +2972,33 @@
           "shop-type-setup-pos",
           "plans"
         ],
-        "updated": "2026-12-15"
+        "updated": "2026-12-15",
+        "image": {
+          "src": "/media/shops/pharmacy-pos.jpg",
+          "alt": "ZAP POS billing screen for a pharmacy (example data)",
+          "width": 1366,
+          "height": 768
+        },
+        "video": {
+          "title": "Pharmacy software in",
+          "titleHighlight": "30 seconds.",
+          "description": "The ZAP POS screens a pharmacy uses: fast billing, expiring products, purchases and suppliers and udhaar.",
+          "src": "/media/shops/pharmacy-pos.mp4",
+          "poster": "/media/shops/pharmacy-pos-poster.jpg",
+          "videoLabel": "ZAP POS pharmacy video",
+          "playLabel": "Play pharmacy video",
+          "playNote": "30 seconds · music",
+          "posterAlt": "ZAP POS screen for a pharmacy with a caption: Fast billing",
+          "points": [
+            "Expiring products",
+            "Purchases",
+            "Suppliers and udhaar"
+          ],
+          "ldName": "ZAP POS pharmacy software: fast billing, expiring products, purchases and suppliers and udhaar",
+          "ldDescription": "A 30-second look at ZAP POS for a pharmacy: fast billing, expiring products, purchases and suppliers and udhaar (example data).",
+          "uploadDate": "2026-12-17T15:00:00+05:00",
+          "duration": "PT33S"
+        }
       },
       {
         "slug": "restaurant-pos",
@@ -3105,10 +3131,10 @@
           "plans"
         ],
         "image": {
-          "src": "/media/zap-pos-billing-screen.jpg",
-          "alt": "ZAP POS billing screen for a restaurant: dishes with prices, an open bill, and a Pay and print button",
-          "width": 840,
-          "height": 442
+          "src": "/media/shops/restaurant-pos.jpg",
+          "alt": "ZAP POS billing screen for a restaurant (example data)",
+          "width": 1366,
+          "height": 768
         },
         "article": [
           {
@@ -3149,7 +3175,27 @@
             ]
           }
         ],
-        "updated": "2026-12-15"
+        "updated": "2026-12-15",
+        "video": {
+          "title": "Restaurant software in",
+          "titleHighlight": "30 seconds.",
+          "description": "The ZAP POS screens a restaurant uses: table bills, table map, kitchen tickets and every order.",
+          "src": "/media/shops/restaurant-pos.mp4",
+          "poster": "/media/shops/restaurant-pos-poster.jpg",
+          "videoLabel": "ZAP POS restaurant video",
+          "playLabel": "Play restaurant video",
+          "playNote": "30 seconds · music",
+          "posterAlt": "ZAP POS screen for a restaurant with a caption: Table bills",
+          "points": [
+            "Table map",
+            "Kitchen tickets",
+            "Every order"
+          ],
+          "ldName": "ZAP POS restaurant software: table bills, table map, kitchen tickets and every order",
+          "ldDescription": "A 30-second look at ZAP POS for a restaurant: table bills, table map, kitchen tickets and every order (example data).",
+          "uploadDate": "2026-12-17T15:00:00+05:00",
+          "duration": "PT33S"
+        }
       },
       {
         "slug": "supermarket-pos",
@@ -3262,12 +3308,32 @@
           "plans"
         ],
         "image": {
-          "src": "/media/zap-pos-billing-screen.jpg",
-          "alt": "ZAP POS billing screen with product tiles, stock counts, and an open bill with the total in rupees",
-          "width": 840,
-          "height": 442
+          "src": "/media/shops/supermarket-pos.jpg",
+          "alt": "ZAP POS billing screen for a supermarket (example data)",
+          "width": 1366,
+          "height": 768
         },
-        "updated": "2026-12-15"
+        "updated": "2026-12-15",
+        "video": {
+          "title": "Supermarket software in",
+          "titleHighlight": "30 seconds.",
+          "description": "The ZAP POS screens a supermarket uses: barcode billing, every counter, barcode labels and expiry.",
+          "src": "/media/shops/supermarket-pos.mp4",
+          "poster": "/media/shops/supermarket-pos-poster.jpg",
+          "videoLabel": "ZAP POS supermarket video",
+          "playLabel": "Play supermarket video",
+          "playNote": "30 seconds · music",
+          "posterAlt": "ZAP POS screen for a supermarket with a caption: Barcode billing",
+          "points": [
+            "Every counter",
+            "Barcode labels",
+            "Expiry"
+          ],
+          "ldName": "ZAP POS supermarket software: barcode billing, every counter, barcode labels and expiry",
+          "ldDescription": "A 30-second look at ZAP POS for a supermarket: barcode billing, every counter, barcode labels and expiry (example data).",
+          "uploadDate": "2026-12-17T15:00:00+05:00",
+          "duration": "PT33S"
+        }
       },
       {
         "slug": "kiryana-store-pos",
@@ -3380,12 +3446,32 @@
           "plans"
         ],
         "image": {
-          "src": "/media/zap-pos-billing-screen.jpg",
-          "alt": "ZAP POS billing screen with product tiles, stock counts and a quick sale button",
-          "width": 840,
-          "height": 442
+          "src": "/media/shops/kiryana-store-pos.jpg",
+          "alt": "ZAP POS billing screen for a kiryana store (example data)",
+          "width": 1366,
+          "height": 768
         },
-        "updated": "2026-12-15"
+        "updated": "2026-12-15",
+        "video": {
+          "title": "Kiryana store software in",
+          "titleHighlight": "30 seconds.",
+          "description": "The ZAP POS screens a kiryana store uses: quick billing, udhaar, purchases and expiry.",
+          "src": "/media/shops/kiryana-store-pos.mp4",
+          "poster": "/media/shops/kiryana-store-pos-poster.jpg",
+          "videoLabel": "ZAP POS kiryana store video",
+          "playLabel": "Play kiryana store video",
+          "playNote": "30 seconds · music",
+          "posterAlt": "ZAP POS screen for a kiryana store with a caption: Quick billing",
+          "points": [
+            "Udhaar",
+            "Purchases",
+            "Expiry"
+          ],
+          "ldName": "ZAP POS kiryana store software: quick billing, udhaar, purchases and expiry",
+          "ldDescription": "A 30-second look at ZAP POS for a kiryana store: quick billing, udhaar, purchases and expiry (example data).",
+          "uploadDate": "2026-12-17T15:00:00+05:00",
+          "duration": "PT33S"
+        }
       },
       {
         "slug": "bakery-pos",
@@ -3490,12 +3576,32 @@
           "plans"
         ],
         "image": {
-          "src": "/media/zap-pos-billing-screen.jpg",
-          "alt": "ZAP POS billing screen with product tiles and prices, and an open bill ready to print",
-          "width": 840,
-          "height": 442
+          "src": "/media/shops/bakery-pos.jpg",
+          "alt": "ZAP POS billing screen for a bakery (example data)",
+          "width": 1366,
+          "height": 768
         },
-        "updated": "2026-12-15"
+        "updated": "2026-12-15",
+        "video": {
+          "title": "Bakery & sweets software in",
+          "titleHighlight": "30 seconds.",
+          "description": "The ZAP POS screens a bakery uses: by kg or piece, expiry, labels and best sellers.",
+          "src": "/media/shops/bakery-pos.mp4",
+          "poster": "/media/shops/bakery-pos-poster.jpg",
+          "videoLabel": "ZAP POS bakery video",
+          "playLabel": "Play bakery video",
+          "playNote": "30 seconds · music",
+          "posterAlt": "ZAP POS screen for a bakery with a caption: By kg or piece",
+          "points": [
+            "Expiry",
+            "Labels",
+            "Best sellers"
+          ],
+          "ldName": "ZAP POS bakery & sweets software: by kg or piece, expiry, labels and best sellers",
+          "ldDescription": "A 30-second look at ZAP POS for a bakery: by kg or piece, expiry, labels and best sellers (example data).",
+          "uploadDate": "2026-12-17T15:00:00+05:00",
+          "duration": "PT33S"
+        }
       },
       {
         "slug": "clothing-store-pos",
@@ -3633,7 +3739,33 @@
           "pos-loyalty-points-software",
           "plans"
         ],
-        "updated": "2026-12-15"
+        "updated": "2026-12-15",
+        "image": {
+          "src": "/media/shops/clothing-store-pos.jpg",
+          "alt": "ZAP POS billing screen for a clothing store (example data)",
+          "width": 1366,
+          "height": 768
+        },
+        "video": {
+          "title": "Clothing store software in",
+          "titleHighlight": "30 seconds.",
+          "description": "The ZAP POS screens a clothing store uses: fast billing, sizes and colours, exchanges and barcode tags.",
+          "src": "/media/shops/clothing-store-pos.mp4",
+          "poster": "/media/shops/clothing-store-pos-poster.jpg",
+          "videoLabel": "ZAP POS clothing store video",
+          "playLabel": "Play clothing store video",
+          "playNote": "30 seconds · music",
+          "posterAlt": "ZAP POS screen for a clothing store with a caption: Fast billing",
+          "points": [
+            "Sizes and colours",
+            "Exchanges",
+            "Barcode tags"
+          ],
+          "ldName": "ZAP POS clothing store software: fast billing, sizes and colours, exchanges and barcode tags",
+          "ldDescription": "A 30-second look at ZAP POS for a clothing store: fast billing, sizes and colours, exchanges and barcode tags (example data).",
+          "uploadDate": "2026-12-17T15:00:00+05:00",
+          "duration": "PT33S"
+        }
       },
       {
         "slug": "shoe-store-pos",
@@ -3743,7 +3875,33 @@
           "clothing-shoe-exchange-pos",
           "plans"
         ],
-        "updated": "2026-12-15"
+        "updated": "2026-12-15",
+        "image": {
+          "src": "/media/shops/shoe-store-pos.jpg",
+          "alt": "ZAP POS billing screen for a shoe store (example data)",
+          "width": 1366,
+          "height": 768
+        },
+        "video": {
+          "title": "Shoe store software in",
+          "titleHighlight": "30 seconds.",
+          "description": "The ZAP POS screens a shoe store uses: fast billing, sizes, exchanges and box tags.",
+          "src": "/media/shops/shoe-store-pos.mp4",
+          "poster": "/media/shops/shoe-store-pos-poster.jpg",
+          "videoLabel": "ZAP POS shoe store video",
+          "playLabel": "Play shoe store video",
+          "playNote": "30 seconds · music",
+          "posterAlt": "ZAP POS screen for a shoe store with a caption: Fast billing",
+          "points": [
+            "Sizes",
+            "Exchanges",
+            "Box tags"
+          ],
+          "ldName": "ZAP POS shoe store software: fast billing, sizes, exchanges and box tags",
+          "ldDescription": "A 30-second look at ZAP POS for a shoe store: fast billing, sizes, exchanges and box tags (example data).",
+          "uploadDate": "2026-12-17T15:00:00+05:00",
+          "duration": "PT33S"
+        }
       },
       {
         "slug": "cosmetics-store-pos",
@@ -3849,7 +4007,33 @@
           "how-to-count-stock-in-a-shop",
           "fbr-invoicing",
           "plans"
-        ]
+        ],
+        "image": {
+          "src": "/media/shops/cosmetics-store-pos.jpg",
+          "alt": "ZAP POS billing screen for a cosmetics store (example data)",
+          "width": 1366,
+          "height": 768
+        },
+        "video": {
+          "title": "Cosmetics store software in",
+          "titleHighlight": "30 seconds.",
+          "description": "The ZAP POS screens a cosmetics store uses: barcode billing, expiry, labels and best sellers.",
+          "src": "/media/shops/cosmetics-store-pos.mp4",
+          "poster": "/media/shops/cosmetics-store-pos-poster.jpg",
+          "videoLabel": "ZAP POS cosmetics store video",
+          "playLabel": "Play cosmetics store video",
+          "playNote": "30 seconds · music",
+          "posterAlt": "ZAP POS screen for a cosmetics store with a caption: Barcode billing",
+          "points": [
+            "Expiry",
+            "Labels",
+            "Best sellers"
+          ],
+          "ldName": "ZAP POS cosmetics store software: barcode billing, expiry, labels and best sellers",
+          "ldDescription": "A 30-second look at ZAP POS for a cosmetics store: barcode billing, expiry, labels and best sellers (example data).",
+          "uploadDate": "2026-12-17T15:00:00+05:00",
+          "duration": "PT33S"
+        }
       },
       {
         "slug": "mobile-accessories-shop-pos",
@@ -4070,7 +4254,33 @@
           "offline-billing",
           "plans",
           "auto-parts-shop-pos"
-        ]
+        ],
+        "image": {
+          "src": "/media/shops/hardware-store-pos.jpg",
+          "alt": "ZAP POS billing screen for a hardware store (example data)",
+          "width": 1366,
+          "height": 768
+        },
+        "video": {
+          "title": "Hardware store software in",
+          "titleHighlight": "30 seconds.",
+          "description": "The ZAP POS screens a hardware store uses: fast billing, contractor udhaar, purchases and barcode labels.",
+          "src": "/media/shops/hardware-store-pos.mp4",
+          "poster": "/media/shops/hardware-store-pos-poster.jpg",
+          "videoLabel": "ZAP POS hardware store video",
+          "playLabel": "Play hardware store video",
+          "playNote": "30 seconds · music",
+          "posterAlt": "ZAP POS screen for a hardware store with a caption: Fast billing",
+          "points": [
+            "Contractor udhaar",
+            "Purchases",
+            "Barcode labels"
+          ],
+          "ldName": "ZAP POS hardware store software: fast billing, contractor udhaar, purchases and barcode labels",
+          "ldDescription": "A 30-second look at ZAP POS for a hardware store: fast billing, contractor udhaar, purchases and barcode labels (example data).",
+          "uploadDate": "2026-12-17T15:00:00+05:00",
+          "duration": "PT33S"
+        }
       },
       {
         "slug": "industries",
@@ -14311,12 +14521,32 @@
           "plans"
         ],
         "image": {
-          "src": "/media/zap-pos-billing-screen.jpg",
-          "alt": "ZAP POS billing screen with product tiles, stock counts and a quick sale button",
-          "width": 840,
-          "height": 442
+          "src": "/media/shops/auto-parts-shop-pos.jpg",
+          "alt": "ZAP POS billing screen for an auto parts shop (example data)",
+          "width": 1366,
+          "height": 768
         },
-        "updated": "2026-12-16"
+        "updated": "2026-12-16",
+        "video": {
+          "title": "Auto parts shop software in",
+          "titleHighlight": "30 seconds.",
+          "description": "The ZAP POS screens an auto parts shop uses: fast billing, mechanic udhaar, purchases and part labels.",
+          "src": "/media/shops/auto-parts-shop-pos.mp4",
+          "poster": "/media/shops/auto-parts-shop-pos-poster.jpg",
+          "videoLabel": "ZAP POS auto parts shop video",
+          "playLabel": "Play auto parts shop video",
+          "playNote": "30 seconds · music",
+          "posterAlt": "ZAP POS screen for an auto parts shop with a caption: Fast billing",
+          "points": [
+            "Mechanic udhaar",
+            "Purchases",
+            "Part labels"
+          ],
+          "ldName": "ZAP POS auto parts shop software: fast billing, mechanic udhaar, purchases and part labels",
+          "ldDescription": "A 30-second look at ZAP POS for an auto parts shop: fast billing, mechanic udhaar, purchases and part labels (example data).",
+          "uploadDate": "2026-12-17T15:00:00+05:00",
+          "duration": "PT33S"
+        }
       },
       {
         "slug": "stationery-bookshop-pos",
@@ -14427,12 +14657,32 @@
           "plans"
         ],
         "image": {
-          "src": "/media/zap-pos-billing-screen.jpg",
-          "alt": "ZAP POS billing screen with product tiles, stock counts and a quick sale button",
-          "width": 840,
-          "height": 442
+          "src": "/media/shops/stationery-bookshop-pos.jpg",
+          "alt": "ZAP POS billing screen for a stationery & book shop (example data)",
+          "width": 1366,
+          "height": 768
         },
-        "updated": "2026-12-16"
+        "updated": "2026-12-16",
+        "video": {
+          "title": "Book & stationery shop software in",
+          "titleHighlight": "30 seconds.",
+          "description": "The ZAP POS screens a stationery & book shop uses: fast billing, barcode labels, purchases and best sellers.",
+          "src": "/media/shops/stationery-bookshop-pos.mp4",
+          "poster": "/media/shops/stationery-bookshop-pos-poster.jpg",
+          "videoLabel": "ZAP POS stationery & book shop video",
+          "playLabel": "Play stationery & book shop video",
+          "playNote": "30 seconds · music",
+          "posterAlt": "ZAP POS screen for a stationery & book shop with a caption: Fast billing",
+          "points": [
+            "Barcode labels",
+            "Purchases",
+            "Best sellers"
+          ],
+          "ldName": "ZAP POS book & stationery shop software: fast billing, barcode labels, purchases and best sellers",
+          "ldDescription": "A 30-second look at ZAP POS for a stationery & book shop: fast billing, barcode labels, purchases and best sellers (example data).",
+          "uploadDate": "2026-12-17T15:00:00+05:00",
+          "duration": "PT33S"
+        }
       },
       {
         "slug": "pos-software-sahiwal",
@@ -14899,12 +15149,32 @@
           "plans"
         ],
         "image": {
-          "src": "/media/zap-pos-billing-screen.jpg",
-          "alt": "ZAP POS billing screen for a restaurant: dishes with prices, an open bill, and a Pay and print button",
-          "width": 840,
-          "height": 442
+          "src": "/media/shops/fast-food-pos.jpg",
+          "alt": "ZAP POS billing screen for a cafe or fast food shop (example data)",
+          "width": 1366,
+          "height": 768
         },
-        "updated": "2026-12-16"
+        "updated": "2026-12-16",
+        "video": {
+          "title": "Fast food & cafe software in",
+          "titleHighlight": "30 seconds.",
+          "description": "The ZAP POS screens a cafe or fast food shop uses: quick orders, kitchen tickets, tables and best sellers.",
+          "src": "/media/shops/fast-food-pos.mp4",
+          "poster": "/media/shops/fast-food-pos-poster.jpg",
+          "videoLabel": "ZAP POS cafe or fast food shop video",
+          "playLabel": "Play cafe or fast food shop video",
+          "playNote": "30 seconds · music",
+          "posterAlt": "ZAP POS screen for a cafe or fast food shop with a caption: Quick orders",
+          "points": [
+            "Kitchen tickets",
+            "Tables",
+            "Best sellers"
+          ],
+          "ldName": "ZAP POS fast food & cafe software: quick orders, kitchen tickets, tables and best sellers",
+          "ldDescription": "A 30-second look at ZAP POS for a cafe or fast food shop: quick orders, kitchen tickets, tables and best sellers (example data).",
+          "uploadDate": "2026-12-17T15:00:00+05:00",
+          "duration": "PT33S"
+        }
       },
       {
         "slug": "free-pos-software-pakistan",

@@ -23,3 +23,5 @@ Claude outputs/
 
 # Build-time server bundle used for pre-rendering
 .ssr/
+src/zappos-web/scripts/shop-media/png/
+__pycache__/
