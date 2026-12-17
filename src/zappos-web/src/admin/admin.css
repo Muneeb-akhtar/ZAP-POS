@@ -1097,6 +1097,7 @@ td .adm-kind + .adm-bill { margin-left: 6px; }
 .pa-form input, .pa-form select { width: 100%; min-height: 48px; padding: 10px 12px; border-radius: 13px; border: 1px solid var(--line); background: var(--bg-soft); color: var(--ink); font: 600 16px var(--font); color-scheme: light dark; }
 .pa-form .pa-sheet-p { margin: 0; font-size: 13.5px; }
 .pa-form .pa-receipt { margin: 0; }
+.pa-list .pa-sub { padding-left: 28px; }
 .pa-inline { display: flex; gap: 10px; align-items: center; }
 .pa-inline select { flex: 1; min-width: 0; }
 .pa-link { flex: none; min-height: 48px; padding: 0 6px; border: 0; background: none; color: var(--brand-600); font: 700 15px var(--font); cursor: pointer; }

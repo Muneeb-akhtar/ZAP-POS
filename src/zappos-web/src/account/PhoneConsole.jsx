@@ -90,7 +90,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
   const [closeForm, setCloseForm] = useState(null)  // { shift, cash } while the Close shift sheet is up
   const [editForm, setEditForm] = useState(null)  // { x (the product row), branchId, price, change, reason, note } while the Edit product sheet is up
   const [prodForm, setProdForm] = useState(null)  // { branchId, name, category, price, cost, barcode, stock } while the Add product sheet is up
-  const [catForm, setCatForm] = useState(null)    // { branchId, name, parent, forProduct } while the New category sheet is up
+  const [catForm, setCatForm] = useState(null)    // { branchId, name, parent, forProduct, sub } while the New category / sub-category sheet is up
   const [newCats, setNewCats] = useState([])      // categories added from this phone, shown until the main PC's next sync lists them
   const [cmd, setCmd] = useState(null)              // the command just sent: { id, status, result, error }
   const [prodQ, setProdQ] = useState('')
@@ -196,7 +196,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
     setOpenForm({ branchId: free?.branchId ?? branches[0]?.id, code: free?.code ?? '', cash: '' })
   }
   const startProduct = () => { setCmd(null); setProdForm({ branchId: pick ?? branches[0]?.id, name: '', category: '', price: '', cost: '', barcode: '', stock: '' }) }
-  const startCategory = (forProduct) => { setCmd(null); setCatForm({ branchId: (forProduct ? prodForm?.branchId : pick) ?? branches[0]?.id, name: '', parent: '', forProduct }) }
+  const startCategory = (forProduct, sub = false) => { setCmd(null); setCatForm({ branchId: (forProduct ? prodForm?.branchId : pick) ?? branches[0]?.id, name: '', parent: '', forProduct, sub }) }
   const buyCount = products?.data?.total ? Number(products.data.low ?? 0) + Number(products.data.out ?? 0) : outN + lowN
   const startEdit = (x) => { setCmd(null); setEditForm({ x, branchId: branches.find((b) => b.name === x.branch)?.id ?? branches[0]?.id, price: String(x.price ?? ''), change: '', reason: 'adjust', note: '' }) }
   const balance = (n) => { const v = Number(n ?? 0); return v === 0 ? a.settled : fill(v > 0 ? a.owesYou : a.youOwe, { amt: rs(Math.abs(v)) }) }
@@ -327,10 +327,15 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
   } else if (sub === 'categories') {
     body = !online ? needNet : (
       <>
-        <button className="pa-action wide" onClick={() => startCategory(false)}><Icon name="plus" size={18} /> {a.addCategory}</button>
+        <div className="pa-actions">
+          <button className="pa-action blue" onClick={() => startCategory(false)}><Icon name="plus" size={18} /> {a.addCategory}</button>
+          <button className="pa-action blue" onClick={() => startCategory(false, true)}><Icon name="layers" size={18} /> {a.addSubCategory}</button>
+        </div>
         {!categories ? <div className="pa-wait"><i /><i /></div> : categories.data?.length ? (
           <div className="pa-card pa-list">{categories.data.map((c) => (
-            <div key={c.name} className="pa-shift"><span><b>{c.name}</b>{branches.length > 1 && <small>{c.branches.join(', ')}</small>}</span><span className="pa-chip">{fill(a.productsN, { n: c.products })}</span></div>
+            <div key={`${c.parent ?? ''}|${c.name}`} className={`pa-shift${c.parent ? ' pa-sub' : ''}`}>
+              <span><b>{c.name}</b>{(c.parent || branches.length > 1) && <small>{[c.parent && fill(a.underCategory, { name: c.parent }), branches.length > 1 && c.branches.join(', ')].filter(Boolean).join(' · ')}</small>}</span>
+              <span className="pa-chip">{fill(a.productsN, { n: c.products })}</span></div>
           ))}</div>) : <Empty icon="layers" title={a.noCategoriesTitle} text={a.noUpdateText} />}
       </>
     )
@@ -764,7 +769,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
         </Sheet>
       )}
       {catForm && (
-        <Sheet title={a.newCategory} onClose={() => { setCatForm(null); setCmd(null) }}>
+        <Sheet title={catForm.sub ? a.newSubCategory : a.newCategory} onClose={() => { setCatForm(null); setCmd(null) }}>
           {cmd ? <>{cmdState}
             {cmd.status === 'done' && catForm.forProduct
               ? <button className="btn btn-primary btn-block" onClick={() => { setProdForm((f) => ({ ...f, category: cmd.result?.category ?? f.category })); setCatForm(null); setCmd(null) }}>{a.backToProduct}</button>
@@ -779,14 +784,14 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
                     {branches.map((b) => <option key={b.id} value={b.id}>{b.name}</option>)}
                   </select></label>
               )}
-              <label><span>{a.categoryName}</span><input required maxLength={60} value={catForm.name} onChange={(e) => setCatForm({ ...catForm, name: e.target.value })} /></label>
-              <label><span>{a.categoryUnder}</span>
-                <select value={catForm.parent} onChange={(e) => setCatForm({ ...catForm, parent: e.target.value })}>
-                  <option value="">{a.mainCategory}</option>
+              <label><span>{catForm.sub ? a.subCategoryName : a.categoryName}</span><input required maxLength={60} value={catForm.name} onChange={(e) => setCatForm({ ...catForm, name: e.target.value })} /></label>
+              <label><span>{catForm.sub ? a.mainCategoryLabel : a.categoryUnder}</span>
+                <select required={catForm.sub} value={catForm.parent} onChange={(e) => setCatForm({ ...catForm, parent: e.target.value })}>
+                  <option value="">{catForm.sub ? a.pickMainCategory : a.mainCategory}</option>
                   {catOptions(catForm.branchId).filter((c) => !c.parentId).map((c) => <option key={c.id} value={c.id}>{c.label}</option>)}
                 </select></label>
               <p className="pa-sheet-p">{a.addCategoryHelp}</p>
-              <button className="btn btn-primary btn-block" disabled={!online}>{a.addCategoryButton}</button>
+              <button className="btn btn-primary btn-block" disabled={!online || (catForm.sub && !catForm.parent)}>{a.addCategoryButton}</button>
             </form>
           )}
         </Sheet>

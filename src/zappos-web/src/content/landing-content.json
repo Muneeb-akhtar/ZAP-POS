@@ -1227,14 +1227,20 @@
         "addCategory": "Add category",
         "newCategory": "New category",
         "categoryName": "Category name",
-        "categoryUnder": "Under (optional)",
+        "categoryUnder": "Make it a sub-category of (optional)",
         "mainCategory": "None, a main category",
         "addCategoryButton": "Send to the shop",
         "addCategoryHelp": "The branch's main PC adds it within about a minute. Then it shows on every counter and here. A name already used under the same main category is refused.",
         "cmdCategoryAdded": "Added. It's ready to use on this phone now and shows on the counters.",
         "backToProduct": "Use it for the product",
         "toBuyN": "{n} items to buy: see the buying list",
-        "cmdUpdatePc": "This branch's main PC needs ZAP POS 1.9.188 or newer for this. Update it, then try again."
+        "cmdUpdatePc": "This branch's main PC needs ZAP POS 1.9.188 or newer for this. Update it, then try again.",
+        "addSubCategory": "Add sub-category",
+        "newSubCategory": "New sub-category",
+        "mainCategoryLabel": "Main category",
+        "pickMainCategory": "Pick a main category",
+        "subCategoryName": "Sub-category name",
+        "underCategory": "Under {name}"
       }
     },
     "introName": "ZAP POS",
