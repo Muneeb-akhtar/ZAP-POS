@@ -4426,7 +4426,7 @@
             "slug": "bakery-pos",
             "title": "Bakeries",
             "text": "Sell by weight, packet or piece, with expiry dates on fresh items.",
-            "img": "/media/shops/bakery-pos.jpg",
+            "img": "/media/shops/bakery.webp",
             "alt": "Picture of a bakeries counter running ZAP POS",
             "points": [
               "Sold by weight",
