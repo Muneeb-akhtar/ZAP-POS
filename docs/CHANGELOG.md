@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-17 (weekly SEO: toy shops, sizes and colours)
+- New shop page `/toy-shop-pos` (Hulm has a toy store page; ZAP POS fits as a retail shop): barcode billing, own price tags, packs, low stock and buying list by vendor before Eid, discount limit and returns with a manager PIN, offline billing. Only features already described on the feature pages.
+- New feature page `/size-colour-inventory-software` (from the weekly feature list): how sizes and colours work per desktop 1.9.147 / migration 0036 (Make the list, Make missing barcodes, Tag per size, own price or same price, own stock and warn-at level, size picker, scan a size's tag, up to 200 per product, removed sizes switched off, offline lines without a size flagged not refused).
+- Linked from `related` of stationery-bookshop-pos, retail-pos-software-pakistan, clothing-store-pos and low-stock-alert-software, and from the "ZAP POS features" group of `/pos-guides`. Sitemap 116 → 118 addresses.
+- Not changed: Hulm comparison (hulmsolutions.com could not be read this run, so nothing was re-checked); "Kitchen notes and add-ons" stay "Coming soon" (desktop 1.9.187 counter still adds items without notes or add-ons). Skipped Hulm topics that don't fit ZAP POS (jewellery, furniture, salons); electronics left out because serial numbers and warranty are built for phones (IMEI) only.
+- File: `src/zappos-web/src/content/landing-content.json`.
+
 ## 2026-12-17 (mobile shops)
 - `/mobile-shop-imei-pos` is now the main mobile-shop page: title "Mobile Shop POS Software in Pakistan (IMEI + Accessories)", new section on the rest of a mobile shop (business type Mobile at setup, supplier ledgers, each IMEI kept once and never sold twice per desktop migration 0050, profit reports, branches, offline), FAQs on the best mobile shop software, duplicate IMEIs and warranties (no separate warranty tracker; the bill keeps IMEI and date). No new URL (an outside audit suggested `/mobile-shop-pos-software`, which would compete with this page). `/mobile-accessories-shop-pos` now links to it first.
 

@@ -3619,6 +3619,7 @@
           "ur": "زیپ پوس ہر سائز اور رنگ کا الگ اسٹاک رکھتا ہے اور ہر ایک کا بارکوڈ ٹیگ چھاپتا ہے، تاکہ کیشیئر کو صحیح چیز نظر آئے۔"
         },
         "related": [
+          "size-colour-inventory-software",
           "clothing-store-pos-guide",
           "shoe-store-pos",
           "cosmetics-store-pos",
@@ -4531,6 +4532,7 @@
         "ctaTitle": "See ZAP POS on your own products",
         "ctaText": "Book a free demo and bill a few of your items in minutes.",
         "related": [
+          "toy-shop-pos",
           "zap-pos-vs-hulm",
           "clothing-store-pos",
           "mobile-accessories-shop-pos",
@@ -8829,7 +8831,8 @@
               "[Branches](/multi-branch-pos): Each branch runs ZAP POS on its own main PC, so a problem in one branch, or a dead internet line, never stops the others.",
               "[Stock transfer](/branch-stock-transfer): A manager picks the other branch and the products, and ZAP POS takes the stock off the shelf at once and prints a numbered slip that travels with the…",
               "[Discount control](/pos-discount-control): In ZAP POS the owner sets the largest discount a cashier can give alone, as a percentage of the bill (5% to start, 0 to 100% possible). A bigger discount asks for a manager's PIN when the…",
-              "[Low stock alerts](/low-stock-alert-software): In ZAP POS you give each product, or a whole category, a low-stock level. Inventory can then filter Low stock, Out of stock and Stock not counted, sizes and colours can have their own…"
+              "[Low stock alerts](/low-stock-alert-software): In ZAP POS you give each product, or a whole category, a low-stock level. Inventory can then filter Low stock, Out of stock and Stock not counted, sizes and colours can have their own…",
+              "[Sizes & colours](/size-colour-inventory-software): In ZAP POS each size and colour of a product has its own barcode, price tag, stock and low-stock level, and the cashier picks the size in one tap or scans its tag."
             ]
           },
           {
@@ -11651,6 +11654,7 @@
           "ur": "ہر چیز کے لیے کم اسٹاک کی حد لکھیں۔ زیپ پی او ایس دکھاتا ہے کہ کون سی چیز کم یا ختم ہے، اور مالک اپنے فون پر ہر برانچ کا کم اسٹاک دیکھ سکتا ہے۔"
         },
         "related": [
+          "size-colour-inventory-software",
           "inventory-software-pakistan",
           "how-to-count-stock-in-a-shop",
           "purchase-management-software",
@@ -14411,6 +14415,7 @@
           "ur": "قلم، کاپی، کتاب اور گفٹ چند سیکنڈ میں بل کریں۔ اسٹاک ختم ہونے سے پہلے دیکھیں اور سپلائر کا حساب رکھیں۔"
         },
         "related": [
+          "toy-shop-pos",
           "kiryana-store-pos",
           "barcode-system-for-your-shop",
           "low-stock-alert-software",
@@ -14981,6 +14986,299 @@
           "roman": "Free POS milta hai, lekin aksar FBR, internet ke baghair billing, local support aur backup nahi hote. ZAP POS free nahi, lekin har plan free trial se shuru hota hai.",
           "ur": "فری پی او ایس ملتا ہے، لیکن اکثر ایف بی آر، انٹرنیٹ کے بغیر بلنگ، مقامی سپورٹ اور بیک اپ نہیں ہوتے۔ زیپ پی او ایس فری نہیں، لیکن ہر پلان فری ٹرائل سے شروع ہوتا ہے۔"
         }
+      },
+      {
+        "slug": "toy-shop-pos",
+        "menu": "Toy shops",
+        "icon": "star",
+        "seoTitle": "Toy Shop POS Software in Pakistan | ZAP POS",
+        "seoDescription": "POS for toy and gift shops in Pakistan: fast barcode billing in the Eid rush, price tags, boxes and singles, returns with a manager PIN, works offline.",
+        "kicker": "For toy & gift shops",
+        "title": "Busy before Eid,",
+        "titleHighlight": "calm at the counter.",
+        "description": "Bill toys, games and gifts in seconds by barcode or name, print your own price tags, see which toys are running out before the holiday rush, and keep billing when the internet drops.",
+        "stats": [
+          {
+            "value": "Seconds",
+            "label": "per bill, by barcode or name"
+          },
+          {
+            "value": "Tags",
+            "label": "print your own barcode labels"
+          },
+          {
+            "value": "Low stock",
+            "label": "list before the rush"
+          },
+          {
+            "value": "Offline",
+            "label": "no internet needed to bill"
+          }
+        ],
+        "problemsTitle": "What goes wrong in a toy shop",
+        "problems": [
+          "Before Eid the queue is long and adding up a bill by hand takes too long.",
+          "Imported toys come without a price, so each helper quotes a different one.",
+          "The best-selling car or doll runs out on the busiest day of the year.",
+          "A parent returns a gift and nobody knows if it was bought here or for how much.",
+          "Discounts are given freely at the counter and the day's profit disappears."
+        ],
+        "solvedLine": "ZAP POS keeps prices, stock and every bill in one place, so the rush days are as clear as the quiet ones.",
+        "featuresTitle": "What ZAP POS does for a toy shop",
+        "features": [
+          {
+            "icon": "scan",
+            "title": "Fast billing",
+            "text": "Scan the box, search by name or tap a tile. The total and change are worked out for you."
+          },
+          {
+            "icon": "tag",
+            "title": "Your own price tags",
+            "text": "Make a barcode for toys that have none and print labels, so every helper charges the same price."
+          },
+          {
+            "icon": "box",
+            "title": "Single or by the box",
+            "text": "Give a product a pack, like a dozen balloons, with its own barcode and price. Selling the box takes the right number off the stock."
+          },
+          {
+            "icon": "chart",
+            "title": "Low stock and buying list",
+            "text": "Set a low-stock level and get a buying list grouped by vendor, so you order before the holidays, not after."
+          },
+          {
+            "icon": "lock",
+            "title": "Discounts with a limit",
+            "text": "Set the largest discount a cashier can give alone. A bigger one needs a manager's PIN and is logged."
+          },
+          {
+            "icon": "refresh",
+            "title": "Returns from the bill",
+            "text": "A return is made from the original bill with a manager's PIN and its own credit note number."
+          }
+        ],
+        "showVideo": true,
+        "published": "2026-12-17",
+        "shortAnswer": "ZAP POS suits a toy or gift shop in Pakistan: bill by barcode, name or tile in seconds, print barcode price tags for toys that have none, sell singly or by the box, set low-stock levels and get a buying list by vendor before Eid and school holidays, and limit discounts and returns with a manager's PIN. Billing keeps working when the internet drops.",
+        "article": [
+          {
+            "h": "Why a toy shop needs a POS",
+            "p": [
+              "A toy shop has hundreds of small, different items: cars, dolls, puzzles, board games, balloons, school gifts and batteries. Most of the year the shop is quiet, then for a few days before Eid, at the start of school holidays and around birthdays and weddings it is full. Those few days bring a large part of the year's sales, and they are exactly the days when a hand-written bill, a missing price or a sold-out toy costs the most.",
+              "A POS (point of sale) system makes each bill in a few seconds, keeps the price of every item in one list, and counts the stock as you sell. Read [what POS software is](/what-is-pos-software) if you are new to it."
+            ]
+          },
+          {
+            "h": "Prices on every toy, even imported ones",
+            "p": [
+              "Many toys come with a manufacturer's barcode on the box. Scan it once into ZAP POS with the name and selling price, and from then on the cashier only scans. For toys that come without a barcode or without a price, ZAP POS makes its own barcode and prints a label you stick on the box. Now the helper at the door and the cashier charge the same price. See the [barcode guide](/barcode-system-for-your-shop).",
+              "Small items sold both loose and in a box, like balloons, marbles or small cars, can have a pack: the box has its own barcode and price, and selling it takes the right number of pieces off the stock. If a toy comes in colours or sizes, such as a bicycle in 12, 16 and 20 inch, each one can have its own barcode and stock (see [size and colour stock](/size-colour-inventory-software)). If a customer wants something you have not added yet, a quick sale lets the cashier type a name and price."
+            ]
+          },
+          {
+            "h": "Getting ready for Eid and the holidays",
+            "p": [
+              "Give each toy, or a whole category, a low-stock level. Inventory then shows what is low or out of stock, and the buying list groups what to buy by vendor, using each product's usual vendor or the vendor of the last purchase. Two or three weeks before Eid, open the list, order from each vendor, and enter their bills in Purchases so the stock and what you owe each vendor are both right. See [low stock alerts](/low-stock-alert-software) and the [buying list](/pos-buying-list-software).",
+              "After the rush, the sales reports show your best sellers, sales by category and profit for any dates, so next year you know which toys to stock more of."
+            ]
+          },
+          {
+            "h": "Discounts, returns and the cash drawer",
+            "p": [
+              "Toy shops bargain a lot. In ZAP POS the owner sets how much discount a cashier can give alone; a bigger discount asks for a manager's PIN, is kept on record and prints on the receipt. A returned gift is refunded from its original bill with a manager's PIN, gets its own credit note number, and can go back into stock, so a toy cannot be \"returned\" that was never sold here. Each cashier's shift counts the cash in and out, so the drawer matches the day's sales. See [discount control](/pos-discount-control) and [returns and credit notes](/pos-refund-return-credit-note)."
+            ]
+          },
+          {
+            "h": "More counters, branches and offline billing",
+            "p": [
+              "On a busy day you can open a second counter: every counter bills from the same stock list on the shop's main PC, over your shop network. The internet is never needed to make a bill, so billing continues when the internet drops; keep the main PC on a UPS for load shedding. With several shops, the Brand plan shows each branch's sales on the owner app. Prices are on the [plans page](/plans), and every plan has a 7-day free trial."
+            ]
+          }
+        ],
+        "faqTitle": "Toy shop questions",
+        "faq": [
+          {
+            "q": "Can I print price tags for toys that have no barcode?",
+            "a": "Yes. ZAP POS makes a barcode for the product and prints a label with the price, which you stick on the box. Then the cashier scans it like any other item."
+          },
+          {
+            "q": "Can I sell balloons or small toys singly and by the box?",
+            "a": "Yes. Give the product a pack with its own barcode and price. Selling the box takes the right number of pieces off the stock."
+          },
+          {
+            "q": "How do I know what to order before Eid?",
+            "a": "Set low-stock levels on your toys or categories. Inventory shows what is low or out, and the buying list groups it by vendor so you can order from each one."
+          },
+          {
+            "q": "Can a cashier give any discount they like?",
+            "a": "No. The owner sets the largest discount a cashier can give alone. A bigger one needs a manager's PIN and is kept on record."
+          },
+          {
+            "q": "Does it work without internet?",
+            "a": "Yes. The internet is never needed to make a bill. Bills, stock and reports keep working, and the owner app catches up when the internet is back."
+          }
+        ],
+        "ctaTitle": "Put your toy shop on ZAP POS before the next rush",
+        "ctaText": "Book a free demo and bring a few toys. We'll add them, print their tags and make a bill with you.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Khilone, games aur gifts chand second mein barcode se bill karein, apne price tag print karein, aur Eid se pehle dekhein ke kaun se khilone khatam ho rahe hain.",
+          "ur": "کھلونے، گیمز اور گفٹ چند سیکنڈ میں بارکوڈ سے بل کریں، اپنے پرائس ٹیگ پرنٹ کریں، اور عید سے پہلے دیکھیں کہ کون سے کھلونے ختم ہو رہے ہیں۔"
+        },
+        "related": [
+          "stationery-bookshop-pos",
+          "retail-pos-software-pakistan",
+          "barcode-system-for-your-shop",
+          "low-stock-alert-software",
+          "pos-discount-control",
+          "plans"
+        ]
+      },
+      {
+        "slug": "size-colour-inventory-software",
+        "menu": "Sizes & colours",
+        "icon": "layers",
+        "seoTitle": "Size & Colour Inventory Software Pakistan | ZAP POS",
+        "seoDescription": "Keep stock by size and colour in ZAP POS: each size has its own barcode, tag, stock and low-stock level, and the cashier picks a size in one tap.",
+        "kicker": "Feature: sizes and colours",
+        "title": "Size 42 in black,",
+        "titleHighlight": "counted on its own.",
+        "description": "In ZAP POS a product can come in sizes and colours. Each combination keeps its own barcode, price tag, stock and low-stock level, and the cashier picks the size in one tap or scans its tag.",
+        "stats": [
+          {
+            "value": "1 tap",
+            "label": "to pick size and colour"
+          },
+          {
+            "value": "Own tag",
+            "label": "barcode per size"
+          },
+          {
+            "value": "Own stock",
+            "label": "and low-stock level"
+          },
+          {
+            "value": "200",
+            "label": "sizes and colours per product"
+          }
+        ],
+        "problemsTitle": "What goes wrong without size stock",
+        "problems": [
+          "The register says 30 shirts in stock, but size M is finished and nobody knows.",
+          "The cashier bills \"shirt\" and the size is never recorded.",
+          "One price tag is copied by hand onto every size and colour, with mistakes.",
+          "At stock count, sizes are counted on paper and added up wrong."
+        ],
+        "solvedLine": "In ZAP POS every size and colour is counted on its own, from the shelf to the bill.",
+        "featuresTitle": "How sizes and colours work in ZAP POS",
+        "features": [
+          {
+            "icon": "grid",
+            "title": "Make the list once",
+            "text": "Type the sizes and the colours, press Make the list, and every combination becomes its own row."
+          },
+          {
+            "icon": "tag",
+            "title": "A barcode tag per size",
+            "text": "Use the maker's barcode or press Make missing barcodes, then print a tag for each size from the same window."
+          },
+          {
+            "icon": "box",
+            "title": "Own stock and warning",
+            "text": "Each size has its own stock and low-stock level, so a finished size shows even when the shelf looks full."
+          },
+          {
+            "icon": "scan",
+            "title": "One tap at the counter",
+            "text": "Tap the product to open the size picker, or scan the size's own tag to skip it. Sizes with none left can't be picked."
+          },
+          {
+            "icon": "card",
+            "title": "Same price or its own",
+            "text": "Leave a size's price empty to follow the product's price, or give a bigger size its own price."
+          },
+          {
+            "icon": "edit",
+            "title": "Rename the options",
+            "text": "Size and Colour are only the default names. Use Waist and Length, or shoe sizes 6 to 11."
+          }
+        ],
+        "published": "2026-12-17",
+        "shortAnswer": "In ZAP POS you open a product, type its sizes and colours, and press Make the list: each combination becomes its own item with its own barcode, price tag, stock and low-stock level (up to 200 per product). At the counter, tapping the product opens a size picker that shows how many of each are left; scanning a size's own tag adds it straight away. The product itself can't be billed without a size, so every sale records the exact size and colour.",
+        "article": [
+          {
+            "h": "Who needs stock by size and colour",
+            "p": [
+              "Clothing, shoes, school uniforms, bags, kids' wear and many gift items come in sizes, colours or both. Counted as one product, the stock looks fine until a customer asks for size 9 and it is finished. Counted by size, you know exactly what to reorder and what is sitting on the shelf. This page explains how that works in ZAP POS. For the full shop picture see [clothing stores](/clothing-store-pos) and [shoe stores](/shoe-store-pos)."
+            ]
+          },
+          {
+            "h": "Setting up sizes and colours, step by step",
+            "p": [
+              "Open Inventory, choose the product and press Add sizes & colours. There are two options, named Size and Colour to start; rename them if you like, for example Waist and Length for trousers. Type the values with a comma between them, such as S, M, L, XL and Navy, Black, or 6, 7, 8, 9 for shoes. Leave one empty if it is not needed.",
+              "Press Make the list. Every combination becomes a row with a barcode, a price, the stock and a warn-at level. Type the manufacturer's barcode if there is one, or press Make missing barcodes to give each row a new one. Leave the price empty to use the product's price, or type a different one, for example for XXL. Enter the stock you have of each and save. A product can have up to 200 sizes and colours.",
+              "After saving, the Tag button on each row prints a price tag for that size, so every box or hanger carries a barcode the cashier can scan. See the [barcode guide](/barcode-system-for-your-shop)."
+            ]
+          },
+          {
+            "h": "At the counter",
+            "p": [
+              "The product shows as one card on the billing screen, with its price range. Tapping it opens the size picker: sizes come first, in your order, with how many are left; then the colours that exist in the chosen size. A size with none left is shown crossed out and can't be picked. Press Enter to add it to the bill.",
+              "Scanning a size's own tag skips the picker and adds that size directly, which is the fastest way in a busy shop. The product itself can't be added without a size, so every bill line says exactly what was sold. A bill made on a counter that was working on its own is never refused later; if it has no size, the sale stands and is flagged for the owner to check."
+            ]
+          },
+          {
+            "h": "Stock, warnings and changes",
+            "p": [
+              "Each size and colour has its own stock. Inventory shows the product with the stock of its sizes added up, and you can open it to see each one. A low-stock level per size means size M can warn you while L and XL are still full; see [low stock alerts](/low-stock-alert-software).",
+              "If you change the product's name, category or price, its sizes follow; a size with its own price keeps it. Removing a size switches it off rather than deleting it, so its past sales stay in the reports. Saving the list twice changes nothing, because each size keeps the id it was given."
+            ]
+          },
+          {
+            "h": "Exchanges",
+            "p": [
+              "A wrong size is the most common return in a clothes or shoe shop. In ZAP POS an exchange is a return from the original bill and a new sale of the right size, each recorded on its own, with a manager's PIN for the return. See [exchanges for clothing and shoe shops](/clothing-shoe-exchange-pos)."
+            ]
+          }
+        ],
+        "faqTitle": "Size and colour questions",
+        "faq": [
+          {
+            "q": "Does each size need its own barcode?",
+            "a": "It is best. Type the manufacturer's barcode, or press Make missing barcodes and print a tag for each size. Then scanning a tag adds the exact size to the bill."
+          },
+          {
+            "q": "Can a bigger size have a higher price?",
+            "a": "Yes. Leave the price empty to use the product's price, or type a different price for that size or colour."
+          },
+          {
+            "q": "What if the cashier taps the product and not a size?",
+            "a": "ZAP POS opens the size picker. The product itself can't be billed without a size, and sizes with none left can't be picked."
+          },
+          {
+            "q": "Can I warn myself when one size is running low?",
+            "a": "Yes. Each size and colour has its own low-stock level, and Inventory's Low stock filter shows it."
+          },
+          {
+            "q": "What happens to a size I stop selling?",
+            "a": "Remove it from the list and it is switched off, not deleted. Its past sales stay in the reports."
+          }
+        ],
+        "ctaTitle": "See your sizes and colours in ZAP POS",
+        "ctaText": "Book a free demo and bring one product with its sizes. We'll set them up and print the tags with you.",
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "ZAP POS mein har size aur rang ka apna barcode, apna stock aur apna low-stock level hota hai. Cashier ek tap mein size chunta hai ya us size ka tag scan karta hai.",
+          "ur": "زیپ پی او ایس میں ہر سائز اور رنگ کا اپنا بارکوڈ، اپنا اسٹاک اور اپنا لو اسٹاک لیول ہوتا ہے۔ کیشیئر ایک ٹیپ میں سائز چنتا ہے یا اس سائز کا ٹیگ اسکین کرتا ہے۔"
+        },
+        "related": [
+          "clothing-store-pos",
+          "shoe-store-pos",
+          "clothing-shoe-exchange-pos",
+          "low-stock-alert-software",
+          "barcode-system-for-your-shop",
+          "clothing-store-pos-guide"
+        ]
       }
     ],
     "shortLabel": "Short answer",
