@@ -1381,3 +1381,47 @@ begin
 end $$;
 revoke all on function public.outreach_unsubscribe(text) from public;
 grant execute on function public.outreach_unsubscribe(text) to anon, authenticated;
+
+-- ============================================================
+-- 28) Demo keys (ZAP POS 1.9.192): 1 week to 1 month, one PC, no cloud
+--     A demo key is a licence key with demo = true (version 2 plan code, made by make-plan-code with days 7..31, one
+--     counter). A demo shop works on its main PC only (no counters, cloud sync, cloud backup or phone app). The rules are
+--     kept here as well as in the edge function: a demo can never be added to a shop that has a full key, and a demo's
+--     shop code can't be used by another client. A full key later replaces the demo (same shop code, trigger
+--     plan_codes_replace) and the shop's ZAP POS switches the demo off.
+-- ============================================================
+alter table public.plan_codes add column if not exists demo boolean not null default false;
+
+create or replace function public.plan_codes_demo_guard() returns trigger language plpgsql security definer set search_path = '' as $$
+begin
+  if new.demo then
+    if new.counters <> 1 then raise exception 'A demo key has one counter.'; end if;
+    if new.paid_until > (coalesce(new.starts_on, (now() at time zone 'Asia/Karachi')::date) + 31) then raise exception 'A demo key lasts at most 31 days.'; end if;
+    if exists (select 1 from public.plan_codes where lead_id = new.lead_id and not demo) then raise exception 'This shop already has a full licence key. A demo key can not replace a paid plan.'; end if;
+    if exists (select 1 from public.plan_codes where branch_code = new.branch_code and lead_id <> new.lead_id) then raise exception 'That shop code belongs to another client.'; end if;
+  end if;
+  return new;
+end $$;
+revoke all on function public.plan_codes_demo_guard() from public, anon, authenticated;
+drop trigger if exists plan_codes_demo_guard on public.plan_codes;
+create trigger plan_codes_demo_guard before insert on public.plan_codes for each row execute function public.plan_codes_demo_guard();
+
+-- the setup screen and the account page can say "demo" (licence_lookup / activate_licence answers gain `demo`)
+create or replace function public.licence_lookup(p_code text)
+returns jsonb language plpgsql security definer set search_path = public as $$
+declare v jsonb;
+begin
+  if not public.rate_ok('licence_lookup', 30, 3000) then
+    raise exception 'Too many requests. Please try again later.' using errcode = 'P0429';
+  end if;
+  select jsonb_build_object('branch_code', p.branch_code, 'counters', p.counters, 'paid_until', p.paid_until, 'status', p.status,
+                            'shop', l.shop, 'name', l.name, 'phone', l.phone, 'city', l.city, 'email', l.email,
+                            'has_account', l.user_id is not null, 'demo', p.demo)
+    into v
+    from public.plan_codes p join public.leads l on l.id = p.lead_id
+   where replace(upper(p.code), '-', '') = replace(upper(trim(coalesce(p_code, ''))), '-', '')
+   limit 1;
+  return v;
+end $$;
+revoke all on function public.licence_lookup(text) from public;
+grant execute on function public.licence_lookup(text) to anon, authenticated;

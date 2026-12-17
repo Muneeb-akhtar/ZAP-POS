@@ -13,7 +13,7 @@ import Leads, { LeadSheet } from './Leads.jsx'
 import Outreach from './Outreach.jsx'
 import Payments, { PaymentSheet } from './Payments.jsx'
 import Analytics from './Analytics.jsx'
-import Plans, { PlanCodeSheet } from './PlanCodes.jsx'
+import Plans, { DemoKeySheet, PlanCodeSheet } from './PlanCodes.jsx'
 import Releases from './Releases.jsx'
 import Bills from './Bills.jsx'
 import Earnings from './Earnings.jsx'
@@ -292,7 +292,7 @@ function Panel({ session }) {
                 <Payments tab={current} go={go} onPay={pay} onEditPayment={(p) => setSheet({ type: 'payment', value: p })} onOpenLead={openLead} onPlanCode={(id) => setSheet({ type: 'plancode', value: id })} />
               )}
               {current === 'analytics' && <Analytics />}
-              {current === 'plans' && <Plans onNewKey={(id) => setSheet({ type: 'plancode', value: id })} />}
+              {current === 'plans' && <Plans onNewKey={(id) => setSheet({ type: 'plancode', value: id })} onNewDemo={(id) => setSheet({ type: 'demokey', value: id })} />}
               {current === 'releases' && <Releases />}
               {current === 'bills' && <Bills />}
               {current === 'earnings' && <Earnings onOpenLead={openLead} />}
@@ -308,6 +308,7 @@ function Panel({ session }) {
 
           {sheet?.type === 'lead' && <LeadSheet lead={sheet.value} plans={plans.map((p) => p.name)} onClose={() => setSheet(null)} />}
           {sheet?.type === 'plancode' && <PlanCodeSheet leadId={sheet.value} onClose={() => setSheet(null)} />}
+          {sheet?.type === 'demokey' && <DemoKeySheet leadId={sheet.value} onClose={() => setSheet(null)} />}
           {sheet?.type === 'payment' && <PaymentSheet payment={sheet.value} plans={plans} onClose={() => setSheet(null)} onAddLead={addLead} />}
           <Toasts items={toasts} />
         </RootContext.Provider>

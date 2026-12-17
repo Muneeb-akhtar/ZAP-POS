@@ -28,12 +28,21 @@ Deno.serve(async (req) => {
   const secret = Deno.env.get('PLAN_SIGNING_KEY')
   if (!secret) return reply(500, { error: 'The signing key is not set up yet (Edge Function secret PLAN_SIGNING_KEY).' })
 
-  let body: { lead_id?: string; branch_code?: string; counters?: number; paid_until?: string; starts_on?: string }
+  let body: { lead_id?: string; branch_code?: string; counters?: number; paid_until?: string; starts_on?: string; demo?: boolean; days?: number }
   try { body = await req.json() } catch { return reply(400, { error: 'Send the customer, shop code, counters and paid-until date.' }) }
   const branch = (body.branch_code ?? '').trim().toUpperCase()
-  const counters = Number(body.counters)
-  const paidUntil = (body.paid_until ?? '').slice(0, 10)
-  const startsOn = (body.starts_on ?? '').slice(0, 10) || null
+  const demo = body.demo === true
+  // a demo key: one counter (the main PC), 7 to 31 days from today (Pakistan time), starting today
+  let counters = Number(body.counters)
+  let paidUntil = (body.paid_until ?? '').slice(0, 10)
+  let startsOn = (body.starts_on ?? '').slice(0, 10) || null
+  if (demo) {
+    const days = Number(body.days)
+    if (!Number.isInteger(days) || days < 7 || days > 31) return reply(400, { error: 'A demo key lasts 7 to 31 days.' })
+    const todayPk = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Karachi' }).format(new Date())
+    const end = new Date(todayPk + 'T00:00:00Z'); end.setUTCDate(end.getUTCDate() + days)
+    counters = 1; startsOn = todayPk; paidUntil = end.toISOString().slice(0, 10)
+  }
   if (!body.lead_id) return reply(400, { error: 'Choose the customer.' })
   // ZAP POS's shop database only accepts 2 to 6 letters or digits (branches.code, used in invoice numbers); a longer code
   // made a key that stopped setup at "Creating the shop database" (26 Nov 2026).
@@ -42,14 +51,22 @@ Deno.serve(async (req) => {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(paidUntil)) return reply(400, { error: 'Choose the paid-until date.' })
   if (startsOn && (!/^\d{4}-\d{2}-\d{2}$/.test(startsOn) || startsOn >= paidUntil)) return reply(400, { error: 'The key must end after it starts.' })
 
+  if (demo) {
+    // a demo never replaces a paid plan, and its shop code can't be another shop's (a new key replaces the old one of the same code)
+    const { data: mine } = await db.from('plan_codes').select('demo').eq('lead_id', body.lead_id)
+    if ((mine ?? []).some((k) => !k.demo)) return reply(400, { error: 'This shop already has a full licence key. A demo key can not replace a paid plan.' })
+    const { data: used } = await db.from('plan_codes').select('lead_id').eq('branch_code', branch).neq('lead_id', body.lead_id).limit(1)
+    if (used?.length) return reply(400, { error: 'That shop code belongs to another client. Use a different shop code for this demo.' })
+  }
+
   let code: string
-  try { code = await makeCode(await importKey(secret), branch, counters, paidUntil) }
+  try { code = await makeCode(await importKey(secret), branch, counters, paidUntil, new Date(), demo) }
   catch (e) { return reply(500, { error: `Couldn't sign the code: ${(e as Error).message}` }) }
 
   // the database adds the owner's short 12-character code (trigger plan_codes_short); setup asks for that one
-  const { data: saved, error: saveError } = await db.from('plan_codes').insert({ lead_id: body.lead_id, branch_code: branch, counters, paid_until: paidUntil, starts_on: startsOn, code }).select('short_code').single()
+  const { data: saved, error: saveError } = await db.from('plan_codes').insert({ lead_id: body.lead_id, branch_code: branch, counters, paid_until: paidUntil, starts_on: startsOn, code, demo }).select('short_code').single()
   if (saveError || !saved) return reply(400, { error: `Couldn't record the code: ${saveError?.message ?? 'no answer'}` })
   await db.from('leads').update({ pos_branch_code: branch }).eq('id', body.lead_id)
 
-  return reply(200, { code, short_code: saved.short_code, branch_code: branch, counters, paid_until: paidUntil })
+  return reply(200, { code, short_code: saved.short_code, branch_code: branch, counters, paid_until: paidUntil, demo })
 })
