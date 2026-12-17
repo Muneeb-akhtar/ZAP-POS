@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-17 (mobile shops)
+- `/mobile-shop-imei-pos` is now the main mobile-shop page: title "Mobile Shop POS Software in Pakistan (IMEI + Accessories)", new section on the rest of a mobile shop (business type Mobile at setup, supplier ledgers, each IMEI kept once and never sold twice per desktop migration 0050, profit reports, branches, offline), FAQs on the best mobile shop software, duplicate IMEIs and warranties (no separate warranty tracker; the bill keeps IMEI and date). No new URL (an outside audit suggested `/mobile-shop-pos-software`, which would compete with this page). `/mobile-accessories-shop-pos` now links to it first.
+
 ## 2026-12-17 (video markup only where the video is)
 - Structured-data check of the built pages: every JSON-LD block parses, every FAQ question is visible on its page, review markup only on the home page, home `offers` = Rs 2,499 / Rs 5,499. Found: the demo `VideoObject` was on all 116 pages but the video shows only on the home page and the 18 pages with `showVideo`. `scripts/prerender.mjs` now drops it from the other inner pages (19 pages keep it).
 

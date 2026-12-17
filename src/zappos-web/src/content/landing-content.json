@@ -3953,13 +3953,13 @@
           "ur": "کور، چارجر، کیبل اور ایئر فونز ہر رنگ اور ماڈل میں آتے ہیں۔ زیپ پوس ہر ایک کو الگ بارکوڈ اور قیمت دیتا ہے۔"
         },
         "related": [
+          "mobile-shop-imei-pos",
           "hardware-store-pos",
           "barcode-system-for-your-shop",
           "pos-hardware",
           "offline-billing",
           "pos-software-lahore",
           "pos-software-peshawar",
-          "mobile-shop-imei-pos",
           "plans"
         ],
         "updated": "2026-12-15"
@@ -12076,11 +12076,11 @@
       },
       {
         "slug": "mobile-shop-imei-pos",
-        "menu": "IMEI on mobile bills",
+        "menu": "Mobile shop POS (IMEI)",
         "icon": "phone",
-        "seoTitle": "Mobile Shop POS with IMEI Tracking in Pakistan | ZAP POS",
-        "seoDescription": "Record the IMEI of every phone you receive and ask for it at the counter on every phone sale. POS for mobile shops in Pakistan.",
-        "kicker": "For mobile phone shops",
+        "seoTitle": "Mobile Shop POS Software in Pakistan (IMEI + Accessories)",
+        "seoDescription": "Software for mobile phone shops in Pakistan: IMEI recorded for every phone, accessories by barcode, supplier dues, profit and offline billing.",
+        "kicker": "Mobile shop POS software",
         "title": "Know the IMEI of every phone you sold,",
         "titleHighlight": "and put it on the bill.",
         "description": "ZAP POS records the IMEI numbers of phones you receive. When the cashier sells a phone, the counter asks for the IMEI, so the sale shows which handset it was.",
@@ -12146,6 +12146,10 @@
         "faqTitle": "Questions shop owners ask",
         "faq": [
           {
+            "q": "What is the best software for a mobile shop in Pakistan?",
+            "a": "One that records each phone's IMEI, sells accessories by barcode on the same bill, keeps supplier dues and keeps billing without internet. ZAP POS does all four; book a free demo and test it with your own phones."
+          },
+          {
             "q": "Where do I enter IMEI numbers?",
             "a": "In Inventory, under Add phone numbers."
           },
@@ -12164,6 +12168,14 @@
           {
             "q": "Does it work offline?",
             "a": "Yes. Billing carries on without internet and syncs later."
+          },
+          {
+            "q": "What if the same IMEI is entered twice?",
+            "a": "ZAP POS refuses it. Each IMEI is kept once, and the message says whether that number is already in stock or already sold."
+          },
+          {
+            "q": "Does ZAP POS track phone warranties?",
+            "a": "There is no separate warranty tracker. The bill records the IMEI and the date of sale, which is what a warranty claim usually needs."
           }
         ],
         "ctaTitle": "Want IMEI tracking in your mobile shop?",
@@ -12190,8 +12202,16 @@
               "Phones are the one item in a shop where two products of the same model are not the same. The IMEI says which handset it is, and it is what a warranty claim or a return depends on.",
               "ZAP POS records the IMEI when the phone is received, and the counter asks for it again at the sale."
             ]
+          },
+          {
+            "h": "The rest of a mobile shop, in the same system",
+            "p": [
+              "Phones and accessories sell on one bill. When you set up ZAP POS you choose Mobile as your business type. Purchases from your suppliers go in by scanning what arrived, and each supplier keeps its own ledger, so you know what you owe the wholesaler.",
+              "Each IMEI can be in ZAP POS only once: entering a number that is already there is refused and shows where it is, and a phone already sold cannot be sold again. Reports show sales, cost and profit by product, and with more than one shop you see every branch's sales on your phone. Billing keeps going when the internet drops, as long as the PC has power."
+            ]
           }
-        ]
+        ],
+        "updated": "2026-12-17"
       },
       {
         "slug": "weighing-scale-pos-pakistan",
