@@ -192,312 +192,49 @@
     "kicker": "Built for your shop",
     "title": "Tell us what you sell.",
     "titleHighlight": "See what your counter needs.",
-    "description": "Every kind of shop bills differently. Pick yours and see what ZAP POS does at the counter.",
-    "sample": "Sample figures, shown for illustration.",
-    "moreLabel": "Read the full page",
+    "description": "Pick your kind of shop to see what ZAP POS does for it.",
     "items": [
       {
         "id": "kiryana",
         "label": "Kiryana & general",
+        "line": "Tap, scan or quick sale",
         "href": "/kiryana-store-pos",
-        "crumb": "Billing",
-        "lines": [
-          {
-            "name": "Cooking oil 1 L",
-            "detail": "2 × Rs 520",
-            "amount": "1,040"
-          },
-          {
-            "name": "Sugar 1 kg",
-            "detail": "1 × Rs 160",
-            "amount": "160"
-          },
-          {
-            "name": "Quick sale: loose item",
-            "detail": "Name and price typed in",
-            "amount": "75"
-          }
-        ],
-        "picker": {
-          "label": "Add by",
-          "options": [
-            {
-              "text": "Tap a tile",
-              "state": "on"
-            },
-            {
-              "text": "Search"
-            },
-            {
-              "text": "Scan"
-            }
-          ]
-        },
-        "rows": [
-          [
-            "Total",
-            "1,275"
-          ],
-          [
-            "Cash received",
-            "1,500"
-          ]
-        ],
-        "note": {
-          "tone": "good",
-          "text": "Change to give back: Rs 225"
-        },
-        "points": [
-          {
-            "title": "Fast billing",
-            "text": "Tap a product tile, search by name or scan its barcode. The total and change are worked out for you."
-          },
-          {
-            "title": "Quick sale",
-            "text": "Sell something not in your list by typing a name and price."
-          },
-          {
-            "title": "Low stock warnings",
-            "text": "Set a low-stock level and see what to reorder before it runs out."
-          }
-        ]
+        "image": "/media/industries/kiryana-store-pos.webp"
       },
       {
         "id": "pharmacy",
         "label": "Pharmacy",
+        "line": "Expired medicine can't be sold",
         "href": "/pharmacy-pos",
-        "crumb": "Billing",
-        "lines": [
-          {
-            "name": "Paracetamol 500 mg",
-            "detail": "Strip · expires 09/2027",
-            "amount": "90"
-          },
-          {
-            "name": "Cough syrup 100 ml",
-            "detail": "Bottle · expires 03/2027",
-            "amount": "190"
-          }
-        ],
-        "picker": {
-          "label": "Pack",
-          "options": [
-            {
-              "text": "Strip",
-              "state": "on"
-            },
-            {
-              "text": "Box"
-            },
-            {
-              "text": "Carton"
-            }
-          ]
-        },
-        "rows": [
-          [
-            "Total",
-            "280"
-          ]
-        ],
-        "note": {
-          "tone": "warn",
-          "text": "Antibiotic 250 mg: expired 03/2026. Sale refused."
-        },
-        "points": [
-          {
-            "title": "Expiry dates that stop the sale",
-            "text": "Add an expiry date to a product and ZAP POS refuses it once the date has passed, by barcode or by search."
-          },
-          {
-            "title": "Warnings 30 days ahead",
-            "text": "Notifications list products that have expired or will expire within 30 days, so you can return them to the supplier in time."
-          },
-          {
-            "title": "Strips, boxes and cartons",
-            "text": "Give a product its packs, each with its own barcode and price. Selling a box takes the right number of strips off stock."
-          }
-        ]
+        "image": "/media/industries/pharmacy-pos.webp"
       },
       {
         "id": "clothing",
         "label": "Clothing & shoes",
+        "line": "Every size and colour, own stock",
         "href": "/clothing-store-pos",
-        "crumb": "Billing",
-        "lines": [
-          {
-            "name": "Denim Jacket · Navy",
-            "detail": "Size M",
-            "amount": "4,800"
-          },
-          {
-            "name": "Cotton Shirt · White",
-            "detail": "Size L · 2 × Rs 1,900",
-            "amount": "3,800"
-          }
-        ],
-        "picker": {
-          "label": "Size",
-          "options": [
-            {
-              "text": "S"
-            },
-            {
-              "text": "M",
-              "state": "on"
-            },
-            {
-              "text": "L"
-            },
-            {
-              "text": "XL",
-              "state": "off"
-            }
-          ]
-        },
-        "rows": [
-          [
-            "Total",
-            "8,600"
-          ]
-        ],
-        "note": {
-          "tone": "warn",
-          "text": "XL has none left, so it is crossed out and cannot be billed."
-        },
-        "points": [
-          {
-            "title": "Sizes and colours",
-            "text": "Type the sizes and colours once and ZAP POS makes every combination, each with its own stock."
-          },
-          {
-            "title": "A quick size picker",
-            "text": "The cashier taps the product and picks the size, then the colour. Sizes with nothing left are crossed out."
-          },
-          {
-            "title": "A barcode tag for each size",
-            "text": "Print a price tag with a barcode for every size. Scanning the tag adds that exact size."
-          }
-        ]
+        "image": "/media/industries/clothing-store-pos.webp"
       },
       {
         "id": "restaurant",
         "label": "Restaurant & cafe",
+        "line": "Tables, takeaway, kitchen tickets",
         "href": "/restaurant-pos",
-        "crumb": "Table 4",
-        "lines": [
-          {
-            "name": "Chicken Tikka",
-            "detail": "2 × Rs 650",
-            "amount": "1,300"
-          },
-          {
-            "name": "Naan",
-            "detail": "4 × Rs 40",
-            "amount": "160"
-          },
-          {
-            "name": "Mint raita",
-            "detail": "1 × Rs 120",
-            "amount": "120"
-          }
-        ],
-        "picker": {
-          "label": "Order",
-          "options": [
-            {
-              "text": "Dine in",
-              "state": "on"
-            },
-            {
-              "text": "Takeaway"
-            },
-            {
-              "text": "Delivery"
-            }
-          ]
-        },
-        "rows": [
-          [
-            "Total",
-            "1,580"
-          ]
-        ],
-        "note": {
-          "tone": "good",
-          "text": "Kitchen ticket sent to the Grill printer."
-        },
-        "points": [
-          {
-            "title": "Tables, takeaway and delivery",
-            "text": "Open a bill on a table, as takeaway or for delivery, and hold it until the customer pays."
-          },
-          {
-            "title": "Kitchen stations",
-            "text": "Each product goes to its station's printer. If a printer stops answering, the ticket waits and the counter shows Reprint kitchen."
-          },
-          {
-            "title": "Keeps billing offline",
-            "text": "If the main PC goes off, counters keep billing and still print kitchen tickets, then sync when it is back."
-          }
-        ]
+        "image": "/media/industries/restaurant-pos.webp"
       },
       {
         "id": "supermarket",
         "label": "Supermarket",
+        "line": "Cartons, bulk prices, own barcodes",
         "href": "/supermarket-pos",
-        "crumb": "Billing",
-        "lines": [
-          {
-            "name": "Biscuits",
-            "detail": "6 pieces × Rs 95 (bulk price)",
-            "amount": "570"
-          },
-          {
-            "name": "Cola 1.5 L",
-            "detail": "Carton of 6 · scanned once",
-            "amount": "1,080"
-          }
-        ],
-        "picker": {
-          "label": "Pack",
-          "options": [
-            {
-              "text": "Piece"
-            },
-            {
-              "text": "Dozen"
-            },
-            {
-              "text": "Carton",
-              "state": "on"
-            }
-          ]
-        },
-        "rows": [
-          [
-            "Total",
-            "1,650"
-          ]
-        ],
-        "note": {
-          "tone": "good",
-          "text": "Six pieces come off stock on every counter."
-        },
-        "points": [
-          {
-            "title": "Pieces, dozens and cartons",
-            "text": "Each pack has its own barcode and price, and stock comes off in pieces."
-          },
-          {
-            "title": "Bulk prices",
-            "text": "Set a lower price from a number of pieces on one line. Counters apply it automatically, even offline."
-          },
-          {
-            "title": "Your own barcodes and labels",
-            "text": "Make barcodes for products that have none and print them in common label sizes, including weighing-scale labels."
-          }
-        ]
+        "image": "/media/industries/supermarket-pos.webp"
+      },
+      {
+        "id": "mobile",
+        "label": "Mobile shop",
+        "line": "IMEI recorded on the bill",
+        "href": "/mobile-accessories-shop-pos",
+        "image": "/media/industries/mobile-accessories-shop-pos.webp"
       }
     ]
   },
