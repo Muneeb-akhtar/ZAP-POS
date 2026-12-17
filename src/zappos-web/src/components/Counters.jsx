@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import Icon from './Icons.jsx'
-import { Kicker, Scribble } from './Bits.jsx'
+import { Kicker } from './Bits.jsx'
 
 // Interactive demo: selling on one counter updates stock on all counters.
 export default function Counters({ data }) {
@@ -28,7 +28,7 @@ export default function Counters({ data }) {
         </div>
 
         <div className="lan">
-          <p className="lan-prod"><img src="/media/products/denim-jeans.svg" alt="" width="24" height="24" decoding="async" /><b>{data.product}</b> · Rs 3,450</p>
+          <p className="lan-prod"><b>{data.product}</b> · Rs 3,450</p>
 
           <div className={`lan-master ${last ? 'ping' : ''}`} key={last ? `m${last.n}` : 'm'}>
             <span className="lan-ic"><Icon name="server" size={20} /></span>
@@ -60,7 +60,6 @@ export default function Counters({ data }) {
                     <span className="till-flag">{sold ? 'Sold!' : synced ? 'Synced' : 'Ready'}</span>
                   </div>
                   <div className="till-item">
-                    <img className="till-thumb" src="/media/products/denim-jeans.svg" alt="" width="40" height="40" decoding="async" />
                     <div><b>{data.product}</b><small>Rs 3,450</small></div>
                   </div>
                   <div className="till-stock">
@@ -74,7 +73,7 @@ export default function Counters({ data }) {
               )
             })}
           </div>
-          <Scribble dir="up" className="lan-note">{stock === 0 ? 'nobody sold it twice' : data.note}</Scribble>
+          <p className="lan-note">{stock === 0 ? 'Nobody sold it twice.' : data.note}</p>
           {stock < data.stock && <button className="restock" onClick={restock}><Icon name="box" size={13} /> Restock demo</button>}
         </div>
 
