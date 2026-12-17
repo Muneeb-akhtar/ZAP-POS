@@ -28,6 +28,8 @@ export default function Counters({ data }) {
         </div>
 
         <div className="lan">
+          <p className="lan-prod"><img src="/media/products/denim-jeans.svg" alt="" width="24" height="24" decoding="async" /><b>{data.product}</b> · Rs 3,450</p>
+
           <div className={`lan-master ${last ? 'ping' : ''}`} key={last ? `m${last.n}` : 'm'}>
             <span className="lan-ic"><Icon name="server" size={20} /></span>
             <div><b>Master PC</b><small className="lan-tags"><span className="t-stock"><Icon name="box" size={13} />Stock</span><span className="t-price"><Icon name="tag" size={13} />Prices</span><span className="t-bill"><Icon name="receipt" size={13} />Bills</span></small></div>
@@ -48,8 +50,6 @@ export default function Counters({ data }) {
           </svg>
 
           <div className="lan-row">
-            {/* Phone only: a chain line joins the master to every counter; on a sale a packet runs up to the master, then down to the others */}
-            {last && <><span className="spine-pulse up" key={`u${last.n}`} style={{ '--i': last.i }} aria-hidden="true" /><span className="spine-pulse down" key={`d${last.n}`} style={{ '--i': last.i }} aria-hidden="true" /></>}
             {[0, 1, 2].map((i) => {
               const sold = last?.i === i
               const synced = last && !sold

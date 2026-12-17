@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-18: "Sell on one counter" demo on phones
+- On a phone the demo was three tall, identical cards stacked on top of each other, which made little sense. It now keeps the laptop picture: the Master PC on top, the wires, and the three counters side by side (counter name and status, stock number, Sell button). The product (Denim Jeans, Rs 3,450) is shown once in a small chip above the Master PC instead of three times.
+- Removed the phone-only chain line and its two packet spans (`spine-pulse`) and keyframes: the wires and their packets now work on phones too. Files: `components/Counters.jsx`, `styles.css`. Checked at 390 and 320px, light and dark, no sideways scroll.
+
 ## 2026-12-18: "A day at your counter" on small phones
 - On phone widths the pretend window now shrinks with the screen (grid columns `minmax(0, 1fr)` on `.dw` and `.dw-main`), so nothing is cut off at 320px (the search box, the time chip and the status bar used to run past the edge).
 - The phone in the last moment was covering the window's status bar and the tab labels sat under its home bar. It now sits 36px above the status bar, is a little shorter (`aspect-ratio: 9 / 18`) and has room for its tab labels. The status bar text no longer wraps (it is shortened with "..." on very small screens).
