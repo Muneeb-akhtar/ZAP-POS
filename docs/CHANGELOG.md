@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-18: Shop types page: 3D pictures removed, real photos used
+- The ten 3D drawings in `public/media/industries/` are deleted. On `/industries` the cards for kiryana, hardware, clothing, restaurant, supermarket, mobile, fast food and auto parts now show the owner's shop photos with the ZAP POS screen on the monitor (`public/media/shops/*.webp`; new `fast-food.webp`, `auto-parts.webp`). Pharmacy, bakery, shoe, cosmetics and stationery have no photo yet, so they show the real app screenshot (`public/media/shops/<slug>.jpg`). Send a photo and it replaces the screenshot.
+- Files: `landing-content.json` (`pages` > industries > `shops[].img`), the images.
+
 ## 2026-12-18: Shop types: real shop photos with the ZAP POS screen
 - The owner supplied photos of shop counters. The ZAP POS billing screen (taken from the site's own demo) was fitted onto each monitor, with the cashier's hand kept in front of it. The tiles now use them: `public/media/shops/{kiryana,hardware,clothing,restaurant,supermarket,mobile}.webp` (960x600, 57-107 KB).
 - No pharmacy photo was supplied, so the Pharmacy tile became "Hardware & tools" ("By the box or by the piece", `/hardware-store-pos`). Send a pharmacy photo to bring it back. Extra photos (cafe, auto parts, fast food) are not used yet.

@@ -4378,7 +4378,7 @@
             "slug": "pharmacy-pos",
             "title": "Pharmacies",
             "text": "Expiry dates stop the sale, and you sell by strip or by box from one stock.",
-            "img": "/media/industries/pharmacy-pos.webp",
+            "img": "/media/shops/pharmacy-pos.jpg",
             "alt": "Picture of a pharmacies counter running ZAP POS",
             "points": [
               "Expiry dates that stop the sale",
@@ -4390,7 +4390,7 @@
             "slug": "restaurant-pos",
             "title": "Restaurants & cafes",
             "text": "Tables, takeaway and delivery, with each item sent to the right kitchen printer.",
-            "img": "/media/industries/restaurant-pos.webp",
+            "img": "/media/shops/restaurant.webp",
             "alt": "Picture of a restaurants & cafes counter running ZAP POS",
             "points": [
               "Tables, takeaway and delivery",
@@ -4402,7 +4402,7 @@
             "slug": "supermarket-pos",
             "title": "Supermarkets",
             "text": "Fast scanning at every counter, shared live stock, bulk prices and your own labels.",
-            "img": "/media/industries/supermarket-pos.webp",
+            "img": "/media/shops/supermarket.webp",
             "alt": "Picture of a supermarkets counter running ZAP POS",
             "points": [
               "Live stock across counters",
@@ -4414,7 +4414,7 @@
             "slug": "kiryana-store-pos",
             "title": "Kiryana stores",
             "text": "Bill in seconds, sell loose items with a quick sale and see what is running low.",
-            "img": "/media/industries/kiryana-store-pos.webp",
+            "img": "/media/shops/kiryana.webp",
             "alt": "Picture of a kiryana stores counter running ZAP POS",
             "points": [
               "Fast billing",
@@ -4426,7 +4426,7 @@
             "slug": "bakery-pos",
             "title": "Bakeries",
             "text": "Sell by weight, packet or piece, with expiry dates on fresh items.",
-            "img": "/media/industries/bakery-pos.webp",
+            "img": "/media/shops/bakery-pos.jpg",
             "alt": "Picture of a bakeries counter running ZAP POS",
             "points": [
               "Sold by weight",
@@ -4438,7 +4438,7 @@
             "slug": "clothing-store-pos",
             "title": "Clothing stores",
             "text": "Stock for every size and colour, with a barcode tag for each one.",
-            "img": "/media/industries/clothing-store-pos.webp",
+            "img": "/media/shops/clothing.webp",
             "alt": "Picture of a clothing stores counter running ZAP POS",
             "points": [
               "Sizes and colours",
@@ -4450,7 +4450,7 @@
             "slug": "shoe-store-pos",
             "title": "Shoe stores",
             "text": "See the pairs left in every size and colour before anyone walks to the store room.",
-            "img": "/media/industries/shoe-store-pos.webp",
+            "img": "/media/shops/shoe-store-pos.jpg",
             "alt": "Picture of a shoe stores counter running ZAP POS",
             "points": [
               "Every size counted",
@@ -4462,7 +4462,7 @@
             "slug": "cosmetics-store-pos",
             "title": "Cosmetics shops",
             "text": "Expiry dates, sizes and shades, each with its own barcode and stock.",
-            "img": "/media/industries/cosmetics-store-pos.webp",
+            "img": "/media/shops/cosmetics-store-pos.jpg",
             "alt": "Picture of a cosmetics shops counter running ZAP POS",
             "points": [
               "Expiry dates that stop the sale",
@@ -4474,7 +4474,7 @@
             "slug": "mobile-accessories-shop-pos",
             "title": "Mobile accessories",
             "text": "Cases, chargers and cables, each with its own barcode and stock.",
-            "img": "/media/industries/mobile-accessories-shop-pos.webp",
+            "img": "/media/shops/mobile.webp",
             "alt": "Picture of a mobile accessories counter running ZAP POS",
             "points": [
               "Scan to bill",
@@ -4486,7 +4486,7 @@
             "slug": "hardware-store-pos",
             "title": "Hardware stores",
             "text": "Sell singly or by the box, record supplier purchases and bill in seconds.",
-            "img": "/media/industries/hardware-store-pos.webp",
+            "img": "/media/shops/hardware.webp",
             "alt": "Picture of a hardware stores counter running ZAP POS",
             "points": [
               "Pieces and boxes",
@@ -4498,7 +4498,7 @@
             "slug": "fast-food-pos",
             "title": "Fast food & takeaway",
             "text": "Counter, takeaway and delivery orders, each item sent to the right kitchen printer with its add-ons.",
-            "img": "/media/shops/fast-food-pos.jpg",
+            "img": "/media/shops/fast-food.webp",
             "alt": "ZAP POS billing screen for fast food & takeaway (example data)",
             "points": [
               "Kitchen stations",
@@ -4510,7 +4510,7 @@
             "slug": "auto-parts-shop-pos",
             "title": "Auto parts shops",
             "text": "Find a part by name or barcode, keep each supplier's ledger and let only a manager give a bigger discount.",
-            "img": "/media/shops/auto-parts-shop-pos.jpg",
+            "img": "/media/shops/auto-parts.webp",
             "alt": "ZAP POS billing screen for auto parts shops (example data)",
             "points": [
               "Pieces and boxes",
