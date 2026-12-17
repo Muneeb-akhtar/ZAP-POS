@@ -4450,7 +4450,7 @@
             "slug": "shoe-store-pos",
             "title": "Shoe stores",
             "text": "See the pairs left in every size and colour before anyone walks to the store room.",
-            "img": "/media/shops/shoe-store-pos.jpg",
+            "img": "/media/shops/shoe.webp",
             "alt": "Picture of a shoe stores counter running ZAP POS",
             "points": [
               "Every size counted",
