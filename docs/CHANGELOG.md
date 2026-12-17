@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-18: Mint POS prices labelled clearly on the best-POS page
+- An AI answer about ZAP POS (sent by the owner) gave ZAP POS's Brand plan as Rs 6,999 and Dukaan as Rs 3,499. Those are Mint POS's Zanjeer and Solo prices, which `/best-pos-software-pakistan` lists in Mint's section; that paragraph did not name Mint in its first sentence, and Mint's Solo price (Rs 2,499) equals ZAP POS's monthly Dukaan price, so the two were easy to mix up.
+- The Mint section and its table row now say "Mint POS's own plans … These are Mint POS prices, not ZAP POS prices"; the ZAP POS section now says "ZAP POS's own plans". File: `landing-content.json`.
+
 ## 2026-12-17: SEO pass from Search Console data (titles, FBR fee wording, links)
 - Search Console (24 days): 30 clicks, 2,167 impressions, 1,789 of them in Pakistan; indexed pages 81, not indexed 6. Goal searches are still far down ("fbr pos invoice" about 62, "best pos software in pakistan" about 72), while the verification, POS ID and Tier-1 pages already sit at 6 to 10.
 - `/fbr-invoicing` (the page meant to win "fbr pos invoice", then at about position 55 to 62): title now "FBR POS Invoicing System in Pakistan | ZAP POS" (matches "fbr pos invoicing system"); the meta description no longer says "no extra fee", because the body correctly says FBR's own Rs 1 fee per bill is added (the integration itself is included).
