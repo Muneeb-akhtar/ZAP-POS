@@ -202,11 +202,11 @@
         "image": "/media/shops/kiryana.webp"
       },
       {
-        "id": "hardware",
-        "label": "Hardware & tools",
-        "line": "By the box or by the piece",
-        "href": "/hardware-store-pos",
-        "image": "/media/shops/hardware.webp"
+        "id": "pharmacy",
+        "label": "Pharmacy",
+        "line": "Expired medicine can't be sold",
+        "href": "/pharmacy-pos",
+        "image": "/media/shops/pharmacy.webp"
       },
       {
         "id": "clothing",
@@ -4378,7 +4378,7 @@
             "slug": "pharmacy-pos",
             "title": "Pharmacies",
             "text": "Expiry dates stop the sale, and you sell by strip or by box from one stock.",
-            "img": "/media/shops/pharmacy-pos.jpg",
+            "img": "/media/shops/pharmacy.webp",
             "alt": "Picture of a pharmacies counter running ZAP POS",
             "points": [
               "Expiry dates that stop the sale",
