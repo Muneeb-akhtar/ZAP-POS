@@ -242,32 +242,32 @@
       {
         "icon": "wifiOff",
         "title": "Works offline",
-        "text": "Bills when the internet drops"
+        "text": "Counters keep billing when the internet drops. Every sale syncs by itself when it is back."
       },
       {
         "icon": "receipt",
         "title": "FBR invoicing",
-        "text": "Invoice number and QR printed"
+        "text": "Your FBR invoice number and QR code print on every receipt."
       },
       {
         "icon": "monitor",
         "title": "Many counters",
-        "text": "One live stock on every counter"
+        "text": "Add more counters and they all share one live stock, so an item is never sold twice."
       },
       {
         "icon": "layers",
         "title": "Multi-branch",
-        "text": "Every shop in one place"
+        "text": "See every branch's sales together, or open one branch when you need it."
       },
       {
         "icon": "phone",
         "title": "Owner app",
-        "text": "Live sales on your phone"
+        "text": "Check sales, open or close shifts and edit products from your phone."
       },
       {
         "icon": "cloud",
         "title": "Nightly backup",
-        "text": "A copy kept in the cloud"
+        "text": "A backup runs every night, with a copy kept in the cloud."
       }
     ]
   },

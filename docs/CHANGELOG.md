@@ -1,7 +1,7 @@
 # Changelog
 
 ## 2026-12-18: Feature cards under the shop types
-- Owner request: six small cards under the shop grid, each with an icon, a name and one short line: Works offline, FBR invoicing, Many counters, Multi-branch, Owner app, Nightly backup (the same wording as the "Why" section, so every line is already approved). Two columns on phones, three on laptops. Text in `shops.featuresTitle` and `shops.features[]` (`icon, title, text`); same admin tab "Shop types". Files: `Shops.jsx`, `styles.css` (`.sh-feat*`, hover lift in the hover block), `landing-content.json`.
+- Owner request: six cards under the shop grid, each with a coloured icon (same colours as the "Why" badges), a name and a short two-line detail: Works offline, FBR invoicing, Many counters, Multi-branch, Owner app, Nightly backup (the same wording as the "Why" section, so every line is already approved). Two columns on phones, three on laptops. Text in `shops.featuresTitle` and `shops.features[]` (`icon, title, text`); same admin tab "Shop types". Files: `Shops.jsx`, `styles.css` (`.sh-feat*`, hover lift in the hover block), `landing-content.json`.
 
 ## 2026-12-18: "Tell us what you sell" moved up
 - Owner request: the shop types section is now the second section on the home page, right after the hero and its ticker strip (before "A day at your counter"). File: `App.jsx`.

@@ -33,9 +33,9 @@ export default function Shops({ data }) {
 
         <h3 className="sh-feats-title">{data.featuresTitle}</h3>
         <ul className="sh-feats">
-          {data.features.map((f) => (
-            <li key={f.title} className="sh-feat">
-              <span className="sh-feat-ic"><Icon name={f.icon} size={18} /></span>
+          {data.features.map((f, i) => (
+            <li key={f.title} className={`sh-feat f${i}`}>
+              <span className="sh-feat-ic"><Icon name={f.icon} size={20} /></span>
               <b>{f.title}</b>
               <small>{f.text}</small>
             </li>
