@@ -653,7 +653,7 @@ h2 .hl { display: block; }
 .lan-wires .pulse { fill: none; stroke: var(--brand-500); stroke-width: 4; stroke-linecap: round; vector-effect: non-scaling-stroke; stroke-dasharray: 60 2000; stroke-dashoffset: 60; animation: pulse 1s ease-out forwards; }
 @keyframes pulse { to { stroke-dashoffset: -760; opacity: .2; } }
 .lan-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-.lan-prod { display: none; }
+.lan-prod, .lan-log { display: none; }
 .till { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: grid; gap: 14px; box-shadow: var(--shadow-sm); transition: border-color .3s; }
 .till-top { display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 600; color: var(--ink); }
 .till-top > span:first-child { display: inline-flex; align-items: center; gap: 6px; }
@@ -1403,26 +1403,34 @@ h2 .hl { display: block; }
   .lan-tags { gap: 6px 10px; font-size: 12px; }
   .lan-stock { flex: none; padding: 2px 4px 2px 10px; margin-left: 0; }
   .lan-stock b { font-size: 22px; }
-  /* Phone: a plain list, like a status table: the master on top, then one row per counter (name and status, stock, Sell) */
-  .lan { display: flex; flex-direction: column; padding: 16px 14px 76px; }
-  .lan-wires { display: none; }
-  .lan-master { order: 1; margin-bottom: 0; }
-  .lan-prod { order: 2; display: block; margin: 18px 2px 8px; font-size: 13px; color: var(--muted); }
+  /* Phone: the laptop picture made small and light: master on top, wires, three slim counters, one line saying what just happened */
+  .lan { padding: 14px 12px 84px; }
+  .lan-wires { display: block; height: 36px; }
+  .lan-master { margin-bottom: 0; padding: 10px 12px; gap: 10px; }
+  .lan-ic { width: 36px; height: 36px; }
+  .lan-master b { font-size: 15px; }
+  .lan-tags { gap: 4px 10px; font-size: 11.5px; }
+  .lan-stock b { font-size: 20px; }
+  .lan-prod { display: block; margin: 0 0 12px; text-align: center; font-size: 12.5px; color: var(--muted); }
   .lan-prod b { color: var(--ink); font-weight: 600; }
-  .lan-row { order: 3; display: block; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
-  .till { grid-template-columns: 1fr auto auto; align-items: center; gap: 0 16px; padding: 12px 14px; border: 0; border-radius: 0; box-shadow: none; border-bottom: 1px solid var(--line); }
-  .till:last-child { border-bottom: 0; }
-  .till-top { grid-column: auto; flex-direction: column; align-items: flex-start; gap: 5px; font-size: 14px; }
+  .lan-row { gap: 8px; }
+  .till { padding: 10px 8px; gap: 6px; justify-items: stretch; text-align: center; }
+  .till-top { flex-direction: column; gap: 3px; font-size: 12px; }
   .till-top svg { display: none; }
-  .till-flag { font-size: 10px; letter-spacing: .06em; text-transform: uppercase; padding: 2px 7px; }
+  .till-flag { padding: 0; background: none; font-size: 11px; font-weight: 500; color: var(--muted); }
+  .till.sold .till-flag { background: none; color: var(--brand-600); font-weight: 700; }
+  .lan-row .till.synced .till-flag { background: none; color: #15803d; }
+  :root[data-theme="dark"] .lan-row .till.synced .till-flag { background: none; color: #4ade80; }
   .till-item { display: none; }
-  .till-stock { flex-direction: column; align-items: flex-end; gap: 1px; }
-  .till-stock small { font-size: 11px; }
-  .till-stock b { font-size: 24px; font-weight: 600; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
-  .till .btn { width: auto; min-width: 92px; justify-content: center; gap: 6px; padding: 9px 12px; font-size: 13px; border-radius: 8px; box-shadow: none; }
-  .till.sold { background: color-mix(in srgb, var(--brand-500) 7%, var(--surface)); }
+  .till-stock { flex-direction: column; align-items: center; gap: 0; }
+  .till-stock small { font-size: 10.5px; }
+  .till-stock b { font-size: 26px; font-weight: 600; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+  .till .btn { width: 100%; justify-content: center; gap: 5px; padding: 7px 4px; font-size: 12.5px; border-radius: 8px; box-shadow: none; }
+  .till .btn svg { width: 12px; height: 12px; }
   .till.synced, .till.synced .till-stock b { animation-delay: 0s; }
-  .restock { bottom: 20px; right: 14px; }
+  .lan-note { display: none; }
+  .lan-log { display: block; position: absolute; left: 14px; bottom: 26px; width: calc(100% - 156px); margin: 0; font-size: 12.5px; line-height: 1.4; color: var(--muted); }
+  .restock { bottom: 22px; right: 12px; }
   .lan-note { bottom: 28px; left: 18px; transform: none; font-size: 12.5px; }
   .pricing-sec { margin: 0; border-radius: 36px; }
   .stickers { gap: 12px 10px; }

@@ -73,6 +73,7 @@ export default function Counters({ data }) {
               )
             })}
           </div>
+          <p className="lan-log" aria-live="polite">{last ? `Counter 0${last.i + 1} sold one. Every counter now shows ${stock}.` : data.note}</p>
           <p className="lan-note">{stock === 0 ? 'Nobody sold it twice.' : data.note}</p>
           {stock < data.stock && <button className="restock" onClick={restock}><Icon name="box" size={13} /> Restock demo</button>}
         </div>
