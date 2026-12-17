@@ -190,21 +190,21 @@
   },
   "video": {
     "kicker": "Watch",
-    "title": "See ZAP POS in",
-    "titleHighlight": "one minute.",
-    "description": "A quick walk through real ZAP POS screens: billing, stock, sales, the shift report, and what happens when the internet drops.",
+    "title": "See ZAP POS for",
+    "titleHighlight": "every kind of shop.",
+    "description": "A walk through ZAP POS in Urdu for 13 kinds of shop, from restaurants, cafes and mobile shops to pharmacies, supermarkets and kiryana stores, then offline billing, branches, the owner app and FBR invoicing.",
     "src": "/media/zap-pos-demo.mp4",
     "poster": "/media/zap-pos-demo-poster.jpg",
     "videoLabel": "ZAP POS demo video",
     "playLabel": "Play demo video",
-    "playNote": "1 minute · sound on",
+    "playNote": "Under 2 minutes · Urdu · sound on",
     "points": [
-      "Bills in seconds",
+      "Made for 13 kinds of shop",
       "Keeps billing when the internet drops",
-      "Every counter in one place"
+      "Every branch and every sale on your phone"
     ],
     "cta": "Book a free demo",
-    "posterAlt": "ZAP POS billing screen with a bill of two dishes, the total in rupees and a Pay and print button"
+    "posterAlt": "ZAP POS restaurant billing screen: a Table 4 bill with dishes sent to the kitchen and a total of Rs 3,380 (example data)"
   },
   "counters": {
     "kicker": "Multi-counter, live",

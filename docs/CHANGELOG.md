@@ -1,6 +1,11 @@
 # Changelog
 
 
+
+## 2026-12-17: New home demo video ("every kind of shop")
+- Owner asked to replace the home demo with the new video: 1:47, 1920x1080 (8.6 MB, H.264 + AAC, faststart), Urdu voice (TTSMaker, Rohan, enhanced), soft original music. It shows 13 shop types with their screens (restaurant, cafe & fast food, mobile shop, pharmacy, supermarket with a barcode scanner shot, kiryana, bakery, clothing, shoes, cosmetics, hardware, auto parts, books & stationery), then offline billing, counters and branches, the owner app on an iPhone (branches and live sales) and the FBR receipt with a real QR code. Example data throughout. The mobile shop part shows desktop 1.9.187 features (owner chose to go live with it).
+- Same file names (`public/media/zap-pos-demo.mp4`, `zap-pos-demo-poster.jpg`). Video section text updated (`video` key: title "See ZAP POS for every kind of shop.", description, play note, points, poster alt). Home `VideoObject` in `index.html`: new name, description, upload date, duration PT1M47S; the YouTube `embedUrl` is removed (that upload is the old video).
+
 ## 2026-12-17: "View more shop types" on the Business page
 - Owner asked for a "View more" option on the Business page (`/industries`, nav "Business") so visitors reach every shop page. The page now shows 10 shop cards and a **View more shop types** button that reveals fast food & takeaway, auto parts shops and stationery & book shops (new cards, pictures from `public/media/shops/`). Hidden cards are still in the HTML for search engines. New page fields `shopsShown`, `shopsMore` (`InfoPage.jsx`, CSS `.ip-shop-more`, `.ip-shops-more`); click label `shop-types-more` in `admin/Analytics.jsx`. Short answer now says thirteen kinds of shop.
 
