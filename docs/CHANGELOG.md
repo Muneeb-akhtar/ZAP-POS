@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-18: "Tell us what you sell" moved up
+- Owner request: the shop types section is now the second section on the home page, right after the hero and its ticker strip (before "A day at your counter"). File: `App.jsx`.
+
 ## 2026-12-18: Pharmacy photo; Pharmacy is back on the home grid (Hardware tile removed again)
 - Pharmacy photo with the ZAP POS screen added (`shops/pharmacy.webp`); the home "Tell us what you sell" grid has Pharmacy again instead of Hardware (the owner's original six: kiryana, pharmacy, clothing, restaurant, supermarket, mobile).
 

@@ -100,8 +100,8 @@ export default function App({ initialContent, path = '/' }) {
       <main>
         <Hero hero={c.hero} brand={c.brand} links={links} release={release} />
         <Ticker items={c.ticker} />
-        <Day data={c.day} />
         <Shops data={c.shops} />
+        <Day data={c.day} />
         <DemoVideo data={c.video} links={links} />
         <Counters data={c.counters} />
         <OwnerApp data={c.ownerApp} links={links} />
