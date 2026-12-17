@@ -629,6 +629,48 @@ h2 .hl { display: block; }
 .video-cta { display: flex; justify-content: center; margin-top: 32px; }
 
 /* ---------- Live multi-counter demo ---------- */
+/* ---------- Shop types ("Tell us what you sell") ----------
+   One tab per kind of shop; a flat sample counter window on the left, three real features on the right.
+   Colours from the theme tokens; --sh-good / --sh-warn have dark twins at the end of the file. */
+.shops { --sh-good: #15803d; --sh-warn: #b45309; }
+.shops-head { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: end; margin-bottom: 40px; }
+.shops-head h2 { margin-top: 20px; }
+.shops-head p { font-size: 17px; padding-bottom: 8px; }
+.sh-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+.sh-tabs button { padding: 9px 16px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); font: inherit; font-size: 14.5px; font-weight: 600; cursor: pointer; white-space: nowrap; transition: background .2s, color .2s, border-color .2s; }
+.sh-tabs button.on { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.sh-body { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 56px; align-items: center; animation: shIn .4s ease; }
+@keyframes shIn { from { opacity: 0; transform: translateY(6px); } }
+.sh-stage { padding: 28px; border-radius: 16px; border: 1px solid var(--line); background: var(--bg-soft); }
+.sh-win { overflow: hidden; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); font-size: 13px; color: var(--ink); }
+.sh-title { display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 12px; border-bottom: 1px solid var(--line); background: var(--bg-soft); font-size: 12px; }
+.sh-title em { margin-left: auto; font-style: normal; color: var(--muted); }
+.sh-logo { display: grid; place-items: center; width: 18px; height: 18px; border-radius: 5px; background: var(--brand-500); color: var(--yellow); }
+.sh-screen { min-height: 330px; padding: 18px 20px 20px; }
+.sh-pick { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 14px; }
+.sh-pick small { margin-right: 4px; font-size: 12px; color: var(--muted); }
+.sh-opt { padding: 4px 11px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg-soft); font-size: 12.5px; font-weight: 600; color: var(--muted); }
+.sh-opt.on { border-color: var(--brand-500); background: color-mix(in srgb, var(--brand-500) 9%, var(--surface)); color: var(--brand-600); }
+.sh-opt.off { text-decoration: line-through; opacity: .5; }
+.sh-lines { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.sh-lines li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); animation: shIn .4s ease backwards; animation-delay: calc(var(--i) * .12s + .1s); }
+.sh-lines span { display: grid; gap: 2px; min-width: 0; }
+.sh-lines small { font-size: 12px; color: var(--muted); }
+.sh-lines i, .sh-row i { font-style: normal; font-family: var(--font-mono); font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sh-row { display: flex; justify-content: space-between; margin: 0; padding: 8px 0 0; color: var(--muted); }
+.sh-row.tot { padding-top: 12px; font-size: 15px; font-weight: 700; color: var(--ink); }
+.sh-note { display: flex; align-items: center; gap: 9px; margin: 16px 0 0; padding: 9px 12px; border-radius: 8px; font-size: 12.5px; font-weight: 600; }
+.sh-note span { flex: none; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.sh-note.good { color: var(--sh-good); background: color-mix(in srgb, var(--sh-good) 9%, var(--surface)); }
+.sh-note.warn { color: var(--sh-warn); background: color-mix(in srgb, var(--sh-warn) 9%, var(--surface)); }
+.sh-sample { margin: 12px 4px 0; font-size: 12px; color: var(--muted); }
+.sh-points { list-style: none; margin: 0 0 26px; padding: 0; display: grid; gap: 20px; }
+.sh-points li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; align-items: start; }
+.sh-points svg { margin-top: 3px; color: var(--brand-500); }
+.sh-points span { display: block; font-size: 15px; line-height: 1.55; color: var(--muted); }
+.sh-points b { display: block; margin-bottom: 2px; font-family: var(--font-head); font-size: 17px; color: var(--ink); }
+.sh-more { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--brand-600); }
+@media (prefers-reduced-motion: reduce) { .sh-body, .sh-lines li { animation: none; } }
 .counters-head { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: end; margin-bottom: 64px; }
 .counters-head h2 { margin-top: 20px; }
 .counters-head p { font-size: 17px; padding-bottom: 8px; }
@@ -1272,6 +1314,12 @@ h2 .hl { display: block; }
   .day { padding: 90px 0 80px; }
   .day-head { grid-template-columns: 1fr; gap: 14px; margin-bottom: 32px; }
   .dw { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .shops-head { grid-template-columns: 1fr; gap: 14px; margin-bottom: 26px; }
+  .sh-tabs { flex-wrap: nowrap; overflow-x: auto; margin: 0 -16px 22px; padding: 0 16px 2px; scrollbar-width: none; }
+  .sh-tabs::-webkit-scrollbar { display: none; }
+  .sh-body { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .sh-stage { padding: 12px; border-radius: 14px; }
+  .sh-screen { min-height: 0; padding: 14px 14px 16px; }
   .why { padding: 90px 0 80px; }
   .why-grid { grid-template-columns: 1fr; gap: 36px; }
   .why-card { padding: 22px 20px; }
@@ -1630,6 +1678,7 @@ h2 .hl { display: block; }
 @media (max-width: 900px) and (prefers-reduced-motion: reduce) { .dw-pane, .dw-pane.was { transition: none; transform: none; } }
 /* Day: status colors readable on the dark window */
 :root[data-theme="dark"] .day { --dw-good: #4ade80; --dw-warn: #fbbf24; }
+:root[data-theme="dark"] .shops { --sh-good: #4ade80; --sh-warn: #fbbf24; }
 :root[data-theme="dark"] .dw-win { box-shadow: 0 0 0 1px var(--line), 0 30px 60px -30px rgba(0,0,0,.7); }
 :root[data-theme="dark"] .dw-btn.ok { color: #04210f; }
 

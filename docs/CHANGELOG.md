@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-18: New section "Tell us what you sell" (shop types)
+- New home section below "A day at your counter" (owner asked for a more creative idea; he picked "pick your shop type"). Five tabs: Kiryana & general, Pharmacy, Clothing & shoes, Restaurant & cafe, Supermarket. Each tab shows a flat sample ZAP POS counter window with what that shop needs (a sale-refused expiry warning, a size picker with a crossed-out size, a kitchen ticket sent to the Grill printer, a carton scanned once, change to give back), three points, and a link to that shop's page. Nothing plays by itself; works on phones (tabs scroll sideways inside their own strip, no page overflow) in light and dark.
+- Only features that exist today are shown. Not shown on purpose: kitchen notes/add-ons and the kitchen screen (1.9.193 is not published yet); add them to the restaurant tab after the release.
+- Text is in `landing-content.json` (`shops`), admin tab "Shop types" (`sections.js`). Files: `components/Shops.jsx`, `App.jsx`, `styles.css`. ARCHITECTURE section table updated.
+
 ## 2026-12-18: "Press Sell" hint highlighted in the counters demo
 - Until the first sale, the line "Press Sell on any counter." is blue and bold, and the three Sell buttons give a slow soft ring (stops after the first tap; off for reduced motion). Class `.lan.idle` in `Counters.jsx` / `styles.css`.
 
