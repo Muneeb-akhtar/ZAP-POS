@@ -1775,8 +1775,8 @@
         "slug": "fbr-invoicing",
         "menu": "FBR invoicing",
         "icon": "receipt",
-        "seoTitle": "FBR Integrated POS Software in Pakistan | ZAP POS",
-        "seoDescription": "ZAP POS is FBR integrated POS software from a licensed FBR integrator: FBR invoice number and QR code on every bill, offline bills sent later, no extra fee.",
+        "seoTitle": "FBR POS Invoicing System in Pakistan | ZAP POS",
+        "seoDescription": "FBR integrated POS from a licensed FBR integrator: FBR invoice number and QR on every bill, offline bills sent later. Integration included; FBR's Rs 1 fee extra.",
         "kicker": "FBR integrated POS",
         "title": "FBR integrated POS software,",
         "titleHighlight": "every bill reported.",
@@ -1965,7 +1965,7 @@
             ]
           }
         ],
-        "updated": "2026-12-16"
+        "updated": "2026-12-17"
       },
       {
         "slug": "fbr-pos-integration-guide",
@@ -2109,7 +2109,7 @@
             "h": "Sources and checking",
             "p": [
               "This guide is a summary, not legal or tax advice, and the rules change. Check them at the source: the FBR POS Integration pages and POS Booklet at fbr.gov.pk, FBR's frequently asked questions on electronic invoicing, SRO 69(I)/2025 on electronic invoicing, Sales Tax Circular No. 1 of 2025 on licensed integrators, Rule 150XC on offline invoices, and Punjab Revenue Authority notices on e-IMS. Business Recorder, Dawn and Express Tribune have reported the integration numbers and enforcement actions mentioned here.",
-              "Roman Urdu mein POS ka matlab: [POS kya hota hai](/pos-software-kya-hai)."
+              "Roman Urdu mein POS ka matlab: [POS kya hota hai](/pos-software-kya-hai). Shops that must issue these invoices use an FBR POS invoicing system such as [ZAP POS](/fbr-invoicing)."
             ]
           }
         ],
@@ -2130,7 +2130,7 @@
           "fbr-invoice-verification",
           "fbr-pos-id-registration"
         ],
-        "updated": "2026-12-16"
+        "updated": "2026-12-17"
       },
       {
         "slug": "sales-tax-calculator",
@@ -2270,8 +2270,8 @@
         "slug": "fbr-invoice-verification",
         "menu": "Verify an FBR invoice",
         "icon": "scan",
-        "seoTitle": "FBR POS Invoice Verification: Check by QR, App or SMS 9966",
-        "seoDescription": "Check an FBR POS invoice in a minute: scan the QR in the Tax Asaan app or SMS INV, your CNIC and invoice number to 9966. What verified and unverified mean.",
+        "seoTitle": "How to Verify an FBR POS Invoice: QR, App or SMS 9966",
+        "seoDescription": "Verify an FBR invoice in a minute: scan the QR in Tax Asaan, or SMS INV, your CNIC and the invoice number to 9966. What verified means and what to do if it fails.",
         "kicker": "Guide · for shoppers and shop owners",
         "title": "How to verify an FBR invoice,",
         "titleHighlight": "in under a minute.",
@@ -2404,7 +2404,7 @@
           "pos-software-price-pakistan",
           "fbr-pos-id-registration"
         ],
-        "updated": "2026-12-16"
+        "updated": "2026-12-17"
       },
       {
         "slug": "tier-1-retailer-fbr",
@@ -6058,7 +6058,7 @@
         "slug": "pos-software-price-pakistan",
         "menu": "POS software price",
         "icon": "card",
-        "seoTitle": "POS Software Price & Charges in Pakistan 2026 (PKR)",
+        "seoTitle": "POS Software Price in Pakistan 2026 (PKR): Rs 1,000 to 9,000 a Month",
         "seoDescription": "POS software in Pakistan costs about Rs 1,000 to Rs 9,000 a month. Published prices and POS charges from 7 systems, hidden fees to ask about, and ZAP POS's price.",
         "kicker": "Price guide · checked 4 Dec 2026",
         "title": "What POS software costs in Pakistan,",
@@ -6222,7 +6222,7 @@
           "offline-pos-options-pakistan",
           "free-pos-software-pakistan"
         ],
-        "updated": "2026-12-16"
+        "updated": "2026-12-17"
       },
       {
         "slug": "pos-vs-register-excel",
@@ -8798,7 +8798,7 @@
         "menu": "POS software kya hai?",
         "icon": "monitor",
         "seoTitle": "POS Kya Hota Hai? Matlab aur Dukan Ke Faide",
-        "seoDescription": "POS ka matlab, POS software aur POS machine mein farq, POS number kya hota hai, aur dukan ko kya faida: asaan Roman Urdu mein, Pakistani dukandaron ke liye.",
+        "seoDescription": "POS ka matlab Point of Sale, yani jahan customer paisay deta hai. POS software, POS machine aur POS number mein farq, aur dukan ko kya faida: Roman Urdu mein.",
         "kicker": "Guide",
         "title": "POS software kya hai?",
         "titleHighlight": "Dukandaron ke liye asaan guide.",
@@ -8922,7 +8922,7 @@
           "retail-pos-software-pakistan",
           "fbr-pos-integration-guide"
         ],
-        "updated": "2026-12-09"
+        "updated": "2026-12-17"
       },
       {
         "slug": "dukan-ka-hisab-kaise-rakhein",

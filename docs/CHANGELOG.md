@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-17: SEO pass from Search Console data (titles, FBR fee wording, links)
+- Search Console (24 days): 30 clicks, 2,167 impressions, 1,789 of them in Pakistan; indexed pages 81, not indexed 6. Goal searches are still far down ("fbr pos invoice" about 62, "best pos software in pakistan" about 72), while the verification, POS ID and Tier-1 pages already sit at 6 to 10.
+- `/fbr-invoicing` (the page meant to win "fbr pos invoice", then at about position 55 to 62): title now "FBR POS Invoicing System in Pakistan | ZAP POS" (matches "fbr pos invoicing system"); the meta description no longer says "no extra fee", because the body correctly says FBR's own Rs 1 fee per bill is added (the integration itself is included).
+- `/fbr-invoice-verification` (157 impressions, 0.6% CTR): new title and description. `/pos-software-kya-hai`: description opens with the answer. `/pos-software-price-pakistan`: title carries the monthly price range (no yearly totals).
+- `/fbr-pos-integration-guide` now links to `/fbr-invoicing` with the words "FBR POS invoicing system" (the verification page already did), so Google sees one main page for that search.
+- Only `landing-content.json` changed (the published Supabase copy has no `pages` key, so these defaults are what goes live).
+
 ## 2026-12-17: demo keys (1 week to 1 month, one PC, nothing in the cloud)
 - Admin → Plans → **New demo key**: pick any lead, a shop code and 1 week / 2 weeks / 3 weeks / 1 month. The key starts today (Pakistan time), has one counter and is shown in the table as "Demo · N days left". It needs ZAP POS 1.9.192 (older versions say the key is for a newer version).
 - A demo shop works on its main PC only: no counters, cloud sync, cloud backup or phone app. This is enforced inside ZAP POS (database + server), not only by hidden buttons, so the customer can't switch it on.
