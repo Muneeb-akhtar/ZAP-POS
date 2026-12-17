@@ -841,7 +841,8 @@
   },
   "demoWhatsApp": {
     "message": "Hi, I'm interested in ZAP POS. Can you share a free demo? · ref {ref}",
-    "planMessage": "Hi, I'm interested in the ZAP POS {plan} plan. Can you share more details? · ref {ref}"
+    "planMessage": "Hi, I'm interested in the ZAP POS {plan} plan. Can you share more details? · ref {ref}",
+    "askMessage": "Hi, I'm interested in ZAP POS. Can you share more details? · ref {ref}"
   },
   "account": {
     "phoneLabel": "Mobile number",

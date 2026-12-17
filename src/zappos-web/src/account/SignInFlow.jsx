@@ -150,7 +150,7 @@ const fill = (text, vals) => text.replace(/\{(\w+)\}/g, (_, k) => vals[k] ?? '')
 // Welcome → Log in / Register (and Forgot password) with slide-in screens. `start` is 'login' or 'signup' (from #signup).
 // `getApp` ('android' / 'iphone'): a computer that came from the home page's app buttons first sees how to get the
 // app on the phone (QR code that opens this page there), with a way on to log in here.
-export default function SignInFlow({ t, links, start, install, getApp }) {
+export default function SignInFlow({ t, links, start, install, getApp, demoUrl }) {
   const [screen, setScreen] = useState(getApp ? 'getapp' : start === 'signup' ? 'signup' : 'welcome')
   const [dir, setDir] = useState('none') // none / fwd / back: which way the next screen slides in
   const [f, setF] = useState({ name: '', phone: '', shop: '', email: '', password: '', confirm: '' })
@@ -237,7 +237,8 @@ export default function SignInFlow({ t, links, start, install, getApp }) {
         <span className="sf-sub sf-up" style={{ animationDelay: '.8s' }}>{t.welcomeText}</span>
         <button type="button" className="sf-btn sf-up" style={{ animationDelay: '.95s' }} onClick={go('login', 'fwd')}>{t.welcomeLogin}</button>
         <button type="button" className="sf-btn sf-btn-line sf-up" style={{ animationDelay: '1.15s' }} onClick={go('signup', 'fwd')}>{t.welcomeRegister}</button>
-        <a className="sf-link sf-up" style={{ animationDelay: '1.35s' }} href={links.whatsapp} data-track="whatsapp">{t.demoLink}</a>
+        <a className="sf-link sf-up" style={{ animationDelay: '1.35s' }} href={links.whatsapp} data-track="demo" target="_blank" rel="noopener noreferrer"
+           onClick={(e) => { if (demoUrl) { e.preventDefault(); window.open(demoUrl(), '_blank', 'noopener') } }}>{t.demoLink}</a>
       </div>
     )
   } else {

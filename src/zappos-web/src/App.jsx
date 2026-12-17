@@ -14,9 +14,8 @@ import WhatsAppFloat from './components/WhatsAppFloat.jsx'
 import InfoPage from './components/InfoPage.jsx'
 import { trackClick, trackView, trackVisit } from './lib/track.js'
 import { installerLink, useLatestRelease } from './lib/release.js'
+import { whatsappUrl } from './lib/whatsapp.js'
 
-// 03390035603 → 923390035603 for wa.me links
-const waNumber = (p = '') => { const d = p.replace(/\D/g, ''); return d.startsWith('0') ? `92${d.slice(1)}` : d }
 
 // Where content comes from:
 // - Supabase (edited in the admin panel at /admin), when VITE_SUPABASE_URL / VITE_SUPABASE_ANON_KEY are set.
@@ -47,13 +46,7 @@ export default function App({ initialContent, path = '/' }) {
 
   // Free demo: every link to #demo opens WhatsApp to the shop's number (owner request, 26 Nov 2026); pricing buttons add their plan.
   const demoRef = useRef(null)
-  demoRef.current = (plan) => {
-    const d = c.demoWhatsApp
-    // A short reference code ends every message so the owner can match a chat to the button that sent it (nothing is stored)
-    const ref = 'ZP-' + Array.from({ length: 5 }, () => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random() * 32)]).join('')
-    const text = (plan ? d.planMessage.replace('{plan}', plan) : d.message).replace('{ref}', ref)
-    return `https://wa.me/${waNumber(c.brand.phone)}?text=${encodeURIComponent(text)}`
-  }
+  demoRef.current = (opts) => whatsappUrl(c, opts)
 
   // Analytics: one visit per page load, clicks on [data-track] links, and whether pricing was seen.
   useEffect(() => {
@@ -64,7 +57,10 @@ export default function App({ initialContent, path = '/' }) {
       // a plan's button also counts which plan was picked (plan-Dukaan, plan-Brand, plan-Enterprise) next to the demo click
       if (tracked?.dataset.plan) trackClick(`plan-${tracked.dataset.plan}`)
       const demo = e.target.closest?.('a[href="#demo"]')
-      if (demo) { e.preventDefault(); window.open(demoRef.current(demo.dataset.plan ?? null), '_blank', 'noopener') }
+      if (demo) { e.preventDefault(); window.open(demoRef.current({ plan: demo.dataset.plan ?? null }), '_blank', 'noopener') }
+      // the WhatsApp buttons (corner button, FAQ) open the same chat with the "more details" message already typed; without script they keep their plain link
+      const ask = e.target.closest?.('a[data-track="whatsapp"]')
+      if (ask) { e.preventDefault(); window.open(demoRef.current({ kind: 'ask' }), '_blank', 'noopener') }
     }
     document.addEventListener('click', click)
     const pricing = document.getElementById('pricing')

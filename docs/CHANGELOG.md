@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-17: every WhatsApp click opens the chat with the message already typed
+- Owner request (seen on a competitor's site): wherever a visitor clicks to ask for a demo or to message us, WhatsApp opens to `brand.phone` with the message and a `ZP-XXXXX` code typed in, so each chat can be matched to the click that sent it. Before, only the `#demo` buttons did this; now also the FAQ's WhatsApp button and the corner WhatsApp button (new text `demoWhatsApp.askMessage`: "Hi, I'm interested in ZAP POS. Can you share more details? · ref {ref}") and the **Book a free demo on WhatsApp** link on the sign-in page (`/account/`, the demo message). Pricing buttons keep their plan message. Without script the buttons keep their plain WhatsApp link.
+- Message building moved to `src/lib/whatsapp.js` (`whatsappUrl`, `waNumber`), used by `App.jsx` and the account page. The admin hint for Demo on WhatsApp lists the three texts. Files: `src/lib/whatsapp.js`, `App.jsx`, `account/SignInFlow.jsx`, `account/AccountApp.jsx`, `landing-content.json`, `admin/sections.js`. Checked in a browser: the hero demo button, the FAQ button and a plan button each open the right text. The sign-in page link was not clicked in a browser.
+
 
 
 
