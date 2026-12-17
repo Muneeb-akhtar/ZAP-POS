@@ -27,6 +27,42 @@ function useRpc(name, args, key, on = true) {
   return [res, load]
 }
 
+// A photo taken or picked on the phone, made small before it is sent (the main PC keeps photos under 400 KB):
+// at most 900 px on its longest side, as JPEG, lowering the quality until it fits. Resolves to base64 without the data: prefix.
+async function shrinkPhoto(file) {
+  const url = URL.createObjectURL(file)
+  try {
+    const img = await new Promise((ok, bad) => { const i = new Image(); i.onload = () => ok(i); i.onerror = bad; i.src = url })
+    const scale = Math.min(1, 900 / Math.max(img.naturalWidth, img.naturalHeight))
+    const c = document.createElement('canvas')
+    c.width = Math.round(img.naturalWidth * scale); c.height = Math.round(img.naturalHeight * scale)
+    const g = c.getContext('2d')
+    g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height)   // a transparent PNG gets a white background, not black
+    g.drawImage(img, 0, 0, c.width, c.height)
+    for (const q of [0.82, 0.7, 0.55, 0.4]) {
+      const data = c.toDataURL('image/jpeg', q).split(',')[1]
+      if (data.length <= 520000) return data
+    }
+    return null
+  } finally { URL.revokeObjectURL(url) }
+}
+
+function PhotoPick({ label, value, onPick, busyText }) {
+  const [busy, setBusy] = useState(false)
+  return (
+    <label className="pa-photo">
+      {value ? <img src={`data:image/jpeg;base64,${value}`} alt="" /> : <Icon name="camera" size={22} />}
+      <span>{busy ? busyText : label}</span>
+      <input type="file" accept="image/*" onChange={async (e) => {
+        const f = e.target.files?.[0]; e.target.value = ''
+        if (!f) return
+        setBusy(true)
+        try { onPick(await shrinkPhoto(f)) } catch { onPick(null) } finally { setBusy(false) }
+      }} />
+    </label>
+  )
+}
+
 function Empty({ icon, title, text }) {
   return <div className="pa-empty"><Icon name={icon} size={44} /><b>{title}</b><p>{text}</p></div>
 }
@@ -195,10 +231,10 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
     const free = counterList.find((c) => !c.open && (!pick || c.branchId === pick)) ?? counterList[0]
     setOpenForm({ branchId: free?.branchId ?? branches[0]?.id, code: free?.code ?? '', cash: '' })
   }
-  const startProduct = () => { setCmd(null); setProdForm({ branchId: pick ?? branches[0]?.id, name: '', category: '', price: '', cost: '', barcode: '', stock: '' }) }
+  const startProduct = () => { setCmd(null); setProdForm({ branchId: pick ?? branches[0]?.id, name: '', category: '', price: '', cost: '', barcode: '', stock: '', description: '', photo: null }) }
   const startCategory = (forProduct, sub = false) => { setCmd(null); setCatForm({ branchId: (forProduct ? prodForm?.branchId : pick) ?? branches[0]?.id, name: '', parent: '', forProduct, sub }) }
   const buyCount = products?.data?.total ? Number(products.data.low ?? 0) + Number(products.data.out ?? 0) : outN + lowN
-  const startEdit = (x) => { setCmd(null); setEditForm({ x, branchId: branches.find((b) => b.name === x.branch)?.id ?? branches[0]?.id, price: String(x.price ?? ''), change: '', reason: 'adjust', note: '' }) }
+  const startEdit = (x) => { setCmd(null); setEditForm({ x, branchId: branches.find((b) => b.name === x.branch)?.id ?? branches[0]?.id, price: String(x.price ?? ''), change: '', reason: 'adjust', note: '', description: x.description ?? '' }) }
   const balance = (n) => { const v = Number(n ?? 0); return v === 0 ? a.settled : fill(v > 0 ? a.owesYou : a.youOwe, { amt: rs(Math.abs(v)) }) }
 
   // ---------- the screens ----------
@@ -566,7 +602,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
   const cmdState = cmd && (
     <div className={`pa-cmd ${cmd.status}`} role="status">
       {cmd.status === 'sending' || cmd.status === 'waiting' ? <><i className="pa-spin" />{a.cmdWaiting}</>
-        : cmd.status === 'done' ? <><Icon name="check" size={18} />{cmd.result?.alreadyOpen ? a.cmdAlreadyOpen : cmd.result?.alreadyClosed ? a.cmdAlreadyClosed : cmd.result?.alreadyAdded || cmd.result?.alreadyDone ? a.cmdAlreadyAdded : cmd.result?.new !== undefined || cmd.result?.change !== undefined ? a.cmdChanged : cmd.result?.item ? a.cmdProductAdded : cmd.result?.category ? a.cmdCategoryAdded : a.cmdDone}</>
+        : cmd.status === 'done' ? <><Icon name="check" size={18} />{cmd.result?.alreadyOpen ? a.cmdAlreadyOpen : cmd.result?.alreadyClosed ? a.cmdAlreadyClosed : cmd.result?.alreadyAdded || cmd.result?.alreadyDone ? a.cmdAlreadyAdded : cmd.result?.new !== undefined || cmd.result?.change !== undefined ? a.cmdChanged : cmd.result?.photo ? a.cmdPhotoSaved : cmd.result?.described ? a.cmdChanged : cmd.result?.item ? a.cmdProductAdded : cmd.result?.category ? a.cmdCategoryAdded : a.cmdDone}</>
         : cmd.status === 'refused' && /unknown command/i.test(cmd.result?.message ?? '') ? <span>{a.cmdUpdatePc}</span>
         : cmd.status === 'refused' ? <span>{a.cmdRefused} {cmd.result?.message}{cmd.result?.next ? `. ${cmd.result.next}` : ''}</span>
         : cmd.status === 'expired' ? <span>{a.cmdExpired}</span>
@@ -719,8 +755,12 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
                 const n = Math.abs(Number(editForm.change)) * (editForm.reason === 'waste' ? 1 : (editForm.sign === '-' ? -1 : 1))
                 send('adjust_stock', editForm.branchId, { item: editForm.x.id, change: n, reason: editForm.reason, note: editForm.note.trim() || undefined })
               } else if (priceChanged) send('set_price', editForm.branchId, { item: editForm.x.id, price: Number(editForm.price || 0) })
+              else if (editForm.description.trim() !== (editForm.x.description ?? '')) send('set_description', editForm.branchId, { item: editForm.x.id, description: editForm.description.trim() })
             }}>
+              <PhotoPick label={editForm.x.hasPhoto ? a.photoReplace : a.photoAdd} busyText={a.photoWorking} value={null}
+                onPick={(photo) => { if (photo) send('set_photo', editForm.branchId, { item: editForm.x.id, photo }); else setCmd({ status: 'error', error: a.photoBad }) }} />
               <label><span>{a.productPrice}</span><input inputMode="decimal" value={editForm.price} onChange={(e) => setEditForm({ ...editForm, price: e.target.value.replace(/[^0-9.]/g, '') })} /></label>
+              <label><span>{a.productDescription}</span><textarea rows={3} maxLength={500} value={editForm.description} onChange={(e) => setEditForm({ ...editForm, description: e.target.value })} placeholder={a.descriptionHint} /></label>
               <p className="pa-sheet-p">{a.editOneAtATime}</p>
               <label><span>{a.stockFix}</span>
                 <select value={`${editForm.reason}${editForm.sign ?? '+'}`} onChange={(e) => setEditForm({ ...editForm, reason: e.target.value.slice(0, -1), sign: e.target.value.slice(-1) })}>
@@ -741,7 +781,8 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
             <form className="pa-form" onSubmit={(e) => {
               e.preventDefault()
               const num = (v) => (v === '' ? undefined : Number(v))
-              send('save_product', prodForm.branchId, { name: prodForm.name.trim(), price: Number(prodForm.price || 0), cost: num(prodForm.cost), barcode: prodForm.barcode.trim() || undefined, openingStock: num(prodForm.stock), category: prodForm.category || undefined })
+              send('save_product', prodForm.branchId, { name: prodForm.name.trim(), price: Number(prodForm.price || 0), cost: num(prodForm.cost), barcode: prodForm.barcode.trim() || undefined, openingStock: num(prodForm.stock), category: prodForm.category || undefined,
+                description: prodForm.description.trim() || undefined, photo: prodForm.photo || undefined })
             }}>
               {branches.length > 1 && (
                 <label><span>{a.branchLabel}</span>
@@ -762,6 +803,8 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
               <label><span>{a.productCost}</span><input inputMode="decimal" value={prodForm.cost} onChange={(e) => setProdForm({ ...prodForm, cost: e.target.value.replace(/[^0-9.]/g, '') })} /></label>
               <label><span>{a.productBarcode}</span><input value={prodForm.barcode} onChange={(e) => setProdForm({ ...prodForm, barcode: e.target.value })} maxLength={40} /></label>
               <label><span>{a.productStock}</span><input inputMode="decimal" value={prodForm.stock} onChange={(e) => setProdForm({ ...prodForm, stock: e.target.value.replace(/[^0-9.]/g, '') })} placeholder="0" /></label>
+              <label><span>{a.productDescription}</span><textarea rows={3} maxLength={500} value={prodForm.description} onChange={(e) => setProdForm({ ...prodForm, description: e.target.value })} placeholder={a.descriptionHint} /></label>
+              <PhotoPick label={prodForm.photo ? a.photoChange : a.photoAdd} busyText={a.photoWorking} value={prodForm.photo} onPick={(photo) => setProdForm((f) => ({ ...f, photo }))} />
               <p className="pa-sheet-p">{a.addProductHelp}</p>
               <button className="btn btn-primary btn-block" disabled={!online}>{a.addProductButton}</button>
             </form>

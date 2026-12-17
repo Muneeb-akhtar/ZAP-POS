@@ -3,6 +3,11 @@
 
 
 
+
+## 2026-12-17: Product description and photo from the owner's phone
+- Owner request (preview approved; photo added the same message): the Add product sheet has **Description (optional)** (up to 500 letters) and **Add a photo** (camera or gallery). The product's edit sheet shows its description (from the phone records, `description`) to change, and a photo button that sends the picture at once (`set_photo`); the description goes with Save change (`set_description`), one change at a time as before. Photos are made small on the phone first (`shrinkPhoto`: up to 900 px, JPEG, under about 520 KB as base64; a transparent picture gets a white background). Needs ZAP POS 1.9.189 on the main PC (desktop 0056, cloud 0015 applied); older main PCs get `cmdUpdatePc`.
+- Files: `src/account/PhoneConsole.jsx` (`shrinkPhoto`, `PhotoPick`), `src/components/Icons.jsx` (`camera`), `src/admin/admin.css` (`.pa-form textarea`, `.pa-photo`), `content/landing-content.json` (`account.owner.app` strings).
+
 ## 2026-12-17: Categories from the owner's phone, buying-list count
 - Owner request (preview approved): the phone's Add product form has a Category choice (one branch's categories with their ids from the new `my_branch_categories()`, sub-categories as "Main › Sub") and a "+ New" link; Me → Categories has "+ Add category". The New category sheet (branch, name, optional main category) sends the `save_category` command (cloud 0013, applied; desktop 1.9.188 migration 0055 runs it with the usual category rules). A category made from the add-product form is picked for that product at once ("Use it for the product"), and new categories show in the forms before the next sync. A main PC older than 1.9.188 answers "unknown command"; the phone says to update it.
 - Sub-categories (owner request the same evening): Me → Categories has **Add category** and **Add sub-category** side by side. The sub-category sheet needs a main category (the button stays off until one is picked); the Categories list shows each sub-category indented under its main one ("Under Grocery"), from the new `parent` field of `my_categories()` (cloud 0014, applied). The Add product "+ New" sheet keeps "Make it a sub-category of (optional)".
