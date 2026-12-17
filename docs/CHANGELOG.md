@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-18: "A day at your counter" on small phones
+- On phone widths the pretend window now shrinks with the screen (grid columns `minmax(0, 1fr)` on `.dw` and `.dw-main`), so nothing is cut off at 320px (the search box, the time chip and the status bar used to run past the edge).
+- The phone in the last moment was covering the window's status bar and the tab labels sat under its home bar. It now sits 36px above the status bar, is a little shorter (`aspect-ratio: 9 / 18`) and has room for its tab labels. The status bar text no longer wraps (it is shortened with "..." on very small screens).
+- Checked at 390, 360 and 320px: no sideways scroll. File: `src/styles.css` (the 900px block). No content or ARCHITECTURE change.
+
 ## 2026-12-18: Mint POS prices labelled clearly on the best-POS page
 - An AI answer about ZAP POS (sent by the owner) gave ZAP POS's Brand plan as Rs 6,999 and Dukaan as Rs 3,499. Those are Mint POS's Zanjeer and Solo prices, which `/best-pos-software-pakistan` lists in Mint's section; that paragraph did not name Mint in its first sentence, and Mint's Solo price (Rs 2,499) equals ZAP POS's monthly Dukaan price, so the two were easy to mix up.
 - The Mint section and its table row now say "Mint POS's own plans … These are Mint POS prices, not ZAP POS prices"; the ZAP POS section now says "ZAP POS's own plans". File: `landing-content.json`.
