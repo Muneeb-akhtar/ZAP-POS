@@ -236,6 +236,39 @@
         "href": "/mobile-accessories-shop-pos",
         "image": "/media/shops/mobile.webp"
       }
+    ],
+    "featuresTitle": "Every shop gets",
+    "features": [
+      {
+        "icon": "wifiOff",
+        "title": "Works offline",
+        "text": "Bills when the internet drops"
+      },
+      {
+        "icon": "receipt",
+        "title": "FBR invoicing",
+        "text": "Invoice number and QR printed"
+      },
+      {
+        "icon": "monitor",
+        "title": "Many counters",
+        "text": "One live stock on every counter"
+      },
+      {
+        "icon": "layers",
+        "title": "Multi-branch",
+        "text": "Every shop in one place"
+      },
+      {
+        "icon": "phone",
+        "title": "Owner app",
+        "text": "Live sales on your phone"
+      },
+      {
+        "icon": "cloud",
+        "title": "Nightly backup",
+        "text": "A copy kept in the cloud"
+      }
     ]
   },
   "video": {

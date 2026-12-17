@@ -2,7 +2,8 @@ import Icon from './Icons.jsx'
 import { Kicker } from './Bits.jsx'
 
 // "Tell us what you sell": a grid of shop types, each a picture, the shop's name and one short line, opening that
-// shop's own page. Made for phones first (two columns); three columns on a laptop. All text comes from content.shops.
+// shop's own page, then six small feature cards (icon, name, one short line). Made for phones first (two columns);
+// three columns on a laptop. All text comes from content.shops.
 export default function Shops({ data }) {
   return (
     <section id="shops" className="section shops">
@@ -26,6 +27,17 @@ export default function Shops({ data }) {
                 <b>{it.label}</b>
                 <small>{it.line}</small>
               </a>
+            </li>
+          ))}
+        </ul>
+
+        <h3 className="sh-feats-title">{data.featuresTitle}</h3>
+        <ul className="sh-feats">
+          {data.features.map((f) => (
+            <li key={f.title} className="sh-feat">
+              <span className="sh-feat-ic"><Icon name={f.icon} size={18} /></span>
+              <b>{f.title}</b>
+              <small>{f.text}</small>
             </li>
           ))}
         </ul>
