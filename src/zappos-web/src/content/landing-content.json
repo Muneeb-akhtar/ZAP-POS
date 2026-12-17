@@ -199,42 +199,42 @@
         "label": "Kiryana & general",
         "line": "Tap, scan or quick sale",
         "href": "/kiryana-store-pos",
-        "image": "/media/industries/kiryana-store-pos.webp"
+        "image": "/media/shops/kiryana.webp"
       },
       {
-        "id": "pharmacy",
-        "label": "Pharmacy",
-        "line": "Expired medicine can't be sold",
-        "href": "/pharmacy-pos",
-        "image": "/media/industries/pharmacy-pos.webp"
+        "id": "hardware",
+        "label": "Hardware & tools",
+        "line": "By the box or by the piece",
+        "href": "/hardware-store-pos",
+        "image": "/media/shops/hardware.webp"
       },
       {
         "id": "clothing",
         "label": "Clothing & shoes",
         "line": "Every size and colour, own stock",
         "href": "/clothing-store-pos",
-        "image": "/media/industries/clothing-store-pos.webp"
+        "image": "/media/shops/clothing.webp"
       },
       {
         "id": "restaurant",
         "label": "Restaurant & cafe",
         "line": "Tables, takeaway, kitchen tickets",
         "href": "/restaurant-pos",
-        "image": "/media/industries/restaurant-pos.webp"
+        "image": "/media/shops/restaurant.webp"
       },
       {
         "id": "supermarket",
         "label": "Supermarket",
         "line": "Cartons, bulk prices, own barcodes",
         "href": "/supermarket-pos",
-        "image": "/media/industries/supermarket-pos.webp"
+        "image": "/media/shops/supermarket.webp"
       },
       {
         "id": "mobile",
         "label": "Mobile shop",
         "line": "IMEI recorded on the bill",
         "href": "/mobile-accessories-shop-pos",
-        "image": "/media/industries/mobile-accessories-shop-pos.webp"
+        "image": "/media/shops/mobile.webp"
       }
     ]
   },

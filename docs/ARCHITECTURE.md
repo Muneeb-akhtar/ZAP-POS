@@ -69,7 +69,7 @@ Rendered by `App.jsx` in this order (plus `WhatsAppFloat.jsx`, the round WhatsAp
 | 2 | `Hero` | Hero.jsx | `hero`, `brand`, `links` | `#home` | Hero, Monitor frame, HeroWaves (glowing network canvas behind the monitor, all screens; on phones the whole stage is drawn 620px wide and scaled by `--ss`, set in Hero.jsx) |
 | 3 | `Ticker` | Sections.jsx | `ticker` | n/a | Ticker |
 | 4 | `Day` | Day.jsx | `day` | `#day` | A day at the counter |
-| 4b | `Shops` | Shops.jsx | `shops` | `#shops` | Shop types (`.sh-*`): a picture grid (2 columns on phones, 3 on laptops) of six shop types; each tile is the shop's illustration from `public/media/industries/`, its name and one short line, linking to its page. `shops.items[]`: `id, label, line, href, image`. Keep each line equal to what the product really does |
+| 4b | `Shops` | Shops.jsx | `shops` | `#shops` | Shop types (`.sh-*`): a picture grid (2 columns on phones, 3 on laptops) of six shop types (kiryana, hardware, clothing, restaurant, supermarket, mobile; no pharmacy photo yet); each tile is a photo of that kind of shop with the ZAP POS billing screen on the counter monitor (`public/media/shops/<id>.webp`, 960x600), its name and one short line, linking to its page. `shops.items[]`: `id, label, line, href, image`. Keep each line equal to what the product really does |
 | 5 | `DemoVideo` | DemoVideo.jsx | `video`, `links` | `#video` | Demo video |
 | 5b | `OwnerApp` | OwnerApp.jsx | `ownerApp`, `links` | `#owner-app` | "Every branch, in your pocket": text + the owner app's Home screen on a phone |
 | 6 | `Counters` | Counters.jsx | `counters` | `#counters` | Live multi-counter demo |

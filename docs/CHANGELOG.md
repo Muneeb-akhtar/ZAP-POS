@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-18: Shop types: real shop photos with the ZAP POS screen
+- The owner supplied photos of shop counters. The ZAP POS billing screen (taken from the site's own demo) was fitted onto each monitor, with the cashier's hand kept in front of it. The tiles now use them: `public/media/shops/{kiryana,hardware,clothing,restaurant,supermarket,mobile}.webp` (960x600, 57-107 KB).
+- No pharmacy photo was supplied, so the Pharmacy tile became "Hardware & tools" ("By the box or by the piece", `/hardware-store-pos`). Send a pharmacy photo to bring it back. Extra photos (cafe, auto parts, fast food) are not used yet.
+- Files: `landing-content.json` (`shops.items`), the new webp files, ARCHITECTURE row 4b.
+
 ## 2026-12-18: New section "Tell us what you sell" (shop types)
 - New home section below "A day at your counter". Owner wanted a more creative idea, phone first, short and magazine-like (not a software window, which he rejected twice: tabs, then swipe cards). It is now a plain picture grid: six shop types (Kiryana & general, Pharmacy, Clothing & shoes, Restaurant & cafe, Supermarket, Mobile shop), each the shop's existing illustration (`public/media/industries/`), its name and one short line, opening that shop's own page. Two columns on a phone (about 960px tall in total), three on a laptop; the picture zooms slightly on hover (hover block only).
 - Each line equals a feature that exists today (kitchen notes/add-ons and the kitchen screen are left out until 1.9.193 is published).
