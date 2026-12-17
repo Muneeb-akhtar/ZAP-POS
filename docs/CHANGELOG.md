@@ -5,6 +5,8 @@
 - `/fbr-invoicing` (the page meant to win "fbr pos invoice", then at about position 55 to 62): title now "FBR POS Invoicing System in Pakistan | ZAP POS" (matches "fbr pos invoicing system"); the meta description no longer says "no extra fee", because the body correctly says FBR's own Rs 1 fee per bill is added (the integration itself is included).
 - `/fbr-invoice-verification` (157 impressions, 0.6% CTR): new title and description. `/pos-software-kya-hai`: description opens with the answer. `/pos-software-price-pakistan`: title carries the monthly price range (no yearly totals).
 - `/fbr-pos-integration-guide` now links to `/fbr-invoicing` with the words "FBR POS invoicing system" (the verification page already did), so Google sees one main page for that search.
+- Home page title (also og:title and twitter:title in `index.html`) now leads with the main search: "POS Software in Pakistan That Works Offline | ZAP POS" (was "ZAP POS | POS & Billing Software in Pakistan, Works Offline"), following the outside audit's keyword-to-page map (home = "POS software Pakistan").
+- Checked at 390px: the FBR, price, verification and calculator pages show the H1, answer and demo/WhatsApp buttons in the first screen, so the low mobile click rate is a search-snippet problem, not a page-layout one.
 - Only `landing-content.json` changed (the published Supabase copy has no `pages` key, so these defaults are what goes live).
 
 ## 2026-12-17: demo keys (1 week to 1 month, one PC, nothing in the cloud)
