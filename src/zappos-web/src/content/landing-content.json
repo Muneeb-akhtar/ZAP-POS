@@ -231,12 +231,35 @@
       },
       {
         "id": "mobile",
-        "label": "Mobile shop",
+        "label": "Mobile & accessory shop",
         "line": "IMEI recorded on the bill",
         "href": "/mobile-accessories-shop-pos",
         "image": "/media/shops/mobile.webp"
+      },
+      {
+        "id": "salon",
+        "label": "Salon",
+        "line": "Every stylist bills on their own PIN",
+        "href": "/industries",
+        "image": "/media/shops/salon.webp"
+      },
+      {
+        "id": "bakery",
+        "label": "Bakery",
+        "line": "Sold by weight, packet or piece",
+        "href": "/bakery-pos",
+        "image": "/media/shops/bakery.webp"
+      },
+      {
+        "id": "computer",
+        "label": "Computer shop",
+        "line": "Parts and accessories by barcode",
+        "href": "/industries",
+        "image": "/media/shops/computer.webp"
       }
     ],
+    "allLabel": "View all businesses",
+    "allHref": "/industries",
     "featuresTitle": "Every shop gets",
     "features": [
       {

@@ -657,6 +657,8 @@ h2 .hl { display: block; }
 .sh-go { position: absolute; right: 10px; bottom: 10px; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--surface); color: var(--ink); box-shadow: var(--shadow-sm); }
 .sh-tile b { display: block; margin-top: 12px; font-family: var(--font-head); font-size: 18px; color: var(--ink); }
 .sh-tile small { display: block; margin-top: 3px; font-size: 14.5px; line-height: 1.4; color: var(--muted); }
+.sh-all { margin-top: 36px; }
+.sh-all .btn { min-width: 300px; }
 .sh-feats-title { margin: 56px 0 18px; font-size: 15px; letter-spacing: .02em; color: var(--muted); font-family: var(--font-head); font-weight: 600; }
 .sh-feats { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .sh-feat { display: grid; align-content: start; justify-items: start; gap: 2px; padding: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
@@ -1321,6 +1323,7 @@ h2 .hl { display: block; }
   .sh-go { right: 7px; bottom: 7px; width: 26px; height: 26px; }
   .sh-tile b { margin-top: 9px; font-size: 15px; }
   .sh-tile small { font-size: 12.5px; }
+  .sh-all { margin-top: 26px; }
   .sh-feats-title { margin: 36px 0 14px; }
   .sh-feats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .sh-feat { padding: 14px; border-radius: 14px; }
@@ -1889,5 +1892,5 @@ h2 .hl { display: block; }
 .ip-shop-go { margin-top: auto; display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 14px; color: var(--brand-600, var(--brand-500)); }
 @media (hover: hover) and (pointer: fine) { .ip-shop:hover { transform: translateY(-4px); border-color: var(--brand-300, var(--brand-200)); box-shadow: 0 22px 40px -18px rgba(15, 23, 42, .3); } }
 @media (max-width: 960px) { .ip-shops { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 600px) { .ip-shops { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .ip-shops { grid-template-columns: 1fr; } .sh-all .btn { width: 100%; min-width: 0; } }
 :root[data-theme="dark"] .ip-shop img { filter: brightness(.82) saturate(.95); }

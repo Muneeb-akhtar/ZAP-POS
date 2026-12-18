@@ -5,7 +5,7 @@ import { Card, PageBar } from './ui.jsx'
 
 const CLICK_LABELS = {
   demo: 'Book a demo', whatsapp: 'WhatsApp', download: 'Download for Windows', portal: 'Portal login',
-  android: 'Google Play', ios: 'App Store', email: 'Email', 'demo-video-play': 'Played the demo video', 'shop-types-more': 'Opened more shop types', 'download-page': 'Opened the Download page', 'owner-app': 'Opened the owner app', 'reviews-google': 'Opened reviews on Google',
+  android: 'Google Play', ios: 'App Store', email: 'Email', 'demo-video-play': 'Played the demo video', 'shop-types-more': 'Opened more shop types', 'shop-types-all': 'Opened all businesses from the home page', 'download-page': 'Opened the Download page', 'owner-app': 'Opened the owner app', 'reviews-google': 'Opened reviews on Google',
   'plan-Dukaan': 'Picked the Dukaan plan', 'plan-Brand': 'Picked the Brand plan', 'plan-Enterprise': 'Picked the Enterprise plan',
 }
 const DEVICE_LABELS = { mobile: 'Mobile', desktop: 'Desktop', tablet: 'Tablet' }
