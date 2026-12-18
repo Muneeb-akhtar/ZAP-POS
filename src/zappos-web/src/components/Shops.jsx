@@ -2,8 +2,9 @@ import Icon from './Icons.jsx'
 import { Kicker } from './Bits.jsx'
 
 // "Tell us what you sell": a grid of shop types, each a picture, the shop's name and one short line, opening that
-// shop's own page, then six small feature cards (icon, name, one short line). Made for phones first (two columns);
-// three columns on a laptop. All text comes from content.shops.
+// shop's own page, a "View all businesses" button to the Business page (/industries), then six small feature cards
+// (icon, name, one short line). Made for phones first (two columns); three columns on a laptop. All text comes from
+// content.shops.
 export default function Shops({ data }) {
   return (
     <section id="shops" className="section shops">
@@ -30,6 +31,11 @@ export default function Shops({ data }) {
             </li>
           ))}
         </ul>
+        {data.allLabel && (
+          <div className="sh-all">
+            <a className="btn btn-outline btn-lg" href={data.allHref} data-track="shop-types-all">{data.allLabel}<Icon name="arrow" size={18} /></a>
+          </div>
+        )}
 
         <h3 className="sh-feats-title">{data.featuresTitle}</h3>
         <ul className="sh-feats">

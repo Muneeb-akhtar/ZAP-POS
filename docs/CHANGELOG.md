@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-18: Three more shop types and a "View all businesses" button on the home grid
+- Owner request: "Mobile shop" is now "Mobile & accessory shop"; three tiles added to "Tell us what you sell": Salon ("Every stylist bills on their own PIN"), Bakery ("Sold by weight, packet or piece", `/bakery-pos`, existing `bakery.webp`) and Computer shop ("Parts and accessories by barcode"). Each line is a feature the site already describes (staff PINs, sale by weight/packet/piece, barcode labels). Salon and computer shops have no page of their own yet, so their tiles open `/industries`.
+- Salon and computer shop pictures are the owner's photos (`shops/salon.webp`, `shops/computer.webp`), cropped to 8:5 and saved at 960x600 (about 61 KB each). Their counter screens still show the photo's own screen, not ZAP POS.
+- A rounded-rectangle "View all businesses" button (`btn btn-outline btn-lg`, arrow) under the grid opens the Business page `/industries` (nav "Business"); full width on phones under 600px. Tracked as `shop-types-all`.
+- Files: `landing-content.json` (`shops.items`, new `shops.allLabel`, `shops.allHref`), `components/Shops.jsx`, `styles.css` (`.sh-all`), `admin/sections.js` (hint, labels), `admin/Analytics.jsx` (click label), `public/media/shops/{salon,computer}.webp`.
+
 ## 2026-12-18: New line under "One app, four jobs"
 - Owner request: the subheading now starts with "Point of Sale": "Point of Sale billing, stock, staff and reports work together in one system on your shop's own PCs, so you never copy anything from one register to another." File: `landing-content.json` (`jobs.description`).
 
