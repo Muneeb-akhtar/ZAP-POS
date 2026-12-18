@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-18: Admin → Test keys (the developer's own test keys for ZAP POS)
+- Owner request: a new admin section, **Test keys**, where the owner makes a key for himself that opens ZAP POS with every feature, 50 PCs and no end date (31 Dec 2099), with none of a demo key's limits. ZAP POS 1.9.195 or newer shows "Test key" on every PC, prints TEST on receipts and offers Settings › Test key with the button that deletes everything and starts fresh. Clients' keys never show any of that.
+- New test key: pick your own account (the one you sign in with in ZAP POS setup; setup only accepts a key made for the signed-in account) and a shop code of your own (default ZTEST). The list shows each test key with Copy code and Revoke. Test keys are left out of Plans, the Plans sheet and the Dashboard ring, which are about clients' keys.
+- `make-plan-code`: new `test: true` (version 2 plan code with flag 2; counters 50, paid until 2099-12-31, starts today; never with `demo`; a shop code that belongs to another client is refused; the account's `pos_branch_code` is left as it is). `plancode.ts`: `payload(..., demo, test)`, `makeCode(..., demo, test)`, matching ZAP POS's `PlanCode.Make`.
+- Schema §29 (safe to re-run): `plan_codes.test`, trigger `plan_codes_test_guard` (never demo and test; a test key's shop code can't be a client's).
+- Files: `admin/TestKeys.jsx` (new), `admin/AdminApp.jsx` (nav "Test keys", sheet), `admin/PlanCodes.jsx` (`fmtCode` exported, `keyState` knows test keys, test keys filtered out), `admin/Dashboard.jsx`, `supabase/functions/make-plan-code/{index,plancode}.ts`, `supabase/schema.sql`.
+- To go live: re-run `supabase/schema.sql`, then redeploy the edge function `make-plan-code`. Until then the Test keys page shows an error and no test key can be made.
+
 ## 2026-12-18: Three more shop types and a "View all businesses" button on the home grid
 - Owner request: "Mobile shop" is now "Mobile & accessory shop"; three tiles added to "Tell us what you sell": Salon ("Every stylist bills on their own PIN"), Bakery ("Sold by weight, packet or piece", `/bakery-pos`, existing `bakery.webp`) and Computer shop ("Parts and accessories by barcode"). Each line is a feature the site already describes (staff PINs, sale by weight/packet/piece, barcode labels). Salon and computer shops have no page of their own yet, so their tiles open `/industries`.
 - Salon and computer shop pictures are the owner's photos (`shops/salon.webp`, `shops/computer.webp`), cropped to 8:5 and saved at 960x600 (about 61 KB each). Their counter screens still show the photo's own screen, not ZAP POS.

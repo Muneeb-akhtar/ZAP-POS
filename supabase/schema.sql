@@ -1425,3 +1425,28 @@ begin
 end $$;
 revoke all on function public.licence_lookup(text) from public;
 grant execute on function public.licence_lookup(text) to anon, authenticated;
+
+-- ============================================================
+-- 29) The developer's test key (ZAP POS 1.9.195, owner request 18 Dec 2026): Admin → Test keys
+--     A test key is a licence key with test = true (version 2 plan code, flag 2, made by make-plan-code with test: true).
+--     It is for ZAP's own testing only: the full software with every feature, 50 PCs and no end (31 Dec 2099), none of a
+--     demo key's limits. ZAP POS shows "Test key" on every PC, prints TEST on receipts and offers Settings › Test key,
+--     where the owner can delete everything and start fresh. A client's key never shows any of that.
+--     Kept here as well as in the edge function: a key is never both demo and test, and a test key's shop code can't be a
+--     client's (a new key replaces the earlier key of the same shop code, which would lock that client's shop).
+-- ============================================================
+alter table public.plan_codes add column if not exists test boolean not null default false;
+
+create or replace function public.plan_codes_test_guard() returns trigger language plpgsql security definer set search_path = '' as $$
+begin
+  if new.test then
+    if new.demo then raise exception 'A key is a demo key or a test key, not both.'; end if;
+    if exists (select 1 from public.plan_codes where branch_code = new.branch_code and lead_id <> new.lead_id) then
+      raise exception 'That shop code belongs to a client. Use a shop code of your own for the test key.';
+    end if;
+  end if;
+  return new;
+end $$;
+revoke all on function public.plan_codes_test_guard() from public, anon, authenticated;
+drop trigger if exists plan_codes_test_guard on public.plan_codes;
+create trigger plan_codes_test_guard before insert on public.plan_codes for each row execute function public.plan_codes_test_guard();
