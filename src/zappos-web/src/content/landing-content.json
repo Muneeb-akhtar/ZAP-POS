@@ -923,7 +923,7 @@
     "iphone": "iPhone"
   },
   "demoWhatsApp": {
-    "message": "Hi, I'm interested in ZAP POS. Can you share a free demo? · ref {ref}",
+    "message": "Hi, I'm interested in ZAP POS. Can you share more details? · ref {ref}",
     "planMessage": "Hi, I'm interested in the ZAP POS {plan} plan. Can you share more details? · ref {ref}",
     "askMessage": "Hi, I'm interested in ZAP POS. Can you share more details? · ref {ref}"
   },

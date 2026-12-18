@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-18: One WhatsApp message for every demo button
+- Owner request: every "Book a free demo" button, on every page, now opens WhatsApp with "Hi, I'm interested in ZAP POS. Can you share more details? · ref ZP-XXXXX" (same style as the message the owner saw from Mint POS, with ZAP POS's own name and ZP- code). The old text said "share a free demo". Changed in `landing-content.json` (`demoWhatsApp.message`) and in the published `site_content` row (which overrides the file). Plan buttons keep their own text.
+
 ## 2026-12-18: Feature cards under the shop types
 - Owner request: six cards under the shop grid, each with a coloured icon (same colours as the "Why" badges), a name and a short two-line detail: Works offline, FBR invoicing, Many counters, Multi-branch, Owner app, Nightly backup (the same wording as the "Why" section, so every line is already approved). Two columns on phones, three on laptops. Text in `shops.featuresTitle` and `shops.features[]` (`icon, title, text`); same admin tab "Shop types". Files: `Shops.jsx`, `styles.css` (`.sh-feat*`, hover lift in the hover block), `landing-content.json`.
 
