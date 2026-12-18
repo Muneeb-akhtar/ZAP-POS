@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-18: New section "One app, four jobs"
+- Owner request: a four-card section as the 4th home section (after the hero, "Tell us what you sell" and "A day at your counter"; the ticker strip is not counted). The layout idea came from a screenshot of another site, but the wording, tags and look are ZAP POS's own (brand blue tokens, Bricolage headings). Cards: Counter (billing, payments, FBR receipt, offline), Shelf (stock, low-stock alerts, sizes/batches/expiry, supplier bills and buying list), Team (counters on one stock, staff PINs, manager approval, branch transfers), Owner (reports, owner app, nightly backup); every point is a feature that already has its own page on the site.
+- 4 cards across on a laptop, 2 on a tablet, 1 on a phone; works in light and dark (theme tokens only); lift + cursor glow on mouse hover only.
+- Files: `components/Jobs.jsx` (new), `App.jsx`, `styles.css` ("One app, four jobs" block, 1100px and 720px rules, hover block), `landing-content.json` (`jobs`), `admin/sections.js` (tab "Four jobs").
+
 ## 2026-12-18: One WhatsApp message for every demo button
 - Owner request: every "Book a free demo" button, on every page, now opens WhatsApp with "Hi, I'm interested in ZAP POS. Can you share more details? · ref ZP-XXXXX" (same style as the message the owner saw from Mint POS, with ZAP POS's own name and ZP- code). The old text said "share a free demo". Changed in `landing-content.json` (`demoWhatsApp.message`) and in the published `site_content` row (which overrides the file). Plan buttons keep their own text.
 

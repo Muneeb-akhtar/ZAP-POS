@@ -610,6 +610,22 @@ h2 .hl { display: block; }
 @media (prefers-reduced-motion: reduce) { .dw-wires path.on, .dw-pane.on .dw-chart .line, .dw-pane.on .dw-chart .area, .dw-pane.on tbody tr, .dw-flip, .dw-cursor, .dw-status i, .dw-router .net, .dw-phone.on .dw-pbody li { animation: none; } }
 @media (prefers-reduced-motion: reduce) { .dw-prog.run { animation: none; } .dw-body, .dw-pane, .dw-now, .dw-phone, .dw-prop { transition: none; } }
 
+/* ---------- One app, four jobs (components/Jobs.jsx) ----------
+   Centred heading, then four cards: icon + tag, title, ticked points. 4 across, 2 on a tablet, 1 on a phone. */
+.jobs { background: var(--bg-soft); }
+.jobs-head { max-width: 780px; margin: 0 auto 56px; text-align: center; }
+.jobs-head h2 { margin: 20px 0 16px; }
+.jobs-head p { max-width: 640px; margin: 0 auto; font-size: 17px; }
+.jobs-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.job { display: flex; flex-direction: column; padding: 26px 24px 28px; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow-sm); }
+.job-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 26px; }
+.job-ic { display: grid; place-items: center; width: 50px; height: 50px; border-radius: 15px; color: var(--brand-600); background: var(--brand-50); border: 1px solid var(--brand-100); }
+.job-tag { padding: 5px 11px; border-radius: 999px; font-size: 11.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--brand-700); background: var(--brand-50); border: 1px solid var(--brand-100); }
+.job h3 { margin-bottom: 20px; font-size: 23px; line-height: 1.12; letter-spacing: -.025em; text-wrap: balance; }
+.job-list { display: grid; gap: 12px; }
+.job-list li { display: flex; align-items: flex-start; gap: 10px; font-size: 15px; line-height: 1.45; }
+.job-tick { flex: none; display: grid; place-items: center; width: 20px; height: 20px; margin-top: 1px; border-radius: 50%; color: var(--brand-600); background: var(--brand-50); }
+
 /* ---------- Demo video ---------- */
 .video-head { max-width: 760px; margin: 0 auto 48px; text-align: center; }
 .video-head h2 { margin: 20px 0 16px; }
@@ -1283,6 +1299,7 @@ h2 .hl { display: block; }
   .chat { justify-self: start; }
   .footer-top { grid-template-columns: 1fr 1fr 1fr; }
   .footer-brand { grid-column: 1 / -1; }
+  .jobs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 900px) {
@@ -1409,6 +1426,11 @@ h2 .hl { display: block; }
   .ip-rlines div { grid-template-columns: 92px 1fr; }
   .wa-float { right: 14px; bottom: 16px; height: 54px; min-width: 54px; padding: 0 12px; }
   .video-head { margin-bottom: 32px; }
+  .jobs-head { margin-bottom: 32px; }
+  .jobs-grid { grid-template-columns: 1fr; gap: 14px; }
+  .job { padding: 22px 20px 24px; border-radius: 18px; }
+  .job-top { margin-bottom: 18px; }
+  .job h3 { font-size: 21px; margin-bottom: 16px; }
   .video-frame { padding: 6px; border-radius: 20px; }
   .video-frame video, .video-play { border-radius: 15px; }
   .video-badge { width: 72px; height: 72px; margin: -36px 0 0 -36px; box-shadow: 0 0 0 8px rgba(255, 214, 10, .28), 0 14px 30px -10px rgba(0, 0, 0, .55); }
@@ -1507,6 +1529,11 @@ h2 .hl { display: block; }
 
   /* WhatsApp floating button: shows its label */
   .wa-float:hover .wa-float-label { max-width: 220px; margin-left: 10px; opacity: 1; }
+
+  /* Four jobs: cards lift, the light follows the cursor */
+  .job { transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+  .job:hover { transform: translateY(-4px); border-color: var(--brand-200); box-shadow: var(--shadow); }
+  .job:hover.glow::after { opacity: 1; }
 
   /* Demo video: the play button grows a little */
   .video-play:hover .video-badge { transform: scale(1.08); }

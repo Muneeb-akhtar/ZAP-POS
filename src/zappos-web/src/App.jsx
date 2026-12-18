@@ -3,6 +3,7 @@ import { mergeContent, fetchPublishedContent, readCachedContent, writeCachedCont
 import { Navbar, Ticker, Hardware, FinalCta, Footer } from './components/Sections.jsx'
 import Hero from './components/Hero.jsx'
 import Day from './components/Day.jsx'
+import Jobs from './components/Jobs.jsx'
 import Shops from './components/Shops.jsx'
 import Why from './components/Why.jsx'
 import DemoVideo from './components/DemoVideo.jsx'
@@ -102,6 +103,7 @@ export default function App({ initialContent, path = '/' }) {
         <Ticker items={c.ticker} />
         <Shops data={c.shops} />
         <Day data={c.day} />
+        <Jobs data={c.jobs} />
         <DemoVideo data={c.video} links={links} />
         <Counters data={c.counters} />
         <OwnerApp data={c.ownerApp} links={links} />
