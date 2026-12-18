@@ -49,7 +49,8 @@ export default function Dashboard({ content, published, updatedAt, go, onAddLead
 
   // licence keys by state (for the ring)
   const [keys, setKeys] = useState(null)
-  useEffect(() => { supabase.from('plan_codes').select('*').then(({ data }) => setKeys((data ?? []).filter((k) => !k.test)))   // clients' keys only, not the developer's test keys }, [])
+  // clients' keys only, not the developer's test keys
+  useEffect(() => { supabase.from('plan_codes').select('*').then(({ data }) => setKeys((data ?? []).filter((k) => !k.test))) }, [])
   const keyCount = (id) => (keys ?? []).filter((k) => keyState(k).id === id).length
 
   const customers = useMemo(() => customersOf(leads, payments), [leads, payments])
