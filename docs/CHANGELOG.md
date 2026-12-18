@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-18: New line under "One app, four jobs"
+- Owner request: the subheading now starts with "Point of Sale": "Point of Sale billing, stock, staff and reports work together in one system on your shop's own PCs, so you never copy anything from one register to another." File: `landing-content.json` (`jobs.description`).
+
 ## 2026-12-18: New section "One app, four jobs"
 - Owner request: a four-card section as the 4th home section (after the hero, "Tell us what you sell" and "A day at your counter"; the ticker strip is not counted). The layout idea came from a screenshot of another site, but the wording, tags and look are ZAP POS's own (brand blue tokens, Bricolage headings). Cards: Counter (fast billing, payments, FBR receipt, offline), Shelf (stock, low-stock alerts, sizes/batches/expiry, supplier bills and buying list), Team (counters on one stock, staff PINs, manager approval, branch transfers), Owner (reports, owner app, nightly backup); every point is a feature that already has its own page on the site.
 - 4 cards across on a laptop, 2 on a tablet, 1 on a phone; works in light and dark (theme tokens only); lift + cursor glow on mouse hover only.
