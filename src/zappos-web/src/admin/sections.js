@@ -8,6 +8,7 @@ export const SECTIONS = [
   { id: 'hero', label: 'Hero', icon: 'zap', keys: ['hero'], hint: 'The top of the page: headline lines, description, buttons and the Internet switch notes.' },
   { id: 'ticker', label: 'Shop ticker', icon: 'tag', keys: ['ticker'], hint: 'Shop types scrolling in the blue band under the hero.' },
   { id: 'day', label: 'Day timeline', icon: 'sun', keys: ['day'], hint: '"A day at your counter". Times are 12-hour, e.g. 9:00 AM.' },
+  { id: 'jobs', label: 'Four jobs', icon: 'layers', keys: ['jobs'], hint: '"One app, four jobs": the heading, then four cards under it, each with an icon (a name from the site icons, e.g. receipt, box, users, chart), a short tag, a title and its ticked points. Keep every point equal to what ZAP POS really does.' },
   { id: 'shops', label: 'Shop types', icon: 'box', keys: ['shops'], hint: '"Tell us what you sell": a grid of shop types, each with a picture, a short line and the page it opens. Keep each line equal to what the product really does.' },
   { id: 'video', label: 'Demo video', icon: 'video', keys: ['video'], hint: 'The "See ZAP POS at work" video section. To change the video, put the new file in the website\'s public/media folder and change "Video file" here. Leave "Video file" empty to hide the section.' },
   { id: 'counters', label: 'Counter demo', icon: 'monitor', keys: ['counters'], hint: 'The interactive "Sell one" demo with three counters.' },

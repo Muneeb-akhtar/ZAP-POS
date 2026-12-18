@@ -70,6 +70,7 @@ Rendered by `App.jsx` in this order (plus `WhatsAppFloat.jsx`, the round WhatsAp
 | 3 | `Ticker` | Sections.jsx | `ticker` | n/a | Ticker |
 | 4 | `Day` | Day.jsx | `day` | `#day` | A day at the counter |
 | 4b | `Shops` | Shops.jsx | `shops` | `#shops` | (second section, right after the hero ticker) Shop types (`.sh-*`): a picture grid (2 columns on phones, 3 on laptops) of six shop types (kiryana, pharmacy, clothing, restaurant, supermarket, mobile); each tile is a photo of that kind of shop with the ZAP POS billing screen on the counter monitor (`public/media/shops/<id>.webp`, 960x600), its name and one short line, linking to its page. `shops.items[]`: `id, label, line, href, image`. Under the grid: `shops.featuresTitle` + `shops.features[]` (`icon, title, text`), six feature cards with coloured gradient icons (`.sh-feat*`, colours `.f0`-`.f5`). Keep each line equal to what the product really does |
+| 4c | `Jobs` | Jobs.jsx | `jobs` | `#jobs` | (fourth home section, right after `Day`) One app, four jobs (`.jobs*`, `.job*`): centred kicker, heading and line, then four cards (Counter, Shelf, Team, Owner), each an icon in a rounded square, a tag pill top-right, a title and ticked points. 4 across, 2 at ≤1100px, 1 at ≤720px; on a mouse the cards lift and take the cursor glow (`.glow`). Empty `jobs.cards` hides the section. Keep every point equal to what the product really does |
 | 5 | `DemoVideo` | DemoVideo.jsx | `video`, `links` | `#video` | Demo video |
 | 5b | `OwnerApp` | OwnerApp.jsx | `ownerApp`, `links` | `#owner-app` | "Every branch, in your pocket": text + the owner app's Home screen on a phone |
 | 6 | `Counters` | Counters.jsx | `counters` | `#counters` | Live multi-counter demo |
@@ -98,7 +99,7 @@ Shared building blocks:
 - **FinalCta**: `spin` set on click; cleared on `animationend` of `boltTap`. Background is `StarField` (7 hand-placed `STARS` that glow/dim + two `.shooting` stars that start when an IntersectionObserver adds `.final.in-view`).
 
 ## 4. Content schema (`landing-content.json`)
-Top-level keys: `_note, brand, nav, links, hero, ticker, day, video, counters, hardware, why, pricing, reviewsSection, reviews, faq, whatsappButton, finalCta, demoWhatsApp, footer`.
+Top-level keys: `_note, brand, nav, links, hero, ticker, day, shops, jobs, video, counters, hardware, why, pricing, reviewsSection, reviews, faq, whatsappButton, finalCta, demoWhatsApp, footer`.
 - `brand`: `name, phone, email, address, about`
 - `links`: `demo` (`#demo` = open WhatsApp for a free demo; any other URL is followed normally), `portal, windowsInstaller, googlePlay, appStore` (the final section's "Owner app for Android / iPhone" buttons; until store apps exist they go to `/account/?install=android|iphone`, the install steps; text `finalCta.appSmall/android/iphone`), `whatsapp, social{linkedin,facebook,instagram,google (Maps listing),crunchbase,youtube}`
 - `whatsappButton`: `label` (text of the floating WhatsApp button; shown on hover and read by screen readers)
@@ -109,6 +110,7 @@ Top-level keys: `_note, brand, nav, links, hero, ticker, day, video, counters, h
 - `day.sampleNote`: small line under the demo window (empty hides it).
 - `day.stops[]`: `time` (12-hour, "9:00 AM"; Day.jsx turns it into the hour that drives the clock and sky), `period, title, text, visual` (`visual` ∈ `open|counters|offline|stock|phone` picks the scene on the shop screen; the small demo numbers on that screen are fixed samples in Day.jsx)
 - `ownerApp`: `kicker, title, titleHighlight, description, points[{icon,title,text}], cta, ctaNote, phoneLabel, phone{title, branchLabel, greeting, name, cashDrawers, openShift, tiles[{icon,tone,label,value,sub}], weekTitle, today, week[{d,v}], recentTitle, seeAll, bills[{no,meta,amount,pay}], tabs[{icon,label}]}`. `week[].v` is a bar height (0 to 100, last = today). Edited in the admin under "Owner app".
+- `jobs`: `kicker, title, titleHighlight, description, cards[{icon,tag,title,points[]}]` (icon = a key in Icons.jsx; four cards fit one row on a laptop). Admin tab "Four jobs".
 - `video`: `kicker, title, titleHighlight, description, src, poster, videoLabel, playLabel, playNote, points[], cta`. `src`/`poster` are addresses of files in `public/media/` (e.g. `/media/zap-pos-demo.mp4`); to change the video, replace the files there (or add new ones) and edit the addresses in the admin. Empty `src` hides the section. Keep the video H.264 + AAC with `faststart` and under about 8 MB.
 - `counters`: `kicker, title, titleHighlight, description, product, stock, note, points[]`
 - `hardware.items[]`: `icon, label` (icon = a key in Icons.jsx)
@@ -123,7 +125,7 @@ Order of blocks (search the `/* ---------- Name ---------- */` headers):
 1. Tokens `:root` (colors, shadows, fonts), base, `h2 .hl` convention
 2. Buttons (`btn`, `btn-primary|outline|quiet|glass`, `btn-sm|lg|block`)
 3. Shared bits (kicker, scribble, stars, store button, `.paper` + `.zz`/`.zz-top` torn receipt edges, `.r-rule`)
-4. Navbar → Hero → Monitor frame + POS app UI → Ticker → Day → Counters → Hardware → Why → Pricing → Reviews → FAQ → Final CTA → Footer
+4. Navbar → Hero → Monitor frame + POS app UI → Ticker → Day → Four jobs → Demo video → Shop types → Counters → Hardware → Why → Pricing → Reviews → FAQ → Final CTA → Footer
 5. Reduced motion (kills all animation)
 6. Responsive: `max-width: 1080px` (stack hero/heads), `900px` (mobile nav, single-column timeline/receipts/notes, compare table becomes stacked rows), `720px` (phone sizing)
 6b. **Lightning** (6 Dec 2026): hero bolt on every load (`.hero-bolt` on the right behind the scene, `.hero-bolt-sm` on phones landing on the kicker's "Pakistan"; `Hero.jsx`), final bolt strike on tap (`.final-strike`, `.final-flash`), button press flash (`.btn.zapped`, added by `lib/zapPress.js`); the `Strike` svg is in `Sections.jsx`

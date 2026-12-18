@@ -271,6 +271,57 @@
       }
     ]
   },
+  "jobs": {
+    "kicker": "One app, four jobs",
+    "title": "Bill, stock, staff and reports.",
+    "titleHighlight": "All in ZAP POS.",
+    "description": "The counter, the shelf, your team and your numbers run in one system on your shop's own PCs, so nothing has to be copied from one book to another.",
+    "cards": [
+      {
+        "icon": "receipt",
+        "tag": "Counter",
+        "title": "Fast bills, even offline",
+        "points": [
+          "Scan, search or tap a product",
+          "Cash, card or wallet payments",
+          "FBR invoice number and QR on the receipt",
+          "Keeps billing when the internet drops"
+        ]
+      },
+      {
+        "icon": "box",
+        "tag": "Shelf",
+        "title": "Stock that matches the shelf",
+        "points": [
+          "Stock goes down with every sale",
+          "Low-stock alerts before you run out",
+          "Sizes, colours, batches and expiry dates",
+          "Supplier bills and a buying list"
+        ]
+      },
+      {
+        "icon": "users",
+        "tag": "Team",
+        "title": "Every counter and branch in step",
+        "points": [
+          "Many counters share one live stock",
+          "Own PIN for every staff member",
+          "Manager PIN for refunds and big discounts",
+          "Move stock between branches"
+        ]
+      },
+      {
+        "icon": "chart",
+        "tag": "Owner",
+        "title": "Your numbers from anywhere",
+        "points": [
+          "Sales, profit and best-seller reports",
+          "Every branch live on the owner app",
+          "Nightly backup with a copy in the cloud"
+        ]
+      }
+    ]
+  },
   "video": {
     "kicker": "Watch",
     "title": "See ZAP POS for",
