@@ -18,13 +18,14 @@ export function keyState(k) {
   if (k.status === 'revoked') return { id: 'revoked', text: 'Revoked' }
   const left = daysUntil(k.paid_until)
   if (left < 0) return { id: 'expired', text: 'Expired · locked' }
+  if (k.test) return { id: 'active', text: 'Test key · no end' }
   if (k.demo) return { id: left <= 3 ? 'expiring' : 'active', text: left === 0 ? 'Demo · last day' : `Demo · ${left} day${left === 1 ? '' : 's'} left` }
   if (left <= 7) return { id: 'expiring', text: left === 0 ? 'Last day' : `${left} day${left === 1 ? '' : 's'} left` }
   return { id: 'active', text: 'Active' }
 }
 
 // the 12-character code is shown as ZAP-XXXX-XXXX-XXXX (setup accepts it with or without the dashes)
-const fmtCode = (c) => (c && /^[A-Z0-9]{12}$/.test(c) ? `ZAP-${c.slice(0, 4)}-${c.slice(4, 8)}-${c.slice(8)}` : c)
+export const fmtCode = (c) => (c && /^[A-Z0-9]{12}$/.test(c) ? `ZAP-${c.slice(0, 4)}-${c.slice(4, 8)}-${c.slice(8)}` : c)
 
 export default function Plans({ onNewKey, onNewDemo }) {
   const { leads } = useBiz()
@@ -34,7 +35,7 @@ export default function Plans({ onNewKey, onNewDemo }) {
   const byLead = useMemo(() => Object.fromEntries(leads.map((l) => [l.id, l])), [leads])
 
   const load = () => supabase.from('plan_codes').select('*').order('created_at', { ascending: false }).then(({ data, error }) => {
-    if (error) notify(error.message, 'error'); else setKeys(data ?? [])
+    if (error) notify(error.message, 'error'); else setKeys((data ?? []).filter((k) => !k.test))   // the developer's test keys are on Test keys
   })
   useEffect(() => { load() }, [])
   useEffect(() => { const again = () => load(); window.addEventListener('zap:keys-changed', again); return () => window.removeEventListener('zap:keys-changed', again) }, [])
@@ -197,7 +198,7 @@ export function PlanCodeSheet({ leadId, onClose }) {
   useEffect(() => {
     if (!lead) { setKeys([]); return }
     supabase.from('plan_codes').select('*').eq('lead_id', lead).order('created_at', { ascending: false }).limit(20).then(({ data }) => {
-      const list = data ?? []
+      const list = (data ?? []).filter((k) => !k.test)   // a test key on the same account is not this shop's paid plan
       setKeys(list)
       const last = list[0]
       setF((x) => ({ ...x, branch_code: [chosen?.pos_branch_code, last?.branch_code].find((c) => /^[A-Z0-9]{2,6}$/.test(c ?? '')) ?? '', counters: last?.counters ?? 1 }))

@@ -14,6 +14,7 @@ import Outreach from './Outreach.jsx'
 import Payments, { PaymentSheet } from './Payments.jsx'
 import Analytics from './Analytics.jsx'
 import Plans, { DemoKeySheet, PlanCodeSheet } from './PlanCodes.jsx'
+import TestKeys, { TestKeySheet } from './TestKeys.jsx'
 import Releases from './Releases.jsx'
 import Bills from './Bills.jsx'
 import Earnings from './Earnings.jsx'
@@ -143,6 +144,7 @@ const BUSINESS = [
   { id: 'customers', label: 'Customers', icon: 'cart' },
   { id: 'team', label: 'Team', icon: 'id' },
   { id: 'plans', label: 'Plans', icon: 'lock' },
+  { id: 'testkeys', label: 'Test keys', icon: 'key' },
   { id: 'health', label: 'System health', icon: 'server' },
   { id: 'releases', label: 'Releases', icon: 'download' },
   { id: 'help', label: 'Help desk', icon: 'call' },
@@ -293,6 +295,7 @@ function Panel({ session }) {
               )}
               {current === 'analytics' && <Analytics />}
               {current === 'plans' && <Plans onNewKey={(id) => setSheet({ type: 'plancode', value: id })} onNewDemo={(id) => setSheet({ type: 'demokey', value: id })} />}
+              {current === 'testkeys' && <TestKeys onNew={() => setSheet({ type: 'testkey' })} />}
               {current === 'releases' && <Releases />}
               {current === 'bills' && <Bills />}
               {current === 'earnings' && <Earnings onOpenLead={openLead} />}
@@ -309,6 +312,7 @@ function Panel({ session }) {
           {sheet?.type === 'lead' && <LeadSheet lead={sheet.value} plans={plans.map((p) => p.name)} onClose={() => setSheet(null)} />}
           {sheet?.type === 'plancode' && <PlanCodeSheet leadId={sheet.value} onClose={() => setSheet(null)} />}
           {sheet?.type === 'demokey' && <DemoKeySheet leadId={sheet.value} onClose={() => setSheet(null)} />}
+          {sheet?.type === 'testkey' && <TestKeySheet onClose={() => setSheet(null)} />}
           {sheet?.type === 'payment' && <PaymentSheet payment={sheet.value} plans={plans} onClose={() => setSheet(null)} onAddLead={addLead} />}
           <Toasts items={toasts} />
         </RootContext.Provider>
