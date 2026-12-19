@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-19: Phone-friendly search titles for three guide pages
+- Owner request (mobile click rate): Search Console, last 28 days to 17 Dec, shows phones 12 clicks from 1,667 showings (0.72%) against desktop 29 from 1,036 (2.8%). Most phone showings are hidden searches or name searches for other products ("posloyverse", "zap"); the titles below are the pages where a visible phone search could match better.
+- `/fbr-invoice-verification`: title leads with the exact phone search "FBR POS invoice verification" (39 phone showings, position 7.8): "FBR POS Invoice Verification Online: QR, App or SMS 9966"; description shortened to the steps.
+- `/pos-software-price-pakistan`: title cut from 68 to 57 characters so phones show it whole, and adds "Charges" for the "pos fee / pos charges" searches it shows for; description names the card machine charges the page covers.
+- `/fbr-pos-id-registration`: title leads with "POS Number Kya Hota Hai?", the Roman Urdu search it appears for at position 4.6 with no clicks.
+- File: `landing-content.json` (`pages.items[].seoTitle`, `seoDescription`). The published `site_content` row has no `pages` key (checked 19 Dec), so these defaults are what the live site uses.
+
 ## 2026-12-18: Admin → Test keys (the developer's own test keys for ZAP POS)
 - Owner request: a new admin section, **Test keys**, where the owner makes a key for himself that opens ZAP POS with every feature, 50 PCs and no end date (31 Dec 2099), with none of a demo key's limits. ZAP POS 1.9.195 or newer shows "Test key" on every PC, prints TEST on receipts and offers Settings › Test key with the button that deletes everything and starts fresh. Clients' keys never show any of that.
 - New test key: pick your own account (the one you sign in with in ZAP POS setup; setup only accepts a key made for the signed-in account) and a shop code of your own (default ZTEST). The list shows each test key with Copy code and Revoke. Test keys are left out of Plans, the Plans sheet and the Dashboard ring, which are about clients' keys.
