@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-19: Plans → Dukan plan key and Brand plan key (ZAP POS 1.9.199)
+- Owner request: in Admin → Plans, **New licence key** is replaced by two buttons, **Dukan plan key** and **Brand plan key**, beside New demo key. No other new buttons; Test keys is unchanged.
+  - **Dukan:** the main PC only, no counters (counters = 1).
+  - **Brand:** the main PC and no limit on counters (the key carries 50; ZAP POS 1.9.199 reads the Brand flag as no limit).
+- The list shows each key's kind (Dukan, Brand, Demo, or nothing for a key made before plans) and "Main PC only" or "No limit" in Counters.
+- **Upgrade to Brand** on an active Dukan row: a Brand key for the same client and shop code, starting today and keeping the Dukan key's end date (changeable). It replaces the Dukan key (plan_codes_replace), so the shop's main PC applies it by itself at its next check when online, or the owner types it in Settings → Plan offline. Counters can be added at once, with no reinstall and nothing lost. Renew keeps the key's plan; a key made before plans can still be renewed as "Licence (old)" with its own counters.
+- **Counters** on a Brand row: the shop's PCs as its main PC registered them, with **Block** and **Unblock**. The main PC refuses a blocked counter after its next check (every 30 minutes when online); an offline shop keeps the list it last heard and keeps working.
+- `make-plan-code`: new `plan: 'dukan' | 'brand'` (never with demo or test); records `plan_kind` and answers `plan`. `plancode.ts`: flags 4 (Dukan) and 8 (Brand), one kind per key, matching ZAP POS's `PlanCode`.
+- Schema §30 (safe to re-run): `plan_codes.plan_kind`, generated `plan_codes.key_type` (test, demo, dukan, brand or licence), trigger `plan_codes_plan_guard`, table `blocked_counters` (admins only), `admin_branch_counters(branch_code)`, and `licence_status` now also answers `blockedCounters`.
+- Files: `admin/PlanCodes.jsx`, `admin/AdminApp.jsx`, `supabase/functions/make-plan-code/{index,plancode}.ts`, `supabase/schema.sql`.
+
 ## 2026-12-18: Admin → Test keys (the developer's own test keys for ZAP POS)
 - Owner request: a new admin section, **Test keys**, where the owner makes a key for himself that opens ZAP POS with every feature, 50 PCs and no end date (31 Dec 2099), with none of a demo key's limits. ZAP POS 1.9.195 or newer shows "Test key" on every PC, prints TEST on receipts and offers Settings › Test key with the button that deletes everything and starts fresh. Clients' keys never show any of that.
 - New test key: pick your own account (the one you sign in with in ZAP POS setup; setup only accepts a key made for the signed-in account) and a shop code of your own (default ZTEST). The list shows each test key with Copy code and Revoke. Test keys are left out of Plans, the Plans sheet and the Dashboard ring, which are about clients' keys.

@@ -2,7 +2,8 @@
 // Keep the two in step. Bytes: version 1, branch length, branch (ASCII), counters, paid-until as days since
 // 1 Jan 2020 (2 bytes), issued at as minutes since 1970 (4 bytes), then a 64-byte ECDSA P-256 / SHA-256 signature.
 // Demo keys (ZAP POS 1.9.192) and the developer's test keys (ZAP POS 1.9.195) are version 2: the same bytes plus one flag
-// byte after issued-at (1 = demo, 2 = test key; never both). Full keys stay version 1.
+// byte after issued-at (1 = demo, 2 = test key). The Dukan and Brand plans (ZAP POS 1.9.199) add 4 = Dukan, 8 = Brand.
+// A key is only one kind. Full keys made before plans stay version 1 and work as before.
 // Written as "ZAP1-" plus groups of 5 Crockford base32 characters.
 
 const ALPHABET = '0123456789ABCDEFGHJKMNPQRSTVWXYZ'
@@ -18,9 +19,12 @@ function base32(bytes: Uint8Array): string {
   return out
 }
 
-export function payload(branchCode: string, counters: number, paidUntil: string, issuedAt: Date, demo = false, test = false): Uint8Array {
-  if (demo && test) throw new Error('A key is a demo key or a test key, not both.')
-  const flagged = demo || test
+export type Plan = 'dukan' | 'brand' | null
+
+export function payload(branchCode: string, counters: number, paidUntil: string, issuedAt: Date, demo = false, test = false, plan: Plan = null): Uint8Array {
+  if ([demo, test, plan === 'dukan', plan === 'brand'].filter(Boolean).length > 1) throw new Error('A key is one kind only: demo, test, Dukan or Brand.')
+  if (plan === 'dukan' && counters !== 1) throw new Error('A Dukan key is the main PC only (1 counter).')
+  const flagged = demo || test || plan !== null
   const branch = new TextEncoder().encode(branchCode.trim().toUpperCase())
   if (branch.length < 1 || branch.length > 20) throw new Error('Branch code must be 1 to 20 letters.')
   if (!Number.isInteger(counters) || counters < 1 || counters > 50) throw new Error('Counters must be 1 to 50.')
@@ -34,7 +38,7 @@ export function payload(branchCode: string, counters: number, paidUntil: string,
   b[p] = counters
   v.setUint16(p + 1, days)
   v.setUint32(p + 3, Math.floor(issuedAt.getTime() / 60000))
-  if (flagged) b[p + 7] = (demo ? 1 : 0) | (test ? 2 : 0)
+  if (flagged) b[p + 7] = (demo ? 1 : 0) | (test ? 2 : 0) | (plan === 'dukan' ? 4 : 0) | (plan === 'brand' ? 8 : 0)
   return b
 }
 
@@ -43,8 +47,8 @@ export async function importKey(pkcs8Base64: string): Promise<CryptoKey> {
   return await crypto.subtle.importKey('pkcs8', der, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign'])
 }
 
-export async function makeCode(key: CryptoKey, branchCode: string, counters: number, paidUntil: string, issuedAt = new Date(), demo = false, test = false): Promise<string> {
-  const data = payload(branchCode, counters, paidUntil, issuedAt, demo, test)
+export async function makeCode(key: CryptoKey, branchCode: string, counters: number, paidUntil: string, issuedAt = new Date(), demo = false, test = false, plan: Plan = null): Promise<string> {
+  const data = payload(branchCode, counters, paidUntil, issuedAt, demo, test, plan)
   const sig = new Uint8Array(await crypto.subtle.sign({ name: 'ECDSA', hash: 'SHA-256' }, key, data)) // raw r||s, 64 bytes
   const all = new Uint8Array(data.length + sig.length)
   all.set(data); all.set(sig, data.length)

@@ -9,6 +9,8 @@ import { Card, ConfirmButton, Field, PageBar, Sheet, useNotify, TableFoot } from
 // shop's old one (trigger plan_codes_replace). The shop's main PC checks licence_status() every 30 minutes: it picks up
 // the newest key by itself, and locks when its key is revoked. When a key's end date has passed, ZAP POS locks the
 // next day until a new key is entered; from 7 days before, every PC in the shop shows a warning.
+// Plans (ZAP POS 1.9.199): a key is a Dukan plan (the main PC only) or a Brand plan (the main PC and no limit on counters).
+// Keys made before plans have no plan and keep their own number of counters ("Licence").
 const DURATIONS = [1, 3, 6, 12]
 const label = (n) => (n === 12 ? '1 year' : `${n} month${n === 1 ? '' : 's'}`)
 
@@ -27,7 +29,13 @@ export function keyState(k) {
 // the 12-character code is shown as ZAP-XXXX-XXXX-XXXX (setup accepts it with or without the dashes)
 export const fmtCode = (c) => (c && /^[A-Z0-9]{12}$/.test(c) ? `ZAP-${c.slice(0, 4)}-${c.slice(4, 8)}-${c.slice(8)}` : c)
 
+// what kind of key it is (Supabase's key_type: test, demo, dukan, brand or licence) and how many PCs it allows
+export const PLAN_NAMES = { dukan: 'Dukan', brand: 'Brand', demo: 'Demo', test: 'Test', licence: 'Licence' }
+export const kindOf = (k) => k.key_type ?? (k.test ? 'test' : k.demo ? 'demo' : k.plan_kind ?? 'licence')
+export const countersText = (k) => (k.plan_kind === 'brand' ? 'No limit' : k.plan_kind === 'dukan' ? 'Main PC only' : k.counters)
+
 export default function Plans({ onNewKey, onNewDemo }) {
+  const [countersOf, setCountersOf] = useState(null)
   const { leads } = useBiz()
   const notify = useNotify()
   const [keys, setKeys] = useState(null)
@@ -60,7 +68,8 @@ export default function Plans({ onNewKey, onNewDemo }) {
     <>
       <PageBar icon="lock" title="Plans" sub="Licence keys: what each shop paid for, and until when.">
         <button className="btn btn-outline btn-sm" onClick={() => onNewDemo(null)}><Icon name="plus" size={14} /> New demo key</button>
-        <button className="btn btn-primary btn-sm" onClick={() => onNewKey(null)}><Icon name="plus" size={14} /> New licence key</button>
+        <button className="btn btn-primary btn-sm" onClick={() => onNewKey(null, 'dukan')}><Icon name="plus" size={14} /> Dukan plan key</button>
+        <button className="btn btn-primary btn-sm" onClick={() => onNewKey(null, 'brand')}><Icon name="plus" size={14} /> Brand plan key</button>
       </PageBar>
       <div className="adm-stats">
         <Stat icon="check" label="Active keys" value={count('active') + count('expiring')} sub="shops that can bill" />
@@ -75,7 +84,7 @@ export default function Plans({ onNewKey, onNewDemo }) {
           ))}
         </div>
         {!keys ? <p className="adm-hint">Loading…</p> : !shown.length ? (
-          <div className="adm-blank"><Icon name="lock" size={28} /><p>{all.length ? 'No keys here.' : 'No licence keys yet. Press New licence key to make the first one.'}</p></div>
+          <div className="adm-blank"><Icon name="lock" size={28} /><p>{all.length ? 'No keys here.' : 'No licence keys yet. Press Dukan plan key or Brand plan key to make the first one.'}</p></div>
         ) : (
           <div className="adm-table-wrap">
             <table className="adm-table">
@@ -85,13 +94,15 @@ export default function Plans({ onNewKey, onNewDemo }) {
                   const lead = byLead[k.lead_id]
                   return (
                     <tr key={k.id} className={s.id === 'replaced' ? 'adm-row-faded' : ''}>
-                      <td className="lead-cell"><b>{lead?.shop || lead?.name || 'Client'}</b><small>{k.demo ? 'Demo · ' : ''}{k.branch_code}{lead?.name && lead?.shop ? ` · ${lead.name}` : ''}</small>{k.short_code && <small className="adm-short">{fmtCode(k.short_code)}</small>}</td>
-                      <td data-label="Counters" className="num">{k.counters}</td>
+                      <td className="lead-cell"><b>{lead?.shop || lead?.name || 'Client'}</b><small>{kindOf(k) === 'licence' ? '' : `${PLAN_NAMES[kindOf(k)]} · `}{k.branch_code}{lead?.name && lead?.shop ? ` · ${lead.name}` : ''}</small>{k.short_code && <small className="adm-short">{fmtCode(k.short_code)}</small>}</td>
+                      <td data-label="Counters" className="num">{countersText(k)}</td>
                       <td data-label="Valid">{k.starts_on ? `${dateFmt(k.starts_on)} → ` : ''}{dateFmt(k.paid_until)}<small>made {timeAgo(k.created_at)}</small></td>
                       <td data-label="Status"><span className={`adm-key ${s.id}`}>{s.text}</span></td>
                       <td className="adm-td-actions">
                         {s.id !== 'replaced' && s.id !== 'revoked' && <button className="btn btn-quiet btn-sm" onClick={() => copy(fmtCode(k.short_code) ?? k.code)}><Icon name="check" size={14} /> Copy code</button>}
-                        {(s.id === 'expiring' || s.id === 'expired' || s.id === 'active') && <button className="btn btn-outline btn-sm" onClick={() => onNewKey(k.lead_id)}>{k.demo ? 'Make full key' : 'Renew'}</button>}
+                        {(s.id === 'expiring' || s.id === 'expired' || s.id === 'active') && <button className="btn btn-outline btn-sm" onClick={() => onNewKey(k.lead_id, k.demo ? 'dukan' : k.plan_kind ?? null)}>{k.demo ? 'Make full key' : 'Renew'}</button>}
+                        {k.plan_kind === 'dukan' && (s.id === 'active' || s.id === 'expiring') && <button className="btn btn-outline btn-sm" onClick={() => onNewKey(k.lead_id, 'brand', true)}>Upgrade to Brand</button>}
+                        {k.plan_kind === 'brand' && s.id !== 'replaced' && <button className="btn btn-quiet btn-sm" onClick={() => setCountersOf(k)}>Counters</button>}
                         {(s.id === 'active' || s.id === 'expiring') && <ConfirmButton onConfirm={() => revoke(k)} confirmText="Sure? Revoke">Revoke</ConfirmButton>}
                         {s.id === 'revoked' && <button className="btn btn-quiet btn-sm" onClick={() => restore(k)}>Restore</button>}
                       </td>
@@ -104,7 +115,54 @@ export default function Plans({ onNewKey, onNewDemo }) {
           </div>
         )}
       </Card>
+      {countersOf && <CountersSheet keyRow={countersOf} shop={byLead[countersOf.lead_id]} onClose={() => setCountersOf(null)} />}
     </>
+  )
+}
+
+// A Brand shop's counters, as its main PC registered them with ZAP's cloud (ZAP POS 1.9.199). Block one and the main PC
+// refuses it at its next check of the key (every 30 minutes when online); an offline shop keeps the list it last heard.
+function CountersSheet({ keyRow, shop, onClose }) {
+  const notify = useNotify()
+  const [list, setList] = useState(null)
+  const load = () => supabase.rpc('admin_branch_counters', { p_branch_code: keyRow.branch_code }).then(({ data, error }) => {
+    if (error) { notify(error.message, 'error'); setList([]) } else setList(data ?? [])
+  })
+  useEffect(() => { load() }, [])
+  const block = async (c) => {
+    const { error } = await supabase.from('blocked_counters').insert({ branch_code: keyRow.branch_code, counter_id: c.id })
+    if (error) notify(error.message, 'error'); else { notify(`${c.name} blocked. The shop's main PC refuses it at its next check, when online.`); load() }
+  }
+  const unblock = async (c) => {
+    const { error } = await supabase.from('blocked_counters').delete().eq('branch_code', keyRow.branch_code).eq('counter_id', c.id)
+    if (error) notify(error.message, 'error'); else { notify(`${c.name} unblocked. It works again after the main PC's next check.`); load() }
+  }
+  return (
+    <Sheet title={`Counters · ${shop?.shop || shop?.name || keyRow.branch_code}`} onClose={onClose}>
+      <p className="adm-hint">Shop <b>{keyRow.branch_code}</b> on the Brand plan. Each PC appears here when the shop's main PC is next online after it is added.</p>
+      {!list ? <p className="adm-hint">Loading…</p> : !list.length ? (
+        <div className="adm-blank"><Icon name="lock" size={28} /><p>No counters registered yet. They appear once the shop runs ZAP POS 1.9.199 or newer and its main PC is online.</p></div>
+      ) : (
+        <div className="adm-table-wrap">
+          <table className="adm-table">
+            <thead><tr><th>Counter</th><th>PC</th><th>Status</th><th /></tr></thead>
+            <tbody>
+              {list.map((c) => (
+                <tr key={c.id} className={c.active ? '' : 'adm-row-faded'}>
+                  <td className="lead-cell"><b>{c.code} · {c.name}</b><small>{c.appVersion ? `ZAP POS ${c.appVersion} · ` : ''}seen {timeAgo(c.seenAt)}</small></td>
+                  <td data-label="PC">{c.machine || '—'}</td>
+                  <td data-label="Status"><span className={`adm-key ${c.blocked ? 'revoked' : c.active && c.paired ? 'active' : 'replaced'}`}>{c.blocked ? 'Blocked' : !c.active ? 'Removed' : c.paired ? 'Working' : 'Not paired'}</span></td>
+                  <td className="adm-td-actions">
+                    {c.blocked ? <button className="btn btn-quiet btn-sm" onClick={() => unblock(c)}>Unblock</button>
+                      : <ConfirmButton onConfirm={() => block(c)} confirmText="Sure? Block">Block</ConfirmButton>}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </Sheet>
   )
 }
 
@@ -182,15 +240,20 @@ export function DemoKeySheet({ leadId, onClose }) {
   )
 }
 
-// New licence key (also Renew, and Customers → Plan code). The key starts when the shop's current key ends, so paid
-// periods never overlap; its end comes from the duration (or a date you pick).
-export function PlanCodeSheet({ leadId, onClose }) {
+// Dukan plan key / Brand plan key (also Renew, Upgrade to Brand, and Customers → Plan code). The key starts when the
+// shop's current key ends, so paid periods never overlap; its end comes from the duration (or a date you pick).
+// Upgrade to Brand starts today and keeps the Dukan key's end date (the shop already paid until then); the main PC applies
+// it by itself within 30 minutes when online, or the owner types it in Settings → Plan, and counters can be added at once.
+// A key from before plans ("Licence", a number of counters) can still be renewed as it was.
+export function PlanCodeSheet({ leadId, plan: planAsked = null, upgrade = false, onClose }) {
   const { leads, payments } = useBiz()
   const notify = useNotify()
   const clients = useMemo(() => customersOf(leads, payments).map((c) => c.lead).sort((a, b) => (a.shop || a.name).localeCompare(b.shop || b.name)), [leads, payments])
   const [lead, setLead] = useState(leadId ?? '')
   const [keys, setKeys] = useState([])
-  const [f, setF] = useState({ branch_code: '', counters: 1, months: 12, paid_until: '' })
+  const [f, setF] = useState({ branch_code: '', counters: 1, months: upgrade ? 0 : 12, paid_until: '' })
+  const [plan, setPlan] = useState(planAsked ?? 'dukan')
+  const [oldStyle, setOldStyle] = useState(false)   // the shop's last key was made before plans
   const [busy, setBusy] = useState(false)
   const [made, setMade] = useState(null)
   const chosen = leads.find((l) => l.id === lead)
@@ -201,12 +264,17 @@ export function PlanCodeSheet({ leadId, onClose }) {
       const list = (data ?? []).filter((k) => !k.test)   // a test key on the same account is not this shop's paid plan
       setKeys(list)
       const last = list[0]
-      setF((x) => ({ ...x, branch_code: [chosen?.pos_branch_code, last?.branch_code].find((c) => /^[A-Z0-9]{2,6}$/.test(c ?? '')) ?? '', counters: last?.counters ?? 1 }))
+      const now = list.find((k) => k.status === 'active')
+      setF((x) => ({ ...x, branch_code: [chosen?.pos_branch_code, last?.branch_code].find((c) => /^[A-Z0-9]{2,6}$/.test(c ?? '')) ?? '', counters: last?.counters ?? 1,
+                     paid_until: upgrade && now ? now.paid_until : x.paid_until }))
+      const lastOld = !!last && !last.demo && !last.plan_kind
+      setOldStyle(lastOld)
+      if (!planAsked) setPlan(last?.plan_kind ?? (lastOld ? 'licence' : 'dukan'))
     })
   }, [lead])
 
   const current = keys.find((k) => k.status === 'active')
-  const startsOn = current && current.paid_until >= today() ? current.paid_until : today()
+  const startsOn = !upgrade && current && current.paid_until >= today() ? current.paid_until : today()
   const until = f.months ? addMonths(startsOn, f.months) : f.paid_until
 
   const submit = async (e) => {
@@ -215,23 +283,25 @@ export function PlanCodeSheet({ leadId, onClose }) {
     if (!until || until <= startsOn) { notify('The key must end after it starts.', 'error'); return }
     setBusy(true)
     const { data, error } = await supabase.functions.invoke('make-plan-code', {
-      body: { lead_id: lead, branch_code: f.branch_code, counters: Number(f.counters), starts_on: startsOn, paid_until: until },
+      body: { lead_id: lead, branch_code: f.branch_code, counters: plan === 'licence' ? Number(f.counters) : undefined,
+              plan: plan === 'licence' ? undefined : plan, starts_on: startsOn, paid_until: until },
     })
     setBusy(false)
     if (error) { let msg = error.message; try { msg = (await error.context.json()).error ?? msg } catch { /* not JSON */ } notify(msg, 'error'); return }
     setMade(data)
     window.dispatchEvent(new Event('zap:keys-changed'))
-    notify('Licence key made. Their old key is replaced.')
+    notify(upgrade ? 'Brand key made. Their Dukan key is replaced.' : 'Licence key made. Their old key is replaced.')
   }
 
   const copy = async () => { try { await navigator.clipboard.writeText(fmtCode(made.short_code) ?? made.code); notify('Code copied') } catch { notify('Select the key and copy it by hand.', 'error') } }
-  const message = made && `Assalam o Alaikum ${chosen?.name ?? ''}, here is your ZAP POS licence code (${made.counters} counter${made.counters === 1 ? '' : 's'}, valid until ${dateFmt(made.paid_until)}).\n\nOpen ZAP POS setup on the main PC, log in with your ZAP email and password, and type this code:\n\n${fmtCode(made.short_code) ?? made.code}`
+  const planWords = (p, n) => (p === 'brand' ? 'Brand plan, no limit on counters' : p === 'dukan' ? 'Dukan plan, main PC only' : `${n} counter${n === 1 ? '' : 's'}`)
+  const message = made && `Assalam o Alaikum ${chosen?.name ?? ''}, here is your ZAP POS licence code (${planWords(made.plan, made.counters)}, valid until ${dateFmt(made.paid_until)}).\n\nOpen ZAP POS setup on the main PC, log in with your ZAP email and password, and type this code:\n\n${fmtCode(made.short_code) ?? made.code}`
 
   return (
-    <Sheet title={made ? 'Licence key ready' : 'New licence key'} onClose={onClose}>
+    <Sheet title={made ? `${PLAN_NAMES[made.plan ?? 'licence']} key ready` : upgrade ? 'Upgrade to Brand' : plan === 'licence' ? 'Renew licence key' : `${PLAN_NAMES[plan]} plan key`} onClose={onClose}>
       {made ? (
         <div className="adm-form">
-          <p className="adm-hint">For shop <b>{made.branch_code}</b> · {made.counters} counter{made.counters === 1 ? '' : 's'} · valid until <b>{dateFmt(made.paid_until)}</b>. A shop that is already running gets the change by itself within 30 minutes when online; a new PC types this code at setup.</p>
+          <p className="adm-hint">For shop <b>{made.branch_code}</b> · {planWords(made.plan, made.counters)} · valid until <b>{dateFmt(made.paid_until)}</b>. A shop that is already running gets the change by itself within 30 minutes when online; a new PC types this code at setup.</p>
           <input className="adm-plancode adm-plancode-short" readOnly value={fmtCode(made.short_code) ?? made.code} onFocus={(e) => e.target.select()} />
           <div className="adm-form-actions">
             <button type="button" className="btn btn-quiet btn-sm" onClick={onClose}>Done</button>
@@ -251,9 +321,18 @@ export function PlanCodeSheet({ leadId, onClose }) {
             <Field label="Shop code" hint="2 to 6 letters or digits, as shown in their ZAP POS: Settings → Plan → Shop code.">
               <input type="text" required minLength={2} maxLength={6} pattern="[A-Z0-9]{2,6}" value={f.branch_code} onChange={(e) => setF({ ...f, branch_code: e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, '') })} placeholder="BALOCH" />
             </Field>
-            <Field label="Counters allowed" hint="Every PC that bills, the main PC too.">
-              <input type="number" required min={1} max={50} step={1} value={f.counters} onChange={(e) => setF({ ...f, counters: e.target.value })} />
+            <Field label="Plan" wide hint={plan === 'brand' ? 'The main PC and no limit on counters. You can block a counter in Plans → Counters.' : plan === 'dukan' ? 'The main PC only, no counters. Upgrade to Brand later from the Plans list.' : 'A key from before plans: its own number of counters.'}>
+              <div className="adm-chips">
+                {['dukan', 'brand', ...(oldStyle ? ['licence'] : [])].map((p) => (
+                  <button type="button" key={p} disabled={upgrade} className={`adm-chip ${plan === p ? 'on' : ''}`} onClick={() => setPlan(p)}>{p === 'licence' ? 'Licence (old)' : PLAN_NAMES[p]}</button>
+                ))}
+              </div>
             </Field>
+            {plan === 'licence' && (
+              <Field label="Counters allowed" hint="Every PC that bills, the main PC too.">
+                <input type="number" required min={1} max={50} step={1} value={f.counters} onChange={(e) => setF({ ...f, counters: e.target.value })} />
+              </Field>
+            )}
             <Field label="Duration" wide>
               <div className="adm-chips">
                 {DURATIONS.map((n) => <button type="button" key={n} className={`adm-chip ${f.months === n ? 'on' : ''}`} onClick={() => setF({ ...f, months: n })}>{label(n)}</button>)}
@@ -262,7 +341,7 @@ export function PlanCodeSheet({ leadId, onClose }) {
               {!f.months && <input type="date" required min={startsOn} value={f.paid_until} onChange={(e) => setF({ ...f, paid_until: e.target.value })} />}
             </Field>
           </div>
-          <p className="adm-keyline">Starts <b>{dateFmt(startsOn)}</b>{current && current.paid_until >= today() ? ' (when the current key ends)' : ''} → expires <b>{dateFmt(until)}</b>. ZAP POS locks the day after.</p>
+          <p className="adm-keyline">Starts <b>{dateFmt(startsOn)}</b>{upgrade ? ' (today: counters can be added once the main PC has it)' : current && current.paid_until >= today() ? ' (when the current key ends)' : ''} → expires <b>{dateFmt(until)}</b>. ZAP POS locks the day after.</p>
           <div className="adm-form-actions">
             <button type="button" className="btn btn-quiet btn-sm" onClick={onClose}>Cancel</button>
             <button className="btn btn-primary btn-sm" disabled={busy}>{busy ? 'Making…' : 'Make key'}</button>
@@ -272,7 +351,7 @@ export function PlanCodeSheet({ leadId, onClose }) {
       {keys.length > 0 && !made && (
         <div className="adm-plancode-history">
           <h3>Keys made for this client</h3>
-          <ul>{keys.map((k) => <li key={k.id}><b>{k.branch_code}</b>{k.demo ? ' · demo' : ''} · {k.counters} counter{k.counters === 1 ? '' : 's'} · until {dateFmt(k.paid_until)} <span className={`adm-key ${keyState(k).id}`}>{keyState(k).text}</span></li>)}</ul>
+          <ul>{keys.map((k) => <li key={k.id}><b>{k.branch_code}</b> · {PLAN_NAMES[kindOf(k)]} · {k.plan_kind ? countersText(k) : `${k.counters} counter${k.counters === 1 ? '' : 's'}`} · until {dateFmt(k.paid_until)} <span className={`adm-key ${keyState(k).id}`}>{keyState(k).text}</span></li>)}</ul>
         </div>
       )}
     </Sheet>
