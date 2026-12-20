@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-19: Plans → Dukan plan key and Brand plan key (ZAP POS 1.9.199)
+- Owner request: in Admin → Plans, **New licence key** is replaced by two buttons, **Dukan plan key** and **Brand plan key**, beside New demo key. No other new buttons; Test keys is unchanged.
+  - **Dukan:** the main PC only, no counters (counters = 1).
+  - **Brand:** the main PC and no limit on counters (the key carries 50; ZAP POS 1.9.199 reads the Brand flag as no limit).
+- The list shows each key's kind (Dukan, Brand, Demo, or nothing for a key made before plans) and "Main PC only" or "No limit" in Counters.
+- **Upgrade to Brand** on an active Dukan row: a Brand key for the same client and shop code, starting today and keeping the Dukan key's end date (changeable). It replaces the Dukan key (plan_codes_replace), so the shop's main PC applies it by itself at its next check when online, or the owner types it in Settings → Plan offline. Counters can be added at once, with no reinstall and nothing lost. Renew keeps the key's plan; a key made before plans can still be renewed as "Licence (old)" with its own counters.
+- **Counters** on a Brand row: the shop's PCs as its main PC registered them, with **Block** and **Unblock**. The main PC refuses a blocked counter after its next check (every 30 minutes when online); an offline shop keeps the list it last heard and keeps working.
+- `make-plan-code`: new `plan: 'dukan' | 'brand'` (never with demo or test); records `plan_kind` and answers `plan`. `plancode.ts`: flags 4 (Dukan) and 8 (Brand), one kind per key, matching ZAP POS's `PlanCode`.
+- Schema §30 (safe to re-run): `plan_codes.plan_kind`, generated `plan_codes.key_type` (test, demo, dukan, brand or licence), trigger `plan_codes_plan_guard`, table `blocked_counters` (admins only), `admin_branch_counters(branch_code)`, and `licence_status` now also answers `blockedCounters`.
+- Files: `admin/PlanCodes.jsx`, `admin/AdminApp.jsx`, `supabase/functions/make-plan-code/{index,plancode}.ts`, `supabase/schema.sql`.
+
 ## 2026-12-19: Phone-friendly search titles for three guide pages
 - Owner request (mobile click rate): Search Console, last 28 days to 17 Dec, shows phones 12 clicks from 1,667 showings (0.72%) against desktop 29 from 1,036 (2.8%). Most phone showings are hidden searches or name searches for other products ("posloyverse", "zap"); the titles below are the pages where a visible phone search could match better.
 - `/fbr-invoice-verification`: title leads with the exact phone search "FBR POS invoice verification" (39 phone showings, position 7.8): "FBR POS Invoice Verification Online: QR, App or SMS 9966"; description shortened to the steps.

@@ -1450,3 +1450,82 @@ end $$;
 revoke all on function public.plan_codes_test_guard() from public, anon, authenticated;
 drop trigger if exists plan_codes_test_guard on public.plan_codes;
 create trigger plan_codes_test_guard before insert on public.plan_codes for each row execute function public.plan_codes_test_guard();
+
+-- ============================================================
+-- 30) Dukan and Brand plans (ZAP POS 1.9.199, owner request 19 Dec 2026): Admin → Plans → Dukan plan key / Brand plan key
+--     Dukan: the main PC only, no counters (counters = 1). Brand: the main PC and no limit on counters (the key carries 50,
+--     ZAP POS reads the Brand flag as no limit). The plan is a signed flag in the key (version 2 plan code: 4 = Dukan,
+--     8 = Brand), so it works offline like every key. Keys made before plans have plan_kind null and stay a plain licence.
+--     key_type tells every key apart: test, demo, dukan, brand or licence (an older key). A key is only one kind.
+--     Upgrade Dukan → Brand: a Brand key for the same shop code replaces the Dukan key (plan_codes_replace); the shop's
+--     main PC applies it by itself at its next check (licence_status → newest) or the owner types it offline.
+--     Brand → Dukan works the same way; ZAP POS refuses it until the shop's extra counters are unpaired.
+--     Blocking a counter: ZAP POS registers every counter with the cloud (zap_cloud.records, kind 'counter', ZAP POS
+--     migration 0062). ZAP blocks one in Plans (public.blocked_counters); licence_status sends the list to the main PC,
+--     which refuses that counter until it is unblocked. An offline shop keeps the list it last heard.
+-- ============================================================
+alter table public.plan_codes add column if not exists plan_kind text check (plan_kind in ('dukan', 'brand'));
+alter table public.plan_codes add column if not exists key_type text generated always as (
+  case when test then 'test' when demo then 'demo' when plan_kind is not null then plan_kind else 'licence' end) stored;
+
+create or replace function public.plan_codes_plan_guard() returns trigger language plpgsql security definer set search_path = '' as $$
+begin
+  if new.plan_kind is not null and (new.demo or new.test) then
+    raise exception 'A Dukan or Brand key is a full licence, not a demo or test key.';
+  end if;
+  if new.plan_kind = 'dukan' and new.counters <> 1 then raise exception 'A Dukan key is the main PC only (1 counter).'; end if;
+  return new;
+end $$;
+revoke all on function public.plan_codes_plan_guard() from public, anon, authenticated;
+drop trigger if exists plan_codes_plan_guard on public.plan_codes;
+create trigger plan_codes_plan_guard before insert on public.plan_codes for each row execute function public.plan_codes_plan_guard();
+
+-- the counters ZAP has blocked, by the shop's code (the same code the licence key carries)
+create table if not exists public.blocked_counters (
+  branch_code text not null,
+  counter_id  uuid not null,
+  blocked_at  timestamptz not null default now(),
+  blocked_by  uuid default auth.uid(),
+  primary key (branch_code, counter_id)
+);
+alter table public.blocked_counters enable row level security;
+drop policy if exists blocked_counters_admin on public.blocked_counters;
+create policy blocked_counters_admin on public.blocked_counters for all to authenticated using (public.is_admin()) with check (public.is_admin());
+
+-- Plans → a Brand (or any) key → Counters: what the shop's main PC has registered, with ZAP's block on each
+create or replace function public.admin_branch_counters(p_branch_code text)
+returns jsonb language plpgsql stable security definer set search_path = '' as $$
+begin
+  if not public.is_admin() then raise exception 'Only ZAP admins can see a shop''s counters.'; end if;
+  return coalesce((
+    select jsonb_agg(jsonb_build_object(
+             'id', r.entity_id, 'code', r.payload->>'code', 'name', r.payload->>'name', 'machine', r.payload->>'machine',
+             'active', coalesce((r.payload->>'active')::boolean, true), 'paired', coalesce((r.payload->>'paired')::boolean, false),
+             'appVersion', r.payload->>'appVersion', 'seenAt', r.received_at,
+             'blocked', exists (select 1 from public.blocked_counters x
+                                where x.branch_code = upper(trim(p_branch_code)) and x.counter_id::text = r.entity_id))
+           order by r.payload->>'code')
+      from zap_cloud.records r join zap_cloud.branches b on b.id = r.branch_id
+     where upper(b.code) = upper(trim(p_branch_code)) and r.kind = 'counter'), '[]'::jsonb);
+end $$;
+revoke all on function public.admin_branch_counters(text) from public, anon;
+grant execute on function public.admin_branch_counters(text) to authenticated;
+
+-- the main PC's check of its key now also hears which of its counters ZAP has blocked (an older ZAP POS ignores the list)
+create or replace function public.licence_status(p_branch text, p_code text)
+returns jsonb language sql stable security definer set search_path = public as $$
+  with mine as (
+    select * from public.plan_codes
+    where branch_code = upper(trim(p_branch)) and replace(upper(code), '-', '') = replace(upper(trim(p_code)), '-', '')
+  ), newest as (
+    select code from public.plan_codes
+    where branch_code = upper(trim(p_branch)) and status = 'active'
+    order by created_at desc limit 1
+  )
+  select case when not exists (select 1 from mine) then jsonb_build_object('status', 'unknown')
+              else jsonb_build_object('status', (select status from mine limit 1), 'newest', (select code from newest),
+                                      'blockedCounters', coalesce((select jsonb_agg(counter_id) from public.blocked_counters
+                                                                   where branch_code = upper(trim(p_branch))), '[]'::jsonb)) end
+$$;
+revoke all on function public.licence_status(text, text) from public;
+grant execute on function public.licence_status(text, text) to anon, authenticated;

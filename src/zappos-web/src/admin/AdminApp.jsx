@@ -294,7 +294,7 @@ function Panel({ session }) {
                 <Payments tab={current} go={go} onPay={pay} onEditPayment={(p) => setSheet({ type: 'payment', value: p })} onOpenLead={openLead} onPlanCode={(id) => setSheet({ type: 'plancode', value: id })} />
               )}
               {current === 'analytics' && <Analytics />}
-              {current === 'plans' && <Plans onNewKey={(id) => setSheet({ type: 'plancode', value: id })} onNewDemo={(id) => setSheet({ type: 'demokey', value: id })} />}
+              {current === 'plans' && <Plans onNewKey={(id, plan, upgrade) => setSheet({ type: 'plancode', value: id, plan, upgrade })} onNewDemo={(id) => setSheet({ type: 'demokey', value: id })} />}
               {current === 'testkeys' && <TestKeys onNew={() => setSheet({ type: 'testkey' })} />}
               {current === 'releases' && <Releases />}
               {current === 'bills' && <Bills />}
@@ -310,7 +310,7 @@ function Panel({ session }) {
           </div>
 
           {sheet?.type === 'lead' && <LeadSheet lead={sheet.value} plans={plans.map((p) => p.name)} onClose={() => setSheet(null)} />}
-          {sheet?.type === 'plancode' && <PlanCodeSheet leadId={sheet.value} onClose={() => setSheet(null)} />}
+          {sheet?.type === 'plancode' && <PlanCodeSheet leadId={sheet.value} plan={sheet.plan ?? null} upgrade={sheet.upgrade === true} onClose={() => setSheet(null)} />}
           {sheet?.type === 'demokey' && <DemoKeySheet leadId={sheet.value} onClose={() => setSheet(null)} />}
           {sheet?.type === 'testkey' && <TestKeySheet onClose={() => setSheet(null)} />}
           {sheet?.type === 'payment' && <PaymentSheet payment={sheet.value} plans={plans} onClose={() => setSheet(null)} onAddLead={addLead} />}
