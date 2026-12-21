@@ -1529,3 +1529,49 @@ returns jsonb language sql stable security definer set search_path = public as $
 $$;
 revoke all on function public.licence_status(text, text) from public;
 grant execute on function public.licence_status(text, text) to anon, authenticated;
+
+-- ============================================================
+-- 31) The owner app is part of the Brand plan (owner request 21 Dec 2026)
+--     The phone app (and the same owner console on a computer) shows a shop's figures only when the shop has an active
+--     Brand key or ZAP's own test key. A Dukan shop and a demo shop see a "comes with the Brand plan" screen instead; their
+--     plan, invoices and payments stay on the account page. Keys made before plans ('licence') keep the app.
+--     The rule is in owner_app_allowed(); the account page asks my_app_access() to pick the screen, and every owner-app
+--     function (my_branches … my_commands) checks it too, so the data stays closed even if someone calls it directly.
+--     NOTE: the owner-app functions come from the desktop repo's cloud/*.sql. After running one of those files again,
+--     run this section again: the block at the end adds the check back to any function that lost it.
+-- ============================================================
+create or replace function public.owner_app_allowed(p_lead uuid)
+returns boolean language sql stable security definer set search_path = '' as $$
+  select exists (select 1 from public.plan_codes p
+                  where p.lead_id = p_lead and p.status = 'active' and p.key_type in ('brand', 'test', 'licence'))
+$$;
+revoke all on function public.owner_app_allowed(uuid) from public, anon, authenticated;   -- used only inside the functions below
+
+-- for the account page: may this login use the owner app, and which kind of key does the shop have now
+create or replace function public.my_app_access()
+returns jsonb language sql stable security definer set search_path = '' as $$
+  select jsonb_build_object(
+    'allowed', coalesce(bool_or(public.owner_app_allowed(l.id)), false),
+    'plan', (select p.key_type from public.plan_codes p join public.leads x on x.id = p.lead_id
+              where x.user_id = auth.uid() and p.status = 'active' order by p.created_at desc limit 1))
+  from public.leads l where auth.uid() is not null and l.user_id = auth.uid()
+$$;
+revoke all on function public.my_app_access() from public, anon;
+grant execute on function public.my_app_access() to authenticated;
+
+-- each owner-app function finds its owner with "l.user_id = auth.uid()"; add the plan check right there (safe to re-run)
+do $$
+declare f text; def text;
+begin
+  foreach f in array array['my_branches', 'my_transfers', 'my_sales', 'my_shifts', 'my_support', 'my_products', 'my_parties',
+                           'my_ledger', 'my_purchases', 'my_categories', 'my_branch_categories', 'my_command', 'my_commands'] loop
+    for def in select pg_get_functiondef(p.oid) from pg_proc p join pg_namespace n on n.oid = p.pronamespace
+                where n.nspname = 'public' and p.proname = f loop
+      if position('owner_app_allowed' in def) > 0 then continue; end if;
+      if position('l.user_id = auth.uid()' in def) = 0 then
+        raise exception '% no longer finds its owner with l.user_id = auth.uid(); add the owner_app_allowed check to it by hand', f;
+      end if;
+      execute replace(def, 'l.user_id = auth.uid()', 'l.user_id = auth.uid() and public.owner_app_allowed(l.id)');
+    end loop;
+  end loop;
+end $$;
