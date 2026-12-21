@@ -1,7 +1,8 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Icon, { Logo } from '../components/Icons.jsx'
 import { ThemeToggle } from '../components/Sections.jsx'
 import { dateFmt, rs, supabase, timeAgo } from '../admin/biz.js'
+import BarcodeScan from './BarcodeScan.jsx'
 import InstallHint from './InstallHint.jsx'
 import { addDays, clock, displayName, fill, greet, helloName, isOnline, pkDay, qty } from './ownerData.js'
 
@@ -126,6 +127,8 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
   const [closeForm, setCloseForm] = useState(null)  // { shift, cash } while the Close shift sheet is up
   const [editForm, setEditForm] = useState(null)  // { x (the product row), branchId, price, change, reason, note } while the Edit product sheet is up
   const [prodForm, setProdForm] = useState(null)  // { branchId, name, category, price, cost, barcode, stock } while the Add product sheet is up
+  const [scanning, setScanning] = useState(false)  // the camera is open to read the product's barcode
+  const barcodeBox = useRef(null)
   const [catForm, setCatForm] = useState(null)    // { branchId, name, parent, forProduct, sub } while the New category / sub-category sheet is up
   const [newCats, setNewCats] = useState([])      // categories added from this phone, shown until the main PC's next sync lists them
   const [cmd, setCmd] = useState(null)              // the command just sent: { id, status, result, error }
@@ -231,7 +234,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
     const free = counterList.find((c) => !c.open && (!pick || c.branchId === pick)) ?? counterList[0]
     setOpenForm({ branchId: free?.branchId ?? branches[0]?.id, code: free?.code ?? '', cash: '' })
   }
-  const startProduct = () => { setCmd(null); setProdForm({ branchId: pick ?? branches[0]?.id, name: '', category: '', price: '', cost: '', barcode: '', stock: '', description: '', photo: null }) }
+  const startProduct = () => { setCmd(null); setScanning(false); setProdForm({ branchId: pick ?? branches[0]?.id, name: '', category: '', price: '', cost: '', barcode: '', stock: '', description: '', photo: null }) }
   const startCategory = (forProduct, sub = false) => { setCmd(null); setCatForm({ branchId: (forProduct ? prodForm?.branchId : pick) ?? branches[0]?.id, name: '', parent: '', forProduct, sub }) }
   const buyCount = products?.data?.total ? Number(products.data.low ?? 0) + Number(products.data.out ?? 0) : outN + lowN
   const startEdit = (x) => { setCmd(null); setEditForm({ x, branchId: branches.find((b) => b.name === x.branch)?.id ?? branches[0]?.id, price: String(x.price ?? ''), change: '', reason: 'adjust', note: '', description: x.description ?? '' }) }
@@ -804,7 +807,14 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
                 </span></label>
               <label><span>{a.productPrice}</span><input required inputMode="decimal" value={prodForm.price} onChange={(e) => setProdForm({ ...prodForm, price: e.target.value.replace(/[^0-9.]/g, '') })} placeholder="0" /></label>
               <label><span>{a.productCost}</span><input inputMode="decimal" value={prodForm.cost} onChange={(e) => setProdForm({ ...prodForm, cost: e.target.value.replace(/[^0-9.]/g, '') })} /></label>
-              <label><span>{a.productBarcode}</span><input value={prodForm.barcode} onChange={(e) => setProdForm({ ...prodForm, barcode: e.target.value })} maxLength={40} /></label>
+              <label><span>{a.productBarcode}</span>
+                <span className="pa-inline">
+                  <input ref={barcodeBox} value={prodForm.barcode} onChange={(e) => setProdForm({ ...prodForm, barcode: e.target.value })} maxLength={40} />
+                  <button type="button" className="pa-scan-btn" onClick={() => setScanning(true)}><Icon name="scan" size={20} />{a.scanButton}</button>
+                </span></label>
+              {scanning && <BarcodeScan a={a}
+                onCode={(code) => { setScanning(false); setProdForm((f) => ({ ...f, barcode: code })) }}
+                onClose={(type) => { setScanning(false); if (type) barcodeBox.current?.focus() }} />}
               <label><span>{a.productStock}</span><input inputMode="decimal" value={prodForm.stock} onChange={(e) => setProdForm({ ...prodForm, stock: e.target.value.replace(/[^0-9.]/g, '') })} placeholder="0" /></label>
               <label><span>{a.productDescription}</span><textarea rows={3} maxLength={500} value={prodForm.description} onChange={(e) => setProdForm({ ...prodForm, description: e.target.value })} placeholder={a.descriptionHint} /></label>
               <PhotoPick label={prodForm.photo ? a.photoChange : a.photoAdd} busyText={a.photoWorking} value={prodForm.photo} onPick={(photo) => setProdForm((f) => ({ ...f, photo }))} />

@@ -1120,6 +1120,22 @@ td .adm-kind + .adm-bill { margin-left: 6px; }
 .pa-inline { display: flex; gap: 10px; align-items: center; }
 .pa-inline select { flex: 1; min-width: 0; }
 .pa-link { flex: none; min-height: 48px; padding: 0 6px; border: 0; background: none; color: var(--brand-600); font: 700 15px var(--font); cursor: pointer; }
+.pa-inline input { flex: 1; min-width: 0; }
+.pa-scan-btn { flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 48px; padding: 0 14px; border-radius: 13px; border: 1px solid var(--line); background: var(--tint); color: var(--brand-600); font: 700 15px var(--font); cursor: pointer; }
+/* Barcode scanner (account/BarcodeScan.jsx): the camera fills the screen, dark in both themes like any camera view,
+   with a box in the middle (the part that is read), a title on top and the hint and Cancel at the bottom. */
+.pa-scan-screen { position: fixed; inset: 0; z-index: 80; display: flex; flex-direction: column; justify-content: space-between; background: var(--solid); color: #fff; overflow: hidden; animation: phFade .3s ease both; }
+.pa-scan-screen video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .3s ease; }
+.pa-scan-screen video.on { opacity: 1; }
+.pa-scan-top { position: relative; z-index: 1; display: flex; align-items: center; gap: 12px; padding: calc(14px + env(safe-area-inset-top)) 18px 14px; background: linear-gradient(rgba(0, 0, 0, .55), transparent); }
+.pa-scan-top h2 { flex: 1; margin: 0; font-size: 20px; letter-spacing: -.02em; color: #fff; }
+.pa-scan-close { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .16); color: #fff; cursor: pointer; }
+.pa-scan-box { position: absolute; left: 50%; top: 50%; width: min(80vw, 420px); height: min(50vw, 260px); transform: translate(-50%, -50%); border: 3px solid #fff; border-radius: 18px; box-shadow: 0 0 0 100vmax rgba(0, 0, 0, .45); }
+.pa-scan-box span { position: absolute; left: 8%; right: 8%; top: 50%; height: 2px; border-radius: 2px; background: var(--brand-400); box-shadow: 0 0 12px var(--brand-400); animation: paScanLine 2.2s ease-in-out infinite alternate; }
+@keyframes paScanLine { from { transform: translateY(-80px); } to { transform: translateY(80px); } }
+.pa-scan-foot { position: relative; z-index: 1; display: grid; gap: 12px; padding: 18px 22px calc(18px + env(safe-area-inset-bottom)); background: linear-gradient(transparent, rgba(0, 0, 0, .65) 30%); }
+.pa-scan-foot p { margin: 0; text-align: center; font-size: 15px; line-height: 1.5; color: #fff; }
+@media (prefers-reduced-motion: reduce) { .pa-scan-screen { animation: none; } .pa-scan-box span { animation: none; } }
 .pa-mini { margin-top: 4px; padding: 5px 11px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--brand-600); font: 700 12px var(--font); cursor: pointer; }
 .pa-cmd { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; padding: 14px; border-radius: 14px; background: var(--bg-soft); color: var(--text); font-size: 14.5px; line-height: 1.45; }
 .pa-cmd.done { background: #eafaf0; color: #15803d; } .pa-cmd.refused, .pa-cmd.error { background: #fdecec; color: #b91c1c; } .pa-cmd.expired, .pa-cmd.slow { background: #fff7e6; color: #92400e; }

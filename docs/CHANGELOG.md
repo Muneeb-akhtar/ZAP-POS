@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-21: Scan a barcode with the phone camera (owner app, Add product)
+- Owner request (screenshot of the Add product form on his Android phone): fill the Barcode box by pointing the phone's camera at the product instead of typing the number.
+- **Button:** a **Scan** button sits beside the Barcode (optional) box. Tapping it opens the camera full screen with a box in the middle; the number fills in by itself and the camera turns off. Typing still works as before.
+- **Camera permission** is asked only when Scan is tapped. If the camera is blocked, missing, busy in another app or fails, the screen says so in plain words and "Type the number instead" puts the cursor in the Barcode box.
+- **Reader:** the browser's own `BarcodeDetector` where it reads all five formats (Chrome on Android); otherwise `@zxing/library` (new dependency, MIT), loaded only then as its own file (~100 KB gzipped), so iPhone Safari and the installed iPhone app work too. Formats: EAN-13, EAN-8, UPC-A, UPC-E, Code 128. A number is used only after it is read twice, so a half-seen code can't fill the box. ZXing reads the middle band of the picture, taking turns between a wide and a narrow band.
+- **Headers:** `Permissions-Policy` was `camera=()` for the whole site, which blocks the camera. It is now `camera=(self)` for `/account/` only; every other address keeps `camera=()` (`vercel.json`). The CSP is unchanged (the reader is a file from our own `/assets`).
+- Tested in headless Chrome with a fake camera: EAN-13, EAN-8, UPC-A and Code 128 pictures fill the box in under 1.5 s; the native path with a stand-in detector; blocked and missing camera messages; Escape and Cancel close only the scanner and the camera stops. Not tested on a real phone here.
+- Files: `src/account/BarcodeScan.jsx` (new), `src/account/PhoneConsole.jsx` (Scan button in the Add product sheet), `src/content/landing-content.json` (`account.owner.app.scan*`), `src/admin/admin.css` (`.pa-inline input`, `.pa-scan-btn`, "Barcode scanner" rules in the owner app block), `vercel.json`, `package.json`.
+
 ## 2026-12-21: The owner app is part of the Brand plan
 - Owner request: only shops on a Brand key get the phone app; a Dukan key and a demo key get no phone access; ZAP's test key gets everything.
 - Before this, any shop whose main PC synced could use the app: a Dukan shop fully, a demo shop never synced so it saw "Connect your first branch".
