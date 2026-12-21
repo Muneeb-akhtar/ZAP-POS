@@ -13,6 +13,13 @@ import '@fontsource/jetbrains-mono/latin-700.css'
 import '../styles.css'
 import '../admin/admin.css'
 
+// The phone's status bar and navigation bar take the colour of the app's background, so there is no solid blue strip
+// at the top and bottom. Follows the light/dark switch (data-theme on <html>).
+const bar = document.querySelector('meta[name="theme-color"]')
+const syncBar = () => bar?.setAttribute('content', getComputedStyle(document.documentElement).getPropertyValue('--bg').trim() || '#fbfcfe')
+syncBar()
+new MutationObserver(syncBar).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] })
+
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <AccountApp />

@@ -8,6 +8,11 @@ export const addDays = (day, n) => { const d = new Date(`${day}T12:00:00Z`); d.s
 export const shortL = (n) => (n >= 1e5 ? `Rs ${(n / 1e5).toFixed(n >= 1e6 ? 0 : 1)}L` : rs(n))   // lakh, as shops say it
 export const isOnline = (b) => b.lastSeen && Date.now() - new Date(b.lastSeen).getTime() < ONLINE_MS
 export const qty = (n) => Number(n).toLocaleString('en-PK', { maximumFractionDigits: 3 })
+// The name to show for the owner: their own name, but never an email address (ZAP accounts made at setup often carry the
+// email in the name field, and a long email in big type pushed the phone layout off the screen); then the shop's name.
+export const displayName = (acc) => (acc.name && !acc.name.includes('@') ? acc.name.trim() : '') || acc.shop || ''
+// For "Good morning, …": the person's first name, or the whole shop name ("Al Madina Store", not "Al").
+export const helloName = (acc) => (acc.name && !acc.name.includes('@') ? acc.name.trim().split(' ')[0] : '') || acc.shop || ''
 export const greet = (o) => { const h = Number(new Date().toLocaleString('en-GB', { hour: 'numeric', hour12: false, timeZone: 'Asia/Karachi' })); return h < 12 ? o.morning : h < 17 ? o.afternoon : o.evening }
 export const clock = (ms) => new Date(ms).toLocaleTimeString('en-GB', { hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Karachi' }).replace(' ', ' ')
 export const OWNER_CACHE = 'zap-owner-cache'   // last figures loaded on this phone (OwnerConsole), removed on sign-out (AccountApp)

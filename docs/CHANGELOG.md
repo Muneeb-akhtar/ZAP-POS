@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-21: Owner phone app fits every screen, no blue bars, cleaner look
+- Owner request (screenshots from his Android phone): the installed app had solid blue strips over the phone's status bar and navigation bar, Home's right-hand tiles and the greeting ran off the right edge, and Me showed a big empty gap.
+- **Cause:** the owner's name is saved as his email, and the greeting showed it in 30px type. Grid columns were `1fr`, which can't shrink below their content, so that one long line widened every grid on the screen; on Me the profile block was centred in that too-wide column, off screen (the gap).
+- **Fixes:** every phone grid column is `minmax(0, 1fr)`; long names, emails and amounts wrap or shrink (`clamp()`) instead of pushing the screen wider; the name is never an email: `displayName()` / `helloName()` (`ownerData.js`) use the person's name or else the shop's name, also in the wide console's greeting and user badge.
+- **Bars:** `theme-color` is the app background (`#fbfcfe`) in `account/index.html` and `public/account/manifest.webmanifest`, and `src/account/main.jsx` keeps the meta equal to `--bg` when light/dark is switched, so Android colours its bars like the page. An installed app picks up the manifest change when Chrome next updates it.
+- **Tablets:** the phone app is now used on phones and tablets (`isPhone()`), not only below 700px; content is a centred column of at most 720px, Home shows 3 tiles a row from 560px, the bottom bar is at most 560px wide.
+- **Look:** soft card shadows in light mode, Me opens with a profile card (avatar beside name, email and plan), list separators drawn with a line (the old inset shadow also drew a stray line down the left edge), a light press on tap (off with reduced motion), tab labels never overflow.
+- Files: `src/account/{PhoneConsole,OwnerConsole}.jsx`, `src/account/ownerData.js`, `src/account/main.jsx`, `account/index.html`, `public/account/manifest.webmanifest`, `src/admin/admin.css` ("Owner app on a phone" block).
+
 ## 2026-12-19: Plans → Dukan plan key and Brand plan key (ZAP POS 1.9.199)
 - Owner request: in Admin → Plans, **New licence key** is replaced by two buttons, **Dukan plan key** and **Brand plan key**, beside New demo key. No other new buttons; Test keys is unchanged.
   - **Dukan:** the main PC only, no counters (counters = 1).

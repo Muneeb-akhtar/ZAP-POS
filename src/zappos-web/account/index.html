@@ -8,7 +8,8 @@
     <!-- Installable on the phone's home screen (Android: Install button; iPhone: Share → Add to Home Screen).
          The manifest link is added by src/account/main.jsx on phones only, so Windows/Mac browsers never offer to install it. -->
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <meta name="theme-color" content="#0B84F0" />
+    <!-- The phone's top and bottom bars take the app's own background (src/account/main.jsx keeps it in step with light/dark), not a blue strip. -->
+    <meta name="theme-color" content="#fbfcfe" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="ZAP POS" />

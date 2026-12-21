@@ -3,7 +3,7 @@ import Icon, { Logo } from '../components/Icons.jsx'
 import { ThemeToggle } from '../components/Sections.jsx'
 import { dateFmt, rs, supabase, timeAgo } from '../admin/biz.js'
 import InstallHint from './InstallHint.jsx'
-import { addDays, clock, fill, greet, isOnline, pkDay, qty } from './ownerData.js'
+import { addDays, clock, displayName, fill, greet, helloName, isOnline, pkDay, qty } from './ownerData.js'
 
 // The owner app on a phone (and when installed on the home screen). Card layout with five tabs at the bottom:
 // Home (the day at a glance), Branches, Sales (every bill, by dates), Stock, Me (shifts, transfers, support, plan, log out).
@@ -511,14 +511,17 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
   } else if (tab === 'me') {
     const lic = licence?.data
     const copy = async () => { try { await navigator.clipboard.writeText(lic.code); setCopied(true); setTimeout(() => setCopied(false), 1800) } catch { /* no clipboard: the key is on screen */ } }
+    const me = displayName(acc)
     const del = `${links.whatsapp}${links.whatsapp.includes('?') ? '&' : '?'}text=${encodeURIComponent(fill(a.deleteText, { email: acc.email }))}`
     body = (
       <>
         <div className="pa-me">
-          <span className="pa-avatar">{(acc.name ?? acc.email ?? '?')[0].toUpperCase()}</span>
-          <b>{acc.name || acc.shop}</b>
-          <small>{acc.email}</small>
-          <span className={`pa-chip ${acc.active ? 'ok' : 'out'}`}>{acc.plan ? `${acc.plan} · ${acc.paid_until ? fill(acc.active ? a.until : a.ended, { date: dateFmt(acc.paid_until) }) : ''}` : a.noPlan}</span>
+          <span className="pa-avatar">{(me || acc.email || '?')[0].toUpperCase()}</span>
+          <span className="pa-me-text">
+            <b>{me || acc.email}</b>
+            {me && <small>{acc.email}</small>}
+            <span className={`pa-chip ${acc.active ? 'ok' : 'out'}`}>{acc.plan ? `${acc.plan} · ${acc.paid_until ? fill(acc.active ? a.until : a.ended, { date: dateFmt(acc.paid_until) }) : ''}` : a.noPlan}</span>
+          </span>
         </div>
         <h3 className="pa-group-h">{a.shop}</h3>
         <div className="pa-card pa-menu">
@@ -551,16 +554,16 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
     const bs = scope
     const todaySales = sum(bs, today, 'sales'), todayBills = sum(bs, today, 'bills')
     const shownSales = salesAll ? allTime?.data : { total: todaySales, count: todayBills }
-    const first = (acc.name ?? '').split(' ')[0]
+    const first = helloName(acc)
     body = (
       <>
-        <h2 className="pa-hello">{greet(o)}<span>{first || acc.shop}</span></h2>
+        <h2 className="pa-hello">{greet(o)}{first && <span>{first}</span>}</h2>
         <div className="pa-actions">
           <button className="pa-action green" onClick={() => go('shifts')}><Icon name="drawer" size={19} /> {a.cashDrawers}</button>
           <button className="pa-action blue" onClick={() => startOpen()}><Icon name="plus" size={19} /> {a.openShift}</button>
         </div>
         <InstallHint o={o} />
-        <div className="pa-grid">
+        <div className="pa-grid pa-tiles">
           <button className="pa-tile" onClick={() => go('branches')}>
             <span className="pa-tile-top"><i className="pa-ico green"><Icon name="server" size={17} /></i><small>{a.tabs.branches}</small></span>
             <b>{bs.length}</b><small>{shifts?.data ? fill(a.countersN, { n: shifts.data.counters }) : `${bs.filter(isOnline).length} ${a.onlineWord}`}</small>
