@@ -6,7 +6,7 @@ import { Area, Donut, Stat } from '../admin/Charts.jsx'
 import { Card, PageBar } from '../admin/ui.jsx'
 import InstallHint from './InstallHint.jsx'
 import PhoneConsole from './PhoneConsole.jsx'
-import { OWNER_CACHE, addDays, fill, greet, isOnline, pkDay, qty, shortL } from './ownerData.js'
+import { OWNER_CACHE, addDays, displayName, fill, greet, helloName, isOnline, isPhone, pkDay, qty, shortL } from './ownerData.js'
 
 // The shop owner's console at /account/: today's sales of every branch, each branch on its own, and the plan.
 // Same frame and parts as the admin panel (top bar, sidebar, stat cards, charts), phone first: on a phone the sidebar
@@ -114,7 +114,7 @@ export default function OwnerConsole({ acc, t, links, children }) {
   const [loadedAt, setLoadedAt] = useState(cached?.at ?? null)
   const [error, setError] = useState('')
   const [online, setOnline] = useState(() => navigator.onLine)
-  const [phone, setPhone] = useState(() => window.matchMedia(PHONE).matches)
+  const [phone, setPhone] = useState(() => isPhone() || window.matchMedia(PHONE).matches)
   const [view, setView] = useState(() => location.hash.slice(1) || 'all')   // 'all' | 'plan' | a branch id (phone also 'branches', 'stock')
   const go = (v) => { setView(v); history.replaceState(null, '', `#${v}`); window.scrollTo({ top: 0, behavior: 'smooth' }) }
 
@@ -135,7 +135,7 @@ export default function OwnerConsole({ acc, t, links, children }) {
     const timer = setInterval(refresh, 60000)   // branches sync every 30 s; a minute keeps the page fresh without hammering
     const back = () => { if (document.visibilityState === 'visible') refresh() }   // reopening the app shows today's figures at once
     const up = () => { setOnline(true); refresh() }, down = () => setOnline(false)
-    const mq = window.matchMedia(PHONE), size = () => setPhone(mq.matches)
+    const mq = window.matchMedia(PHONE), size = () => setPhone(isPhone() || mq.matches)
     document.addEventListener('visibilitychange', back)
     window.addEventListener('online', up); window.addEventListener('offline', down)
     mq.addEventListener('change', size)
@@ -254,7 +254,7 @@ export default function OwnerConsole({ acc, t, links, children }) {
     )
   }
 
-  const title = view === 'plan' ? o.planTab : branch ? branch.name : `${greet(o)}, ${(acc.name ?? '').split(' ')[0]}`
+  const title = view === 'plan' ? o.planTab : branch ? branch.name : [greet(o), helloName(acc)].filter(Boolean).join(', ')
   const sub = view === 'plan' ? acc.shop : `${new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Karachi' })} · ${o.updates}`
   return (
     <div className="adm own-console">
@@ -273,7 +273,7 @@ export default function OwnerConsole({ acc, t, links, children }) {
         <span className="adm-console"><Icon name="zap" size={14} /> {o.console}</span>
         <nav className="adm-nav">{nav}</nav>
         <div className="adm-side-foot">
-          <span className="adm-me"><span className="adm-me-badge">{(acc.name ?? '?')[0]?.toUpperCase()}</span><span><b>{acc.shop || acc.name}</b><span className="adm-user">{acc.email}</span></span></span>
+          <span className="adm-me"><span className="adm-me-badge">{(displayName(acc) || acc.email || '?')[0].toUpperCase()}</span><span><b>{acc.shop || displayName(acc)}</b><span className="adm-user">{acc.email}</span></span></span>
           <a className="adm-logout" href={links.whatsapp}><Icon name="whatsapp" size={15} /> {o.help}</a>
         </div>
       </aside>
