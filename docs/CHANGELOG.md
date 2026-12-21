@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-21: Owner app sheets scroll when taller than the screen
+- Owner report (Android, after trying Scan): the Add product sheet would not scroll.
+- **Cause:** the bottom sheets (`.own-sheet-card`) had no height limit, so a sheet taller than the screen (Add product, about 900px on a phone) was pushed up past the top edge and its first fields (Product name) could not be reached. The scanner itself left nothing behind; it only made this show once the keyboard was closed.
+- **Fix:** a sheet is at most the screen's height (minus the status bar and 12px) and scrolls inside itself (`overflow-y: auto`, `overscroll-behavior: contain`, so the page behind doesn't move).
+- Tested in headless Chrome at 412×780 with a fake camera: before, the sheet's top sat 125px above the screen and couldn't scroll; after, it scrolls down and back to Product name, before and after a scan, and the scanned number stays in the Barcode box.
+- Files: `src/admin/admin.css`.
+
 ## 2026-12-21: Scan a barcode with the phone camera (owner app, Add product)
 - Owner request (screenshot of the Add product form on his Android phone): fill the Barcode box by pointing the phone's camera at the product instead of typing the number.
 - **Button:** a **Scan** button sits beside the Barcode (optional) box. Tapping it opens the camera full screen with a box in the middle; the number fills in by itself and the camera turns off. Typing still works as before.
