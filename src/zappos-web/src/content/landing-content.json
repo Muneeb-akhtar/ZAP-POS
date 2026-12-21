@@ -1146,6 +1146,13 @@
       "morning": "Good morning",
       "afternoon": "Good afternoon",
       "evening": "Good evening",
+      "lockedTitle": "The phone app comes with the Brand plan",
+      "lockedDukan": "Your shop is on the Dukan plan, which runs ZAP POS on your main PC. Move to Brand to see every branch's sales, stock and shifts on your phone.",
+      "lockedDemo": "Your shop is on a demo key, which works on one PC only. The phone app opens once your shop is on the Brand plan.",
+      "lockedOther": "The phone app opens once your shop is on the Brand plan.",
+      "lockedButton": "Ask about the Brand plan",
+      "lockedText": "Assalam o Alaikum, I want the Brand plan for my shop ({shop}) to use the ZAP POS phone app.",
+      "lockedPlan": "Your plan and invoices",
       "app": {
         "tabs": {
           "home": "Home",

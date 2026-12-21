@@ -19,6 +19,30 @@ import { OWNER_CACHE, addDays, displayName, fill, greet, helloName, isOnline, is
 
 const TONES = ['blue', 'amber', 'red', 'green', 'violet', 'pink']
 
+// A Dukan, demo or key-less shop: no figures, a word on the Brand plan with a WhatsApp button, and its plan and invoices.
+function AppLocked({ acc, o, t, links, plan, children }) {
+  const ask = `${links.whatsapp}${links.whatsapp.includes('?') ? '&' : '?'}text=${encodeURIComponent(fill(o.lockedText, { shop: acc.shop ?? '' }))}`
+  return (
+    <div className="pa pa-locked">
+      <header className="pa-head">
+        <div className="pa-head-text"><h1>{acc.shop || displayName(acc) || o.console}</h1><p>{acc.email}</p></div>
+        <span className="pa-refresh"><Logo size={30} /></span>
+      </header>
+      <main className="pa-body">
+        <section className="pa-card pa-lock">
+          <i className="pa-ico blue"><Icon name="lock" size={22} /></i>
+          <h2>{o.lockedTitle}</h2>
+          <p>{plan === 'dukan' ? o.lockedDukan : plan === 'demo' ? o.lockedDemo : o.lockedOther}</p>
+          <a className="btn btn-primary btn-block" href={ask}><Icon name="whatsapp" size={16} /> {o.lockedButton}</a>
+        </section>
+        <h3 className="pa-group-h">{o.lockedPlan}</h3>
+        <div className="pa-plan">{children}</div>
+        <button className="btn btn-outline btn-block" onClick={() => supabase.auth.signOut()}><Icon name="logout" size={16} /> {t.signOut}</button>
+      </main>
+    </div>
+  )
+}
+
 function SyncPill({ b, o }) {
   if (!b.lastSeen) return <span className="own-sync wait"><i />{o.waitingFirst}</span>
   return isOnline(b)
@@ -115,6 +139,11 @@ export default function OwnerConsole({ acc, t, links, children }) {
   const [error, setError] = useState('')
   const [online, setOnline] = useState(() => navigator.onLine)
   const [phone, setPhone] = useState(() => isPhone() || window.matchMedia(PHONE).matches)
+  // May this login use the owner app? Only shops with a Brand key (or ZAP's test key, or a key made before plans) may:
+  // my_app_access(), supabase/schema.sql §31. The server checks the same rule in every owner-app function. If the check
+  // itself fails (no internet, or a database without §31), the app opens as before and the server still decides.
+  const [access, setAccess] = useState(null)
+  useEffect(() => { supabase.rpc('my_app_access').then(({ data, error }) => setAccess(error || !data ? { allowed: true } : data)) }, [acc.email])
   const [view, setView] = useState(() => location.hash.slice(1) || 'all')   // 'all' | 'plan' | a branch id (phone also 'branches', 'stock')
   const go = (v) => { setView(v); history.replaceState(null, '', `#${v}`); window.scrollTo({ top: 0, behavior: 'smooth' }) }
 
@@ -159,6 +188,7 @@ export default function OwnerConsole({ acc, t, links, children }) {
   const onlineCount = branches.filter(isOnline).length
   const shownTransfers = transfers.filter((x) => !branch || x.from.code === branch.code || x.to.code === branch.code)
 
+  if (access && !access.allowed) return <AppLocked acc={acc} o={o} t={t} links={links} plan={access.plan}>{children}</AppLocked>
   if (phone) {
     return <PhoneConsole acc={acc} o={o} t={t} links={links} data={data} transfers={transfers} loadedAt={loadedAt}
       offline={!online || Boolean(error)} refresh={refresh} view={view} go={go}>{children}</PhoneConsole>

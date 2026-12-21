@@ -1079,6 +1079,11 @@ td .adm-kind + .adm-bill { margin-left: 6px; }
 .pa-row.static { cursor: default; }
 .pa-foot { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 6px 0 0; font: 700 14px var(--font-head); color: var(--muted); }
 .pa-plan { display: grid; }
+.pa-locked { padding-bottom: calc(28px + env(safe-area-inset-bottom)); }
+.pa-lock { display: grid; justify-items: center; gap: 10px; padding: 26px 20px 20px; text-align: center; }
+.pa-lock .pa-ico { width: 52px; height: 52px; border-radius: 17px; }
+.pa-lock h2 { margin: 4px 0 0; font-size: clamp(20px, 5.6vw, 24px); letter-spacing: -.02em; line-height: 1.2; }
+.pa-lock p { margin: 0 0 8px; max-width: 420px; color: var(--text); line-height: 1.55; }
 .pa-plan .acc-plan { max-width: none; }
 .pa-plan .acc-sub { margin: 24px 0 6px; font-size: 15px; }
 .pa-first p { color: var(--text); line-height: 1.55; margin: 0 0 10px; }

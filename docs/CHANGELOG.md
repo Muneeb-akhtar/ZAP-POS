@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-21: The owner app is part of the Brand plan
+- Owner request: only shops on a Brand key get the phone app; a Dukan key and a demo key get no phone access; ZAP's test key gets everything.
+- Before this, any shop whose main PC synced could use the app: a Dukan shop fully, a demo shop never synced so it saw "Connect your first branch".
+- **Rule (schema §31):** `owner_app_allowed(lead)` is true when the shop has an active key of type `brand`, `test` or `licence` (keys made before plans, so the current client keeps the app until the owner decides). `my_app_access()` tells the account page `{ allowed, plan }`.
+- **Server:** every owner-app function (`my_branches`, `my_transfers`, `my_sales`, `my_shifts`, `my_support`, `my_products`, `my_parties`, `my_ledger`, `my_purchases`, `my_categories`, `my_branch_categories`, `my_command`, `my_commands`) now also requires `owner_app_allowed`, added by a re-runnable block that edits their "l.user_id = auth.uid()" line. A Dukan or demo login gets no branches and its phone commands are refused. Run §31 again after any desktop `cloud/*.sql` that redefines one of them.
+- **App:** `OwnerConsole` asks `my_app_access()` first; a Dukan, demo or key-less shop sees "The phone app comes with the Brand plan" (text per plan, WhatsApp button to ask about Brand), then its plan, invoices and payments and Log out. Same screen on a computer. If the check fails (offline, or a database without §31) the app opens as before and the server still decides.
+- Tested in the live database inside a transaction that was rolled back: licence and Brand keys see their branches, Dukan and demo get none and a phone command is refused, the test key sees everything, and §31 runs twice without error.
+- Files: `supabase/schema.sql` (§31), `src/account/OwnerConsole.jsx` (`AppLocked`), `src/content/landing-content.json` (`account.owner.locked*`), `src/admin/admin.css` (`.pa-locked`, `.pa-lock`).
+
 ## 2026-12-21: Owner phone app fits every screen, no blue bars, cleaner look
 - Owner request (screenshots from his Android phone): the installed app had solid blue strips over the phone's status bar and navigation bar, Home's right-hand tiles and the greeting ran off the right edge, and Me showed a big empty gap.
 - **Cause:** the owner's name is saved as his email, and the greeting showed it in 30px type. Grid columns were `1fr`, which can't shrink below their content, so that one long line widened every grid on the screen; on Me the profile block was centred in that too-wide column, off screen (the gap).
