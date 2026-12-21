@@ -78,7 +78,7 @@ const withLinks = (text) => text.split(/(\[[^\]]+\]\(\/[a-z0-9-]+\))/).map((part
 const dateLabel = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })
 
 const Head = ({ title, text }) => (
-  <div className="ip-head"><h2>{title}</h2>{text && <p>{text}</p>}</div>
+  <div className="ip-head">{title && <h2>{title}</h2>}{text && <p>{text}</p>}</div>
 )
 
 export default function InfoPage({ page, pages, pricing, video, finalCta, brand, links, release }) {

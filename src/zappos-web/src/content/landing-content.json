@@ -2401,6 +2401,7 @@
           }
         ],
         "published": "2026-12-04",
+        "faqTitle": "Sales tax questions",
         "faq": [
           {
             "q": "What is the sales tax rate in Pakistan?",
@@ -2530,6 +2531,7 @@
             ]
           }
         ],
+        "faqTitle": "Verification questions",
         "faq": [
           {
             "q": "How do I check if an FBR invoice is real?",
@@ -2634,6 +2636,7 @@
             ]
           }
         ],
+        "faqTitle": "Tier-1 questions",
         "faq": [
           {
             "q": "What is a Tier-1 retailer in Pakistan?",
@@ -2755,6 +2758,7 @@
             ]
           }
         ],
+        "faqTitle": "POS ID questions",
         "faq": [
           {
             "q": "POS number kya hota hai?",
@@ -6349,6 +6353,7 @@
             ]
           }
         ],
+        "faqTitle": "Price questions",
         "faq": [
           {
             "q": "How much does POS software cost in Pakistan?",
@@ -7523,6 +7528,7 @@
             ]
           }
         ],
+        "faqTitle": "Quick answers",
         "faq": [
           {
             "q": "Is Nosh cheaper than ZAP POS?",
@@ -7621,6 +7627,7 @@
             ]
           }
         ],
+        "faqTitle": "Quick answers",
         "faq": [
           {
             "q": "Is Candela RMS free?",
@@ -7716,6 +7723,7 @@
             ]
           }
         ],
+        "faqTitle": "Quick answers",
         "faq": [
           {
             "q": "Is Corn POS cloud-based?",
@@ -7842,6 +7850,7 @@
             ]
           }
         ],
+        "faqTitle": "Quick answers",
         "faq": [
           {
             "q": "What is a good alternative to Hulm POS in Pakistan?",
@@ -7953,6 +7962,7 @@
             ]
           }
         ],
+        "faqTitle": "Quick answers",
         "faq": [
           {
             "q": "Does Foodnerd work offline?",
@@ -8043,6 +8053,7 @@
             ]
           }
         ],
+        "faqTitle": "Quick answers",
         "faq": [
           {
             "q": "How much does CISePOS cost?",
@@ -13735,6 +13746,7 @@
             ]
           }
         ],
+        "faqTitle": "Offline POS questions",
         "faq": [
           {
             "q": "What should an offline POS do when the internet is down?",
