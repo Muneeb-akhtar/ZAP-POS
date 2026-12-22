@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-22: Price and free trial in the home and price-guide search listings
+- Owner request: more clicks from Google, not more showings. Search Console (28 days to 20 Dec): the home page shows for "pos", "pos software" and "billing software" on phones at positions 5 to 9 with no clicks; the price guide shows for "pos fee", "pos charges" and "pos machine charges" (shop owners asking about card machine fees) at positions 7 to 9 with no clicks.
+- Home (`index.html` title, description, og and twitter tags): "POS Software in Pakistan: Offline, Rs 2,499/mo | ZAP POS"; the description ends "From Rs 2,499 a month, free trial." Price and trial are the published Dukaan plan and pricing line.
+- `/pos-software-price-pakistan`: title "POS Charges in Pakistan: Card Machine Fee & Software Price"; the description opens with the bank card-machine cut (up to 2.5%, as the page's own FAQ says) before the software price range.
+- Files: `index.html`, `landing-content.json` (`pages.items[].seoTitle`, `seoDescription`).
+
 ## 2026-12-21: No opening cover, and every FAQ block has a heading
 - Owner request after the site audit ("Fix cover and FAQs").
 - **Opening cover removed:** the first page of every visit was covered by a full-screen ZAP POS logo for about 1.5 s (it began fading at 1.15 s). Everyone who arrives from Google is on a first visit, so all of them waited before seeing the page. The page now shows at once. The logo stays in the header. Removed the `.splash` markup, the `zap-splash` session check in the head script and all `.splash*` / `splash*` CSS (no dead code left).
