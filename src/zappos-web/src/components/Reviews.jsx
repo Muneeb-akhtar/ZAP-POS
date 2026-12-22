@@ -87,7 +87,7 @@ export default function Reviews({ section, reviews }) {
           {columns(reviews).map((col, c) => (
             <div className="rv-col" key={c}>
               {col.map(({ r, i }) => (
-                <figure className={`rv-card a${i % 6}`} key={i}>
+                <figure className={`rv-card a${i % 6} ${(r.text?.length ?? 0) < 60 ? 'short' : ''}`} key={i}>
                   <figcaption>
                     <span className="rv-av">{initials(r.name)}<span className="rv-av-g"><GoogleG size={12} /></span></span>
                     <span className="rv-who"><b>{r.name} <Verified /></b>{r.tag && <small className="rv-tag">{r.tag}</small>}</span>

@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23: Black cards for the reasons list and the reviews
+- Owner request: "Key reasons shops choose ZAP POS", the review cards and the review score card use the same black as the other cards, in both themes. Reasons: solid blue ticks and a thin line between rows. Reviews: brighter text, square avatars, short reviews in larger type; every review is still word for word. New tokens `--black-card` and `--black-line` in `styles.css` (all black cards use them); `Reviews.jsx` adds the class `short` under 60 characters.
+
 ## 2026-12-22: Blue ticker no longer covers the hero receipt and tiles
 - Owner report: on windows about 1150 to 1300px wide the tilted blue line covered the receipt and the lower tiles. The hero stage now reserves the room they hang into (130px) and the hero has more space at the bottom (104px). The scene itself is unchanged. Also: the laptop hero layout now runs up to 1539px (was 1319px), because the last tile ("Printer support") was cut off at the right edge between 1320 and about 1500px. `styles.css`.
 
