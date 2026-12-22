@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-23: Hero words level with the tiles
+- Owner report: the left side sat too low on laptops (a side effect of the room reserved for the receipt on 22 Dec). The left column now starts level with the top tiles. `styles.css`.
+- Owner report: the blue network behind the monitor ended in a hard straight edge. Its fade now reaches zero before every side of the canvas (`.hero-waves` mask).
+
 ## 2026-12-23: Smoother "From shutter up to lights out", larger text
 - Owner request: same design, calmer motion, clearer text. A new moment no longer shows the old one's state for a frame (the beats are kept with their moment; counted totals start at 0), columns no longer resize while fading, the old screen leaves before the new one arrives, slower easing throughout, hovering needs a short rest, and on phones the section keeps one height. The phone version is about a quarter shorter than before (about 950px, was 1254): a shorter window without the search bar, status line and extras, the words across the full width. Titles, text and the figures in the window are larger and darker. `Day.jsx`, `.dw*` in `styles.css`.
 
