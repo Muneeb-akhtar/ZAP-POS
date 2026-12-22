@@ -1215,6 +1215,37 @@ h2 .hl { display: block; }
 .ip-short-label { display: inline-block; font-family: var(--font-hand); font-size: 26px; font-weight: 700; color: #075fb3; transform: rotate(-2deg); margin-bottom: 6px; }
 .ip-short p { font-family: var(--font); font-size: 18px; line-height: 1.65; color: #1f2937; }
 
+/* Every feature on one page (/pos-features): groups that open and close */
+.fl { display: grid; gap: 16px; }
+.fl-jump { display: flex; flex-wrap: wrap; gap: 8px; }
+.fl-jump a { font-size: 14px; font-weight: 600; color: var(--ink); background: var(--surface); border: 1.5px solid var(--line); border-radius: 10px; padding: 8px 12px; }
+.fl-note { font-size: 15px; color: var(--text); margin: 4px 0 6px; }
+.fl-group { background: var(--surface); border: 1.5px solid var(--line); border-radius: 18px; }
+.fl-group summary { display: flex; align-items: center; gap: 12px; padding: 16px 20px; cursor: pointer; list-style: none; }
+.fl-group summary::-webkit-details-marker { display: none; }
+.fl-group summary h2 { font-size: 22px; line-height: 1.2; }
+.fl-group summary small { margin-left: auto; font: 600 14px var(--font-mono); color: var(--text); }
+.fl-group summary > svg:last-child { flex: none; color: var(--text); transition: transform .2s ease; }
+.fl-group[open] summary > svg:last-child { transform: rotate(180deg); }
+.fl-ic { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 11px; background: var(--brand-500); color: #fff; }
+.fl-group ul { list-style: none; margin: 0; padding: 4px 20px 22px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 26px; }
+.fl-group li { display: flex; gap: 10px; align-items: flex-start; }
+.fl-group li > svg { flex: none; margin-top: 4px; color: #16a34a; }
+.fl-group li b { font-size: 16px; color: var(--ink); }
+.fl-group li b a { color: inherit; text-decoration: underline; text-decoration-color: var(--brand-500); text-underline-offset: 3px; }
+.fl-group li em { font: 600 12px var(--font); color: #075fb3; background: #e0efff; border-radius: 6px; padding: 2px 7px; margin-left: 8px; white-space: nowrap; }
+.fl-group li p { font-size: 15px; line-height: 1.5; color: var(--text); margin-top: 2px; }
+@media (max-width: 1000px) { .fl-group ul { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 720px) {
+  .fl { gap: 10px; }
+  .fl-jump { display: none; }
+  .fl-group summary { padding: 13px 14px; }
+  .fl-group summary h2 { font-size: 18px; }
+  .fl-group ul { grid-template-columns: 1fr; gap: 12px; padding: 2px 14px 18px; }
+}
+:root[data-theme="dark"] .fl-group li em { background: var(--tint); color: #86d0ff; }
+.sh-feats-all { margin-top: 24px; }
+
 /* Sales tax calculator (/sales-tax-calculator): form on the left, paper receipt on the right */
 .calc { display: grid; grid-template-columns: 1.1fr 1fr; gap: 28px; align-items: start; max-width: 980px; margin: 0 auto; }
 .calc-form { background: var(--surface); border: 1.5px solid var(--line); border-radius: 18px; padding: 24px; display: grid; gap: 18px; box-shadow: var(--shadow-sm); }

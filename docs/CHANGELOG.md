@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-23: Every feature on one page (/pos-features)
+- Owner request: all of ZAP POS's features on the website, readable by Google. New page `/pos-features`: 204 features in 22 groups, each checked against ZAP POS 1.9.204 (its screens, settings and release notes). Features that need the Brand plan are marked, matching the plan table. New page block `featureGroups` (`components/FeatureList.jsx`, `.fl*` in `styles.css`): groups open and close; phones start with only the first open; the whole list is in the built HTML. **When a feature ships or a plan changes, update this list.**
+- Linked from the home page (button "See every feature" under the feature cards, `shops.featuresAllLabel/Href`), the footer and five pages.
+- Checked all 118 older pages (owner request): 23 topic pages got feature cards for what shipped in 1.9.193 to 1.9.200 (split payment, offers and coupons, udhaar with a limit, wholesale prices, own logo, kitchen screen, scale, ready sizes, installments, partners), plus the profit guide and the Karachi wholesale answer.
+- Lines that 1.9.187 to 1.9.204 made out of date: "Coming soon" removed from kitchen notes, add-ons and one menu for all branches (and 14 comparison pages); the Nosh page now says there is a kitchen screen; the mobile shop page has warranty, installments and trade-in; the owner app page says products can be added from the phone; an Urdu interface is no longer called "planned" (dropped by the owner on 15 Dec).
+
 ## 2026-12-23: Prices on the ZAP POS facts page
 - Owner-approved: `/zap-pos-facts` now gives the price of every plan and answers "How much does ZAP POS cost?", so Google and AI answers can quote it from one page. Prices match the published plans: **when a plan price changes, change this page too**. `landing-content.json`.
 

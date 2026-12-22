@@ -39,6 +39,11 @@ export default function Shops({ data }) {
         )}
 
         <FeatureCards title={data.featuresTitle} note={data.featuresNote} items={data.features} />
+        {data.featuresAllLabel && (
+          <div className="sh-all sh-feats-all">
+            <a className="btn btn-primary btn-lg" href={data.featuresAllHref} data-track="features-all">{data.featuresAllLabel}<Icon name="arrow" size={18} /></a>
+          </div>
+        )}
       </div>
     </section>
   )

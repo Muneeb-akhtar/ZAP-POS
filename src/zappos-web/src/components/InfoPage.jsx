@@ -4,6 +4,7 @@ import { Kicker, Scribble, Squiggle, Barcode } from './Bits.jsx'
 import Pricing from './Pricing.jsx'
 import DownloadLink from './DownloadLink.jsx'
 import TaxCalculator from './TaxCalculator.jsx'
+import FeatureList from './FeatureList.jsx'
 import DemoVideo from './DemoVideo.jsx'
 import { FinalCta } from './Sections.jsx'
 import { sizeLabel } from '../lib/release.js'
@@ -117,6 +118,7 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
           </div>
         </section>
       )}
+      {page.featureGroups && <FeatureList data={page.featureGroups} brandLabel={pages.brandPlanLabel} />}
       {page.shops?.length > 0 && (
         <section className="ip-block">
           <div className="container">

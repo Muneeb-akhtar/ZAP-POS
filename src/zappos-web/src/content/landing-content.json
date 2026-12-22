@@ -293,7 +293,9 @@
         "title": "Nightly backup",
         "text": "A backup runs every night, with a copy kept in the cloud."
       }
-    ]
+    ],
+    "featuresAllLabel": "See every feature",
+    "featuresAllHref": "/pos-features"
   },
   "jobs": {
     "kicker": "One app, four jobs",
@@ -1606,6 +1608,10 @@
       {
         "title": "ZAP POS",
         "links": [
+          {
+            "label": "All features",
+            "href": "/pos-features"
+          },
           {
             "label": "How it works",
             "href": "/how-it-works"
@@ -3052,6 +3058,7 @@
           "ur": "ہر پلان میں آف لائن بلنگ، بارکوڈ، تھرمل پرنٹر، انوینٹری اور روزانہ رپورٹس شامل ہیں۔ قیمت روپوں میں صاف لکھی ہے۔"
         },
         "related": [
+          "pos-features",
           "download",
           "offline-billing",
           "fbr-invoicing",
@@ -3082,6 +3089,1083 @@
           }
         ],
         "updated": "2026-12-12"
+      },
+      {
+        "slug": "pos-features",
+        "menu": "All features",
+        "icon": "layers",
+        "seoTitle": "POS Software Features: The Complete List | ZAP POS",
+        "seoDescription": "Every ZAP POS feature on one page: offline billing, barcode, stock, udhaar, offers, FBR, restaurant, pharmacy, mobile shop, reports, branches and owner app.",
+        "kicker": "All features",
+        "title": "Everything ZAP POS does,",
+        "titleHighlight": "on one page.",
+        "description": "The complete list, group by group: billing, payments, offline work, stock, restaurants, pharmacies, mobile shops, FBR, reports, branches and the owner app.",
+        "shortAnswer": "ZAP POS is POS software for shops, pharmacies and restaurants in Pakistan. It bills offline, tracks stock, udhaar and purchases, prints FBR invoices, runs kitchens and tables, sells phones by IMEI, reports profit, and shows every branch in the owner app. The full list is below.",
+        "featureGroups": {
+          "note": "Features marked \"Brand plan\" need the Brand or Enterprise plan. Everything else is in every plan.",
+          "groups": [
+            {
+              "h": "Billing at the counter",
+              "icon": "cart",
+              "items": [
+                {
+                  "t": "Barcode scanning",
+                  "d": "Scan a product and it is on the bill. The box is always ready for the scanner.",
+                  "link": "/barcode-system-for-your-shop"
+                },
+                {
+                  "t": "Search by name or code",
+                  "d": "Type part of a name when there is no barcode."
+                },
+                {
+                  "t": "Product cards with photos",
+                  "d": "Tap a card to add it. Each card shows the photo, price and stock left."
+                },
+                {
+                  "t": "Favourites",
+                  "d": "Your best sellers of the last 30 days in one tap."
+                },
+                {
+                  "t": "Category buttons",
+                  "d": "Tap a category to see only its products."
+                },
+                {
+                  "t": "Quick sale",
+                  "d": "Sell something that is not in the list, at a price you type."
+                },
+                {
+                  "t": "Hold a bill",
+                  "d": "Keep a bill open, serve the next customer, then come back to it."
+                },
+                {
+                  "t": "Several bills open",
+                  "d": "Start a new bill while others wait under Held."
+                },
+                {
+                  "t": "Change quantity",
+                  "d": "Plus and minus on every line of the bill."
+                },
+                {
+                  "t": "Discount on a bill",
+                  "d": "In rupees, up to the limit the owner sets.",
+                  "link": "/pos-discount-control"
+                },
+                {
+                  "t": "Cash given and change",
+                  "d": "Type what the customer gave and see what to give back."
+                },
+                {
+                  "t": "Customer on the bill",
+                  "d": "Add a customer by name or phone. The name prints on the receipt."
+                },
+                {
+                  "t": "Paid screen",
+                  "d": "A beep, the change in big numbers and the receipt on screen when a bill is paid."
+                },
+                {
+                  "t": "Keyboard shortcuts",
+                  "d": "F2 search, F4 hold, F6 quick sale, F7 discount, F8 pay."
+                },
+                {
+                  "t": "Fits every screen",
+                  "d": "More products and bill lines show on bigger screens, and small laptops still show 5 products in a row."
+                },
+                {
+                  "t": "Text size on the bill",
+                  "d": "Normal, Large or Extra large, chosen for each PC."
+                },
+                {
+                  "t": "Light and dark look",
+                  "d": "Choose light, dark or the same as Windows on each PC."
+                }
+              ]
+            },
+            {
+              "h": "Payments, offers and udhaar",
+              "icon": "card",
+              "items": [
+                {
+                  "t": "Cash",
+                  "d": "With change worked out and optional cash rounding."
+                },
+                {
+                  "t": "Card",
+                  "d": "Card sales are counted separately from cash.",
+                  "link": "/pos-card-machine-payment"
+                },
+                {
+                  "t": "JazzCash and Easypaisa",
+                  "d": "Record wallet payments by name."
+                },
+                {
+                  "t": "Bank transfer",
+                  "d": "Recorded as its own payment method."
+                },
+                {
+                  "t": "Split payment",
+                  "d": "One bill paid in parts: some cash, some card or wallet, the rest on udhaar."
+                },
+                {
+                  "t": "Bank card machine link",
+                  "d": "ZAP POS can send the amount to a card machine your bank connects to the PC. It closes the bill only when the machine approves.",
+                  "link": "/pos-card-machine-payment"
+                },
+                {
+                  "t": "Sale price",
+                  "d": "A special price on a product between two dates."
+                },
+                {
+                  "t": "Percent off",
+                  "d": "On one product or a whole category, between two dates."
+                },
+                {
+                  "t": "Buy some, get some free",
+                  "d": "The free items come off the bill by themselves."
+                },
+                {
+                  "t": "Coupons",
+                  "d": "Your own code for a percent or rupees off, with a smallest bill and a number of uses if you want."
+                },
+                {
+                  "t": "Wholesale price",
+                  "d": "Switch one bill to wholesale prices."
+                },
+                {
+                  "t": "Bulk price",
+                  "d": "A lower price from a quantity you set."
+                },
+                {
+                  "t": "Udhaar on a bill",
+                  "d": "Sell now, collect later. Off until the owner switches it on."
+                },
+                {
+                  "t": "Udhaar limit",
+                  "d": "Set the most each customer may owe."
+                },
+                {
+                  "t": "Loyalty points",
+                  "d": "Customers earn points on bills and use them to pay.",
+                  "link": "/pos-loyalty-points-software"
+                }
+              ]
+            },
+            {
+              "h": "Offline billing",
+              "icon": "wifiOff",
+              "items": [
+                {
+                  "t": "Bills without internet",
+                  "d": "Billing never needs the internet.",
+                  "link": "/offline-billing"
+                },
+                {
+                  "t": "Bills when the main PC is off",
+                  "d": "Counters keep billing on their own for a few hours and send their bills when it is back.",
+                  "link": "/offline-billing"
+                },
+                {
+                  "t": "Counters share stock while the main PC is off",
+                  "d": "They tell each other what they sold, so fewer items are sold twice."
+                },
+                {
+                  "t": "No bill saved twice",
+                  "d": "Every bill has its own id, so sending it again changes nothing."
+                },
+                {
+                  "t": "Offline receipts and kitchen tickets",
+                  "d": "Printing goes straight to the printer, not through the internet."
+                },
+                {
+                  "t": "Sync status on screen",
+                  "d": "The top bar shows whether every bill has reached the main PC."
+                },
+                {
+                  "t": "Finds the main PC by itself",
+                  "d": "A counter reconnects on its own when the main PC is back."
+                }
+              ]
+            },
+            {
+              "h": "Receipts and printers",
+              "icon": "printer",
+              "items": [
+                {
+                  "t": "Thermal receipts",
+                  "d": "On 80 mm and 58 mm paper.",
+                  "link": "/pos-hardware"
+                },
+                {
+                  "t": "Your logo on receipts",
+                  "d": "Choose a picture and its size."
+                },
+                {
+                  "t": "Your own words on receipts",
+                  "d": "Up to 3 lines at the top and 3 at the bottom, such as your WhatsApp number or return policy."
+                },
+                {
+                  "t": "Receipt preview",
+                  "d": "See how the receipt will look before you print it."
+                },
+                {
+                  "t": "Print darkness and bold",
+                  "d": "For faint or poor printing."
+                },
+                {
+                  "t": "Paper cut settings",
+                  "d": "Full cut, partial cut or no cut, and the blank lines before it."
+                },
+                {
+                  "t": "Character set choice",
+                  "d": "For printers that print wrong letters."
+                },
+                {
+                  "t": "Print as a picture",
+                  "d": "For old or unusual printers."
+                },
+                {
+                  "t": "Test prints",
+                  "d": "Text, barcode, QR code, logo and cash drawer tests."
+                },
+                {
+                  "t": "USB and network printers",
+                  "d": "Choose one from Windows or type its network address. Each PC has its own."
+                },
+                {
+                  "t": "Reprint a bill",
+                  "d": "Marked DUPLICATE and recorded."
+                },
+                {
+                  "t": "Cash drawer opening",
+                  "d": "Opens when a sale prints, or by a button that is recorded."
+                },
+                {
+                  "t": "Printer check",
+                  "d": "Settings shows whether the receipt printer and drawer are ready."
+                }
+              ]
+            },
+            {
+              "h": "Products",
+              "icon": "tag",
+              "items": [
+                {
+                  "t": "Products with photos",
+                  "d": "Add a photo, or see which products still need one."
+                },
+                {
+                  "t": "Product description",
+                  "d": "Notes for the cashier, such as size, fit or warranty."
+                },
+                {
+                  "t": "Categories and sub-categories",
+                  "d": "With their own photos."
+                },
+                {
+                  "t": "Sizes and colours",
+                  "d": "Each size and colour has its own barcode, price and stock.",
+                  "link": "/size-colour-inventory-software"
+                },
+                {
+                  "t": "Ready size and colour lists",
+                  "d": "Tick letter, waist, chest, kids or shoe sizes and 25 colours, or add your own."
+                },
+                {
+                  "t": "Packs",
+                  "d": "Sell the same product as a piece, strip, box, dozen or carton."
+                },
+                {
+                  "t": "Items sold by weight",
+                  "d": "Kilo or gram, with quick weights.",
+                  "link": "/weighing-scale-pos-pakistan"
+                },
+                {
+                  "t": "Weighing scale",
+                  "d": "Read the weight from a scale connected by a COM cable.",
+                  "link": "/weighing-scale-pos-pakistan"
+                },
+                {
+                  "t": "Make a barcode",
+                  "d": "ZAP POS makes one for products that don't have it."
+                },
+                {
+                  "t": "Brand and product code",
+                  "d": "Kept on the product."
+                },
+                {
+                  "t": "Tax or no tax per product",
+                  "d": "Set it once on the product."
+                },
+                {
+                  "t": "FBR PCT code",
+                  "d": "Kept on the product for FBR invoices."
+                },
+                {
+                  "t": "Import products",
+                  "d": "Add or update many products from a CSV file saved in Excel."
+                },
+                {
+                  "t": "Export products",
+                  "d": "To an Excel file."
+                },
+                {
+                  "t": "Change many products together",
+                  "d": "Select products, then set their category or start and stop selling them."
+                },
+                {
+                  "t": "Stop selling a product",
+                  "d": "Hide it from the counter without losing its history."
+                },
+                {
+                  "t": "Print labels from a product",
+                  "d": "One tap from its card."
+                }
+              ]
+            },
+            {
+              "h": "Stock",
+              "icon": "box",
+              "items": [
+                {
+                  "t": "Live stock on every counter",
+                  "d": "A sale on one counter shows on the others within seconds."
+                },
+                {
+                  "t": "No overselling",
+                  "d": "A counted product can't be billed beyond its stock."
+                },
+                {
+                  "t": "Low stock warning",
+                  "d": "Set a level for each product.",
+                  "link": "/low-stock-alert-software"
+                },
+                {
+                  "t": "Add stock by scanning",
+                  "d": "Scan what arrived and see the stock before and after."
+                },
+                {
+                  "t": "Stock count",
+                  "d": "Count the shelf and correct the number. The change is recorded.",
+                  "link": "/how-to-count-stock-in-a-shop"
+                },
+                {
+                  "t": "Breakage and expired stock",
+                  "d": "Take it off stock with a record."
+                },
+                {
+                  "t": "Expiry dates",
+                  "d": "An expired product can't be sold, and you are warned 30 days before."
+                },
+                {
+                  "t": "Batches",
+                  "d": "Batch number and expiry for medicines.",
+                  "link": "/pharmacy-batch-expiry-software"
+                },
+                {
+                  "t": "Buying list",
+                  "d": "What is low or out, how much to order and from which supplier.",
+                  "link": "/pos-buying-list-software"
+                }
+              ]
+            },
+            {
+              "h": "Purchases and suppliers",
+              "icon": "briefcase",
+              "items": [
+                {
+                  "t": "Purchase entry",
+                  "d": "Enter a supplier's bill and the stock goes up.",
+                  "link": "/purchase-management-software"
+                },
+                {
+                  "t": "Discount and tax on a purchase",
+                  "d": "Worked out on the supplier's bill."
+                },
+                {
+                  "t": "Expiry date while receiving",
+                  "d": "Enter it with the purchase."
+                },
+                {
+                  "t": "Pay now or later",
+                  "d": "Record what you paid. The rest shows as owed."
+                },
+                {
+                  "t": "Sale price check",
+                  "d": "A warning when a new sale price is far from the old one."
+                },
+                {
+                  "t": "Add a product or supplier on the spot",
+                  "d": "Without leaving the purchase."
+                },
+                {
+                  "t": "Cancel a wrong purchase",
+                  "d": "With a reason. The record stays."
+                }
+              ]
+            },
+            {
+              "h": "Customers, suppliers and ledger",
+              "icon": "users",
+              "items": [
+                {
+                  "t": "Customer and supplier list",
+                  "d": "Name, phone, company and your own customer ID prefix."
+                },
+                {
+                  "t": "One customer per phone number",
+                  "d": "So nobody is added twice."
+                },
+                {
+                  "t": "Ledger for each party",
+                  "d": "Every bill, payment and balance in one book."
+                },
+                {
+                  "t": "Receive and make payments",
+                  "d": "Cash, bank, cheque or wallet, with a note."
+                },
+                {
+                  "t": "Advance payments",
+                  "d": "Money paid ahead is shown as an advance."
+                },
+                {
+                  "t": "Who owes whom",
+                  "d": "Total to collect and total to pay."
+                },
+                {
+                  "t": "Customer spend report",
+                  "d": "What each customer bought in a period."
+                },
+                {
+                  "t": "Import and export",
+                  "d": "CSV in, Excel out."
+                }
+              ]
+            },
+            {
+              "h": "Returns and exchange",
+              "icon": "swap",
+              "items": [
+                {
+                  "t": "Return from a bill",
+                  "d": "Find the bill and choose what came back.",
+                  "link": "/pos-refund-return-credit-note"
+                },
+                {
+                  "t": "Partial return",
+                  "d": "One item or part of a bill."
+                },
+                {
+                  "t": "Credit note",
+                  "d": "Printed with its own number.",
+                  "link": "/pos-refund-return-credit-note"
+                },
+                {
+                  "t": "Back to stock or not",
+                  "d": "Choose whether the item goes back on the shelf."
+                },
+                {
+                  "t": "Exchange",
+                  "d": "Return and new sale one after the other.",
+                  "link": "/clothing-shoe-exchange-pos"
+                }
+              ]
+            },
+            {
+              "h": "Restaurants, cafes and fast food",
+              "icon": "grid",
+              "items": [
+                {
+                  "t": "Dine-in, takeaway and delivery",
+                  "d": "On the same counter.",
+                  "link": "/restaurant-pos"
+                },
+                {
+                  "t": "Table map",
+                  "d": "Free and busy tables at a glance.",
+                  "link": "/restaurant-table-management"
+                },
+                {
+                  "t": "Kitchen tickets by station",
+                  "d": "Grill, kitchen and drinks each print their own items.",
+                  "link": "/kitchen-order-ticket-kot"
+                },
+                {
+                  "t": "Kitchen screen",
+                  "d": "A PC or big screen shows every order until it is ready."
+                },
+                {
+                  "t": "Ready message",
+                  "d": "The counter is told when the kitchen presses Ready."
+                },
+                {
+                  "t": "Add-ons with a price",
+                  "d": "Extra cheese, raita or anything you add."
+                },
+                {
+                  "t": "Notes for the kitchen",
+                  "d": "No onion, less spicy, pack separately."
+                },
+                {
+                  "t": "Add more to an order",
+                  "d": "New items print on a new ticket for the same order."
+                },
+                {
+                  "t": "Delivery riders",
+                  "d": "Give an order to a rider and mark it delivered or not.",
+                  "link": "/delivery-rider-management-pos"
+                },
+                {
+                  "t": "Rider cash",
+                  "d": "See what each rider still has to hand in.",
+                  "link": "/delivery-rider-management-pos"
+                },
+                {
+                  "t": "Daily menu on and off",
+                  "d": "Hide a dish that has finished."
+                }
+              ]
+            },
+            {
+              "h": "Pharmacy",
+              "icon": "plus",
+              "items": [
+                {
+                  "t": "Medicine batches and expiry",
+                  "d": "Receive and sell by batch.",
+                  "link": "/pharmacy-batch-expiry-software"
+                },
+                {
+                  "t": "Search by salt name",
+                  "d": "Find other brands with the same formula.",
+                  "link": "/pharmacy-pos"
+                },
+                {
+                  "t": "Strip, box and piece",
+                  "d": "Sell loose tablets or a full box.",
+                  "link": "/pharmacy-pos"
+                }
+              ]
+            },
+            {
+              "h": "Mobile phone shops",
+              "icon": "phone",
+              "items": [
+                {
+                  "t": "IMEI for every phone",
+                  "d": "Added to stock and asked at the sale.",
+                  "link": "/mobile-shop-imei-pos"
+                },
+                {
+                  "t": "IMEI search",
+                  "d": "See if a phone is in stock, sold or under warranty."
+                },
+                {
+                  "t": "Warranty months",
+                  "d": "Starts from the day of sale."
+                },
+                {
+                  "t": "Used phones",
+                  "d": "Condition, note and what each one cost you."
+                },
+                {
+                  "t": "Trade-in",
+                  "d": "Take the customer's old phone and reduce the new bill."
+                },
+                {
+                  "t": "Installments",
+                  "d": "Down payment, monthly payments and what is still to collect."
+                },
+                {
+                  "t": "Slow phones",
+                  "d": "See phones in stock for 60 days or more."
+                },
+                {
+                  "t": "Value of phones in stock",
+                  "d": "At what you paid for them."
+                }
+              ]
+            },
+            {
+              "h": "Labels and cards",
+              "icon": "scan",
+              "items": [
+                {
+                  "t": "Label designer",
+                  "d": "Place the barcode, name, price and text where you want."
+                },
+                {
+                  "t": "Ready and custom sizes",
+                  "d": "From small stickers to your own size in mm."
+                },
+                {
+                  "t": "Price cut labels",
+                  "d": "Old price and new price together."
+                },
+                {
+                  "t": "Choose the printer and copies",
+                  "d": "Asked each time you print labels."
+                },
+                {
+                  "t": "Loyalty cards",
+                  "d": "Design and print cards with the customer's name and ID."
+                },
+                {
+                  "t": "Saved designs",
+                  "d": "Keep several and choose the main one."
+                }
+              ]
+            },
+            {
+              "h": "FBR, PRA and tax",
+              "icon": "receipt",
+              "items": [
+                {
+                  "t": "FBR invoices",
+                  "d": "Each bill goes to FBR and prints its invoice number and QR code. You need your own POS ID from FBR.",
+                  "link": "/fbr-invoicing"
+                },
+                {
+                  "t": "PRA invoices",
+                  "d": "For services in Punjab.",
+                  "link": "/fbr-invoicing"
+                },
+                {
+                  "t": "SRB and KPRA",
+                  "d": "For Sindh and Khyber Pakhtunkhwa: type the POS ID and address your tax office gives you."
+                },
+                {
+                  "t": "Waiting list when offline",
+                  "d": "Bills made without internet are sent to FBR later."
+                },
+                {
+                  "t": "Refunds to FBR",
+                  "d": "Returns are sent too."
+                },
+                {
+                  "t": "Tax by payment method",
+                  "d": "One rate for cash and another for card."
+                },
+                {
+                  "t": "Prices with or without tax",
+                  "d": "Choose which one you type."
+                },
+                {
+                  "t": "Tax numbers on receipts",
+                  "d": "Your NTN and STRN are printed."
+                },
+                {
+                  "t": "Invoice numbers in order",
+                  "d": "They never repeat, and every skipped number is explained."
+                }
+              ]
+            },
+            {
+              "h": "Cash, shifts and closing",
+              "icon": "drawer",
+              "items": [
+                {
+                  "t": "Open and close a shift",
+                  "d": "Count the drawer at the start and the end.",
+                  "link": "/daily-cash-closing-shop"
+                },
+                {
+                  "t": "Cash short or over",
+                  "d": "The difference is shown and recorded."
+                },
+                {
+                  "t": "Pay in and pay out",
+                  "d": "Money put in or taken out, with a reason."
+                },
+                {
+                  "t": "Shift reports",
+                  "d": "For each cashier and counter."
+                },
+                {
+                  "t": "Must open a shift first",
+                  "d": "The owner can make this a rule."
+                },
+                {
+                  "t": "Forgotten shift warning",
+                  "d": "When a shift stays open more than 18 hours."
+                }
+              ]
+            },
+            {
+              "h": "Expenses",
+              "icon": "edit",
+              "items": [
+                {
+                  "t": "Record shop costs",
+                  "d": "Rent, electricity, transport and more.",
+                  "link": "/expense-tracking-software"
+                },
+                {
+                  "t": "Salaries",
+                  "d": "Kept as their own type."
+                },
+                {
+                  "t": "Photo of the bill",
+                  "d": "Attach the receipt to the expense."
+                },
+                {
+                  "t": "Monthly expenses",
+                  "d": "Save rent once and record it each month in one tap."
+                },
+                {
+                  "t": "Expense chart",
+                  "d": "See where the money went."
+                }
+              ]
+            },
+            {
+              "h": "Reports, profit and accounts",
+              "icon": "chart",
+              "items": [
+                {
+                  "t": "Sales list",
+                  "d": "Search and filter by date, cashier, payment and status.",
+                  "link": "/pos-sales-reports"
+                },
+                {
+                  "t": "Business analytics",
+                  "d": "Sales, gross profit, expenses and net profit.",
+                  "link": "/pos-sales-reports"
+                },
+                {
+                  "t": "Best sellers",
+                  "d": "By money taken."
+                },
+                {
+                  "t": "Sales by category and payment",
+                  "d": "In charts."
+                },
+                {
+                  "t": "Busiest hours",
+                  "d": "Bills for each hour of the day."
+                },
+                {
+                  "t": "Any dates",
+                  "d": "Today, 7 days, 30 days, 12 months or your own."
+                },
+                {
+                  "t": "Compare with the time before",
+                  "d": "Arrows show up or down."
+                },
+                {
+                  "t": "Day summary for WhatsApp",
+                  "d": "A short message, ready to send."
+                },
+                {
+                  "t": "Excel files",
+                  "d": "Export sales, stock, parties, expenses and profit."
+                },
+                {
+                  "t": "Books of account",
+                  "d": "Journal entries and a trial balance.",
+                  "link": "/pos-accounting-trial-balance"
+                },
+                {
+                  "t": "Partners and profit sharing",
+                  "d": "Give each partner a share and split the profit."
+                },
+                {
+                  "t": "Profit statements",
+                  "d": "Fixed for a period, with payments to each partner."
+                },
+                {
+                  "t": "Partner login",
+                  "d": "A partner can see only their own share."
+                }
+              ]
+            },
+            {
+              "h": "Staff and control",
+              "icon": "lock",
+              "items": [
+                {
+                  "t": "PIN for each person",
+                  "d": "Every bill shows who made it.",
+                  "link": "/cashier-roles-manager-approval",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Four roles",
+                  "d": "Owner, manager, cashier and waiter.",
+                  "link": "/cashier-roles-manager-approval",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Email login",
+                  "d": "For owners and managers, as well as a PIN."
+                },
+                {
+                  "t": "Manager approval",
+                  "d": "Refunds, big discounts and price changes need a manager's PIN.",
+                  "link": "/cashier-roles-manager-approval",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Discount limit",
+                  "d": "How much a cashier may give alone.",
+                  "link": "/pos-discount-control",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Activity log",
+                  "d": "Who did what, and when.",
+                  "link": "/pos-activity-log-staff-tracking",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Cancelled bills list",
+                  "d": "Every cancelled bill and removed item stays on record."
+                },
+                {
+                  "t": "Hide cost and profit",
+                  "d": "Staff don't see what you pay or earn."
+                },
+                {
+                  "t": "Hide earnings on counters",
+                  "d": "Keep the figures on the main PC."
+                },
+                {
+                  "t": "Price change guard",
+                  "d": "Stops typing mistakes such as 8500 for 850."
+                },
+                {
+                  "t": "Nothing is deleted",
+                  "d": "Wrong records are cancelled or reversed, so you can check later."
+                }
+              ]
+            },
+            {
+              "h": "Counters and branches",
+              "icon": "monitor",
+              "items": [
+                {
+                  "t": "Many counters in one shop",
+                  "d": "Joined over your shop network, with no limit on the number.",
+                  "link": "/multi-counter-pos",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Add a counter with a 6-digit code",
+                  "d": "No technician needed.",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Every branch in one place",
+                  "d": "Each branch works on its own and shows on your page.",
+                  "link": "/multi-branch-pos",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Move stock between branches",
+                  "d": "Send, count and receive, with a printed slip.",
+                  "link": "/branch-stock-transfer",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "One menu for all branches",
+                  "d": "Change a name, price or category once and every branch follows.",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Copy a menu from one branch",
+                  "d": "Start the shared menu in one step.",
+                  "plan": "Brand plan"
+                }
+              ]
+            },
+            {
+              "h": "Owner app and web page",
+              "icon": "phone",
+              "items": [
+                {
+                  "t": "Android and iPhone",
+                  "d": "Install it from zappos.pk/account. It is not in the Play Store or App Store yet.",
+                  "link": "/pos-mobile-app",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Any computer",
+                  "d": "The same page opens in a browser.",
+                  "link": "/owner-web-portal",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Today's sales",
+                  "d": "For all branches and each branch.",
+                  "link": "/pos-mobile-app",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Top sellers and low stock",
+                  "d": "For each branch.",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Add a product",
+                  "d": "From your phone, with a photo.",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Scan a barcode with the phone's camera",
+                  "d": "To fill in the product's barcode.",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Change a price or description",
+                  "d": "It reaches the counters in about a minute.",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Correct or write off stock",
+                  "d": "From your phone.",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Add categories",
+                  "d": "And sub-categories.",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Bill a sale",
+                  "d": "From an open shift.",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Open and close shifts",
+                  "d": "From anywhere.",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Customers, suppliers and ledger",
+                  "d": "See who owes what.",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Purchases and stock transfers",
+                  "d": "See what each branch bought and sent.",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Plan, invoices and payments",
+                  "d": "Your ZAP POS account in one place."
+                }
+              ]
+            },
+            {
+              "h": "Backup and safety",
+              "icon": "cloud",
+              "items": [
+                {
+                  "t": "Nightly backup",
+                  "d": "Made by itself on the main PC.",
+                  "link": "/pos-automatic-backup-copy"
+                },
+                {
+                  "t": "Copy in ZAP's cloud",
+                  "d": "The last 30 nights are kept. ZAP restores it for you if you lose the PC.",
+                  "link": "/pos-automatic-backup-copy"
+                },
+                {
+                  "t": "Copy in a second folder",
+                  "d": "USB, Google Drive or OneDrive.",
+                  "link": "/pos-automatic-backup-copy"
+                },
+                {
+                  "t": "Back up now",
+                  "d": "One button before a big change."
+                },
+                {
+                  "t": "Checked backups",
+                  "d": "Each copy is checked after it is made."
+                },
+                {
+                  "t": "Protected shop network",
+                  "d": "Counters talk to the main PC over an encrypted connection."
+                },
+                {
+                  "t": "Automatic updates",
+                  "d": "New versions come by themselves, and counters can update later."
+                }
+              ]
+            },
+            {
+              "h": "Setup, help and other software",
+              "icon": "settings",
+              "items": [
+                {
+                  "t": "Set up for your kind of shop",
+                  "d": "13 kinds, with starter categories.",
+                  "link": "/shop-type-setup-pos"
+                },
+                {
+                  "t": "One installer",
+                  "d": "The same program sets up the main PC and the counters.",
+                  "link": "/download"
+                },
+                {
+                  "t": "Guided tour",
+                  "d": "Shows the screen to a new person the first time."
+                },
+                {
+                  "t": "Notifications",
+                  "d": "Low stock, expiry, bills waiting to sync, old shifts and more."
+                },
+                {
+                  "t": "Help inside the app",
+                  "d": "Quick fixes, and messages to ZAP with a screenshot.",
+                  "link": "/pos-setup-onboarding-support"
+                },
+                {
+                  "t": "API for other software",
+                  "d": "Delivery apps and accounting software can read your products, stock and sales. They can't change anything.",
+                  "link": "/pos-api-for-other-software",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Free trial",
+                  "d": "On every plan, with no card needed.",
+                  "link": "/plans"
+                }
+              ]
+            }
+          ]
+        },
+        "faqTitle": "Questions about the features",
+        "faq": [
+          {
+            "q": "Which features are in the Dukaan plan?",
+            "a": "Everything on this page that is not marked Brand plan: offline billing, stock, purchases, udhaar, offers, FBR invoices, reports, labels and nightly backups, for one shop with one counter. See [plans](/plans)."
+          },
+          {
+            "q": "Which features need the Brand plan?",
+            "a": "More than one counter, staff logins and roles, manager approvals, the activity log, more than one branch, stock transfers, the owner app and web page, one menu for all branches, and the API for other software."
+          },
+          {
+            "q": "Do these features work without internet?",
+            "a": "Billing, stock, receipts, kitchen tickets and reports work on your own PCs without internet. The owner app, cloud backup, stock transfers between branches and sending bills to FBR need internet, and catch up when it is back."
+          },
+          {
+            "q": "Is anything missing that my shop needs?",
+            "a": "Tell us on WhatsApp how your shop works. We will say honestly whether ZAP POS does it today."
+          }
+        ],
+        "ctaTitle": "See these features on your own products",
+        "ctaText": "Book a free demo and we will show you the ones your shop needs.",
+        "related": [
+          "zap-pos-facts",
+          "plans",
+          "industries",
+          "how-it-works",
+          "offline-billing",
+          "fbr-invoicing",
+          "inventory-software-pakistan",
+          "pos-mobile-app",
+          "multi-branch-pos",
+          "pos-sales-reports"
+        ]
       },
       {
         "slug": "download",
@@ -3284,6 +4368,16 @@
             "icon": "receipt",
             "title": "FBR and PRA invoicing",
             "text": "Each bill can go to FBR with its invoice number and QR code on the receipt."
+          },
+          {
+            "icon": "card",
+            "title": "Split payment",
+            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar."
+          },
+          {
+            "icon": "users",
+            "title": "Udhaar with a limit",
+            "text": "Put all or part of a bill on the customer's account, up to the limit you set."
           }
         ],
         "showVideo": true,
@@ -3324,7 +4418,8 @@
           "zap-pos-vs-hulm",
           "pharmacy-batch-expiry-software",
           "shop-type-setup-pos",
-          "plans"
+          "plans",
+          "pos-features"
         ],
         "updated": "2026-12-15",
         "image": {
@@ -3426,19 +4521,37 @@
           {
             "icon": "edit",
             "title": "Kitchen notes and add-ons",
-            "text": "Type a note like \"less spicy\" or pick add-ons like extra cheese, with their price, and they print under the item on the kitchen ticket.",
-            "soon": true
+            "text": "Type a note like \"less spicy\" or pick add-ons like extra cheese, with their price, and they print under the item on the kitchen ticket."
           },
           {
             "icon": "layers",
             "title": "One menu for all branches",
-            "text": "On the Brand plan, change a dish's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock, cost and kitchen printers stay each branch's own.",
-            "soon": true
+            "text": "On the Brand plan, change a dish's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock, cost and kitchen printers stay each branch's own."
           },
           {
             "icon": "key",
             "title": "API for delivery apps and accountants",
             "text": "On the Brand plan, make a key on the owner page and another program can read your menu, sales and stock for every branch over the internet. Read only. See [POS API](/pos-api-for-other-software)."
+          },
+          {
+            "icon": "monitor",
+            "title": "Kitchen screen",
+            "text": "A PC or big screen in the kitchen shows every order. Press Ready and the counter is told."
+          },
+          {
+            "icon": "tag",
+            "title": "Offers and coupons",
+            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set."
+          },
+          {
+            "icon": "card",
+            "title": "Split payment",
+            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar."
+          },
+          {
+            "icon": "receipt",
+            "title": "Your logo on the receipt",
+            "text": "Add your own logo, and your own lines at the top and bottom."
           }
         ],
         "showVideo": true,
@@ -3493,7 +4606,8 @@
           "pos-loyalty-points-software",
           "pos-card-machine-payment",
           "shop-type-setup-pos",
-          "plans"
+          "plans",
+          "pos-features"
         ],
         "image": {
           "src": "/media/shops/restaurant-pos.jpg",
@@ -3630,6 +4744,26 @@
             "icon": "wifi",
             "title": "Counters that never stop",
             "text": "If the main PC is off, counters keep billing and tell each other what they sold, so stock stays right."
+          },
+          {
+            "icon": "tag",
+            "title": "Offers and coupons",
+            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set."
+          },
+          {
+            "icon": "card",
+            "title": "Split payment",
+            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar."
+          },
+          {
+            "icon": "briefcase",
+            "title": "Wholesale prices",
+            "text": "Switch one bill to your wholesale prices. The receipt says WHOLESALE."
+          },
+          {
+            "icon": "box",
+            "title": "Kilos, grams and scale",
+            "text": "Type the weight in kilos or grams, or read it from a [weighing scale](/weighing-scale-pos-pakistan) connected by cable."
           }
         ],
         "showVideo": true,
@@ -3670,7 +4804,8 @@
           "weighing-scale-pos-pakistan",
           "pos-buying-list-software",
           "pos-loyalty-points-software",
-          "plans"
+          "plans",
+          "pos-features"
         ],
         "image": {
           "src": "/media/shops/supermarket-pos.jpg",
@@ -3767,6 +4902,26 @@
             "icon": "chart",
             "title": "Daily reports",
             "text": "See today's sales, top products and profit in one place."
+          },
+          {
+            "icon": "users",
+            "title": "Udhaar with a limit",
+            "text": "Put all or part of a bill on the customer's account, up to the limit you set."
+          },
+          {
+            "icon": "box",
+            "title": "Kilos, grams and scale",
+            "text": "Type the weight in kilos or grams, or read it from a [weighing scale](/weighing-scale-pos-pakistan) connected by cable."
+          },
+          {
+            "icon": "card",
+            "title": "Split payment",
+            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar."
+          },
+          {
+            "icon": "tag",
+            "title": "Offers and coupons",
+            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set."
           }
         ],
         "showVideo": true,
@@ -3808,7 +4963,8 @@
           "weighing-scale-pos-pakistan",
           "pos-buying-list-software",
           "stationery-bookshop-pos",
-          "plans"
+          "plans",
+          "pos-features"
         ],
         "image": {
           "src": "/media/shops/kiryana-store-pos.jpg",
@@ -3909,13 +5065,32 @@
           {
             "icon": "layers",
             "title": "One menu for all branches",
-            "text": "On the Brand plan, change an item's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock, cost and labels stay each branch's own.",
-            "soon": true
+            "text": "On the Brand plan, change an item's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock, cost and labels stay each branch's own."
           },
           {
             "icon": "key",
             "title": "API for delivery apps and accountants",
             "text": "On the Brand plan, make a key on the owner page and another program can read your menu, sales and stock for every branch over the internet. Read only. See [POS API](/pos-api-for-other-software)."
+          },
+          {
+            "icon": "box",
+            "title": "Kilos, grams and scale",
+            "text": "Type the weight in kilos or grams, or read it from a [weighing scale](/weighing-scale-pos-pakistan) connected by cable."
+          },
+          {
+            "icon": "tag",
+            "title": "Offers and coupons",
+            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set."
+          },
+          {
+            "icon": "card",
+            "title": "Split payment",
+            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar."
+          },
+          {
+            "icon": "receipt",
+            "title": "Your logo on the receipt",
+            "text": "Add your own logo, and your own lines at the top and bottom."
           }
         ],
         "showVideo": true,
@@ -3949,7 +5124,8 @@
           "fbr-invoicing",
           "pos-software-peshawar",
           "weighing-scale-pos-pakistan",
-          "plans"
+          "plans",
+          "pos-features"
         ],
         "image": {
           "src": "/media/shops/bakery-pos.jpg",
@@ -4048,6 +5224,21 @@
             "icon": "server",
             "title": "Branches in one place",
             "text": "Each branch bills on its own, even without internet. The owner sees every branch's sales today from the owner's page on the website."
+          },
+          {
+            "icon": "check",
+            "title": "Tick sizes and colours",
+            "text": "Tick S to 3XL, waist, chest or kids sizes and ready colours instead of typing them."
+          },
+          {
+            "icon": "card",
+            "title": "Split payment",
+            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar."
+          },
+          {
+            "icon": "receipt",
+            "title": "Your logo on the receipt",
+            "text": "Add your own logo, and your own lines at the top and bottom."
           }
         ],
         "stepsTitle": "Setting up a product with sizes",
@@ -4113,7 +5304,8 @@
           "retail-pos-software-pakistan",
           "clothing-shoe-exchange-pos",
           "pos-loyalty-points-software",
-          "plans"
+          "plans",
+          "pos-features"
         ],
         "updated": "2026-12-15",
         "image": {
@@ -4211,6 +5403,26 @@
             "icon": "wifiOff",
             "title": "Bills without internet",
             "text": "If the router goes off during load shedding (PC on UPS), the counter keeps billing and syncs later."
+          },
+          {
+            "icon": "check",
+            "title": "Tick shoe sizes",
+            "text": "Tick sizes 5 to 12 or EU sizes and ready colours instead of typing them."
+          },
+          {
+            "icon": "tag",
+            "title": "Offers and coupons",
+            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set."
+          },
+          {
+            "icon": "card",
+            "title": "Split payment",
+            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar."
+          },
+          {
+            "icon": "receipt",
+            "title": "Your logo on the receipt",
+            "text": "Add your own logo, and your own lines at the top and bottom."
           }
         ],
         "showVideo": true,
@@ -4249,7 +5461,8 @@
           "fbr-invoicing",
           "pos-software-faisalabad",
           "clothing-shoe-exchange-pos",
-          "plans"
+          "plans",
+          "pos-features"
         ],
         "updated": "2026-12-15",
         "image": {
@@ -4347,6 +5560,21 @@
             "icon": "server",
             "title": "Works without internet",
             "text": "The counter keeps billing when the internet drops and syncs afterwards. A power cut still turns the PC off, so keep it on a UPS."
+          },
+          {
+            "icon": "tag",
+            "title": "Offers and coupons",
+            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set."
+          },
+          {
+            "icon": "card",
+            "title": "Split payment",
+            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar."
+          },
+          {
+            "icon": "star",
+            "title": "Loyalty points",
+            "text": "Regular customers earn points on bills and use them to pay."
           }
         ],
         "showVideo": true,
@@ -4382,7 +5610,8 @@
           "barcode-system-for-your-shop",
           "how-to-count-stock-in-a-shop",
           "fbr-invoicing",
-          "plans"
+          "plans",
+          "pos-features"
         ],
         "image": {
           "src": "/media/shops/cosmetics-store-pos.jpg",
@@ -4484,6 +5713,21 @@
             "icon": "phone",
             "title": "IMEI on the bill",
             "text": "Record each phone's IMEI when you receive it, and the counter asks for it again when the phone is sold."
+          },
+          {
+            "icon": "tag",
+            "title": "Offers and coupons",
+            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set."
+          },
+          {
+            "icon": "card",
+            "title": "Split payment",
+            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar."
+          },
+          {
+            "icon": "calendar",
+            "title": "Installments for phones",
+            "text": "Down payment now and the rest monthly, with a list of what is still to collect. See [mobile shop POS](/mobile-shop-imei-pos)."
           }
         ],
         "showVideo": true,
@@ -4521,7 +5765,8 @@
           "offline-billing",
           "pos-software-lahore",
           "pos-software-peshawar",
-          "plans"
+          "plans",
+          "pos-features"
         ],
         "updated": "2026-12-15"
       },
@@ -4593,6 +5838,21 @@
             "icon": "receipt",
             "title": "FBR invoicing",
             "text": "Each bill can go to FBR with its invoice number and QR code on the receipt."
+          },
+          {
+            "icon": "users",
+            "title": "Udhaar with a limit",
+            "text": "Put all or part of a bill on the customer's account, up to the limit you set."
+          },
+          {
+            "icon": "briefcase",
+            "title": "Wholesale prices",
+            "text": "Switch one bill to your wholesale prices. The receipt says WHOLESALE."
+          },
+          {
+            "icon": "card",
+            "title": "Split payment",
+            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar."
           }
         ],
         "showVideo": true,
@@ -4629,7 +5889,8 @@
           "barcode-system-for-your-shop",
           "offline-billing",
           "plans",
-          "auto-parts-shop-pos"
+          "auto-parts-shop-pos",
+          "pos-features"
         ],
         "image": {
           "src": "/media/shops/hardware-store-pos.jpg",
@@ -4870,6 +6131,7 @@
         "ctaText": "Book a free demo and we will set it up with your own items.",
         "published": "2026-12-13",
         "related": [
+          "pos-features",
           "pos-guides",
           "best-pos-software-pakistan",
           "pos-software-price-pakistan",
@@ -4966,6 +6228,26 @@
             "icon": "chart",
             "title": "Daily reports",
             "text": "Sales, top products and cash drawer totals for every day."
+          },
+          {
+            "icon": "tag",
+            "title": "Offers and coupons",
+            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set."
+          },
+          {
+            "icon": "card",
+            "title": "Split payment",
+            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar."
+          },
+          {
+            "icon": "users",
+            "title": "Udhaar with a limit",
+            "text": "Put all or part of a bill on the customer's account, up to the limit you set."
+          },
+          {
+            "icon": "receipt",
+            "title": "Your logo on the receipt",
+            "text": "Add your own logo, and your own lines at the top and bottom."
           }
         ],
         "showVideo": true,
@@ -5009,7 +6291,8 @@
           "fbr-invoicing",
           "download",
           "plans",
-          "retail-pos-software-pakistan"
+          "retail-pos-software-pakistan",
+          "pos-features"
         ],
         "article": [
           {
@@ -5131,6 +6414,31 @@
             "icon": "phone",
             "title": "Owner app",
             "text": "See the day's sales on your phone (Brand plan)."
+          },
+          {
+            "icon": "tag",
+            "title": "Offers and coupons",
+            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set."
+          },
+          {
+            "icon": "card",
+            "title": "Split payment",
+            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar."
+          },
+          {
+            "icon": "users",
+            "title": "Udhaar with a limit",
+            "text": "Put all or part of a bill on the customer's account, up to the limit you set."
+          },
+          {
+            "icon": "briefcase",
+            "title": "Wholesale prices",
+            "text": "Switch one bill to your wholesale prices. The receipt says WHOLESALE."
+          },
+          {
+            "icon": "star",
+            "title": "Loyalty points",
+            "text": "Regular customers earn points on bills and use them to pay."
           }
         ],
         "showVideo": true,
@@ -5163,7 +6471,8 @@
           "billing-software-pakistan",
           "best-pos-software-pakistan",
           "pos-hardware",
-          "plans"
+          "plans",
+          "pos-features"
         ]
       },
       {
@@ -5284,7 +6593,7 @@
           },
           {
             "q": "Does ZAP POS support wholesale and credit customers?",
-            "a": "ZAP POS supports bulk prices and customer accounts. Ask for a demo of the way you sell to wholesale buyers."
+            "a": "Yes. You can switch a bill to your wholesale prices, set a lower price from a quantity, and put all or part of a bill on the customer's udhaar, up to the limit you set."
           },
           {
             "q": "Can ZAP POS keep up with a Saddar-style rush?",
@@ -6805,7 +8114,7 @@
             },
             {
               "f": "One menu for all branches",
-              "a": "Coming soon on Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
+              "a": "On Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
               "b": "We haven't checked whether Oscar POS shares one menu or product list across branches. Ask them in a demo."
             },
             {
@@ -6917,7 +8226,7 @@
             },
             {
               "f": "One menu for all branches",
-              "a": "Coming soon on Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
+              "a": "On Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
               "b": "We haven't checked whether Moneypex shares one menu or product list across branches. Ask them in a demo."
             },
             {
@@ -7029,7 +8338,7 @@
             },
             {
               "f": "Language on screen",
-              "a": "English. An Urdu interface is planned.",
+              "a": "English.",
               "b": "Says it offers a fully localized Urdu interface."
             },
             {
@@ -7039,7 +8348,7 @@
             },
             {
               "f": "One menu for all branches",
-              "a": "Coming soon on Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
+              "a": "On Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
               "b": "We haven't checked whether OneClickPOS shares one menu or product list across branches. Ask them in a demo."
             },
             {
@@ -7074,7 +8383,7 @@
         "faq": [
           {
             "q": "Does OneClickPOS have an Urdu interface?",
-            "a": "Its listing says it offers a fully localized Urdu interface. ZAP POS is in English today, with Urdu planned, so if your staff need Urdu on screen, check this first."
+            "a": "Its listing says it offers a fully localized Urdu interface. ZAP POS is in English, so if your staff need Urdu on screen, check this first."
           },
           {
             "q": "Is OneClickPOS cloud-based or offline?",
@@ -7156,7 +8465,7 @@
             },
             {
               "f": "One menu for all branches",
-              "a": "Coming soon on Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
+              "a": "On Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
               "b": "We haven't checked whether TransactFlow shares one menu or product list across branches. Ask them in a demo."
             },
             {
@@ -7273,7 +8582,7 @@
             },
             {
               "f": "One menu for all branches",
-              "a": "Coming soon on Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
+              "a": "On Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
               "b": "We haven't checked whether Loyverse shares one menu or product list across branches. Ask them in a demo."
             },
             {
@@ -7410,7 +8719,7 @@
             },
             {
               "f": "One menu for all branches",
-              "a": "Coming soon on Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
+              "a": "On Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
               "b": "We haven't checked whether Square POS shares one menu or product list across branches. Ask them in a demo."
             },
             {
@@ -7502,7 +8811,7 @@
             },
             {
               "f": "One menu for all branches",
-              "a": "Coming soon on Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
+              "a": "On Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
               "b": "We haven't checked whether Shopify POS shares one menu or product list across branches. Ask them in a demo."
             },
             {
@@ -7629,7 +8938,7 @@
             },
             {
               "f": "One menu for all branches",
-              "a": "Coming soon on Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
+              "a": "On Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
               "b": "We haven't checked whether CloudPOS shares one menu or product list across branches. Ask them in a demo."
             },
             {
@@ -7766,7 +9075,7 @@
             },
             {
               "f": "One menu for all branches",
-              "a": "Coming soon on Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
+              "a": "On Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
               "b": "We haven't checked whether Nosh shares one menu or product list across branches. Ask them in a demo."
             },
             {
@@ -7805,7 +9114,7 @@
           },
           {
             "q": "Does ZAP POS have a kitchen display screen?",
-            "a": "ZAP POS prints kitchen tickets at each station's printer. It does not have a kitchen display screen."
+            "a": "Yes. A PC or big screen in the kitchen shows every order, and the counter is told when it is ready. Kitchen tickets also print at each station's printer."
           },
           {
             "q": "Can ZAP POS take foodpanda or online orders?",
@@ -7876,7 +9185,7 @@
             },
             {
               "f": "One menu for all branches",
-              "a": "Coming soon on Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
+              "a": "On Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
               "b": "We haven't checked whether Candela RMS shares one menu or product list across branches. Ask them in a demo."
             },
             {
@@ -7914,7 +9223,7 @@
           },
           {
             "q": "Does ZAP POS have an Urdu interface?",
-            "a": "Not yet. The ZAP POS screens are in English; an Urdu interface is planned."
+            "a": "No. The ZAP POS screens are in English, so if your staff need Urdu on screen, check this first."
           },
           {
             "q": "How do I compare them fairly?",
@@ -7983,7 +9292,7 @@
             },
             {
               "f": "One menu for all branches",
-              "a": "Coming soon on Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
+              "a": "On Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
               "b": "We haven't checked whether Corn POS shares one menu or product list across branches. Ask them in a demo."
             },
             {
@@ -8085,7 +9394,7 @@
             },
             {
               "f": "One menu for all branches",
-              "a": "Coming soon on Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
+              "a": "On Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
               "b": "Its restaurant edition lists menu management. Its home page does not say one menu is shared across branches."
             },
             {
@@ -8137,7 +9446,7 @@
             "h": "Restaurant and shop chains",
             "p": [
               "On the Brand plan, ZAP POS gives an owner with several branches an API key on the owner page. A delivery app, an accounting program or your own software can then read every branch's menu, sales and stock over the internet, read only. See [POS API](/pos-api-for-other-software).",
-              "One menu for all branches is coming soon: change a dish's name, price or category once and every branch updates within about a minute, while each branch keeps its own stock and kitchen printers. Hulm's home page lists menu management in its restaurant edition but does not say whether one menu is shared across branches, so ask both companies in a demo."
+              "One menu for all branches is on the Brand plan: change a dish's name, price or category once and every branch updates within about a minute, while each branch keeps its own stock and kitchen printers. Hulm's home page lists menu management in its restaurant edition but does not say whether one menu is shared across branches, so ask both companies in a demo."
             ]
           },
           {
@@ -8249,7 +9558,7 @@
             },
             {
               "f": "One menu for all branches",
-              "a": "Coming soon on Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
+              "a": "On Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
               "b": "We haven't checked whether Foodnerd shares one menu or product list across branches. Ask them in a demo."
             },
             {
@@ -8351,7 +9660,7 @@
             },
             {
               "f": "One menu for all branches",
-              "a": "Coming soon on Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
+              "a": "On Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
               "b": "We haven't checked whether CISePOS shares one menu or product list across branches. Ask them in a demo."
             },
             {
@@ -8988,7 +10297,8 @@
           {
             "h": "Count every expense",
             "p": [
-              "Rent, electricity, salaries, transport, repairs and the money paid from the drawer for small things all reduce profit. If they live in a diary, they get missed. In ZAP POS each [expense](/expense-tracking-software) goes in one list with a category, and rent or fixed bills can repeat every month, so the report shows net profit, not just gross."
+              "Rent, electricity, salaries, transport, repairs and the money paid from the drawer for small things all reduce profit. If they live in a diary, they get missed. In ZAP POS each [expense](/expense-tracking-software) goes in one list with a category, and rent or fixed bills can repeat every month, so the report shows net profit, not just gross.",
+              "If the shop has more than one owner, agree each share before you divide the profit. ZAP POS can keep each partner's share, make a profit statement for a period and record what each one was paid."
             ]
           },
           {
@@ -9040,7 +10350,8 @@
           "purchase-management-software",
           "pos-mobile-app",
           "plans"
-        ]
+        ],
+        "updated": "2026-12-23"
       },
       {
         "slug": "how-to-manage-multiple-shop-branches",
@@ -9764,6 +11075,7 @@
           "ur": "زیپ پوس دکان کے مین پی سی پر ڈیٹا رکھتا ہے۔ کاؤنٹر اپنے نیٹ ورک پر اس سے بل بناتے ہیں اور ڈیٹا کلاؤڈ میں سنک ہوتا ہے۔"
         },
         "related": [
+          "pos-features",
           "offline-billing",
           "multi-counter-pos",
           "multi-branch-pos",
@@ -10206,13 +11518,17 @@
           {
             "icon": "layers",
             "title": "One product list for all branches",
-            "text": "Change a product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
-            "soon": true
+            "text": "Change a product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own."
           },
           {
             "icon": "key",
             "title": "API for other software",
             "text": "Make a key on the owner page and another program can read every branch's products, sales and stock over the internet. Read only. See [POS API](/pos-api-for-other-software)."
+          },
+          {
+            "icon": "phone",
+            "title": "Change products from your phone",
+            "text": "Add a product, change a price or correct a branch's stock in the [owner app](/pos-mobile-app)."
           }
         ],
         "faqTitle": "Branch questions",
@@ -10256,7 +11572,8 @@
           "how-it-works",
           "pos-mobile-app",
           "pos-for-retail-chains-pakistan",
-          "owner-web-portal"
+          "owner-web-portal",
+          "pos-features"
         ]
       },
       {
@@ -10436,8 +11753,12 @@
           {
             "icon": "edit",
             "title": "Kitchen notes and add-ons",
-            "text": "Type a note like \"less spicy\" or pick add-ons like extra cheese, with their price, and they print under the item on the kitchen ticket.",
-            "soon": true
+            "text": "Type a note like \"less spicy\" or pick add-ons like extra cheese, with their price, and they print under the item on the kitchen ticket."
+          },
+          {
+            "icon": "monitor",
+            "title": "Kitchen screen",
+            "text": "A PC or big screen in the kitchen shows every order. Press Ready and the counter is told."
           }
         ],
         "faqTitle": "Kitchen ticket questions",
@@ -10524,9 +11845,10 @@
           "multi-counter-pos",
           "daily-cash-closing-shop",
           "delivery-rider-management-pos",
-          "shop-type-setup-pos"
+          "shop-type-setup-pos",
+          "pos-features"
         ],
-        "updated": "2026-12-15"
+        "updated": "2026-12-23"
       },
       {
         "slug": "restaurant-table-management",
@@ -11022,6 +12344,11 @@
             "icon": "download",
             "title": "Save as Excel",
             "text": "Save the business figures, the bills list or the parties list as an Excel file in one press."
+          },
+          {
+            "icon": "users",
+            "title": "Partners and profit sharing",
+            "text": "Give each partner a share, make a profit statement for a period and record what each one was paid."
           }
         ],
         "faqTitle": "Report questions",
@@ -11096,9 +12423,10 @@
           "cashier-roles-manager-approval",
           "multi-branch-pos",
           "pos-accounting-trial-balance",
-          "pos-api-for-other-software"
+          "pos-api-for-other-software",
+          "pos-features"
         ],
-        "updated": "2026-12-15"
+        "updated": "2026-12-23"
       },
       {
         "slug": "cashier-roles-manager-approval",
@@ -11272,7 +12600,7 @@
           }
         ],
         "shortLabel": "Short answer",
-        "shortAnswer": "Yes, ZAP POS has an owner app for Android and iPhone. You install it from zappos.pk/account (it is not in the Play Store or App Store yet) and sign in with your ZAP POS login. It shows each branch's sales, bills, cash, stock and customers, and you can see products, suppliers and purchases and open or close shifts from it. Products and purchases are added on the shop's PC.",
+        "shortAnswer": "Yes, ZAP POS has an owner app for Android and iPhone. You install it from zappos.pk/account (it is not in the Play Store or App Store yet) and sign in with your ZAP POS login. It shows each branch's sales, bills, cash, stock and customers, and you can see products, suppliers and purchases and open or close shifts from it. You can also add products, change prices, correct stock and bill a sale from the phone. Purchases are entered on the shop's PC.",
         "urdu": {
           "title": "Mukhtasar jawab",
           "roman": "Haan, ZAP POS ki owner app Android aur iPhone dono par chalti hai. Phone par zappos.pk/account kholein, login karein aur app install kar lein. Har branch ki aaj ki sale, stock, customers aur cash aap ke phone par.",
@@ -11306,7 +12634,7 @@
           {
             "icon": "tag",
             "title": "Products and categories",
-            "text": "See every product with its category, price and stock, branch by branch. Products are added and changed on the shop's PC."
+            "text": "See every product with its category, price and stock, branch by branch. Add a product with a photo, change a price or correct stock from the phone."
           },
           {
             "icon": "id",
@@ -11465,6 +12793,11 @@
             "icon": "settings",
             "title": "Device check",
             "text": "Settings › General shows whether the receipt printer, kitchen printers and scanner are connected, without printing anything."
+          },
+          {
+            "icon": "receipt",
+            "title": "Your logo on the receipt",
+            "text": "Add your own logo, and your own lines at the top and bottom."
           }
         ],
         "specsTitle": "A typical counter",
@@ -11523,7 +12856,8 @@
           "supermarket-pos",
           "what-is-pos-software",
           "offline-billing",
-          "download"
+          "download",
+          "pos-features"
         ],
         "updated": "2026-12-12"
       },
@@ -11899,7 +13233,7 @@
             "h": "What it does",
             "p": [
               "Billing by [barcode](/barcode-system-for-your-shop), search or product tiles, with holds, discounts, returns and quick sales. Stock with packs (dozen, carton, strip, box), items sold by weight, expiry dates that block sales, low-stock levels, purchases and supplier ledgers. Restaurant tables, takeaway, delivery and kitchen printers by station. Sales tax by payment method and sending bills to FBR with the invoice number and QR code on the receipt. Staff PIN logins, manager approvals, cash per shift, daily reports, barcode labels, nightly backups and automatic updates.",
-              "Also in the current release: a nightly backup that is also sent to ZAP's cloud (1.9.182), a business type chosen at setup (13 types), loyalty points, delivery riders with a delivery board and rider cash, pharmacy batches with expiry and salt search, IMEI for phone sales, Kilo or Gram weighing with a scale on a COM port, an Exchange option in the Return window, a general ledger with a trial balance, API keys with read-only access, a buying list by vendor, a backup copy to a second folder, a card machine link that depends on the bank's gateway, and owner-phone actions: add a product, change a price, fix stock and bill a sale."
+              "See [every feature on one page](/pos-features). Also in the current release: split payment, offers and coupons, udhaar with a limit, wholesale prices, the shop's own logo on receipts, kitchen screen, add-ons and kitchen notes, installments and trade-in for mobile shops, partners and profit sharing, one menu for all branches, a nightly backup that is also sent to ZAP's cloud (1.9.182), a business type chosen at setup (13 types), loyalty points, delivery riders with a delivery board and rider cash, pharmacy batches with expiry and salt search, IMEI for phone sales, Kilo or Gram weighing with a scale on a COM port, an Exchange option in the Return window, a general ledger with a trial balance, API keys with read-only access, a buying list by vendor, a backup copy to a second folder, a card machine link that depends on the bank's gateway, and owner-phone actions: add a product, change a price, fix stock and bill a sale."
             ]
           },
           {
@@ -11911,7 +13245,7 @@
           {
             "h": "What it doesn't do yet",
             "p": [
-              "Versions for Mac or Android counters and an Urdu interface (the app is in English) are planned. The owner app is already on Android and iPhone (installed from zappos.pk/account, not yet listed in the Play Store or App Store), and the owner can also sign in there on any computer."
+              "There is no version for Mac or Android counters, and the screens are in English only. The owner app is already on Android and iPhone (installed from zappos.pk/account, not yet listed in the Play Store or App Store), and the owner can also sign in there on any computer."
             ]
           },
           {
@@ -11967,6 +13301,7 @@
           "ur": "زیپ پوس ایک آف لائن فرسٹ پوس ہے جو پاکستانی دکانوں کے لیے بنا ہے۔ یہ صفحہ اس کی تمام خصوصیات ایک جگہ بتاتا ہے۔"
         },
         "related": [
+          "pos-features",
           "about",
           "how-it-works",
           "plans",
@@ -12278,6 +13613,11 @@
             "icon": "users",
             "title": "Only the owner changes limits",
             "text": "A manager can approve a big discount at the counter, but only the owner can change the limits themselves."
+          },
+          {
+            "icon": "tag",
+            "title": "Offers and coupons",
+            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set."
           }
         ],
         "faqTitle": "Discount questions",
@@ -12318,7 +13658,8 @@
           "pos-refund-return-credit-note",
           "daily-cash-closing-shop",
           "multi-counter-pos",
-          "pos-software-price-pakistan"
+          "pos-software-price-pakistan",
+          "pos-features"
         ],
         "article": [
           {
@@ -12356,7 +13697,8 @@
               "If you run several counters, the same limit applies on all of them, because the rule lives in the shop's database, not on each cashier's screen. See [many counters](/multi-counter-pos)."
             ]
           }
-        ]
+        ],
+        "updated": "2026-12-23"
       },
       {
         "slug": "low-stock-alert-software",
@@ -12951,6 +14293,21 @@
             "icon": "wifi",
             "title": "Works offline",
             "text": "Billing continues when the internet is down."
+          },
+          {
+            "icon": "calendar",
+            "title": "Installments",
+            "text": "Down payment now, the rest in monthly payments, with a list of what is still to collect."
+          },
+          {
+            "icon": "refresh",
+            "title": "Trade-in",
+            "text": "Take the customer's old phone at the counter and take its price off the new bill."
+          },
+          {
+            "icon": "check",
+            "title": "Warranty",
+            "text": "Set the months once. Search an IMEI to see if the phone is still in warranty."
           }
         ],
         "faqTitle": "Questions shop owners ask",
@@ -12985,7 +14342,7 @@
           },
           {
             "q": "Does ZAP POS track phone warranties?",
-            "a": "There is no separate warranty tracker. The bill records the IMEI and the date of sale, which is what a warranty claim usually needs."
+            "a": "Yes. Set the warranty months on the phone and it counts from the day of sale. Search the IMEI to see if a phone is still in warranty."
           }
         ],
         "ctaTitle": "Want IMEI tracking in your mobile shop?",
@@ -13021,7 +14378,7 @@
             ]
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-23"
       },
       {
         "slug": "weighing-scale-pos-pakistan",
@@ -13209,6 +14566,11 @@
             "icon": "lock",
             "title": "Owner tools",
             "text": "Found in Settings, Business tools."
+          },
+          {
+            "icon": "users",
+            "title": "Partners and profit sharing",
+            "text": "Give each partner a share, make a profit statement for a period and record what each one was paid."
           }
         ],
         "faqTitle": "Questions shop owners ask",
@@ -13249,7 +14611,8 @@
           "daily-cash-closing-shop",
           "purchase-management-software",
           "cashier-roles-manager-approval",
-          "pos-software-price-pakistan"
+          "pos-software-price-pakistan",
+          "pos-features"
         ],
         "article": [
           {
@@ -13259,7 +14622,8 @@
               "This is a ledger and trial balance for the owner and the accountant. It is not tax filing."
             ]
           }
-        ]
+        ],
+        "updated": "2026-12-23"
       },
       {
         "slug": "pos-buying-list-software",
@@ -14406,7 +15770,7 @@
         "menu": "Retail chains",
         "icon": "layers",
         "seoTitle": "POS for Retail Chains in Pakistan (4+ Branches) | ZAP POS",
-        "seoDescription": "ZAP POS for clothing, shoe and retail chains in Pakistan: every branch bills offline, stock moves between branches, you watch all branches in one app. Enterprise from 4 branches.",
+        "seoDescription": "ZAP POS for clothing, shoe and retail chains in Pakistan: every branch bills offline, stock moves between branches, and one app shows them all.",
         "kicker": "Retail chains · 4 or more branches",
         "title": "Built for chains.",
         "titleHighlight": "Each branch keeps billing.",
@@ -14479,8 +15843,7 @@
           {
             "icon": "layers",
             "title": "One product list for all branches",
-            "text": "Change a product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
-            "soon": true
+            "text": "Change a product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own."
           },
           {
             "icon": "key",
@@ -15098,6 +16461,21 @@
             "icon": "receipt",
             "title": "FBR invoicing",
             "text": "Each bill can go to FBR with its invoice number and QR code on the receipt."
+          },
+          {
+            "icon": "users",
+            "title": "Udhaar with a limit",
+            "text": "Put all or part of a bill on the customer's account, up to the limit you set."
+          },
+          {
+            "icon": "briefcase",
+            "title": "Wholesale prices",
+            "text": "Switch one bill to your wholesale prices. The receipt says WHOLESALE."
+          },
+          {
+            "icon": "card",
+            "title": "Split payment",
+            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar."
           }
         ],
         "showVideo": true,
@@ -15136,7 +16514,8 @@
           "offline-billing",
           "pos-refund-return-credit-note",
           "pos-software-lahore",
-          "plans"
+          "plans",
+          "pos-features"
         ],
         "image": {
           "src": "/media/shops/auto-parts-shop-pos.jpg",
@@ -15233,6 +16612,21 @@
             "icon": "card",
             "title": "Suppliers and dues",
             "text": "Record purchases and payments to see what you owe each supplier."
+          },
+          {
+            "icon": "tag",
+            "title": "Offers and coupons",
+            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set."
+          },
+          {
+            "icon": "card",
+            "title": "Split payment",
+            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar."
+          },
+          {
+            "icon": "briefcase",
+            "title": "Wholesale prices",
+            "text": "Switch one bill to your wholesale prices. The receipt says WHOLESALE."
           }
         ],
         "showVideo": true,
@@ -15272,7 +16666,8 @@
           "offline-billing",
           "pos-vs-register-excel",
           "pos-software-lahore",
-          "plans"
+          "plans",
+          "pos-features"
         ],
         "image": {
           "src": "/media/shops/stationery-bookshop-pos.jpg",
@@ -15726,13 +17121,37 @@
           {
             "icon": "layers",
             "title": "One menu for all branches",
-            "text": "On the Brand plan, change a dish's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock, cost and kitchen printers stay each branch's own.",
-            "soon": true
+            "text": "On the Brand plan, change a dish's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock, cost and kitchen printers stay each branch's own."
           },
           {
             "icon": "key",
             "title": "API for delivery apps and accountants",
             "text": "On the Brand plan, make a key on the owner page and another program can read your menu, sales and stock for every branch over the internet. Read only. See [POS API](/pos-api-for-other-software)."
+          },
+          {
+            "icon": "monitor",
+            "title": "Kitchen screen",
+            "text": "A PC or big screen in the kitchen shows every order. Press Ready and the counter is told."
+          },
+          {
+            "icon": "edit",
+            "title": "Kitchen notes and add-ons",
+            "text": "Type a note like \"less spicy\" or pick add-ons like extra cheese, with their price. They print on the kitchen ticket."
+          },
+          {
+            "icon": "tag",
+            "title": "Offers and coupons",
+            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set."
+          },
+          {
+            "icon": "card",
+            "title": "Split payment",
+            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar."
+          },
+          {
+            "icon": "receipt",
+            "title": "Your logo on the receipt",
+            "text": "Add your own logo, and your own lines at the top and bottom."
           }
         ],
         "showVideo": true,
@@ -15775,7 +17194,8 @@
           "bakery-pos",
           "pos-software-lahore",
           "pos-software-karachi",
-          "plans"
+          "plans",
+          "pos-features"
         ],
         "image": {
           "src": "/media/shops/fast-food-pos.jpg",
@@ -15954,6 +17374,16 @@
             "icon": "refresh",
             "title": "Returns from the bill",
             "text": "A return is made from the original bill with a manager's PIN and its own credit note number."
+          },
+          {
+            "icon": "tag",
+            "title": "Offers and coupons",
+            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set."
+          },
+          {
+            "icon": "card",
+            "title": "Split payment",
+            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar."
           }
         ],
         "showVideo": true,
@@ -16030,8 +17460,10 @@
           "barcode-system-for-your-shop",
           "low-stock-alert-software",
           "pos-discount-control",
-          "plans"
-        ]
+          "plans",
+          "pos-features"
+        ],
+        "updated": "2026-12-23"
       },
       {
         "slug": "size-colour-inventory-software",
@@ -16100,6 +17532,11 @@
             "icon": "edit",
             "title": "Rename the options",
             "text": "Size and Colour are only the default names. Use Waist and Length, or shoe sizes 6 to 11."
+          },
+          {
+            "icon": "check",
+            "title": "Tick sizes and colours",
+            "text": "Tick S to 3XL, waist, chest or kids sizes and ready colours instead of typing them."
           }
         ],
         "published": "2026-12-17",
@@ -16176,12 +17613,15 @@
           "clothing-shoe-exchange-pos",
           "low-stock-alert-software",
           "barcode-system-for-your-shop",
-          "clothing-store-pos-guide"
-        ]
+          "clothing-store-pos-guide",
+          "pos-features"
+        ],
+        "updated": "2026-12-23"
       }
     ],
     "shortLabel": "Short answer",
     "homeLabel": "Home",
-    "soonLabel": "Coming soon"
+    "soonLabel": "Coming soon",
+    "brandPlanLabel": "Brand plan"
   }
 }
