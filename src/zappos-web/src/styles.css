@@ -1201,7 +1201,7 @@ h2 .hl { display: block; }
 .ip-article { max-width: 760px; display: grid; gap: 36px; }
 .ip-article h2 { font-size: clamp(26px, 3vw, 34px); margin-bottom: 14px; }
 .ip-article p { font-size: 18px; line-height: 1.75; color: var(--text); }
-.ip-article p a { color: var(--brand-600); text-decoration: underline; text-underline-offset: 3px; }
+.ip-article p a, .ip-card p a, .ip-tickets p a, .bubble.in a { color: var(--brand-600); text-decoration: underline; text-underline-offset: 3px; }
 .ip-article p + p { margin-top: 14px; }
 .ip-head { text-align: center; max-width: 720px; margin: 0 auto 40px; }
 .ip-head h2 { font-size: clamp(28px, 3.4vw, 42px); }
@@ -1729,6 +1729,7 @@ h2 .hl { display: block; }
 :root[data-theme="dark"] .chat-day { background: #172235; color: #94a3b8; }
 :root[data-theme="dark"] .bubble.in { background: #1a2538; }
 :root[data-theme="dark"] .bubble.in em { color: #94a3b8; }
+:root[data-theme="dark"] .ip-tickets p a { color: #0a74d6; } /* step tickets stay white paper in dark mode, so their links keep the light-theme blue */
 :root[data-theme="dark"] .bubble.out { background: #134079; color: #eaf3ff; }
 :root[data-theme="dark"] .bubble.out em { color: #9cc3ef; }
 :root[data-theme="dark"] .bubble.typing i { background: #5b6b84; }

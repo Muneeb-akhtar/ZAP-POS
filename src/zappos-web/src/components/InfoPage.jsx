@@ -77,7 +77,7 @@ function DownloadCard({ page, links, release }) {
   )
 }
 
-// Article text and FAQ answers may hold links written as [words](/page); anything else stays plain text.
+// Article text, FAQ answers, feature cards and steps may hold links written as [words](/page); anything else stays plain text.
 const withLinks = (text) => text.split(/(\[[^\]]+\]\(\/[a-z0-9-]+\))/).map((part, i) => {
   const m = part.match(/^\[([^\]]+)\]\((\/[a-z0-9-]+)\)$/)
   return m ? <a key={i} href={m[2]}>{m[1]}</a> : part
@@ -223,7 +223,7 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
                   {f.soon && <span className="ip-soon">{pages.soonLabel}</span>}
                   <span className="ip-ic"><Icon name={f.icon} size={20} /></span>
                   <h3>{f.title}</h3>
-                  <p>{f.text}</p>
+                  <p>{withLinks(f.text)}</p>
                 </div>
               ))}
             </div>
@@ -244,7 +244,7 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
                   <span className="ip-tnum">STEP #{String(i + 1).padStart(2, '0')}</span>
                   <div className="r-rule" />
                   <h3>{st.title}</h3>
-                  <p>{st.text}</p>
+                  <p>{withLinks(st.text)}</p>
                 </li>
               ))}
             </ol>

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-22: Links in feature cards and steps, and links that look like links
+- Owner request: clean up every place the site showed raw `[words](/page)` link code, in one change, keeping wording, layout, addresses, prices and buttons.
+- Whole-site search of the built-in content (published Supabase content holds none): links sit in article text, FAQ answers, 6 feature cards (`/low-stock-alert-software`, `/owner-web-portal`, `/pos-for-retail-chains-pakistan` (3), `/pos-setup-onboarding-support`) and 1 step (`/pos-setup-onboarding-support`). Feature cards and steps printed them raw; they now go through `withLinks` like articles and FAQs. All 339 links point to existing pages.
+- FAQ links (fixed earlier today) and the new card and step links inherited the plain text colour with no underline (site-wide `a { color: inherit }`), so they did not look clickable. They now use the article link style: brand blue (its own shade in dark mode; step tickets stay white paper, so they keep the light-theme blue), underlined.
+- Files: `components/InfoPage.jsx`, `styles.css`, `docs/ARCHITECTURE.md`.
+
 ## 2026-12-22: Yearly vs monthly price made plain, calculator box, FAQ links fixed
 - Owner request (buyer-focused audit follow-up): a buyer should never see Rs 2,499 in Google and Rs 2,299 on the page without knowing why. Prices are the published plans (Dukaan 2,499 monthly, 27,588 a year = 2,299 a month; Brand 5,499 monthly, 62,388 a year = 5,199 a month per branch).
 - Plan receipts (home and /plans, `Pricing.jsx`): the yearly view keeps "billed yearly" and adds "Rs 2,499 if paid monthly" (Brand: "Rs 5,499 if paid monthly"); the monthly view now says "billed monthly". Words in `pricing.billedYearly`, `billedMonthly`, `ifMonthly` (`{price}` = the plan's monthly price). The yearly total is still never shown.
