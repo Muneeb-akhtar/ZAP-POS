@@ -168,7 +168,7 @@ h2 .hl { display: block; }
 .menu-btn { display: none; }
 
 /* ---------- Hero ---------- */
-.hero { position: relative; padding: 150px 0 64px; overflow: hidden; background: radial-gradient(900px 600px at 82% 30%, #dcefff 0%, transparent 65%), var(--bg); transition: background .7s ease; }
+.hero { position: relative; padding: 150px 0 104px; overflow: hidden; background: radial-gradient(900px 600px at 82% 30%, #dcefff 0%, transparent 65%), var(--bg); transition: background .7s ease; }
 
 /* Headline = two "switch rows": Power [toggle] / Billing [toggle] */
 /* Left column: headline rows ("Sell at every counter." …) + Internet switch. Right column: the POS scene. */
@@ -269,7 +269,7 @@ h2 .hl { display: block; }
 
 /* Feature tiles around the hero monitor: drawn pictures in /media/features, calm bob.
    Two-column hero (900px and up): one row of five tiles across the top of the stage, level with the top of the headline column,
-   each tile a fifth of the stage width, so it fits any screen. From 1320px the last three move to a column at the right edge.
+   each tile a fifth of the stage width, so it fits any screen. From 1540px the last three move to a column at the right edge.
    Under 900px (stacked hero) the row stays down to 600px; phones skip it. */
 .fcard { position: absolute; z-index: 2; top: 0; width: calc(20% - 8px); min-width: 0; padding: 10px 4px 9px; display: grid; justify-items: center; gap: 4px; text-align: center; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 18px 36px -14px rgba(15,23,42,.28), 0 2px 6px rgba(15,23,42,.06); animation: fcardBob 3.2s ease-in-out var(--d, 0s) infinite; transition: translate .22s cubic-bezier(.2,.7,.3,1), box-shadow .22s ease, border-color .22s ease; }
 .fcard img { width: min(54px, 58%); height: auto; aspect-ratio: 1; }
@@ -283,7 +283,8 @@ h2 .hl { display: block; }
 .fc5 { left: 80%; }
 .fc6, .fc7, .fc8, .fc9 { display: none; } /* shown from 1101px and on phones only (the tablet row holds five) */
 @media (min-width: 1101px) {
-  .hero-grid .hero-stage { align-self: start; }
+  /* the receipt and the lower tiles hang up to 126px under the stage: keep that room, or the blue ticker covers them on narrow laptops */
+  .hero-grid .hero-stage { align-self: start; margin-bottom: 130px; }
   /* the receipt hangs below the monitor's bottom border, so it no longer covers the bill */
   .hero-receipt { bottom: -122px; }
   /* two-column hero: two tiles on top, three in a column at the right edge */
@@ -303,8 +304,8 @@ h2 .hl { display: block; }
   .fc7 { left: 354px; }
   .fc8 { left: 472px; }
 }
-/* laptops (1101 to 1319px): a little less room for the headline, the column sits inside the stage so nothing is cut off */
-@media (min-width: 1101px) and (max-width: 1319px) {
+/* laptops (1101 to 1539px): a little less room for the headline, the column sits inside the stage so nothing is cut off */
+@media (min-width: 1101px) and (max-width: 1539px) {
   .hero-grid { grid-template-columns: .86fr 1.14fr; gap: 40px; }
   .h-rows { font-size: 3.3vw; }
   .hero .hero-stage { padding-right: 118px; }
@@ -318,7 +319,7 @@ h2 .hl { display: block; }
   .net-toggle-row { margin-top: 20px; }
   .trust { margin-top: 18px; }
 }
-@media (min-width: 1101px) and (max-width: 1319px) {
+@media (min-width: 1101px) and (max-width: 1539px) {
   .hero-stores { flex-wrap: nowrap; gap: 8px; }
   .hero-stores .store { min-height: 46px; gap: 8px; padding: 5px 11px 5px 9px; }
   .hero-stores .store svg { width: 24px; height: 24px; }
@@ -330,7 +331,8 @@ h2 .hl { display: block; }
 }
 @keyframes fcardBob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
 @media (prefers-reduced-motion: reduce) { .fcard { animation: none; } }
-@media (min-width: 1320px) {
+@media (min-width: 1101px) and (max-width: 1319px) { .net-note { font-size: 20px; white-space: nowrap; } } /* the switch note stays on one line */
+@media (min-width: 1540px) {
   /* as far out as the page edge allows, up to clear of the monitor */
   .fc3, .fc4, .fc5 { right: max(-104px, calc(584px - 50vw)); }
 }

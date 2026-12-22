@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-22: Blue ticker no longer covers the hero receipt and tiles
+- Owner report: on windows about 1150 to 1300px wide the tilted blue line covered the receipt and the lower tiles. The hero stage now reserves the room they hang into (130px) and the hero has more space at the bottom (104px). The scene itself is unchanged. Also: the laptop hero layout now runs up to 1539px (was 1319px), because the last tile ("Printer support") was cut off at the right edge between 1320 and about 1500px. `styles.css`.
+
 ## 2026-12-22: Black cards for "One app, four jobs"
 - Owner request: the four job cards match the black "Every shop gets" cards in both themes: coloured icon, tag and ticks (green, orange, purple, blue), whiter text, and a sample piece of the product along the bottom (bill, stock by size, staff PINs, weekly sales). Phones show the cards without the pieces. `Jobs.jsx`, `jobs.note`, `.job*` and `.jp*` in `styles.css`.
 
