@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23: Prices on the ZAP POS facts page
+- Owner-approved: `/zap-pos-facts` now gives the price of every plan and answers "How much does ZAP POS cost?", so Google and AI answers can quote it from one page. Prices match the published plans: **when a plan price changes, change this page too**. `landing-content.json`.
+
 ## 2026-12-23: Home page meta description leads with the brand
 - Owner request: the home page's meta description now starts "ZAP POS is POS software for shops, pharmacies and restaurants in Pakistan" and gives the lowest monthly price (Rs 2,299, billed yearly). Title, share tags, structured data and page content unchanged. `index.html`.
 - Same day, owner request: added "cloud-connected" (not "cloud-based": billing runs on the shop's PC; every plan has cloud backup) and "billed yearly" after the price.

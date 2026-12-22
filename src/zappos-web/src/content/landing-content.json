@@ -11759,9 +11759,12 @@
             ]
           },
           {
-            "h": "Plans and setup",
+            "h": "Plans, prices and setup",
             "p": [
-              "Plans are Dukaan (one shop, one counter), Brand (several counters, priced per branch) and Enterprise (4 or more branches, custom price), billed monthly or yearly in rupees. Setup needs a licence key from ZAP POS, and help is given over WhatsApp."
+              "Dukaan is for one shop with one counter: Rs 2,499 a month, or Rs 2,299 a month billed yearly.",
+              "Brand is for several counters and up to 3 branches: Rs 5,499 a month per branch, or Rs 5,199 a month per branch billed yearly. It includes the owner app.",
+              "Enterprise is for 4 or more branches, with a custom price.",
+              "Every plan has a free trial, no card required, and includes offline billing, FBR invoicing and daily cloud backup. Setup needs a licence key from ZAP POS, and help is given over WhatsApp. See [all plans](/plans)."
             ]
           }
         ],
@@ -11770,6 +11773,10 @@
           {
             "q": "What is ZAP POS?",
             "a": "Point of sale software for shops in Pakistan, made in Lahore. It runs on Windows PCs and keeps billing without internet."
+          },
+          {
+            "q": "How much does ZAP POS cost?",
+            "a": "ZAP POS starts at Rs 2,499 a month for one shop and one counter (Dukaan), or Rs 2,299 a month billed yearly. Brand is Rs 5,499 a month per branch, or Rs 5,199 billed yearly. Enterprise, for 4 or more branches, has a custom price. Every plan has a free trial."
           },
           {
             "q": "Does ZAP POS work offline?",
@@ -11823,7 +11830,7 @@
           "pos-card-machine-payment",
           "clothing-shoe-exchange-pos"
         ],
-        "updated": "2026-12-15"
+        "updated": "2026-12-23"
       },
       {
         "slug": "pos-software-sawal-jawab",
