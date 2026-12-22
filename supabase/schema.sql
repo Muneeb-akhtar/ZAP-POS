@@ -1579,3 +1579,170 @@ begin
     end loop;
   end loop;
 end $$;
+
+-- ============================================================
+-- 32) API for other software (owner request 22 Dec 2026): part of the Brand plan
+--     A shop's owner makes API keys on the account page (my_api_key_create: the key is shown once, only its SHA-256 is kept) and
+--     gives one to the program that needs the shop's figures: a website showing stock, an accountant's sales export, a delivery
+--     partner. That program calls the edge function `api` (supabase/functions/api) with the key in the X-Zap-Key header; the
+--     function hashes it and asks api_v1() here, which only the service role may run. Read only: branches, products with stock and
+--     price, bills, day totals, low stock and the chain menu, from the copies the branches already sync. Never costs, customer
+--     names or phone numbers. A key works only while the shop's plan includes the owner app (owner_app_allowed, §31), is
+--     limited to 120 calls a minute, and can be switched off at any time.
+-- ============================================================
+create table if not exists zap_cloud.api_keys (
+  id           uuid primary key default gen_random_uuid(),
+  org_id       uuid not null references zap_cloud.orgs(id),
+  name         text not null check (length(trim(name)) between 1 and 60),
+  key_hash     text not null unique,
+  key_hint     text not null,                -- the last 4 characters, to tell keys apart
+  active       boolean not null default true,
+  created_by   uuid,
+  created_at   timestamptz not null default now(),
+  last_used_at timestamptz,
+  minute_at    timestamptz,                  -- the minute being counted for the 120-a-minute limit
+  minute_calls int not null default 0
+);
+alter table zap_cloud.api_keys enable row level security;
+revoke all on zap_cloud.api_keys from anon, authenticated;
+
+-- the signed-in owner's org with the owner app on (the one asked for, else their first)
+create or replace function zap_cloud.my_api_org(p_org uuid)
+returns uuid language sql stable security definer set search_path = '' as $$
+  select o.id from zap_cloud.orgs o join public.leads l on l.id = o.lead_id
+   where auth.uid() is not null and l.user_id = auth.uid() and public.owner_app_allowed(l.id) and (p_org is null or o.id = p_org)
+   order by o.created_at limit 1
+$$;
+revoke all on function zap_cloud.my_api_org(uuid) from public, anon, authenticated;
+
+create or replace function public.my_api_keys(p_org uuid default null)
+returns jsonb language plpgsql stable security definer set search_path = '' as $$
+declare v_org uuid := zap_cloud.my_api_org(p_org);
+begin
+  if v_org is null then raise exception 'API keys come with the Brand plan' using errcode = '42501'; end if;
+  return coalesce((select jsonb_agg(jsonb_build_object('id', k.id, 'name', k.name, 'hint', k.key_hint, 'active', k.active,
+                                                       'createdAt', k.created_at, 'lastUsedAt', k.last_used_at) order by k.active desc, k.created_at desc)
+                     from zap_cloud.api_keys k where k.org_id = v_org), '[]'::jsonb);
+end $$;
+
+-- makes a key and answers it once: {"id","key","hint"}. At most 10 keys switched on per shop.
+create or replace function public.my_api_key_create(p_name text, p_org uuid default null)
+returns jsonb language plpgsql security definer set search_path = '' as $$
+declare v_org uuid := zap_cloud.my_api_org(p_org); v_key text; v_id uuid;
+begin
+  if v_org is null then raise exception 'API keys come with the Brand plan' using errcode = '42501'; end if;
+  if length(trim(coalesce(p_name, ''))) not between 1 and 60 then
+    raise exception 'give the key a name, such as the program that will use it' using errcode = '22023';
+  end if;
+  if (select count(*) from zap_cloud.api_keys where org_id = v_org and active) >= 10 then
+    raise exception 'a shop can have 10 keys switched on; switch one off first' using errcode = '54000';
+  end if;
+  v_key := 'zap_' || encode(extensions.gen_random_bytes(24), 'hex');
+  insert into zap_cloud.api_keys (org_id, name, key_hash, key_hint, created_by)
+  values (v_org, trim(p_name), encode(extensions.digest(v_key, 'sha256'), 'hex'), right(v_key, 4), auth.uid())
+  returning id into v_id;
+  return jsonb_build_object('id', v_id, 'key', v_key, 'hint', right(v_key, 4));
+end $$;
+
+create or replace function public.my_api_key_revoke(p_id uuid)
+returns boolean language plpgsql security definer set search_path = '' as $$
+begin
+  update zap_cloud.api_keys k set active = false
+   where k.id = p_id and k.org_id = zap_cloud.my_api_org(k.org_id);
+  if not found then raise exception 'not your key' using errcode = '42501'; end if;
+  return true;
+end $$;
+
+revoke all on function public.my_api_keys(uuid), public.my_api_key_create(text, uuid), public.my_api_key_revoke(uuid) from public, anon;
+grant execute on function public.my_api_keys(uuid), public.my_api_key_create(text, uuid), public.my_api_key_revoke(uuid) to authenticated;
+
+-- the API itself, for the edge function `api` only (service role). p_hash: SHA-256 of the key (hex). p_what: branches, products,
+-- sales, daily-totals, low-stock or menu. p_params: {"branch": "<branch id or code>", "from": "2026-12-01", "to": "2026-12-22"}.
+-- Answers {"ok": true, "data": ...} or {"ok": false, "status": 401|403|404|422|429, "error", "message"}.
+create or replace function public.api_v1(p_hash text, p_what text, p_params jsonb default '{}'::jsonb)
+returns jsonb language plpgsql security definer set search_path = '' as $$
+declare k zap_cloud.api_keys; v_lead uuid; v_branch uuid; v_from date; v_to date; v_today date := (now() at time zone 'Asia/Karachi')::date;
+        v_b text := nullif(trim(coalesce(p_params->>'branch', '')), '');
+begin
+  select * into k from zap_cloud.api_keys where key_hash = lower(coalesce(p_hash, '')) and active for update;
+  if not found then
+    return jsonb_build_object('ok', false, 'status', 401, 'error', 'BadKey', 'message', 'The API key is missing, wrong or switched off. Ask the shop owner for a key.');
+  end if;
+  select o.lead_id into v_lead from zap_cloud.orgs o where o.id = k.org_id;
+  if not public.owner_app_allowed(v_lead) then
+    return jsonb_build_object('ok', false, 'status', 403, 'error', 'NotOnPlan', 'message', 'This shop''s plan does not include the API (it comes with the Brand plan).');
+  end if;
+  -- 120 calls a minute per key
+  if k.minute_at is distinct from date_trunc('minute', now()) then
+    update zap_cloud.api_keys set minute_at = date_trunc('minute', now()), minute_calls = 1, last_used_at = now() where id = k.id;
+  elsif k.minute_calls >= 120 then
+    return jsonb_build_object('ok', false, 'status', 429, 'error', 'TooMany', 'message', 'More than 120 calls in a minute. Wait a minute and try again.');
+  else
+    update zap_cloud.api_keys set minute_calls = minute_calls + 1, last_used_at = now() where id = k.id;
+  end if;
+
+  if v_b is not null then
+    select b.id into v_branch from zap_cloud.branches b where b.org_id = k.org_id and (b.id::text = lower(v_b) or upper(b.code) = upper(v_b));
+    if v_branch is null then
+      return jsonb_build_object('ok', false, 'status', 404, 'error', 'NoBranch', 'message', 'No branch of this shop has that id or code. See /v1/branches.');
+    end if;
+  end if;
+
+  if p_what = 'branches' then
+    return jsonb_build_object('ok', true, 'data', coalesce((select jsonb_agg(jsonb_build_object('id', b.id, 'code', b.code, 'name', b.name,
+                                     'lastSeenAt', b.last_seen_at) order by b.code) from zap_cloud.branches b where b.org_id = k.org_id), '[]'::jsonb));
+  elsif p_what = 'products' then
+    return jsonb_build_object('ok', true, 'data', coalesce((select jsonb_agg(jsonb_build_object(
+             'branch', b.code, 'id', r.entity_id, 'name', r.payload->>'name', 'kind', r.payload->>'itemKind', 'category', r.payload->>'category',
+             'barcode', r.payload->>'barcode', 'unit', r.payload->>'unit', 'price', (r.payload->>'price')::numeric,
+             'stock', (r.payload->>'stock')::numeric, 'available', coalesce((r.payload->>'available')::boolean, true),
+             'variantOf', r.payload->>'variantOf', 'size', r.payload->>'size', 'colour', r.payload->>'colour') order by b.code, r.payload->>'name')
+           from zap_cloud.records r join zap_cloud.branches b on b.id = r.branch_id
+          where r.org_id = k.org_id and r.kind = 'product' and coalesce((r.payload->>'active')::boolean, true)
+            and (v_branch is null or r.branch_id = v_branch)), '[]'::jsonb));
+  elsif p_what = 'low-stock' then
+    return jsonb_build_object('ok', true, 'data', coalesce((select jsonb_agg(jsonb_build_object('branch', b.code, 'low', r.payload->'low',
+             'out', r.payload->'out', 'items', r.payload->'items', 'at', r.received_at) order by b.code)
+           from zap_cloud.records r join zap_cloud.branches b on b.id = r.branch_id
+          where r.org_id = k.org_id and r.kind = 'low_stock' and (v_branch is null or r.branch_id = v_branch)), '[]'::jsonb));
+  elsif p_what = 'menu' then
+    if to_regclass('zap_cloud.chain_menu') is null then return jsonb_build_object('ok', true, 'data', '[]'::jsonb); end if;
+    return jsonb_build_object('ok', true, 'data', coalesce((select jsonb_agg(jsonb_build_object('id', m.id, 'name', m.name, 'category', m.category,
+             'kind', m.kind, 'price', m.price, 'barcode', m.barcode, 'unit', m.unit, 'available', m.available, 'updatedAt', m.updated_at)
+             order by m.category nulls last, m.name)
+           from zap_cloud.chain_menu m where m.org_id = k.org_id and m.active), '[]'::jsonb));
+  elsif p_what in ('sales', 'daily-totals') then
+    begin
+      v_from := coalesce(nullif(p_params->>'from', '')::date, v_today);
+      v_to := coalesce(nullif(p_params->>'to', '')::date, v_from);
+    exception when others then
+      return jsonb_build_object('ok', false, 'status', 422, 'error', 'BadDate', 'message', 'Give dates as YYYY-MM-DD, like ?from=2026-12-01&to=2026-12-22.');
+    end;
+    if v_to < v_from or v_to - v_from > 92 then
+      return jsonb_build_object('ok', false, 'status', 422, 'error', 'BadDates', 'message', '"to" must be on or after "from", and at most 93 days apart.');
+    end if;
+    if p_what = 'daily-totals' then
+      return jsonb_build_object('ok', true, 'data', coalesce((select jsonb_agg(jsonb_build_object('branch', b.code, 'day', r.payload->>'businessDay',
+               'sales', (r.payload->>'sales')::numeric, 'bills', (r.payload->>'bills')::int, 'cash', (r.payload->>'cash')::numeric,
+               'discounts', (r.payload->>'discounts')::numeric, 'refunds', (r.payload->>'refunds')::numeric,
+               'cancelledOrders', (r.payload->>'cancelledOrders')::int) order by r.payload->>'businessDay', b.code)
+             from zap_cloud.records r join zap_cloud.branches b on b.id = r.branch_id
+            where r.org_id = k.org_id and r.kind = 'daily_totals' and (v_branch is null or r.branch_id = v_branch)
+              and (r.payload->>'businessDay')::date between v_from and v_to), '[]'::jsonb));
+    end if;
+    return jsonb_build_object('ok', true, 'data', coalesce((select jsonb_agg(x order by x->>'issuedAt') from (
+             select jsonb_build_object('branch', b.code, 'invoiceNo', i.payload->>'invoice_no', 'issuedAt', i.payload->>'issued_at',
+                      'day', o.payload->>'business_day', 'service', o.payload->>'service_type', 'orderNo', o.payload->>'order_no',
+                      'subtotal', (i.payload->>'subtotal')::numeric, 'discount', (i.payload->>'discount')::numeric,
+                      'tax', (i.payload->>'tax')::numeric, 'fbrFee', (i.payload->>'fbr_fee')::numeric, 'total', (i.payload->>'total')::numeric) as x
+               from zap_cloud.records i join zap_cloud.branches b on b.id = i.branch_id
+               left join zap_cloud.records o on o.branch_id = i.branch_id and o.kind = 'order' and o.entity_id = i.payload->>'order_id'
+              where i.org_id = k.org_id and i.kind = 'invoice' and (v_branch is null or i.branch_id = v_branch)
+                and ((i.payload->>'issued_at')::timestamptz at time zone 'Asia/Karachi')::date between v_from and v_to
+              order by i.payload->>'issued_at' limit 5000) s), '[]'::jsonb));
+  end if;
+  return jsonb_build_object('ok', false, 'status', 404, 'error', 'NoSuchCall',
+                            'message', 'Unknown call. Use /v1/branches, /v1/products, /v1/sales, /v1/daily-totals, /v1/low-stock or /v1/menu.');
+end $$;
+revoke all on function public.api_v1(text, text, jsonb) from public, anon, authenticated;
+grant execute on function public.api_v1(text, text, jsonb) to service_role;

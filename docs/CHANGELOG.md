@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-22: Menu for all branches and API keys (owner page), cloud API (draft, not live)
+- Owner request after the Hulm POS comparison: restaurant chains and an API for other software, both on the Brand plan. Nothing on the public website changes (SEO freeze until mid-January); only the account page, the schema and a new edge function.
+- **Menu for all branches** (account page → Me → Menu for all branches on a phone; the side menu on a computer): the owner adds and changes menu items once (name, category, dish or product, price, tax for branches that don't have it yet, barcode, on the menu today, taken off for good), or starts the menu from one branch's products. Each branch shows Up to date or Waiting and any item it couldn't apply, with the reason. Calls `my_chain_menu`, `my_chain_save`, `my_chain_from_branch` from the desktop repo's `cloud/0017_chain_menu.sql`; the branch side is ZAP POS 1.9.203 (desktop migration 0066).
+- **API keys** (Me → API keys; side menu on a computer): make a key (shown once, only its SHA-256 kept), see when each was last used, switch one off. A short help for the developer lists the address, the header and the calls. Schema §32: `zap_cloud.api_keys`, `my_api_keys`, `my_api_key_create`, `my_api_key_revoke`, and `api_v1` (service role only).
+- **Edge function `api`** (`supabase/functions/api`, deploy with `--no-verify-jwt`): `GET /functions/v1/api/v1/{branches|products|sales|daily-totals|low-stock|menu}` with `X-Zap-Key`. Hashes the key, then `api_v1` checks it, the plan (`owner_app_allowed`) and 120 calls a minute. Read only; never costs, customer names or phone numbers. Developer notes: `docs/API.md`.
+- Files: `supabase/schema.sql` (§32), `supabase/functions/api/index.ts`, `docs/API.md`, `src/account/ChainTools.jsx` (new), `PhoneConsole.jsx`, `OwnerConsole.jsx`, `landing-content.json` (`account.owner.app.chainMenu`, `apiKeys`, `chain`, `api`), `admin/admin.css` (small block at the end).
+- Go-live order: run desktop `cloud/0017_chain_menu.sql`, then schema §32, in Supabase; deploy `api`; merge this; publish ZAP POS 1.9.203.
+
 ## 2026-12-22: Review star markup removed, visible reviews kept
 - Owner approved as a standalone release (SEO audit item 5): the home page's SoftwareApplication JSON-LD no longer has `aggregateRating` (5 from 4) or the four `review` entries. They copied the shop's own Google Business Profile reviews, and Google's review snippet rules don't allow a business to use reviews it controls, including ones embedded from Google, for search stars.
 - The visible reviews section (`Reviews.jsx`, the 4 Google reviews, stars, text and "From 4 Google reviews") is unchanged. Organization, WebSite, SoftwareApplication with its offers and the demo VideoObject are unchanged.

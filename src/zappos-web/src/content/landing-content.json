@@ -1426,7 +1426,103 @@
         "photoReplace": "Send a new photo",
         "photoWorking": "Getting the photo ready…",
         "photoBad": "That picture couldn't be used. Try another photo.",
-        "cmdPhotoSaved": "Photo saved. It shows on the counters after their next refresh."
+        "cmdPhotoSaved": "Photo saved. It shows on the counters after their next refresh.",
+        "chainMenu": "Menu for all branches",
+        "apiKeys": "API keys",
+        "chain": {
+          "intro": "One menu for every branch. Change a name, price or category here and each branch's main PC takes it within about a minute. Stock, cost, add-ons and kitchen printers stay each branch's own.",
+          "add": "Add item",
+          "fromBranch": "Start from a branch",
+          "fromBranchHelp": "Copies that branch's products and dishes onto the menu. Names already on the menu are skipped, so you can do this again or for another branch. Each branch keeps its own products: they are matched by barcode or name, not copied twice.",
+          "copied": "{n} added to the menu, {skipped} already on it.",
+          "branchesHead": "Branches",
+          "checked": "Checked {ago}",
+          "neverChecked": "Not checked yet (needs ZAP POS 1.9.203)",
+          "upToDate": "Up to date",
+          "waiting": "Waiting",
+          "problem": "Couldn't add {name}: {reason}. Change that item here and the branch tries again.",
+          "itemsHead": "On the menu ({n})",
+          "search": "Search the menu",
+          "emptyTitle": "No menu yet",
+          "emptyText": "Add an item, or start from the branch whose menu is most complete.",
+          "dish": "Dish",
+          "product": "Product",
+          "dishLong": "Dish (no stock count)",
+          "productLong": "Product (stock counted at each branch)",
+          "removed": "Removed",
+          "offMenu": "Off today",
+          "addTitle": "Add to the menu",
+          "editTitle": "Change menu item",
+          "name": "Name",
+          "category": "Category",
+          "categoryHint": "Like Burgers or Drinks",
+          "kind": "Type",
+          "price": "Price (Rs)",
+          "tax": "Tax % for branches that don't have it yet",
+          "barcode": "Barcode (optional)",
+          "available": "On the menu today",
+          "formHelp": "Every branch takes this within about a minute of its next sync. A big price change needs no manager PIN at the branches.",
+          "save": "Save for all branches",
+          "remove": "Take off the menu for good",
+          "putBack": "Put it back on the menu",
+          "removedHelp": "This item is off the menu at every branch. Its old bills stay as they were.",
+          "saved": "Saved. Each branch takes it within about a minute.",
+          "notSaved": "Not saved:",
+          "cantLoad": "The menu couldn't be loaded. Check your internet and try again."
+        },
+        "api": {
+          "intro": "Give another program a key so it can read your shop's figures: your website's stock, your accountant's sales, a delivery partner. Read only: it can't change anything, and it never sees costs or customers' names and numbers.",
+          "make": "Make a key",
+          "makeTitle": "Make an API key",
+          "name": "Name",
+          "nameHint": "Like Website or Accountant",
+          "makeHelp": "The key is shown once. Give it only to the program named here; you can switch it off at any time.",
+          "madeTitle": "Your new key",
+          "madeHelp": "Copy it now and paste it into the other program. It is not shown again; if it's lost, make a new one and switch this one off.",
+          "copyKey": "Copy the key",
+          "copy": "Copy",
+          "emptyTitle": "No keys yet",
+          "emptyText": "Make one when a program needs your shop's figures.",
+          "endsWith": "ends in {hint}",
+          "used": "used {ago}",
+          "neverUsed": "not used yet",
+          "switchOff": "Switch off",
+          "off": "Off",
+          "offTitle": "Switch off {name}?",
+          "offHelp": "The program using this key stops getting your figures at once. This can't be undone; make a new key if it needs access again.",
+          "helpHead": "For the developer",
+          "helpText": "Send these to whoever sets up the other program. Answers are JSON. Figures come from what each branch syncs, so they can be up to a minute behind.",
+          "address": "Address",
+          "header": "Send the key in this header",
+          "calls": [
+            {
+              "path": "branches",
+              "what": "each branch's id, code and name"
+            },
+            {
+              "path": "products?branch=CODE",
+              "what": "products and dishes with price, stock and category"
+            },
+            {
+              "path": "sales?from=2026-12-01&to=2026-12-22",
+              "what": "bills with totals and tax (up to 93 days)"
+            },
+            {
+              "path": "daily-totals?from=…&to=…",
+              "what": "each branch's sales, bills and cash per day"
+            },
+            {
+              "path": "low-stock",
+              "what": "items running low or out"
+            },
+            {
+              "path": "menu",
+              "what": "your menu for all branches"
+            }
+          ],
+          "limits": "Up to 120 calls a minute per key. The branch is optional on every call.",
+          "cantLoad": "Your keys couldn't be loaded. Check your internet and try again."
+        }
       }
     },
     "introName": "ZAP POS",
@@ -1968,7 +2064,16 @@
       "title": "Run a shop? See ZAP POS for yours.",
       "text": "Pick your kind of shop, or message or call us for a free demo.",
       "whatsappLabel": "WhatsApp us",
-      "shops": ["pharmacy-pos", "restaurant-pos", "supermarket-pos", "kiryana-store-pos", "clothing-store-pos", "bakery-pos", "mobile-shop-imei-pos", "hardware-store-pos"]
+      "shops": [
+        "pharmacy-pos",
+        "restaurant-pos",
+        "supermarket-pos",
+        "kiryana-store-pos",
+        "clothing-store-pos",
+        "bakery-pos",
+        "mobile-shop-imei-pos",
+        "hardware-store-pos"
+      ]
     },
     "items": [
       {
@@ -2380,8 +2485,14 @@
             "title": "Running a shop?",
             "text": "ZAP POS adds the right tax to every bill and prints FBR's invoice number and QR, so nobody works it out by hand.",
             "links": [
-              { "label": "FBR integrated POS", "href": "/fbr-invoicing" },
-              { "label": "Plans and prices", "href": "/plans" }
+              {
+                "label": "FBR integrated POS",
+                "href": "/fbr-invoicing"
+              },
+              {
+                "label": "Plans and prices",
+                "href": "/plans"
+              }
             ]
           }
         },

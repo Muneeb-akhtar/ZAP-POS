@@ -3,6 +3,7 @@ import Icon, { Logo } from '../components/Icons.jsx'
 import { ThemeToggle } from '../components/Sections.jsx'
 import { dateFmt, rs, supabase, timeAgo } from '../admin/biz.js'
 import BarcodeScan from './BarcodeScan.jsx'
+import { ApiKeys, ChainMenu } from './ChainTools.jsx'
 import InstallHint from './InstallHint.jsx'
 import { addDays, clock, displayName, fill, greet, helloName, isOnline, pkDay, qty } from './ownerData.js'
 
@@ -15,7 +16,7 @@ import { addDays, clock, displayName, fill, greet, helloName, isOnline, pkDay, q
 
 const TABS = [['all', 'home'], ['branches', 'server'], ['sales', 'receipt'], ['stock', 'box'], ['me', 'user']]
 const TYPES = [null, 'standard', 'weighted', 'variant']   // product filter pills (a.types)
-const SUBS = ['plan', 'shifts', 'transfers', 'support', 'customers', 'suppliers', 'purchases', 'categories']   // screens opened from Me, with a back button
+const SUBS = ['plan', 'shifts', 'transfers', 'support', 'customers', 'suppliers', 'purchases', 'categories', 'chainmenu', 'apikeys']   // screens opened from Me, with a back button
 const pkDate = (iso) => (iso ? new Date(iso).toLocaleDateString('en-CA', { timeZone: 'Asia/Karachi' }) : '')
 const dayTitle = (day) => new Date(`${day}T12:00:00Z`).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' })
 
@@ -378,6 +379,10 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
           ))}</div>) : <Empty icon="layers" title={a.noCategoriesTitle} text={a.noUpdateText} />}
       </>
     )
+  } else if (sub === 'chainmenu') {
+    body = <ChainMenu a={a} online={online} branches={branches} />
+  } else if (sub === 'apikeys') {
+    body = <ApiKeys a={a} online={online} />
   } else if (sub === 'transfers') {
     const chip = (x) => x.status === 'sent' ? <span className="pa-chip low">{o.trSent}</span>
       : x.status === 'received' ? (Number(x.units) - Number(x.received) > 0 ? <span className="pa-chip out">{fill(o.trShort, { n: qty(Number(x.units) - Number(x.received)) })}</span> : <span className="pa-chip ok">{o.trReceived}</span>)
@@ -533,6 +538,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
           <Row icon="cart" tone="pink" label={a.suppliers} onClick={() => go('suppliers')} />
           <Row icon="receipt" tone="violet" label={a.purchases} onClick={() => go('purchases')} />
           <Row icon="layers" tone="amber" label={a.categories} onClick={() => go('categories')} />
+          <Row icon="grid" tone="teal" label={a.chainMenu} onClick={() => go('chainmenu')} />
           <Row icon="swap" tone="blue" label={a.transfers} value={transfers.length || null} onClick={() => go('transfers')} />
           <Row icon="headset" tone="violet" label={a.support} value={waiting || null} onClick={() => go('support')} />
           <Row icon="server" tone="amber" label={a.tabs.branches} value={branches.length} onClick={() => go('branches')} />
@@ -540,6 +546,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
         <h3 className="pa-group-h">{a.account}</h3>
         <div className="pa-card pa-menu">
           <Row icon="card" tone="blue" label={a.plan} onClick={() => go('plan')} />
+          <Row icon="key" tone="violet" label={a.apiKeys} onClick={() => go('apikeys')} />
           {lic?.code && <Row icon="key" tone="amber" label={a.licence} value={copied ? a.copied : lic.code} onClick={copy} />}
           <Row icon="whatsapp" tone="green" label={o.help} href={links.whatsapp} />
         </div>
@@ -617,7 +624,7 @@ export default function PhoneConsole({ acc, o, t, links, data, transfers, loaded
     </div>
   )
   const titles = { all: a.tabs.home, branches: a.tabs.branches, sales: a.tabs.sales, stock: a.tabs.stock, me: a.tabs.me, plan: o.planTab, shifts: a.shifts, transfers: a.transfers, support: a.support,
-    customers: a.customers, suppliers: a.suppliers, purchases: a.purchases, categories: a.categories, ledger: ledger?.data?.party?.name ?? a.ledger }
+    customers: a.customers, suppliers: a.suppliers, purchases: a.purchases, categories: a.categories, chainmenu: a.chainMenu, apikeys: a.apiKeys, ledger: ledger?.data?.party?.name ?? a.ledger }
   const title = branch ? branch.name : titles[sub ?? tab]
   const back = branch ? 'branches' : sub === 'ledger' ? (ledger?.data?.party?.kind === 'supplier' ? 'suppliers' : 'customers') : sub ? 'me' : null
   const showPicker = !back && ['all', 'sales', 'stock'].includes(tab) && branches.length > 1
