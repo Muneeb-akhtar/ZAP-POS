@@ -1,7 +1,7 @@
 # Changelog
 
 ## 2026-12-23: Smoother "From shutter up to lights out", larger text
-- Owner request: same design, calmer motion, clearer text. A new moment no longer shows the old one's state for a frame (the beats are kept with their moment; counted totals start at 0), columns no longer resize while fading, the old screen leaves before the new one arrives, slower easing throughout, hovering needs a short rest, and on phones the section keeps one height. Titles, text and the figures in the window are larger and darker. `Day.jsx`, `.dw*` in `styles.css`.
+- Owner request: same design, calmer motion, clearer text. A new moment no longer shows the old one's state for a frame (the beats are kept with their moment; counted totals start at 0), columns no longer resize while fading, the old screen leaves before the new one arrives, slower easing throughout, hovering needs a short rest, and on phones the section keeps one height. The phone version is about a quarter shorter than before (about 950px, was 1254): a shorter window without the search bar, status line and extras, the words across the full width. Titles, text and the figures in the window are larger and darker. `Day.jsx`, `.dw*` in `styles.css`.
 
 ## 2026-12-23: The ball on the "Why" ring moves in step with the badges
 - Owner request: the ball used to circle on its own clock, so it ran through the words while another badge was lit. It now hops from badge to badge: it leaves the lit one, travels along the ring, fades out at the next, and that badge lights up. The ring, colours and layout are unchanged. `Why.jsx`, `.why-dot` in `styles.css`.
