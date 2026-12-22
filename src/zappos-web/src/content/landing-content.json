@@ -7967,6 +7967,16 @@
               "b": "Centralized multi-branch with live stock across locations."
             },
             {
+              "f": "One menu for all branches",
+              "a": "Coming soon on Brand: change a dish's or product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
+              "b": "Its restaurant edition lists menu management. Its home page does not say one menu is shared across branches."
+            },
+            {
+              "f": "API for other software",
+              "a": "Brand plan: make a key on the owner page and another program, like a delivery app or your accountant's software, can read every branch's products, sales and stock over the internet. Read only.",
+              "b": "Its home page does not mention an API. It links to an Integrations page, which we have not checked."
+            },
+            {
               "f": "Price",
               "a": "Dukaan Rs 2,299 a month (1 shop, 1 counter). Brand Rs 5,199 a month per branch. Both billed yearly, unlimited counters. Enterprise custom. No setup fee, FBR integration included.",
               "b": "From PKR 2,500 a month per user (1 user, 1 branch) on its Starter plan. Its home page says no setup fee; a directory listing says optional data migration is PKR 10,000 and training PKR 5,000."
@@ -7982,7 +7992,7 @@
               "b": "In the cloud, according to its site."
             }
           ],
-          "note": "Checked on 4 and 10 December 2026 from hulmsolutions.com (home page) and its Slashdot listing. Where a page does not say, we write that it is not stated, not that it is missing. Trials and prices change, so confirm with each company before you decide."
+          "note": "Checked on 4, 10 and 22 December 2026 from hulmsolutions.com (home page) and its Slashdot listing. Where a page does not say, we write that it is not stated, not that it is missing. Trials and prices change, so confirm with each company before you decide."
         },
         "published": "2026-12-04",
         "article": [
@@ -8004,6 +8014,13 @@
             "h": "Free trial: Hulm is longer",
             "p": [
               "Hulm's home page offers a longer free trial than ours: 90 days, where ZAP POS gives 7 days. If you want a long, no-pressure test, that favours Hulm. If you want a quick answer, book a free demo and we will bill your own items with the router switched off."
+            ]
+          },
+          {
+            "h": "Restaurant and shop chains",
+            "p": [
+              "On the Brand plan, ZAP POS gives an owner with several branches an API key on the owner page. A delivery app, an accounting program or your own software can then read every branch's menu, sales and stock over the internet, read only. See [POS API](/pos-api-for-other-software).",
+              "One menu for all branches is coming soon: change a dish's name, price or category once and every branch updates within about a minute, while each branch keeps its own stock and kitchen printers. Hulm's home page lists menu management in its restaurant edition but does not say whether one menu is shared across branches, so ask both companies in a demo."
             ]
           },
           {
@@ -8062,7 +8079,7 @@
           "pos-software-price-pakistan",
           "plans"
         ],
-        "updated": "2026-12-11",
+        "updated": "2026-12-22",
         "showVideo": true
       },
       {
