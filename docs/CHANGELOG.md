@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-22: Call buttons and a "your kind of shop" box on guide pages
+- Owner request ("make sure the guides connect to the pages where they can contact me … call me, text me on WhatsApp"): every inner page's top buttons now have a third one, "Call 03390035603" (tap to call, `tel:+92…` made from the published `brand.phone`; hidden while the number is a placeholder). The number in the FAQ chat header is tap-to-call too.
+- Guide pages (pages with an `article`) get a box before the FAQ: "Run a shop? See ZAP POS for yours." with links to eight shop-type pages (pharmacy, restaurant, supermarket, kiryana, clothing, bakery, mobile phone shop, hardware) and WhatsApp and Call buttons, full width on phones.
+- Calls are tracked as `call` ("Tapped to call" in Analytics).
+- Files: `components/InfoPage.jsx` (`telHref`, hero Call button, `.ip-shopcta` box, tap-to-call in the chat header), `landing-content.json` (`pages.callLabel`, `pages.shopCta`), `admin/sections.js` (labels), `admin/Analytics.jsx` (click label), `styles.css` (`.ip-shopcta*`, `.chat-who small a`).
+
 ## 2026-12-21: No opening cover, and every FAQ block has a heading
 - Owner request after the site audit ("Fix cover and FAQs").
 - **Opening cover removed:** the first page of every visit was covered by a full-screen ZAP POS logo for about 1.5 s (it began fading at 1.15 s). Everyone who arrives from Google is on a first visit, so all of them waited before seeing the page. The page now shows at once. The logo stays in the header. Removed the `.splash` markup, the `zap-splash` session check in the head script and all `.splash*` / `splash*` CSS (no dead code left).

@@ -1944,6 +1944,13 @@
   },
   "pages": {
     "relatedTitle": "Keep exploring",
+    "callLabel": "Call",
+    "shopCta": {
+      "title": "Run a shop? See ZAP POS for yours.",
+      "text": "Pick your kind of shop, or message or call us for a free demo.",
+      "whatsappLabel": "WhatsApp us",
+      "shops": ["pharmacy-pos", "restaurant-pos", "supermarket-pos", "kiryana-store-pos", "clothing-store-pos", "bakery-pos", "mobile-shop-imei-pos", "hardware-store-pos"]
+    },
     "items": [
       {
         "slug": "fbr-invoicing",
