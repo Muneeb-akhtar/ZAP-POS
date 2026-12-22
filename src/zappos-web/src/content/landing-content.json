@@ -1575,7 +1575,7 @@
         "title": "Explore",
         "links": [
           {
-            "label": "FBR invoicing",
+            "label": "FBR integrated POS",
             "href": "/fbr-invoicing"
           },
           {
@@ -1605,10 +1605,6 @@
           {
             "label": "Offline POS options",
             "href": "/offline-pos-options-pakistan"
-          },
-          {
-            "label": "POS kya hota hai?",
-            "href": "/pos-software-kya-hai"
           }
         ]
       },
@@ -1620,7 +1616,7 @@
             "href": "/industries"
           },
           {
-            "label": "Pharmacies",
+            "label": "Pharmacies & medical stores",
             "href": "/pharmacy-pos"
           },
           {
@@ -1628,7 +1624,11 @@
             "href": "/restaurant-pos"
           },
           {
-            "label": "Supermarkets",
+            "label": "Fast food & takeaway",
+            "href": "/fast-food-pos"
+          },
+          {
+            "label": "Supermarkets & departmental stores",
             "href": "/supermarket-pos"
           },
           {
@@ -1660,12 +1660,28 @@
             "href": "/cosmetics-store-pos"
           },
           {
+            "label": "Mobile phone shops",
+            "href": "/mobile-shop-imei-pos"
+          },
+          {
             "label": "Mobile accessories",
             "href": "/mobile-accessories-shop-pos"
           },
           {
             "label": "Hardware stores",
             "href": "/hardware-store-pos"
+          },
+          {
+            "label": "Auto parts shops",
+            "href": "/auto-parts-shop-pos"
+          },
+          {
+            "label": "Stationery & book shops",
+            "href": "/stationery-bookshop-pos"
+          },
+          {
+            "label": "Toy & gift shops",
+            "href": "/toy-shop-pos"
           }
         ]
       },
@@ -1827,6 +1843,10 @@
             "href": "/pos-software-price-pakistan"
           },
           {
+            "label": "Free POS software?",
+            "href": "/free-pos-software-pakistan"
+          },
+          {
             "label": "POS vs register & Excel",
             "href": "/pos-vs-register-excel"
           },
@@ -1855,7 +1875,7 @@
             "href": "/how-to-count-stock-in-a-shop"
           },
           {
-            "label": "Inventory software",
+            "label": "Shop management software",
             "href": "/inventory-software-pakistan"
           },
           {
@@ -1873,10 +1893,6 @@
           {
             "label": "FBR POS guide",
             "href": "/fbr-pos-integration-guide"
-          },
-          {
-            "label": "Cloud vs offline POS",
-            "href": "/cloud-pos-vs-offline-pos"
           }
         ]
       },

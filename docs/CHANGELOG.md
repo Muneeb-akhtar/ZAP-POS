@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-22: Footer fixes: buyer words, missing shop pages, no repeated links
+- Owner request: keep the existing footer and its layout, fix only what needs fixing.
+- "For your shop": "Pharmacies" is now "Pharmacies & medical stores" and "Supermarkets" is "Supermarkets & departmental stores" (the words in those pages' new headings); added the five shop pages the footer left out: Fast food & takeaway, Mobile phone shops, Auto parts shops, Stationery & book shops, Toy & gift shops.
+- "Explore": "FBR invoicing" is now "FBR integrated POS" (the page's title since today). Removed "POS kya hota hai?", which repeated the Guides link to the same page.
+- "Guides": added "Free POS software?"; "Inventory software" is now "Shop management software" (the page's heading since today); removed "Cloud vs offline POS", which repeated the Compare link.
+- Published content has no `footer.groups`, so these built-in links are what the live site shows.
+- File: `landing-content.json` (`footer.groups`).
+
 ## 2026-12-22: Buyer words on six pages, and the page recorded with every tap
 - Owner request: judge site work by shop owners who contact or buy, not by traffic. Search Console (28 days to 20 Dec) shows buyer searches landing on the home page or ranking 23 to 90; the words owners type are missing from the page that should rank.
 - `/pharmacy-pos`: title "Best POS Software for Pharmacy & Medical Store in Pakistan", heading "POS software for pharmacy and medical store." ("pos software for medical store" showed only the home page, at 9).
