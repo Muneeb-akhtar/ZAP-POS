@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-22: Plain "POS software for …" headings on shop-type pages
+- Owner request (phone visitors don't click or contact): each shop-type page now opens with what it is. The big heading reads "POS software for pharmacies." (restaurants & cafes, supermarkets, kiryana stores, bakeries, clothing stores, shoe stores, cosmetics shops, mobile accessories shops, hardware stores, auto parts shops, stationery & book shops, fast food & takeaway, toy & gift shops), with the old slogan kept as the highlighted second line. Before, the heading was only the slogan ("Never sell an expired strip again."), so a visitor or Google saw no plain "pharmacy POS" words in the heading. Search titles were already right and are unchanged.
+- File: `landing-content.json` (`pages.items[].title`, `titleHighlight` for 14 shop pages).
+
 ## 2026-12-21: No opening cover, and every FAQ block has a heading
 - Owner request after the site audit ("Fix cover and FAQs").
 - **Opening cover removed:** the first page of every visit was covered by a full-screen ZAP POS logo for about 1.5 s (it began fading at 1.15 s). Everyone who arrives from Google is on a first visit, so all of them waited before seeing the page. The page now shows at once. The logo stays in the header. Removed the `.splash` markup, the `zap-splash` session check in the head script and all `.splash*` / `splash*` CSS (no dead code left).
