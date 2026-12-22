@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-22: Black cards for "Every shop gets"
+- Owner request: the six feature cards are black in both themes. Each keeps its coloured icon and text and shows a small sample of the product (bills saved offline, FBR receipt, counters' stock, branch sales, owner app, nightly backups). Phones: one row to swipe. New `components/FeatureCards.jsx`, `shops.featuresNote`, `.sh-feat*` and `.fp*` in `styles.css`.
+
 ## 2026-12-22: Menu for all branches and API keys (owner page), cloud API (draft, not live)
 - Owner request after the Hulm POS comparison: restaurant chains and an API for other software, both on the Brand plan. Nothing on the public website changes (SEO freeze until mid-January); only the account page, the schema and a new edge function.
 - **Menu for all branches** (account page → Me → Menu for all branches on a phone; the side menu on a computer): the owner adds and changes menu items once (name, category, dish or product, price, tax for branches that don't have it yet, barcode, on the menu today, taken off for good), or starts the menu from one branch's products. Each branch shows Up to date or Waiting and any item it couldn't apply, with the reason. Calls `my_chain_menu`, `my_chain_save`, `my_chain_from_branch` from the desktop repo's `cloud/0017_chain_menu.sql`; the branch side is ZAP POS 1.9.203 (desktop migration 0066).

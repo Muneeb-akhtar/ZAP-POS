@@ -1,5 +1,6 @@
 import Icon from './Icons.jsx'
 import { Kicker } from './Bits.jsx'
+import FeatureCards from './FeatureCards.jsx'
 
 // "Tell us what you sell": a grid of shop types, each a picture, the shop's name and one short line, opening that
 // shop's own page, a "View all businesses" button to the Business page (/industries), then six small feature cards
@@ -37,16 +38,7 @@ export default function Shops({ data }) {
           </div>
         )}
 
-        <h3 className="sh-feats-title">{data.featuresTitle}</h3>
-        <ul className="sh-feats">
-          {data.features.map((f, i) => (
-            <li key={f.title} className={`sh-feat f${i}`}>
-              <span className="sh-feat-ic"><Icon name={f.icon} size={20} /></span>
-              <b>{f.title}</b>
-              <small>{f.text}</small>
-            </li>
-          ))}
-        </ul>
+        <FeatureCards title={data.featuresTitle} note={data.featuresNote} items={data.features} />
       </div>
     </section>
   )

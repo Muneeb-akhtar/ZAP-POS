@@ -261,6 +261,7 @@
     "allLabel": "View all businesses",
     "allHref": "/industries",
     "featuresTitle": "Every shop gets",
+    "featuresNote": "Sample figures, shown for illustration.",
     "features": [
       {
         "icon": "wifiOff",
