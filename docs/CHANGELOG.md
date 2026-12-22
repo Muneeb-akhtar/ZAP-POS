@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-22: Feature cards on phones: two a row, no product pieces
+- Owner request: on phones the black "Every shop gets" cards are back to two per row with icon, title and text only; the product pieces and the sample-figures line show on laptops only (`styles.css`, 900px block).
+
 ## 2026-12-22: Black cards for "Every shop gets"
 - Owner request: the six feature cards are black in both themes. Each keeps its coloured icon and text and shows a small sample of the product (bills saved offline, FBR receipt, counters' stock, branch sales, owner app, nightly backups). Phones: one row to swipe. New `components/FeatureCards.jsx`, `shops.featuresNote`, `.sh-feat*` and `.fp*` in `styles.css`.
 

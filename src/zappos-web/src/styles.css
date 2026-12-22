@@ -1345,18 +1345,13 @@ h2 .hl { display: block; }
   .sh-tile small { font-size: 12.5px; }
   .sh-all { margin-top: 26px; }
   .sh-feats-title { margin: 36px 0 14px; }
-  /* phones: one row you swipe, the next card peeks in, so the section stays short */
-  .sh-feats { display: flex; gap: 12px; margin: 0 -24px; padding: 0 24px 6px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 24px; scrollbar-width: none; }
-  .sh-feats::-webkit-scrollbar { display: none; }
-  .sh-feat { flex: 0 0 min(290px, 82%); scroll-snap-align: start; padding: 20px 18px 0; }
-  .sh-feat-t { font-size: 18px; }
-  .fp { padding: 14px 12px 0; }
-  .fp-rows p { gap: 10px; }
-  .fp-slip { gap: 10px; padding: 0 10px; }
-  .fp-slip svg { width: 62px; height: 62px; }
-  .fp-slip b { font-size: 14px; }
-  .fp-slip small, .fp-slip span { font-size: 11px; white-space: normal; }
-  .fp-tills { gap: 7px; }
+  /* phones: two cards a row, icon, title and text only (owner request, 22 Dec 2026); the product pieces are for laptops */
+  .sh-feats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .sh-feat { grid-template: auto auto 1fr / minmax(0, 1fr); padding: 16px 14px 18px; border-radius: 16px; }
+  .sh-feat-ic { grid-row: auto; width: 40px; height: 40px; margin-bottom: 12px; border-radius: 12px; }
+  .sh-feat-t { font-size: 16px; }
+  .sh-feat-x { min-height: 0; font-size: 13px; }
+  .fp, .sh-feats-note { display: none; }
   .why { padding: 90px 0 80px; }
   .why-grid { grid-template-columns: 1fr; gap: 36px; }
   .why-card { padding: 22px 20px; }
