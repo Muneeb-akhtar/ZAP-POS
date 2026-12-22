@@ -3,7 +3,8 @@ import Icon from './Icons.jsx'
 import { Kicker, Barcode, Scribble, formatRs } from './Bits.jsx'
 
 // Price helpers. `monthly` = price per month on the monthly plan; `annual` = yearly TOTAL.
-// Yearly view shows only the per-month equivalent (annual / 12) + "billed yearly"; the yearly total is never shown (owner request).
+// Yearly view shows only the per-month equivalent (annual / 12) + "billed yearly" and the monthly price under it, so the two
+// prices never look like one; the yearly total is never shown (owner request). Monthly view says "billed monthly".
 // null → priceLabel (e.g. "Custom").
 const perMonth = (p, annual) => (annual ? (p.annual == null ? null : Math.round(p.annual / 12)) : p.monthly)
 const periodOf = (p) => `/${p.unit ? `${p.unit}/` : ''}month`
@@ -17,7 +18,7 @@ const bestSaving = (plans) => Math.max(0, ...plans
   .filter((p) => p.monthly && p.annual)
   .map((p) => Math.round((1 - p.annual / (p.monthly * 12)) * 100)))
 
-function ReceiptPlan({ p, annual, links }) {
+function ReceiptPlan({ p, annual, links, labels }) {
   const amount = perMonth(p, annual)
   return (
     <div className={`rplan ${p.featured ? 'featured' : ''}`}>
@@ -39,7 +40,7 @@ function ReceiptPlan({ p, annual, links }) {
         <div className="rp-total">
           <span>TOTAL</span>
           <span className="amt">
-            {amount == null ? <b>{p.priceLabel ?? 'On request'}</b> : <><b>{formatRs(amount)}</b><small>{periodOf(p)}</small>{annual && <small className="billed">billed yearly</small>}</>}
+            {amount == null ? <b>{p.priceLabel ?? 'On request'}</b> : <><b>{formatRs(amount)}</b><small>{periodOf(p)}</small><small className="billed">{annual ? labels.billedYearly : labels.billedMonthly}</small>{annual && p.monthly && labels.ifMonthly && <small className="if-monthly">{labels.ifMonthly.replace('{price}', formatRs(p.monthly))}</small>}</>}
           </span>
         </div>
         <p className="rp-desc">{p.description}</p>
@@ -75,7 +76,7 @@ export default function Pricing({ data, links }) {
         </div>
 
         <div className="rplans">
-          {data.plans.map((p) => <ReceiptPlan key={p.id} p={p} annual={annual} links={links} />)}
+          {data.plans.map((p) => <ReceiptPlan key={p.id} p={p} annual={annual} links={links} labels={data} />)}
         </div>
 
         <div className={`compare-wrap ${open ? 'open' : ''}`}>

@@ -67,6 +67,10 @@ const innerTemplate = template.replace(homeLd[0], `<script type="application/ld+
 const noVideoGraph = { ...innerGraph, '@graph': (innerGraph['@graph'] ?? []).filter((n) => n['@type'] !== 'VideoObject') }
 const noVideoTemplate = template.replace(homeLd[0], `<script type="application/ld+json">${json(noVideoGraph)}</script>`)
 
+// FAQ answers may hold [words](/page) links (drawn as links on the page). Google's FAQ answer text accepts <a>, so the
+// structured data gets a real link with the full address instead of the raw brackets.
+const answerText = (a) => a.replace(/\[([^\]]+)\]\((\/[a-z0-9-]+)\)/g, (m, words, path) => `<a href="${site}${path}">${words}</a>`)
+
 // Inner pages: same shell, own head tags.
 const swap =(html, re, value) => {
   if (!re.test(html)) throw new Error(`prerender: ${re} not found in index.html`)
@@ -85,7 +89,7 @@ for (const p of merged.pages.items) {
       ...(p.article?.length ? [{ '@type': 'Article', headline: p.seoTitle, description: p.seoDescription, mainEntityOfPage: { '@id': `${address}#page` }, author: merged.pages.author?.name ? { '@type': 'Person', name: merged.pages.author.name, jobTitle: merged.pages.author.role, worksFor: { '@id': `${site}/#organization` } } : { '@id': `${site}/#organization` }, publisher: { '@id': `${site}/#organization` }, ...(p.published ? { datePublished: p.published } : {}), ...(p.updated ? { dateModified: p.updated } : {}) }] : []),
       // A page with its own video (p.video) describes that one, not the home page's demo.
       ...(p.showVideo && p.video ? [{ '@type': 'VideoObject', '@id': `${address}#video`, name: p.video.ldName, description: p.video.ldDescription, thumbnailUrl: `${site}${p.video.poster}`, uploadDate: p.video.uploadDate, duration: p.video.duration, contentUrl: `${site}${p.video.src}`, publisher: { '@id': `${site}/#organization` } }] : []),
-      ...(p.faq?.length ? [{ '@type': 'FAQPage', mainEntity: p.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
+      ...(p.faq?.length ? [{ '@type': 'FAQPage', mainEntity: p.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: answerText(f.a) } })) }] : []),
     ],
   }
   let html = p.showVideo && !p.video ? innerTemplate : noVideoTemplate

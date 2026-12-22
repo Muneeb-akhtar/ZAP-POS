@@ -554,7 +554,7 @@
     "description": "Honest pricing, setup with you on WhatsApp, and billing that keeps going when the internet drops. Built for single shops and multi-branch chains across Pakistan.",
     "listTitle": "Key reasons shops choose ZAP POS",
     "points": [
-      "From Rs 2,299 a month, billed yearly",
+      "Rs 2,299 a month billed yearly, or Rs 2,499 monthly",
       "Priced per shop, never per user",
       "Free trial, no card required",
       "Free setup help on WhatsApp",
@@ -605,6 +605,9 @@
     "titleHighlight": "on a receipt.",
     "description": "Prices in PKR. Free trial on every plan, no card required.",
     "saveLabel": "save up to 8% yearly",
+    "billedYearly": "billed yearly",
+    "billedMonthly": "billed monthly",
+    "ifMonthly": "{price} if paid monthly",
     "plans": [
       {
         "id": "dukaan",
@@ -1972,12 +1975,12 @@
         "slug": "fbr-invoicing",
         "menu": "FBR invoicing",
         "icon": "receipt",
-        "seoTitle": "FBR Integrated POS Software in Pakistan, from Rs 2,499/mo",
-        "seoDescription": "FBR integrated POS from a licensed integrator, from Rs 2,499 a month, integration included: FBR invoice number and QR on every bill, offline bills sent later.",
+        "seoTitle": "FBR Integrated POS Software in Pakistan, Rs 2,499/mo",
+        "seoDescription": "FBR integrated POS, Rs 2,499 a month or Rs 2,299 billed yearly, integration included: FBR invoice number and QR on every bill, offline bills sent later.",
         "kicker": "FBR integrated POS",
         "title": "FBR integrated POS software,",
         "titleHighlight": "every bill reported.",
-        "description": "ZAP POS sends each sale to FBR in its fiscal format, prints FBR's invoice number and QR code on the receipt, and charges the right sales tax for how the customer paid. If the internet drops, billing carries on and the bills are sent later. The integration is included in every plan, from Rs 2,499 a month.",
+        "description": "ZAP POS sends each sale to FBR in its fiscal format, prints FBR's invoice number and QR code on the receipt, and charges the right sales tax for how the customer paid. If the internet drops, billing carries on and the bills are sent later. The integration is included in every plan: Rs 2,499 a month, or Rs 2,299 a month billed yearly.",
         "stats": [
           {
             "value": "QR",
@@ -2372,7 +2375,15 @@
           "totalLabel": "Total",
           "errorText": "Type a number for the amount, and a rate between 0 and 100.",
           "note": "A guide only. Special rates, exemptions and retail-price items can differ.",
-          "extraRate": 4
+          "extraRate": 4,
+          "pos": {
+            "title": "Running a shop?",
+            "text": "ZAP POS adds the right tax to every bill and prints FBR's invoice number and QR, so nobody works it out by hand.",
+            "links": [
+              { "label": "FBR integrated POS", "href": "/fbr-invoicing" },
+              { "label": "Plans and prices", "href": "/plans" }
+            ]
+          }
         },
         "article": [
           {

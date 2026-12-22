@@ -77,7 +77,7 @@ function DownloadCard({ page, links, release }) {
   )
 }
 
-// Article text may hold links written as [words](/page); anything else stays plain text.
+// Article text and FAQ answers may hold links written as [words](/page); anything else stays plain text.
 const withLinks = (text) => text.split(/(\[[^\]]+\]\(\/[a-z0-9-]+\))/).map((part, i) => {
   const m = part.match(/^\[([^\]]+)\]\((\/[a-z0-9-]+)\)$/)
   return m ? <a key={i} href={m[2]}>{m[1]}</a> : part
@@ -294,7 +294,7 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
                 {page.faq.map((f) => (
                   <div key={f.q} className="exchange">
                     <h3 className="bubble out">{f.q}</h3>
-                    <p className="bubble in">{f.a}</p>
+                    <p className="bubble in">{withLinks(f.a)}</p>
                   </div>
                 ))}
               </div>
