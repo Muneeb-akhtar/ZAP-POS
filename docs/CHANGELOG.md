@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-22: Black cards for "One app, four jobs"
+- Owner request: the four job cards match the black "Every shop gets" cards in both themes: coloured icon, tag and ticks (green, orange, purple, blue), whiter text, and a sample piece of the product along the bottom (bill, stock by size, staff PINs, weekly sales). Phones show the cards without the pieces. `Jobs.jsx`, `jobs.note`, `.job*` and `.jp*` in `styles.css`.
+
 ## 2026-12-22: Feature cards on phones: two a row, no product pieces
 - Owner request: on phones the black "Every shop gets" cards are back to two per row with icon, title and text only; the product pieces and the sample-figures line show on laptops only (`styles.css`, 900px block).
 

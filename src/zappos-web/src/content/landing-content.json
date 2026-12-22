@@ -300,6 +300,7 @@
     "title": "Bill, stock, staff and reports.",
     "titleHighlight": "All in ZAP POS.",
     "description": "Point of Sale billing, stock, staff and reports work together in one system on your shop's own PCs, so you never copy anything from one register to another.",
+    "note": "Sample figures, shown for illustration.",
     "cards": [
       {
         "icon": "receipt",

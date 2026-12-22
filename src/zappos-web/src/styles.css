@@ -617,14 +617,36 @@ h2 .hl { display: block; }
 .jobs-head h2 { margin: 20px 0 16px; }
 .jobs-head p { max-width: 640px; margin: 0 auto; font-size: 17px; }
 .jobs-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
-.job { display: flex; flex-direction: column; padding: 26px 24px 28px; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow-sm); }
-.job-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 26px; }
-.job-ic { display: grid; place-items: center; width: 50px; height: 50px; border-radius: 15px; color: var(--brand-600); background: var(--brand-50); border: 1px solid var(--brand-100); }
-.job-tag { padding: 5px 11px; border-radius: 999px; font-size: 11.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--brand-700); background: var(--brand-50); border: 1px solid var(--brand-100); }
-.job h3 { margin-bottom: 20px; font-size: 23px; line-height: 1.12; letter-spacing: -.025em; text-wrap: balance; }
-.job-list { display: grid; gap: 12px; }
-.job-list li { display: flex; align-items: flex-start; gap: 10px; font-size: 15px; line-height: 1.45; }
-.job-tick { flex: none; display: grid; place-items: center; width: 20px; height: 20px; margin-top: 1px; border-radius: 50%; color: var(--brand-600); background: var(--brand-50); }
+/* black in both themes, like the "Every shop gets" cards; the piece at the bottom reuses .fp */
+.job { display: flex; flex-direction: column; overflow: hidden; padding: 24px 22px 0; border: 1px solid #2b2d33; border-radius: 22px; background: linear-gradient(150deg, #1d1e23 0%, #0e0f12 38%, #08090b 100%); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .1), var(--shadow); }
+.job.j0 { --c1: #22c55e; --c2: #15803d; --c: #4ade80; }
+.job.j1 { --c1: #fb923c; --c2: #ea580c; --c: #fb923c; }
+.job.j2 { --c1: #8b5cf6; --c2: #6d4ae0; --c: #b9a3ff; }
+.job.j3 { --c1: #3aa0f5; --c2: #075fb3; --c: #63b6ff; }
+.job-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 22px; }
+.job-ic { display: grid; place-items: center; width: 50px; height: 50px; border-radius: 15px; color: #fff; background: linear-gradient(145deg, var(--c1), var(--c2)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3); }
+.job-tag { font-size: 14px; font-weight: 600; color: var(--c); }
+.job h3 { margin-bottom: 18px; font-size: 23px; line-height: 1.12; letter-spacing: -.025em; text-wrap: balance; color: #fff; }
+.job-list { display: grid; gap: 11px; margin-bottom: 24px; }
+.job-list li { display: flex; align-items: flex-start; gap: 10px; font-size: 15px; line-height: 1.45; color: #cdd0d7; }
+.job-tick { flex: none; display: grid; place-items: center; width: 20px; height: 20px; margin-top: 1px; border-radius: 50%; color: var(--c); background: color-mix(in srgb, var(--c) 18%, transparent); }
+.jobs-note { margin-top: 14px; font-size: 13px; color: var(--muted); }
+.fp.jp { flex: none; align-self: stretch; margin-top: auto; color: #b4b8c1; }
+.jp p { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.jp .fp-bars p { display: grid; }
+.jp .fp-bars u { background: #6b7280; }
+.jp .fp-bars .low u { background: var(--c); }
+.jp .fp-bars .low b { color: var(--c); }
+.jp-bill { display: grid; gap: 7px; }
+.jp-bill strong { display: grid; place-items: center; height: 44px; margin-top: 6px; border-radius: 10px; background: var(--c2); color: #fff; font-size: 15px; font-weight: 700; }
+.jp-team p { height: 40px; border-top: 1px solid #202227; }
+.jp-team p:first-child { border-top: 0; margin-top: -6px; }
+.jp-team span { margin-right: auto; }
+.jp-team em { font-style: normal; font-size: 16px; letter-spacing: 3px; color: var(--c); }
+.jp-chart b { font-size: 15px; }
+.jp-chart svg { display: block; width: calc(100% + 32px); height: 90px; margin: 14px -16px 0; }
+.jp-chart .a { fill: color-mix(in srgb, var(--c) 20%, transparent); }
+.jp-chart .l { fill: none; stroke: var(--c); stroke-width: 2.5; vector-effect: non-scaling-stroke; }
 
 /* ---------- Demo video ---------- */
 .video-head { max-width: 760px; margin: 0 auto 48px; text-align: center; }
@@ -1351,7 +1373,7 @@ h2 .hl { display: block; }
   .sh-feat-ic { grid-row: auto; width: 40px; height: 40px; margin-bottom: 12px; border-radius: 12px; }
   .sh-feat-t { font-size: 16px; }
   .sh-feat-x { min-height: 0; font-size: 13px; }
-  .fp, .sh-feats-note { display: none; }
+  .fp, .sh-feats-note, .jobs-note { display: none; }
   .why { padding: 90px 0 80px; }
   .why-grid { grid-template-columns: 1fr; gap: 36px; }
   .why-card { padding: 22px 20px; }
@@ -1453,7 +1475,8 @@ h2 .hl { display: block; }
   .video-head { margin-bottom: 32px; }
   .jobs-head { margin-bottom: 32px; }
   .jobs-grid { grid-template-columns: 1fr; gap: 14px; }
-  .job { padding: 22px 20px 24px; border-radius: 18px; }
+  .job { padding: 20px 18px 0; border-radius: 18px; }
+  .job-list { margin-bottom: 22px; }
   .job-top { margin-bottom: 18px; }
   .job h3 { font-size: 21px; margin-bottom: 16px; }
   .video-frame { padding: 6px; border-radius: 20px; }
@@ -1555,10 +1578,9 @@ h2 .hl { display: block; }
   /* WhatsApp floating button: shows its label */
   .wa-float:hover .wa-float-label { max-width: 220px; margin-left: 10px; opacity: 1; }
 
-  /* Four jobs: cards lift, the light follows the cursor */
-  .job { transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
-  .job:hover { transform: translateY(-4px); border-color: var(--brand-200); box-shadow: var(--shadow); }
-  .job:hover.glow::after { opacity: 1; }
+  /* Four jobs: cards lift */
+  .job { transition: transform .2s ease, border-color .2s ease; }
+  .job:hover { transform: translateY(-4px); border-color: #454852; }
 
   /* Demo video: the play button grows a little */
   .video-play:hover .video-badge { transform: scale(1.08); }
