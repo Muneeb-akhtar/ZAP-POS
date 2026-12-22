@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Icon from './Icons.jsx'
 
 // The calculator on /sales-tax-calculator. All words and rates come from the page's `calculator` content key.
 // It runs only in the browser and stores nothing: the numbers a visitor types never leave the page.
@@ -87,6 +88,12 @@ export default function TaxCalculator({ data }) {
             )}
             <small className="calc-note">{data.note}</small>
           </div>
+          {data.pos && (
+            <div className="calc-pos">
+              <p><b>{data.pos.title}</b> {data.pos.text}</p>
+              <div className="calc-pos-links">{data.pos.links.map((l) => <a key={l.href} href={l.href} className="ip-rel">{l.label}<Icon name="arrow" size={14} /></a>)}</div>
+            </div>
+          )}
         </div>
       </div>
     </section>

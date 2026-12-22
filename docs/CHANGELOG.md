@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-22: Yearly vs monthly price made plain, calculator box, FAQ links fixed
+- Owner request (buyer-focused audit follow-up): a buyer should never see Rs 2,499 in Google and Rs 2,299 on the page without knowing why. Prices are the published plans (Dukaan 2,499 monthly, 27,588 a year = 2,299 a month; Brand 5,499 monthly, 62,388 a year = 5,199 a month per branch).
+- Plan receipts (home and /plans, `Pricing.jsx`): the yearly view keeps "billed yearly" and adds "Rs 2,499 if paid monthly" (Brand: "Rs 5,499 if paid monthly"); the monthly view now says "billed monthly". Words in `pricing.billedYearly`, `billedMonthly`, `ifMonthly` (`{price}` = the plan's monthly price). The yearly total is still never shown.
+- Home `index.html` description (and og/twitter): "Rs 2,499 a month or Rs 2,299 billed yearly, free trial" (148 characters, fits a Google result). Title unchanged ("Rs 2,499/mo" is the monthly price). JSON-LD offers say the price is paid monthly and give the yearly per-month price.
+- "Why ZAP POS" point: "Rs 2,299 a month billed yearly, or Rs 2,499 monthly". `/fbr-invoicing`: title drops "from" (Rs 2,499 is not the lowest price), description and page text give both prices.
+- `/sales-tax-calculator`: one "Running a shop?" line under the calculator linking to FBR integrated POS and plans (`calculator.pos`, `.calc-pos`). Title and description unchanged: they already lead with "Sales Tax Calculator Pakistan 2026" and 18% GST (changed 16 Dec; most of the 805 impressions came before that).
+- 12 FAQ answers on 7 pages (owner web portal, activity log, setup and support, retail chains, KOT, table management, vs Hulm) showed raw `[words](/page)` text to visitors and in the FAQPage structured data. They now draw as links (`InfoPage.jsx` uses `withLinks` for answers) and prerender writes real `<a>` links into the FAQ answer text.
+- Checked and left alone: the WhatsApp button already stays on screen on phones and computers on every page (`WhatsAppFloat`, tracked as `whatsapp`), and the demo buttons open WhatsApp too, so no second button. Sitemap: 118 addresses, 0 errors, 0 warnings in Search Console (read 22 Dec); every page Google shows is a sitemap address. No public page is `noindex`; only the private `/account/`, `/admin/`, `/invoice/` and `/unsubscribe/` pages are, on purpose. Which three addresses Search Console lists as not indexed needs its page report (not readable through the connector).
+- Files: `index.html`, `components/Pricing.jsx`, `components/TaxCalculator.jsx`, `components/InfoPage.jsx`, `scripts/prerender.mjs`, `landing-content.json`, `admin/sections.js`, `styles.css`, `docs/ARCHITECTURE.md`.
+
 ## 2026-12-22: Footer fixes: buyer words, missing shop pages, no repeated links
 - Owner request: keep the existing footer and its layout, fix only what needs fixing.
 - "For your shop": "Pharmacies" is now "Pharmacies & medical stores" and "Supermarkets" is "Supermarkets & departmental stores" (the words in those pages' new headings); added the five shop pages the footer left out: Fast food & takeaway, Mobile phone shops, Auto parts shops, Stationery & book shops, Toy & gift shops.
