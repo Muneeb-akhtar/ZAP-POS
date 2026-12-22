@@ -907,8 +907,14 @@ h2 .hl { display: block; }
 .why-ring { position: absolute; inset: 9%; border-radius: 50%; border: 1.5px dashed color-mix(in srgb, var(--brand-500) 45%, var(--line)); animation: whySpin 80s linear infinite; }
 .why-ring-in { inset: 24%; border-style: solid; border-width: 1px; border-color: color-mix(in srgb, var(--brand-500) 16%, var(--line)); animation: none; }
 @keyframes whySpin { to { rotate: 360deg; } }
-.why-dot { position: absolute; left: 50%; top: 50%; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; background: var(--brand-500); box-shadow: 0 0 0 5px color-mix(in srgb, var(--brand-500) 18%, transparent); transform: rotate(0deg) translateX(var(--r)); animation: whyOrbit 14s linear infinite; }
-@keyframes whyOrbit { to { transform: rotate(360deg) translateX(var(--r)); } }
+.why-dot { position: absolute; left: 50%; top: 50%; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; background: var(--brand-500); box-shadow: 0 0 0 5px color-mix(in srgb, var(--brand-500) 18%, transparent); opacity: 0; animation: whyHop linear both; }
+/* one hop: wait while the badge is lit, then roll along the clear stretch of ring (measured in Why.jsx) and fade out before the next badge */
+@keyframes whyHop {
+  0%, 34% { opacity: 0; transform: rotate(var(--from)) translateX(var(--r)); animation-timing-function: ease-in-out; }
+  46% { opacity: 1; }
+  88% { opacity: 1; }
+  100% { opacity: 0; transform: rotate(var(--to)) translateX(var(--r)); }
+}
 .why-hub { position: absolute; left: 50%; top: 50%; width: 46cqw; aspect-ratio: 1; border-radius: 50%; transform: translate(-50%, -50%); background: radial-gradient(circle at 50% 40%, color-mix(in srgb, var(--brand-500) 22%, var(--surface)), color-mix(in srgb, var(--brand-500) 6%, var(--surface)) 70%); box-shadow: 0 0 0 10px color-mix(in srgb, var(--brand-500) 6%, transparent), inset 0 0 0 1px color-mix(in srgb, var(--brand-500) 18%, transparent); }
 /* centre: a laptop with a small dashboard and a phone in front (sizes in cqw so they scale with the circle) */
 .why-devices { position: absolute; left: 50%; top: 50%; z-index: 1; width: 54cqw; transform: translate(-50%, -46%); font-size: 1.3cqw; color: #0b1220; }

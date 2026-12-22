@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23: The ball on the "Why" ring moves in step with the badges
+- Owner request: the ball used to circle on its own clock, so it ran through the words while another badge was lit. It now hops from badge to badge: it leaves the lit one, travels along the ring, fades out at the next, and that badge lights up. The ring, colours and layout are unchanged. `Why.jsx`, `.why-dot` in `styles.css`.
+
 ## 2026-12-23: Blue "View all businesses" button
 - Owner request: the button under the shop types is the blue primary button instead of the white outline one. `Shops.jsx`.
 

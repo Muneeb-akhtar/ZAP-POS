@@ -15,7 +15,10 @@ export default function Why({ data }) {
   const ref = useRef(null)
   const [lit, setLit] = useState(-1)
   const [on, setOn] = useState(false)
+  const [hops, setHops] = useState([]) // for each badge: the angles where the ring to the next badge is clear of icons and words
   const n = data?.nodes?.length ?? 0
+  // start at -60deg so two badges sit left and right of the screen and none sit right above or below it
+  const angle = (i) => -60 + (360 / n) * i
 
   useEffect(() => {
     if (!ref.current || matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined
@@ -25,13 +28,40 @@ export default function Why({ data }) {
   }, [])
   useEffect(() => {
     if (!on || !n) return undefined
+    setLit((i) => Math.max(i, 0))
     const t = setInterval(() => setLit((i) => (i + 1) % n), STEP)
     return () => clearInterval(t)
   }, [on, n])
 
+  // measure the clear stretch of ring after each badge (again when the size changes), so the ball never crosses a word
+  useEffect(() => {
+    const orbit = ref.current?.querySelector('.why-orbit')
+    if (!on || !orbit) return undefined
+    const measure = () => {
+      const o = orbit.getBoundingClientRect()
+      const r = (parseFloat(getComputedStyle(orbit).getPropertyValue('--r')) / 100) * o.width
+      const range = document.createRange()
+      const boxes = [...orbit.querySelectorAll('.why-ic, .why-node b, .why-node small')].flatMap((e) => {
+        if (e.tagName !== 'SMALL') return [e.getBoundingClientRect()]
+        range.selectNodeContents(e)
+        return [...range.getClientRects()]
+      })
+      const clear = (deg) => {
+        const a = (deg * Math.PI) / 180, x = o.left + o.width / 2 + r * Math.cos(a), y = o.top + o.height / 2 + r * Math.sin(a), pad = 15
+        return !boxes.some((q) => q.width && x > q.left - pad && x < q.right + pad && y > q.top - pad && y < q.bottom + pad)
+      }
+      setHops(Array.from({ length: n }, (_, i) => {
+        const free = Array.from({ length: Math.round(360 / n) + 1 }, (__, d) => angle(i) + d).filter(clear)
+        return free.length > 5 ? [free[0], free[free.length - 1]] : null
+      }))
+    }
+    measure()
+    const ro = new ResizeObserver(measure)
+    ro.observe(orbit)
+    return () => ro.disconnect()
+  }, [on, n])
+
   if (!data?.title) return null
-  // start at -60deg so two badges sit left and right of the screen and none sit right above or below it
-  const angle = (i) => -60 + (360 / n) * i
   const spoke = (i) => {
     const a = (angle(i) * Math.PI) / 180
     // from the hub's edge to just short of the badge's text, so the line never runs through the words
@@ -59,7 +89,8 @@ export default function Why({ data }) {
             </svg>
             <span className="why-ring" aria-hidden="true" />
             <span className="why-ring why-ring-in" aria-hidden="true" />
-            <span className="why-dot" aria-hidden="true" />
+            {/* the ball leaves the lit badge and fades out as it reaches the next one, which then lights up */}
+            {on && hops[lit] && <span className="why-dot" key={lit} aria-hidden="true" style={{ '--from': `${hops[lit][0]}deg`, '--to': `${hops[lit][1]}deg`, animationDuration: `${STEP}ms` }} />}
             <div className="why-hub" aria-hidden="true" />
             <div className="why-devices" role="img" aria-label={data.imageAlt}>
               <div className="wl">
