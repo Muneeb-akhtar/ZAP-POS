@@ -6,6 +6,7 @@ import { Area, Donut, Stat } from '../admin/Charts.jsx'
 import { Card, PageBar } from '../admin/ui.jsx'
 import InstallHint from './InstallHint.jsx'
 import PhoneConsole from './PhoneConsole.jsx'
+import { ApiKeys, ChainMenu } from './ChainTools.jsx'
 import { OWNER_CACHE, addDays, displayName, fill, greet, helloName, isOnline, isPhone, pkDay, qty, shortL } from './ownerData.js'
 
 // The shop owner's console at /account/: today's sales of every branch, each branch on its own, and the plan.
@@ -205,11 +206,15 @@ export default function OwnerConsole({ acc, t, links, children }) {
       ))}
       <span className="adm-nav-group">{o.accountGroup}</span>
       <button className={view === 'plan' ? 'on' : ''} onClick={() => go('plan')}><Icon name="card" size={16} /> {o.planTab}<Icon name="chevL" size={14} className="adm-nav-chev" /></button>
+      <button className={view === 'chainmenu' ? 'on' : ''} onClick={() => go('chainmenu')}><Icon name="grid" size={16} /> {o.app.chainMenu}<Icon name="chevL" size={14} className="adm-nav-chev" /></button>
+      <button className={view === 'apikeys' ? 'on' : ''} onClick={() => go('apikeys')}><Icon name="key" size={16} /> {o.app.apiKeys}<Icon name="chevL" size={14} className="adm-nav-chev" /></button>
     </>
   )
 
   let main
   if (view === 'plan') main = <div className="adm-panel wide own-plan">{children}</div>
+  else if (view === 'chainmenu') main = <div className="adm-panel wide own-chain"><ChainMenu a={o.app} online={online} branches={branches} /></div>
+  else if (view === 'apikeys') main = <div className="adm-panel wide own-chain"><ApiKeys a={o.app} online={online} /></div>
   else if (error && !data) main = <div className="adm-panel wide"><p className="adm-error">{t.error}</p></div>
   else if (!data) main = <div className="adm-panel wide"><div className="adm-skel" /><div className="adm-skel short" /></div>
   else if (!branches.length) main = <div className="adm-panel wide"><Empty o={o} links={links} /></div>
@@ -284,7 +289,8 @@ export default function OwnerConsole({ acc, t, links, children }) {
     )
   }
 
-  const title = view === 'plan' ? o.planTab : branch ? branch.name : [greet(o), helloName(acc)].filter(Boolean).join(', ')
+  const tools = { chainmenu: o.app.chainMenu, apikeys: o.app.apiKeys }
+  const title = view === 'plan' ? o.planTab : tools[view] ?? (branch ? branch.name : [greet(o), helloName(acc)].filter(Boolean).join(', '))
   const sub = view === 'plan' ? acc.shop : `${new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Karachi' })} · ${o.updates}`
   return (
     <div className="adm own-console">
@@ -309,7 +315,7 @@ export default function OwnerConsole({ acc, t, links, children }) {
       </aside>
       <main className="adm-main">
         <InstallHint o={o} />
-        <PageBar icon={view === 'plan' ? 'card' : branch ? 'server' : 'grid'} title={title} sub={sub} />
+        <PageBar icon={view === 'plan' ? 'card' : view === 'apikeys' ? 'key' : branch ? 'server' : 'grid'} title={title} sub={sub} />
         {main}
       </main>
     </div>

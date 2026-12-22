@@ -1349,3 +1349,12 @@ td .adm-kind + .adm-bill { margin-left: 6px; }
 .out-leads { display: grid; gap: 10px; padding: 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
 .out-leads p { margin: 0; }
 .out-leads .adm-chips { justify-self: start; }
+
+/* ---------- Menu for all branches and API keys (account/ChainTools.jsx, 22 Dec 2026): phone and computer ---------- */
+.pa-form label.pa-check { display: flex; align-items: center; gap: 10px; font-size: 15px; color: var(--ink); }
+.pa-form label.pa-check input { width: 20px; min-height: 20px; height: 20px; accent-color: var(--brand-500); }
+.pa-help { padding: 4px 16px 12px; }
+.pa-help ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.pa-help code, .pa-key { font: 600 13px/1.5 var(--font-mono); word-break: break-all; color: var(--ink); }
+.pa-key { display: block; padding: 12px; border-radius: 12px; background: var(--bg-soft); border: 1px dashed var(--line); user-select: all; }
+.own-chain .pa-card { margin-bottom: 14px; }
