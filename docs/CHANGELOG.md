@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-22: Review star markup removed, visible reviews kept
+- Owner approved as a standalone release (SEO audit item 5): the home page's SoftwareApplication JSON-LD no longer has `aggregateRating` (5 from 4) or the four `review` entries. They copied the shop's own Google Business Profile reviews, and Google's review snippet rules don't allow a business to use reviews it controls, including ones embedded from Google, for search stars.
+- The visible reviews section (`Reviews.jsx`, the 4 Google reviews, stars, text and "From 4 Google reviews") is unchanged. Organization, WebSite, SoftwareApplication with its offers and the demo VideoObject are unchanged.
+- `scripts/prerender.mjs` no longer strips review markup from inner pages (there is none to strip).
+- Files: `index.html`, `scripts/prerender.mjs`, `CLAUDE.md`, `docs/ARCHITECTURE.md`.
+
 ## 2026-12-22: Search titles for the Nosh and Loyverse comparisons
 - Owner approved (titles only; descriptions, headings, content and prices unchanged): people searching "nosh pos" (27 showings, position 5.5) and "posloyverse" (72 showings, position 10) are choosing a system but did not click. `/zap-pos-vs-nosh`: "Nosh POS Price in Pakistan: Plans, Onboarding Fee vs ZAP POS" (the page lists Nosh's plan prices and one-time onboarding fee). `/zap-pos-vs-loyverse`: "Is Loyverse POS Free in Pakistan? Price, FBR & Add-ons" (the page says Loyverse is free with paid add-ons). Split from #14; its POS kya hai and Dukan ka hisab titles are not part of this change.
 - File: `landing-content.json` (`pages.items[].seoTitle`, two pages).

@@ -55,14 +55,12 @@ const fill = (page, html, slug) => page.replace('<div id="root"></div>',
 // Home page
 await writeFile(resolve(root, 'dist/index.html'), fill(template, render(merged, '/'), null))
 
-// Inner pages get the home page's structured data without the customer reviews and star rating: the reviews are shown
-// only on the home page, and Google wants review markup only where visitors can read the reviews. Organization,
-// WebSite and SoftwareApplication (with its prices) stay. The demo video's markup stays only on pages that show the
-// video (showVideo), for the same reason: Google wants VideoObject only where the video is on the page.
+// Inner pages get the home page's structured data (Organization, WebSite, SoftwareApplication with its prices). The demo
+// video's markup stays only on pages that show the video (showVideo): Google wants VideoObject only where the video is
+// on the page.
 const homeLd = template.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)
 if (!homeLd) throw new Error('prerender: structured data not found in index.html')
 const innerGraph = JSON.parse(homeLd[1])
-for (const node of innerGraph['@graph'] ?? []) { delete node.aggregateRating; delete node.review }
 const innerTemplate = template.replace(homeLd[0], `<script type="application/ld+json">${json(innerGraph)}</script>`)
 const noVideoGraph = { ...innerGraph, '@graph': (innerGraph['@graph'] ?? []).filter((n) => n['@type'] !== 'VideoObject') }
 const noVideoTemplate = template.replace(homeLd[0], `<script type="application/ld+json">${json(noVideoGraph)}</script>`)
