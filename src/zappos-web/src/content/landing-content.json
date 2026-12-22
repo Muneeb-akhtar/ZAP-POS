@@ -3428,6 +3428,17 @@
             "title": "Kitchen notes and add-ons",
             "text": "Type a note like \"less spicy\" or pick add-ons like extra cheese, with their price, and they print under the item on the kitchen ticket.",
             "soon": true
+          },
+          {
+            "icon": "layers",
+            "title": "One menu for all branches",
+            "text": "On the Brand plan, change a dish's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock, cost and kitchen printers stay each branch's own.",
+            "soon": true
+          },
+          {
+            "icon": "key",
+            "title": "API for delivery apps and accountants",
+            "text": "On the Brand plan, make a key on the owner page and another program can read your menu, sales and stock for every branch over the internet. Read only. See [POS API](/pos-api-for-other-software)."
           }
         ],
         "showVideo": true,
@@ -3529,7 +3540,7 @@
             ]
           }
         ],
-        "updated": "2026-12-15",
+        "updated": "2026-12-22",
         "video": {
           "title": "Restaurant software in",
           "titleHighlight": "30 seconds.",
@@ -3894,6 +3905,17 @@
             "icon": "wifi",
             "title": "No internet needed",
             "text": "Billing works on your shop network and syncs later."
+          },
+          {
+            "icon": "layers",
+            "title": "One menu for all branches",
+            "text": "On the Brand plan, change an item's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock, cost and labels stay each branch's own.",
+            "soon": true
+          },
+          {
+            "icon": "key",
+            "title": "API for delivery apps and accountants",
+            "text": "On the Brand plan, make a key on the owner page and another program can read your menu, sales and stock for every branch over the internet. Read only. See [POS API](/pos-api-for-other-software)."
           }
         ],
         "showVideo": true,
@@ -3935,7 +3957,7 @@
           "width": 1366,
           "height": 768
         },
-        "updated": "2026-12-15",
+        "updated": "2026-12-22",
         "video": {
           "title": "Bakery & sweets software in",
           "titleHighlight": "30 seconds.",
@@ -10024,6 +10046,17 @@
             "icon": "box",
             "title": "Send stock between branches",
             "text": "Move stock from one of your branches to another with a numbered slip. It leaves the sender at once, and the receiving branch counts what arrived."
+          },
+          {
+            "icon": "layers",
+            "title": "One product list for all branches",
+            "text": "Change a product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
+            "soon": true
+          },
+          {
+            "icon": "key",
+            "title": "API for other software",
+            "text": "Make a key on the owner page and another program can read every branch's products, sales and stock over the internet. Read only. See [POS API](/pos-api-for-other-software)."
           }
         ],
         "faqTitle": "Branch questions",
@@ -13251,6 +13284,16 @@
             "icon": "server",
             "title": "From your server",
             "text": "The API runs on your main PC, the ZAP Server."
+          },
+          {
+            "icon": "phone",
+            "title": "Keys on the owner page",
+            "text": "On the Brand plan, the owner page at zappos.pk/account has API keys too. Those keys work over the internet, not only on the shop's network."
+          },
+          {
+            "icon": "server",
+            "title": "Every branch in one call",
+            "text": "A key from the owner page reads all your branches: products with stock, bills, day totals, low stock and your one menu for all branches. Up to 120 calls a minute."
           }
         ],
         "faqTitle": "Questions shop owners ask",
@@ -14269,6 +14312,17 @@
             "icon": "call",
             "title": "People who set it up with you",
             "text": "Enterprise includes on-site setup and training, priority support and a dedicated account manager."
+          },
+          {
+            "icon": "layers",
+            "title": "One product list for all branches",
+            "text": "Change a product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
+            "soon": true
+          },
+          {
+            "icon": "key",
+            "title": "API for other software",
+            "text": "Make a key on the owner page and another program can read every branch's products, sales and stock over the internet. Read only. See [POS API](/pos-api-for-other-software)."
           }
         ],
         "stepsTitle": "How a chain starts",
@@ -14326,7 +14380,7 @@
           "shoe-store-pos",
           "pos-setup-onboarding-support"
         ],
-        "updated": "2026-12-16"
+        "updated": "2026-12-22"
       },
       {
         "slug": "pos-setup-onboarding-support",
@@ -15505,6 +15559,17 @@
             "icon": "wifi",
             "title": "Keeps billing offline",
             "text": "Bills and kitchen tickets work on your shop network without the internet, and the cloud catches up later."
+          },
+          {
+            "icon": "layers",
+            "title": "One menu for all branches",
+            "text": "On the Brand plan, change a dish's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock, cost and kitchen printers stay each branch's own.",
+            "soon": true
+          },
+          {
+            "icon": "key",
+            "title": "API for delivery apps and accountants",
+            "text": "On the Brand plan, make a key on the owner page and another program can read your menu, sales and stock for every branch over the internet. Read only. See [POS API](/pos-api-for-other-software)."
           }
         ],
         "showVideo": true,
@@ -15555,7 +15620,7 @@
           "width": 1366,
           "height": 768
         },
-        "updated": "2026-12-16",
+        "updated": "2026-12-22",
         "video": {
           "title": "Fast food & cafe software in",
           "titleHighlight": "30 seconds.",
