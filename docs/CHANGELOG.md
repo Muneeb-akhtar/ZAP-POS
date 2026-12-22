@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-21: No opening cover, and every FAQ block has a heading
+- Owner request after the site audit ("Fix cover and FAQs").
+- **Opening cover removed:** the first page of every visit was covered by a full-screen ZAP POS logo for about 1.5 s (it began fading at 1.15 s). Everyone who arrives from Google is on a first visit, so all of them waited before seeing the page. The page now shows at once. The logo stays in the header. Removed the `.splash` markup, the `zap-splash` session check in the head script and all `.splash*` / `splash*` CSS (no dead code left).
+- **FAQ headings:** 12 pages had FAQs but no `faqTitle`, so their FAQ block printed an empty `<h2>` (screen readers announce it, and search and AI tools lose the block's label). Added titles: sales tax calculator, FBR invoice verification, Tier-1 retailers, FBR POS ID, POS software price, offline POS options, and ZAP POS vs Nosh, Candela RMS, Corn POS, Hulm, Foodnerd and CISePOS. `InfoPage`'s block heading now prints no `<h2>` when a title is empty, so a page added later can't bring the empty heading back.
+- Published content (`site_content`) has no `pages` key (checked 2026-12-21), so these defaults are what goes live.
+- Files: `index.html`, `src/styles.css`, `src/components/InfoPage.jsx`, `src/content/landing-content.json`, `docs/ARCHITECTURE.md`.
+
 ## 2026-12-21: Owner app sheets scroll when taller than the screen
 - Owner report (Android, after trying Scan): the Add product sheet would not scroll.
 - **Cause:** the bottom sheets (`.own-sheet-card`) had no height limit, so a sheet taller than the screen (Add product, about 900px on a phone) was pushed up past the top edge and its first fields (Product name) could not be reached. The scanner itself left nothing behind; it only made this show once the keyboard was closed.

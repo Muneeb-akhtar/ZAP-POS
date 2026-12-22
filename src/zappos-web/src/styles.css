@@ -813,26 +813,6 @@ h2 .hl { display: block; }
 @keyframes oaGrow { from { transform: scaleY(0); } to { transform: none; } }
 @media (prefers-reduced-motion: reduce) { .oa-week i { animation: none; } }
 
-/* ---------- Opening loader (markup in index.html; plays once per visit, CSS only so it can never get stuck) ---------- */
-/* First-visit intro: square settles, bolt draws then fills, a shine passes, the name slides out (about 1 s) */
-.splash { position: fixed; inset: 0; z-index: 9999; display: grid; place-content: center; justify-items: center; background: var(--bg); animation: splashOut .35s ease 1.15s forwards; }
-.no-splash .splash { display: none; }
-.splash-brand { display: flex; align-items: center; }
-.splash-mark { position: relative; display: block; overflow: hidden; border-radius: 12px; animation: splashIn .45s cubic-bezier(.2,.8,.2,1) both; }
-.splash-mark svg { display: block; }
-.splash-mark::after { content: ''; position: absolute; inset: 0; background: linear-gradient(105deg, transparent 35%, rgba(255,255,255,.55) 50%, transparent 65%); transform: translateX(-120%); animation: splashShine .7s ease .75s both; }
-.splash-bolt { stroke-dasharray: 1; stroke-dashoffset: 1; fill-opacity: 0; animation: splashDraw .45s ease .2s forwards, splashFill .25s ease .6s forwards; }
-.splash-word { display: block; overflow: hidden; margin-left: 12px; }
-.splash-word b { display: block; font-family: var(--font-head); font-size: 28px; font-weight: 700; letter-spacing: -.02em; color: var(--ink); white-space: nowrap; transform: translateX(-105%); animation: splashWord .55s cubic-bezier(.2,.8,.2,1) .45s forwards; }
-.splash-word b span { color: var(--brand-500); }
-@keyframes splashOut { to { opacity: 0; visibility: hidden; } }
-@keyframes splashIn { from { opacity: 0; transform: scale(.82); } to { opacity: 1; transform: none; } }
-@keyframes splashDraw { to { stroke-dashoffset: 0; } }
-@keyframes splashFill { to { fill-opacity: 1; } }
-@keyframes splashShine { to { transform: translateX(120%); } }
-@keyframes splashWord { to { transform: none; } }
-@media (prefers-reduced-motion: reduce) { .splash { display: none; } }
-
 /* ---------- Hardware stickers ---------- */
 .hardware { padding: 30px 0 110px; }
 .hw-inner { display: grid; grid-template-columns: .9fr 1.1fr; gap: 48px; align-items: center; }
