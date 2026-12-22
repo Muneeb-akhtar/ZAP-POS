@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-22: Price and free trial in the home and price-guide search listings
+- Owner request: more clicks from Google, not more showings. Search Console (28 days to 20 Dec): the home page shows for "pos", "pos software" and "billing software" on phones at positions 5 to 9 with no clicks; the price guide shows for "pos fee", "pos charges" and "pos machine charges" (shop owners asking about card machine fees) at positions 7 to 9 with no clicks.
+- Home (`index.html` title, description, og and twitter tags): "POS Software in Pakistan: Offline, Rs 2,499/mo | ZAP POS"; the description ends "From Rs 2,499 a month, free trial." Price and trial are the published Dukaan plan and pricing line.
+- `/pos-software-price-pakistan`: title "POS Charges in Pakistan: Card Machine Fee & Software Price"; the description opens with the bank card-machine cut (up to 2.5%, as the page's own FAQ says) before the software price range.
+- Files: `index.html`, `landing-content.json` (`pages.items[].seoTitle`, `seoDescription`).
+
 ## 2026-12-22: Plain "POS software for …" headings and "Best POS Software for …" titles on shop-type pages
 - Owner request (phone visitors don't click or contact; "I want clicks"): each shop-type page now opens with what it is. The big heading (H1) reads "POS software for pharmacy." (restaurant & cafe, supermarket, kiryana store, bakery, clothing store, shoe store, cosmetics shop, mobile accessories shop, hardware store, auto parts shop, stationery & book shop, fast food & takeaway, toy & gift shop, mobile phone shop), with the old slogan kept as the highlighted second line (mobile phone shop: "Every IMEI on the bill."). Before, the heading was only the slogan ("Never sell an expired strip again.").
 - Search titles, owner's wording: "Best POS Software for Pharmacy in Pakistan | ZAP POS" and the same pattern for the other 14 pages (brand dropped where it would pass 60 characters). Descriptions unchanged.
