@@ -34,7 +34,7 @@ export default function Shops({ data }) {
         </ul>
         {data.allLabel && (
           <div className="sh-all">
-            <a className="btn btn-outline btn-lg" href={data.allHref} data-track="shop-types-all">{data.allLabel}<Icon name="arrow" size={18} /></a>
+            <a className="btn btn-primary btn-lg" href={data.allHref} data-track="shop-types-all">{data.allLabel}<Icon name="arrow" size={18} /></a>
           </div>
         )}
 

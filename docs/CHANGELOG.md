@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23: Blue "View all businesses" button
+- Owner request: the button under the shop types is the blue primary button instead of the white outline one. `Shops.jsx`.
+
 ## 2026-12-23: Black cards for the shop types
 - Owner request: the nine shop tiles under "Tell us what you sell" are black cards in both themes: the photo on top, the name, line and arrow on black below it. The arrow moved off the photo and is hidden on phones. Text on these and on all the other black cards (features, four jobs, reasons, reviews) is larger and near white, so it reads easily on black (owner request). `Shops.jsx`, `.sh-*` in `styles.css`.
 
