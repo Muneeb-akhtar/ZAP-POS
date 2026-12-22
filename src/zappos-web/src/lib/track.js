@@ -2,7 +2,8 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY, supabaseConfigured } from './content.j
 
 // Anonymous visit/click counts for the admin Analytics page.
 // No cookies and nothing personal: a random id kept in this browser, the device type,
-// the site the visitor came from and the ad campaign (utm_ tags), if any.
+// the site the visitor came from, the ad campaign (utm_ tags), if any, and the page's path
+// ("/pharmacy-pos", never the query string), so Analytics can show which pages lead to contact.
 // Not sent in `npm run dev`, from bots, with Do Not Track on, or from a browser where
 // the admin has signed in (the admin sets `zap-no-track`, so your own visits don't count).
 
@@ -36,6 +37,9 @@ const referrer = () => {
   } catch { return null }
 }
 
+// The page's path only: no query string or #part, which could carry something personal.
+const page = () => (location.pathname.replace(/\/+$/, '') || '/').slice(0, 80)
+
 const campaign = () => {
   const q = new URLSearchParams(location.search)
   const parts = [q.get('utm_source'), q.get('utm_campaign')].filter(Boolean)
@@ -51,7 +55,7 @@ function send(type, name = null, extra = {}) {
       apikey: SUPABASE_ANON_KEY, Authorization: `Bearer ${SUPABASE_ANON_KEY}`,
       'Content-Type': 'application/json', Prefer: 'return=minimal',
     },
-    body: JSON.stringify({ type, name, visitor: visitorId(), device: device(), ...extra }),
+    body: JSON.stringify({ type, name, visitor: visitorId(), device: device(), page: page(), ...extra }),
   }).catch(() => { /* analytics must never break the page */ })
 }
 

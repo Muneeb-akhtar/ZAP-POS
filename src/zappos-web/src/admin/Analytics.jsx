@@ -86,6 +86,9 @@ export default function Analytics() {
           <Card title="Where visitors come from">
             <BarList items={(stats?.referrers ?? []).map((r) => ({ label: r.name, value: r.n }))} empty="No visits yet." />
           </Card>
+          <Card title="Pages where people tapped to contact">
+            <BarList items={(stats?.contactPages ?? []).map((r) => ({ label: r.name === '/' ? 'Home page' : r.name, value: r.n }))} empty="No contact taps with a page yet. Pages are recorded from 22 Dec 2026." />
+          </Card>
           <Card title="Ad campaigns (utm tags)">
             <BarList items={(stats?.campaigns ?? []).map((r) => ({ label: r.name, value: r.n }))} empty="No campaign visits. Add ?utm_source=facebook&utm_campaign=eid to links in your ads to track them." />
           </Card>

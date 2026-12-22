@@ -203,7 +203,7 @@ create policy "Admins manage payments" on public.payments for all to authenticat
 
 -- ============================================================
 -- 8) Events: anonymous visit / click counts for the Analytics page.
---    No cookies, no names: a random browser id, device type and referrer site only.
+--    No cookies, no names: a random browser id, device type, referrer site and the page's path only.
 -- ============================================================
 create table if not exists public.events (
   id          bigint generated always as identity primary key,
@@ -213,13 +213,16 @@ create table if not exists public.events (
   visitor     text check (char_length(visitor) <= 40),
   device      text check (device in ('mobile', 'tablet', 'desktop')),
   referrer    text check (char_length(referrer) <= 120),
-  campaign    text check (char_length(campaign) <= 80)
+  campaign    text check (char_length(campaign) <= 80),
+  page        text check (char_length(page) <= 80)
 );
+-- Page path ("/pharmacy-pos", no query string), added 2026-12-22 so Analytics can show which pages lead to contact.
+alter table public.events add column if not exists page text check (char_length(page) <= 80);
 create index if not exists events_created_at on public.events (created_at desc);
 
 alter table public.events enable row level security;
 revoke all on public.events from anon;
-grant insert (type, name, visitor, device, referrer, campaign) on public.events to anon;
+grant insert (type, name, visitor, device, referrer, campaign, page) on public.events to anon;
 
 drop policy if exists "Visitors can send events" on public.events;
 create policy "Visitors can send events" on public.events for insert to anon with check (true);
@@ -272,7 +275,8 @@ returns jsonb language sql stable security invoker set search_path = public as $
     'clicks',    (select coalesce(jsonb_object_agg(name, n), '{}'::jsonb) from (select name, count(*) n from cur where type = 'click' group by name) x),
     'devices',   (select coalesce(jsonb_object_agg(device, n), '{}'::jsonb) from (select device, count(distinct visitor) n from cur where type = 'visit' and device is not null group by device) x),
     'referrers', (select coalesce(jsonb_agg(jsonb_build_object('name', referrer, 'n', n) order by n desc), '[]'::jsonb) from (select coalesce(referrer, 'Direct') referrer, count(*) n from cur where type = 'visit' group by 1 order by 2 desc limit 8) x),
-    'campaigns', (select coalesce(jsonb_agg(jsonb_build_object('name', campaign, 'n', n) order by n desc), '[]'::jsonb) from (select campaign, count(*) n from cur where type = 'visit' and campaign is not null group by 1 order by 2 desc limit 8) x)
+    'campaigns', (select coalesce(jsonb_agg(jsonb_build_object('name', campaign, 'n', n) order by n desc), '[]'::jsonb) from (select campaign, count(*) n from cur where type = 'visit' and campaign is not null group by 1 order by 2 desc limit 8) x),
+    'contactPages', (select coalesce(jsonb_agg(jsonb_build_object('name', page, 'n', n) order by n desc), '[]'::jsonb) from (select page, count(distinct visitor) n from cur where type = 'click' and name in ('demo', 'whatsapp', 'call') and page is not null group by 1 order by 2 desc limit 10) x)
   )
 $$;
 revoke execute on function public.admin_stats(int) from public, anon;
