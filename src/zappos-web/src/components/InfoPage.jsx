@@ -15,7 +15,14 @@ import { sizeLabel } from '../lib/release.js'
 
 const TINTS = ['yellow', 'blue', 'mint']
 
-function PageHero({ page, links }) {
+// "0339 0035603" -> "tel:+923390035603", so a phone visitor can call with one tap. A placeholder number gives none.
+const telHref = (phone) => {
+  const d = String(phone ?? '').replace(/\D/g, '')
+  const local = d.startsWith('92') ? d.slice(2) : d.replace(/^0/, '')
+  return local.length === 10 ? `tel:+92${local}` : null
+}
+
+function PageHero({ page, links, tel, callLabel }) {
   const receipt = page.stats?.length > 0
   return (
     <section className="ip-hero">
@@ -28,6 +35,7 @@ function PageHero({ page, links }) {
           <div className="ip-actions">
             <a href={links.demo} data-track="demo" className="btn btn-primary btn-lg">Book a free demo <Icon name="arrow" size={16} /></a>
             <a href={links.whatsapp} data-track="whatsapp" className="btn btn-outline btn-lg"><Icon name="whatsapp" size={16} /> Ask on WhatsApp</a>
+            {tel && <a href={tel} data-track="call" className="btn btn-outline btn-lg"><Icon name="phone" size={16} /> {callLabel}</a>}
           </div>
         </div>
         {receipt && (
@@ -90,9 +98,15 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
   const at = pages.items.findIndex((p) => p.slug === page.slug)
   const pick = page.related?.map((slug) => pages.items.find((p) => p.slug === slug)).filter(Boolean)
   const related = pick?.length ? pick : [...pages.items.slice(at + 1), ...pages.items.slice(0, at)].slice(0, 6)
+  const tel = telHref(brand.phone)
+  const callLabel = `${pages.callLabel} ${brand.phone}`
+  // Guides (pages with an article) are read by people who searched a question; this box shows a shop owner the
+  // page for their kind of shop and how to reach a person.
+  const cta = page.article?.length ? pages.shopCta : null
+  const ctaShops = cta?.shops?.map((slug) => pages.items.find((p) => p.slug === slug)).filter(Boolean) ?? []
   return (
     <>
-      <PageHero page={page} links={links} />
+      <PageHero page={page} links={links} tel={tel} callLabel={callLabel} />
       {page.shortAnswer && (
         <section className="ip-block ip-short-wrap">
           <div className="container">
@@ -251,6 +265,21 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
         </section>
       )}
 
+      {cta && (
+        <section className="ip-block">
+          <div className="container">
+            <div className="ip-shopcta">
+              <Head title={cta.title} text={cta.text} />
+              <div className="ip-shopcta-shops">{ctaShops.map((p) => <a key={p.slug} href={`/${p.slug}`} className="ip-rel"><Icon name={p.icon} size={16} />{p.menu}<Icon name="arrow" size={14} /></a>)}</div>
+              <div className="ip-actions">
+                <a href={links.whatsapp} data-track="whatsapp" className="btn btn-primary btn-lg"><Icon name="whatsapp" size={16} /> {cta.whatsappLabel}</a>
+                {tel && <a href={tel} data-track="call" className="btn btn-outline btn-lg"><Icon name="phone" size={16} /> {callLabel}</a>}
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
       {page.faq?.length > 0 && (
         <section className="ip-block">
           <div className="container">
@@ -258,7 +287,7 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
             <div className="chat ip-chat">
               <div className="chat-top">
                 <span className="chat-avatar"><Icon name="zap" size={18} fill /><i className="chat-presence" /></span>
-                <div className="chat-who"><b>ZAP POS Support</b><small><i className="dot" /> {brand.phone}</small></div>
+                <div className="chat-who"><b>ZAP POS Support</b><small><i className="dot" /> {tel ? <a href={tel} data-track="call">{brand.phone}</a> : brand.phone}</small></div>
                 <a href={links.whatsapp} data-track="whatsapp" className="ip-chat-wa" aria-label="Message us on WhatsApp"><Icon name="whatsapp" size={19} /></a>
               </div>
               <div className="chat-body">

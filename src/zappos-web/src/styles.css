@@ -1240,6 +1240,11 @@ h2 .hl { display: block; }
 .ip-related > div { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
 .ip-rel { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); color: var(--ink); font-weight: 600; font-size: 14px; }
 .ip-rel svg:first-child { color: var(--brand-500); }
+.ip-shopcta { text-align: center; padding: 32px 24px; border-radius: 20px; background: var(--surface); border: 1px solid var(--line); }
+.ip-shopcta .ip-head { margin-bottom: 18px; }
+.ip-shopcta-shops { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+.ip-shopcta .ip-actions { justify-content: center; margin-top: 24px; }
+.chat-who small a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .inner-page .final h2 { font-size: clamp(36px, 5.4vw, 68px); }
 
 /* ---------- WhatsApp floating button ---------- */

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-22: Call buttons and a "your kind of shop" box on guide pages
+- Owner request ("make sure the guides connect to the pages where they can contact me … call me, text me on WhatsApp"): every inner page's top buttons now have a third one, "Call 03390035603" (tap to call, `tel:+92…` made from the published `brand.phone`; hidden while the number is a placeholder). The number in the FAQ chat header is tap-to-call too.
+- Guide pages (pages with an `article`) get a box before the FAQ: "Run a shop? See ZAP POS for yours." with links to eight shop-type pages (pharmacy, restaurant, supermarket, kiryana, clothing, bakery, mobile phone shop, hardware) and WhatsApp and Call buttons, full width on phones.
+- Calls are tracked as `call` ("Tapped to call" in Analytics).
+- Files: `components/InfoPage.jsx` (`telHref`, hero Call button, `.ip-shopcta` box, tap-to-call in the chat header), `landing-content.json` (`pages.callLabel`, `pages.shopCta`), `admin/sections.js` (labels), `admin/Analytics.jsx` (click label), `styles.css` (`.ip-shopcta*`, `.chat-who small a`).
+
 ## 2026-12-22: Price and free trial in the home and price-guide search listings
 - Owner request: more clicks from Google, not more showings. Search Console (28 days to 20 Dec): the home page shows for "pos", "pos software" and "billing software" on phones at positions 5 to 9 with no clicks; the price guide shows for "pos fee", "pos charges" and "pos machine charges" (shop owners asking about card machine fees) at positions 7 to 9 with no clicks.
 - Home (`index.html` title, description, og and twitter tags): "POS Software in Pakistan: Offline, Rs 2,499/mo | ZAP POS"; the description ends "From Rs 2,499 a month, free trial." Price and trial are the published Dukaan plan and pricing line.
