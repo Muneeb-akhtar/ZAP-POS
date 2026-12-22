@@ -34,18 +34,20 @@ const fmt = (n) => n.toLocaleString('en-US')
 
 // counts a figure up from 0 each time `run` changes to a new value (instant with reduced motion)
 function useCount(to, run, reduced, ms = 1100) {
-  const [v, setV] = useState(to)
+  const [at, setAt] = useState({ run: '', v: to })
   useEffect(() => {
-    if (reduced || !run) { setV(to); return undefined }
+    if (reduced || !run) return undefined
     const t0 = performance.now()
     let raf = requestAnimationFrame(function step(now) {
       const p = Math.min(1, (now - t0) / ms)
-      setV(Math.round(to * (1 - (1 - p) ** 3)))
+      setAt({ run, v: Math.round(to * (1 - (1 - p) ** 4)) })
       if (p < 1) raf = requestAnimationFrame(step)
     })
     return () => cancelAnimationFrame(raf)
   }, [to, run, reduced, ms])
-  return v
+  // the first frame of a new run is already 0, so the old total never flashes
+  if (reduced || !run) return to
+  return at.run === run ? at.v : 0
 }
 
 export default function Day({ data }) {
@@ -57,7 +59,8 @@ export default function Day({ data }) {
   const [reduced, setReduced] = useState(false)
   const [fast, setFast] = useState(false)
   const [hover, setHover] = useState(false) // mouse over the list: hovered moment shows, play waits
-  const [step, setStep] = useState(0) // quiet beats inside a scene (0, 1, 2, …)
+  const [beat, setBeat] = useState({ at: 0, n: 0 }) // quiet beats inside a scene (0, 1, 2, …), kept with the moment they belong to
+  const step = beat.at === active ? beat.n : 0 // so a new moment never shows the old one's beats, not even for one frame
   const scene = stops[active]?.visual
 
   useEffect(() => {
@@ -78,17 +81,15 @@ export default function Day({ data }) {
 
   useEffect(() => {
     const beats = BEATS[scene] ?? []
-    if (reduced) { setStep(beats.length); return undefined }
-    setStep(0)
-    const timers = beats.map((ms, i) => setTimeout(() => setStep(i + 1), ms * (fast ? FAST_BEATS : DESK_BEATS)))
+    if (reduced) { setBeat({ at: active, n: beats.length }); return undefined }
+    setBeat({ at: active, n: 0 })
+    const timers = beats.map((ms, i) => setTimeout(() => setBeat({ at: active, n: i + 1 }), ms * (fast ? FAST_BEATS : DESK_BEATS)))
     return () => timers.forEach(clearTimeout)
   }, [scene, active, reduced, fast])
 
   const opening = useCount(5000, scene === 'open' ? `o${active}` : '', reduced, 1400)
   const zSales = useCount(412600, scene === 'phone' ? `z${active}` : '', reduced, 1400)
   const zAll = useCount(1240000, scene === 'phone' && step >= 1 ? `p${active}` : '', reduced, 1500)
-  // space on the right of the window is kept free for the paper slip of these scenes (no reflow when it arrives)
-  const slip = scene === 'open'
   // three counters, one stock: each beat one counter sells a jacket; the last try is refused
   const left = 3 - Math.min(step, 3)
   const lastSale = scene === 'counters' && step >= 1 && step <= 3 ? SALES[step - 1] : -1
@@ -101,7 +102,13 @@ export default function Day({ data }) {
   const pane = (v) => (v === scene ? 'on' : order.indexOf(v) < active ? 'was' : '')
   const pick = (i) => { setActive(i); setPlaying(false) }
   // pointer devices only: hovering a moment opens it; leaving the list lets the day play on from there
-  const peek = (i) => { if (matchMedia('(hover: hover) and (pointer: fine)').matches) { setHover(true); setActive(i) } }
+  // (after a short rest on it, so moving the mouse across the list does not make it flicker)
+  const rest = useRef(0)
+  const peek = (i) => {
+    clearTimeout(rest.current)
+    if (matchMedia('(hover: hover) and (pointer: fine)').matches) rest.current = setTimeout(() => { setHover(true); setActive(i) }, 160)
+  }
+  useEffect(() => () => clearTimeout(rest.current), [])
   const pos = (h) => `${((h - DAY_FROM) / (DAY_TO - DAY_FROM)) * 100}%`
   const offline = scene === 'offline' && step < 2
   const synced = scene === 'offline' ? Math.max(0, step - 1) : 0
@@ -119,7 +126,7 @@ export default function Day({ data }) {
         </div>
 
         <div className="dw">
-          <ol className="dw-list" onMouseLeave={() => setHover(false)}>
+          <ol className="dw-list" onMouseLeave={() => { clearTimeout(rest.current); setHover(false) }}>
             {stops.map((s, i) => (
               <li key={s.time} className={i === active ? 'on' : ''} onMouseEnter={() => peek(i)}>
                 <button type="button" onClick={() => pick(i)} aria-expanded={i === active}>
@@ -134,7 +141,7 @@ export default function Day({ data }) {
 
           <div className="dw-stage">
             <div className="dw-backdrop">
-              <div className={`dw-win ${slip ? 'has-prop' : ''}`} aria-hidden="true">
+              <div className="dw-win" aria-hidden="true">
                 <div className="dw-title">
                   <span className="dw-logo"><Icon name="zap" size={10} fill /></span>
                   <span>ZAP POS</span><em>Main Branch · Counter 01</em>
@@ -151,7 +158,7 @@ export default function Day({ data }) {
                     </div>
                     <div className="dw-panes">
 
-                      <div className={`dw-pane ${pane('open')}`}>
+                      <div className={`dw-pane dw-open ${pane('open')}`}>
                         <div className="dw-ph"><div><b>Open shift</b><small>Counter 01 · Cashier 1</small></div><span className="dw-chip">Today</span></div>
                         <table className="dw-t">
                           <thead><tr><th>Note</th><th>Count</th><th>Amount</th></tr></thead>
