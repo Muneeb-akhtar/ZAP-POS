@@ -2,9 +2,9 @@
 
 ## 2026-12-22: Guides name a real author
 - Follows the 21 Dec site audit: the 89 guide pages said only "By the ZAP POS team", and their Article structured data named the company as author. A named person helps readers and AI tools trust FBR and price guidance.
-- Set `pages.author` to Muneeb Akhtar, "Founder of ZAP POS" (owner to confirm the wording before merge). The byline now reads "By Muneeb Akhtar, Founder of ZAP POS" and every Article gets a `Person` author (`jobTitle`, `worksFor` the organization). No code change: `InfoPage` and `prerender.mjs` already read `pages.author`.
+- Set `pages.author` to Muneeb Akhtar, with no role (owner asked not to add "Founder"). The byline reads "By Muneeb Akhtar" and every Article gets a `Person` author (`worksFor` the organization). `role` is now optional: the byline adds ", role" and the JSON-LD adds `jobTitle` only when a role is set.
 - Published content (`site_content`) has no `pages` key, so this default goes live on merge.
-- Files: `src/content/landing-content.json`.
+- Files: `src/content/landing-content.json`, `src/components/InfoPage.jsx`, `scripts/prerender.mjs`.
 
 ## 2026-12-21: Owner app sheets scroll when taller than the screen
 - Owner report (Android, after trying Scan): the Add product sheet would not scroll.
