@@ -2,6 +2,7 @@
 
 ## 2026-12-23: Home page meta description leads with the brand
 - Owner request: the home page's meta description now starts "ZAP POS is POS software for shops, pharmacies and restaurants in Pakistan" and gives the lowest monthly price (Rs 2,299, billed yearly). Title, share tags, structured data and page content unchanged. `index.html`.
+- Same day, owner request: added "cloud-connected" (not "cloud-based": billing runs on the shop's PC; every plan has cloud backup) and "billed yearly" after the price.
 
 ## 2026-12-23: Hero words level with the tiles
 - Owner report: the left side sat too low on laptops (a side effect of the room reserved for the receipt on 22 Dec). The left column now starts level with the top tiles. `styles.css`.
