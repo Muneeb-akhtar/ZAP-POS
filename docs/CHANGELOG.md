@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-22: Search titles for the Nosh and Loyverse comparisons
+- Owner approved (titles only; descriptions, headings, content and prices unchanged): people searching "nosh pos" (27 showings, position 5.5) and "posloyverse" (72 showings, position 10) are choosing a system but did not click. `/zap-pos-vs-nosh`: "Nosh POS Price in Pakistan: Plans, Onboarding Fee vs ZAP POS" (the page lists Nosh's plan prices and one-time onboarding fee). `/zap-pos-vs-loyverse`: "Is Loyverse POS Free in Pakistan? Price, FBR & Add-ons" (the page says Loyverse is free with paid add-ons). Split from #14; its POS kya hai and Dukan ka hisab titles are not part of this change.
+- File: `landing-content.json` (`pages.items[].seoTitle`, two pages).
+
 ## 2026-12-22: Links in feature cards and steps, and links that look like links
 - Owner request: clean up every place the site showed raw `[words](/page)` link code, in one change, keeping wording, layout, addresses, prices and buttons.
 - Whole-site search of the built-in content (published Supabase content holds none): links sit in article text, FAQ answers, 6 feature cards (`/low-stock-alert-software`, `/owner-web-portal`, `/pos-for-retail-chains-pakistan` (3), `/pos-setup-onboarding-support`) and 1 step (`/pos-setup-onboarding-support`). Feature cards and steps printed them raw; they now go through `withLinks` like articles and FAQs. All 339 links point to existing pages.
