@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-22: Search titles written for clicks on four pages Google shows but nobody clicks
+- Owner request: more clicks, not impressions. Search Console (28 days to about 19 Dec) shows these pages on Google's first page with no clicks: POS kya hai ("pos kya hota hai", "pos number kya hota hai", position 5 to 6), ZAP POS vs Nosh ("nosh pos", 27 showings, position 5.5), ZAP POS vs Loyverse ("posloyverse", 72 showings, position 10) and Dukan ka hisab ("dukaan ka kharcha", position 3).
+- Each `seoTitle` now names what the searcher came for, using facts already on the page: POS machine and POS number; Nosh's price and onboarding fee; whether Loyverse is free and what its add-ons cost; kharcha and udhaar. Descriptions for the first three lead with the answer.
+- Not changed: FBR invoice verification, POS software price and FBR POS ID (new titles since 19 Dec, still being measured) and the shop pages (their headings change in PR 12). Share images use the page heading, not `seoTitle`, so they stay correct.
+- Files: `src/content/landing-content.json`.
+
 ## 2026-12-21: No opening cover, and every FAQ block has a heading
 - Owner request after the site audit ("Fix cover and FAQs").
 - **Opening cover removed:** the first page of every visit was covered by a full-screen ZAP POS logo for about 1.5 s (it began fading at 1.15 s). Everyone who arrives from Google is on a first visit, so all of them waited before seeing the page. The page now shows at once. The logo stays in the header. Removed the `.splash` markup, the `zap-splash` session check in the head script and all `.splash*` / `splash*` CSS (no dead code left).
