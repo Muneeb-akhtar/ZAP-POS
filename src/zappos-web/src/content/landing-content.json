@@ -1943,6 +1943,7 @@
     "loading": "Loading your invoice…"
   },
   "pages": {
+    "author": { "name": "Muneeb Akhtar", "role": "Founder of ZAP POS" },
     "relatedTitle": "Keep exploring",
     "items": [
       {

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-22: Guides name a real author
+- Follows the 21 Dec site audit: the 89 guide pages said only "By the ZAP POS team", and their Article structured data named the company as author. A named person helps readers and AI tools trust FBR and price guidance.
+- Set `pages.author` to Muneeb Akhtar, "Founder of ZAP POS" (owner to confirm the wording before merge). The byline now reads "By Muneeb Akhtar, Founder of ZAP POS" and every Article gets a `Person` author (`jobTitle`, `worksFor` the organization). No code change: `InfoPage` and `prerender.mjs` already read `pages.author`.
+- Published content (`site_content`) has no `pages` key, so this default goes live on merge.
+- Files: `src/content/landing-content.json`.
+
 ## 2026-12-21: Owner app sheets scroll when taller than the screen
 - Owner report (Android, after trying Scan): the Add product sheet would not scroll.
 - **Cause:** the bottom sheets (`.own-sheet-card`) had no height limit, so a sheet taller than the screen (Add product, about 900px on a phone) was pushed up past the top edge and its first fields (Product name) could not be reached. The scanner itself left nothing behind; it only made this show once the keyboard was closed.
