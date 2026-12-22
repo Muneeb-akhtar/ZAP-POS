@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-22: Buyer words on six pages, and the page recorded with every tap
+- Owner request: judge site work by shop owners who contact or buy, not by traffic. Search Console (28 days to 20 Dec) shows buyer searches landing on the home page or ranking 23 to 90; the words owners type are missing from the page that should rank.
+- `/pharmacy-pos`: title "Best POS Software for Pharmacy & Medical Store in Pakistan", heading "POS software for pharmacy and medical store." ("pos software for medical store" showed only the home page, at 9).
+- `/fbr-invoicing`: title "FBR Integrated POS Software in Pakistan, from Rs 2,499/mo"; description and page text say the integration is included in every plan, from Rs 2,499 a month (Dukaan plan, "FBR invoicing included"). "fbr pos software / integration / invoice" ranked 60 to 93.
+- `/pos-software-price-pakistan`: title leads with the software price ("POS Software Price in Pakistan & Card Machine Charges"); "pos software price in pakistan" (a buyer) ranked 23, while card-fee searchers want a bank.
+- `/supermarket-pos`: "departmental and general store" in the title, kicker, heading and description ("pos software for departmental store" showed only the home page, at 8).
+- `/inventory-software-pakistan`: title "Shop Management Software in Pakistan: Stock & Inventory" and heading "Shop management and inventory software:" ("shop management software in pakistan" ranked 54).
+- `/pos-mobile-app`: the mobile phone shop page is now its first related link ("mobile phone shop pos" sent clicks to the owner-app page).
+- **Page on every event:** `events.page` holds the page's path ("/pharmacy-pos", no query string or #part), sent with visits and clicks (`lib/track.js`). Admin → Analytics has a card "Pages where people tapped to contact" (demo, WhatsApp, call; `admin_stats().contactPages`). Before, taps could not be tied to a page. **Run `supabase/schema.sql` before this reaches the live site**, or the site's event inserts are refused for the unknown column.
+- Files: `landing-content.json`, `lib/track.js`, `admin/Analytics.jsx`, `supabase/schema.sql` (§8 column, grant, `admin_stats`), `CLAUDE.md` (privacy rule).
+
 ## 2026-12-22: Call buttons and a "your kind of shop" box on guide pages
 - Owner request ("make sure the guides connect to the pages where they can contact me … call me, text me on WhatsApp"): every inner page's top buttons now have a third one, "Call 03390035603" (tap to call, `tel:+92…` made from the published `brand.phone`; hidden while the number is a placeholder). The number in the FAQ chat header is tap-to-call too.
 - Guide pages (pages with an `article`) get a box before the FAQ: "Run a shop? See ZAP POS for yours." with links to eight shop-type pages (pharmacy, restaurant, supermarket, kiryana, clothing, bakery, mobile phone shop, hardware) and WhatsApp and Call buttons, full width on phones.
