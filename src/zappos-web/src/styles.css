@@ -682,11 +682,11 @@ h2 .hl { display: block; }
 .sh-pic { display: block; aspect-ratio: 8 / 5; overflow: hidden; border-bottom: 1px solid var(--black-line); background: #000; }
 .sh-pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .sh-go { position: absolute; right: 20px; bottom: 24px; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: #24262c; border: 1px solid #3a3d45; color: #fff; }
-.sh-tile b { display: block; margin: 18px 72px 0 20px; font-family: var(--font-head); font-size: 20px; line-height: 1.2; letter-spacing: -.02em; color: #fff; }
-.sh-tile small { display: block; margin: 5px 72px 0 20px; font-size: 15px; line-height: 1.4; color: #b4b8c1; }
+.sh-tile b { display: block; margin: 18px 72px 0 20px; font-family: var(--font-head); font-size: 23px; line-height: 1.15; letter-spacing: -.02em; color: #fff; }
+.sh-tile small { display: block; margin: 6px 66px 0 20px; font-size: 16px; font-weight: 500; line-height: 1.4; color: #e6e8ed; }
 .sh-all { margin-top: 36px; }
 .sh-all .btn { min-width: 300px; }
-.sh-feats-title { margin: 56px 0 18px; font-size: 15px; letter-spacing: .02em; color: var(--muted); font-family: var(--font-head); font-weight: 600; }
+.sh-feats-title { margin: 56px 0 18px; font-size: 22px; letter-spacing: -.02em; color: var(--ink); font-family: var(--font-head); font-weight: 600; }
 .sh-feats { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 /* black cards in both themes: same black, coloured icon, and a small piece of the product along the bottom */
 .sh-feat { position: relative; display: grid; grid-template: auto auto 1fr / 48px minmax(0, 1fr); column-gap: 16px; align-content: start; overflow: hidden; padding: 24px 24px 0; border: 1px solid var(--black-line); border-radius: 20px; background: var(--black-card); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .1), var(--shadow); color: #b4b8c1; }
@@ -698,7 +698,7 @@ h2 .hl { display: block; }
 .sh-feat.f5 { --c1: #2dd4bf; --c2: #0e9488; --c: #0d9488; }
 .sh-feat-ic { grid-row: 1 / span 2; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; color: #fff; background: linear-gradient(145deg, var(--c1), var(--c2)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3); }
 .sh-feat-t { font-family: var(--font-head); font-size: 20px; line-height: 1.2; letter-spacing: -.02em; color: #fff; }
-.sh-feat-x { text-wrap: pretty; margin-top: 5px; min-height: 4.5em; font-size: 15px; line-height: 1.5; color: #b4b8c1; }
+.sh-feat-x { text-wrap: pretty; margin-top: 5px; min-height: 4.5em; font-size: 16px; font-weight: 500; line-height: 1.5; color: #e6e8ed; }
 .sh-feats-note { margin-top: 14px; font-size: 13px; color: var(--muted); }
 .fp { grid-column: 1 / -1; align-self: end; height: 138px; margin-top: 18px; padding: 14px 16px 0; border: 1px solid var(--black-line); border-bottom: 0; border-radius: 14px 14px 0 0; background: #000; font-size: 13.5px; font-variant-numeric: tabular-nums; }
 .fp b { color: #fff; font-weight: 600; }
@@ -1373,8 +1373,8 @@ h2 .hl { display: block; }
   .sh-grid li:last-child:nth-child(odd) { grid-column: 1 / -1; } /* an odd last card fills the row */
   .sh-grid li:last-child:nth-child(odd) .sh-pic { aspect-ratio: 2 / 1; }
   .sh-go { display: none; } /* no room beside the text; the whole card is the link */
-  .sh-tile b { margin: 12px 13px 0; font-size: 16px; }
-  .sh-tile small { margin: 3px 13px 0; font-size: 13px; }
+  .sh-tile b { margin: 13px 13px 0; font-size: 17.5px; }
+  .sh-tile small { margin: 5px 13px 0; font-size: 14.5px; }
   .sh-all { margin-top: 26px; }
   .sh-feats-title { margin: 36px 0 14px; }
   /* phones: two cards a row, icon, title and text only (owner request, 22 Dec 2026); the product pieces are for laptops */
@@ -1382,7 +1382,7 @@ h2 .hl { display: block; }
   .sh-feat { grid-template: auto auto 1fr / minmax(0, 1fr); padding: 16px 14px 18px; border-radius: 16px; }
   .sh-feat-ic { grid-row: auto; width: 40px; height: 40px; margin-bottom: 12px; border-radius: 12px; }
   .sh-feat-t { font-size: 16px; }
-  .sh-feat-x { min-height: 0; font-size: 13px; }
+  .sh-feat-x { min-height: 0; font-size: 14px; }
   .fp, .sh-feats-note, .jobs-note { display: none; }
   .why { padding: 90px 0 80px; }
   .why-grid { grid-template-columns: 1fr; gap: 36px; }
