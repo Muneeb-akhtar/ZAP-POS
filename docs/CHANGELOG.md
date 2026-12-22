@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23: Black cards for the shop types
+- Owner request: the nine shop tiles under "Tell us what you sell" are black cards in both themes: the photo on top, the name, line and arrow on black below it. The arrow moved off the photo and is hidden on phones. `Shops.jsx`, `.sh-*` in `styles.css`.
+
 ## 2026-12-23: Black cards for the reasons list and the reviews
 - Owner request: "Key reasons shops choose ZAP POS", the review cards and the review score card use the same black as the other cards, in both themes. Reasons: solid blue ticks and a thin line between rows. Reviews: brighter text, square avatars, short reviews in larger type; every review is still word for word. New tokens `--black-card` and `--black-line` in `styles.css` (all black cards use them); `Reviews.jsx` adds the class `short` under 60 characters.
 

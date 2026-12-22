@@ -676,13 +676,14 @@ h2 .hl { display: block; }
 .shops-head { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: end; margin-bottom: 40px; }
 .shops-head h2 { margin-top: 20px; }
 .shops-head p { font-size: 17px; padding-bottom: 8px; }
-.sh-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 24px; }
-.sh-tile { display: block; color: inherit; }
-.sh-pic { position: relative; display: block; aspect-ratio: 8 / 5; overflow: hidden; border-radius: 14px; border: 1px solid var(--line); background: var(--bg-soft); }
+.sh-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+/* black card in both themes: photo on top, name, line and arrow on the black below */
+.sh-tile { position: relative; display: block; height: 100%; overflow: hidden; padding-bottom: 22px; border: 1px solid var(--black-line); border-radius: 20px; background: var(--black-card); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .1), var(--shadow); }
+.sh-pic { display: block; aspect-ratio: 8 / 5; overflow: hidden; border-bottom: 1px solid var(--black-line); background: #000; }
 .sh-pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.sh-go { position: absolute; right: 10px; bottom: 10px; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--surface); color: var(--ink); box-shadow: var(--shadow-sm); }
-.sh-tile b { display: block; margin-top: 12px; font-family: var(--font-head); font-size: 18px; color: var(--ink); }
-.sh-tile small { display: block; margin-top: 3px; font-size: 14.5px; line-height: 1.4; color: var(--muted); }
+.sh-go { position: absolute; right: 20px; bottom: 24px; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: #24262c; border: 1px solid #3a3d45; color: #fff; }
+.sh-tile b { display: block; margin: 18px 72px 0 20px; font-family: var(--font-head); font-size: 20px; line-height: 1.2; letter-spacing: -.02em; color: #fff; }
+.sh-tile small { display: block; margin: 5px 72px 0 20px; font-size: 15px; line-height: 1.4; color: #b4b8c1; }
 .sh-all { margin-top: 36px; }
 .sh-all .btn { min-width: 300px; }
 .sh-feats-title { margin: 56px 0 18px; font-size: 15px; letter-spacing: .02em; color: var(--muted); font-family: var(--font-head); font-weight: 600; }
@@ -1367,11 +1368,13 @@ h2 .hl { display: block; }
   .shops-head { grid-template-columns: 1fr; gap: 10px; margin-bottom: 22px; }
   .shops-head h2 { margin-top: 14px; font-size: 29px; }
   .shops-head p { font-size: 15.5px; padding-bottom: 0; }
-  .sh-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; }
-  .sh-pic { border-radius: 12px; }
-  .sh-go { right: 7px; bottom: 7px; width: 26px; height: 26px; }
-  .sh-tile b { margin-top: 9px; font-size: 15px; }
-  .sh-tile small { font-size: 12.5px; }
+  .sh-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .sh-tile { padding-bottom: 15px; border-radius: 16px; }
+  .sh-grid li:last-child:nth-child(odd) { grid-column: 1 / -1; } /* an odd last card fills the row */
+  .sh-grid li:last-child:nth-child(odd) .sh-pic { aspect-ratio: 2 / 1; }
+  .sh-go { display: none; } /* no room beside the text; the whole card is the link */
+  .sh-tile b { margin: 12px 13px 0; font-size: 16px; }
+  .sh-tile small { margin: 3px 13px 0; font-size: 13px; }
   .sh-all { margin-top: 26px; }
   .sh-feats-title { margin: 36px 0 14px; }
   /* phones: two cards a row, icon, title and text only (owner request, 22 Dec 2026); the product pieces are for laptops */
@@ -1644,6 +1647,8 @@ h2 .hl { display: block; }
   .till:hover { transform: translateY(-2px); box-shadow: var(--shadow); border-color: var(--brand-200); }
   .sh-pic img { transition: transform .5s cubic-bezier(.2,.8,.2,1); }
   .sh-tile:hover .sh-pic img { transform: scale(1.04); }
+  .sh-go { transition: background .2s, border-color .2s; }
+  .sh-tile:hover .sh-go { background: var(--brand-500); border-color: transparent; }
   .sh-feat { transition: transform .2s ease, box-shadow .2s ease; }
   .sh-feat:hover { transform: translateY(-3px); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .16), var(--shadow); }
   .till:hover.glow::after, .till.glow:hover::after { opacity: 1; }

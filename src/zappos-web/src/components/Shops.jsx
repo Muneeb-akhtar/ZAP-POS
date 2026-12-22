@@ -2,7 +2,7 @@ import Icon from './Icons.jsx'
 import { Kicker } from './Bits.jsx'
 import FeatureCards from './FeatureCards.jsx'
 
-// "Tell us what you sell": a grid of shop types, each a picture, the shop's name and one short line, opening that
+// "Tell us what you sell": a grid of shop types, each a black card with a picture, the shop's name and one short line, opening that
 // shop's own page, a "View all businesses" button to the Business page (/industries), then six small feature cards
 // (icon, name, one short line). Made for phones first (two columns); three columns on a laptop. All text comes from
 // content.shops.
@@ -24,10 +24,10 @@ export default function Shops({ data }) {
               <a className="sh-tile" href={it.href}>
                 <span className="sh-pic">
                   <img src={it.image} alt="" width="960" height="600" loading="lazy" decoding="async" />
-                  <span className="sh-go"><Icon name="arrow" size={14} /></span>
                 </span>
                 <b>{it.label}</b>
                 <small>{it.line}</small>
+                <span className="sh-go"><Icon name="arrow" size={18} /></span>
               </a>
             </li>
           ))}
