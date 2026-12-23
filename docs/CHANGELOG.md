@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-23: recipe costing and waiter phones are on the site
+- ZAP POS 1.9.206 is released to all shops and the owner tested it, so the two held rows are on the 14 comparison pages, and the features are on the restaurant, kitchen ticket, table map, all features and facts pages. Recipe costing is in every plan; waiter phones need Brand and the main PC on.
+- Corrected answers that were out of date: Corn POS page ("no tablet ordering") and the restaurant comparison ("for recipes and tablet ordering, look at...").
+
 ## 2026-12-23: three headings now say the words people search
 - `/offline-billing`, `/multi-branch-pos` and `/billing-software-pakistan` had headings without their keyword. Owner approved the new ones. Competitors hold page 1 for these searches (checked on Google Pakistan the same day). No new pages for keywords that already have one.
 

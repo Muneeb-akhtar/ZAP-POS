@@ -4133,6 +4133,15 @@
                   "d": "A PC or big screen shows every order until it is ready."
                 },
                 {
+                  "t": "Waiter orders from a phone",
+                  "d": "Scan a code, pick the table, send to the kitchen. No app to install.",
+                  "plan": "Brand plan"
+                },
+                {
+                  "t": "Recipe costing",
+                  "d": "What each dish costs you and earns you. Sales take the ingredients off stock."
+                },
+                {
                   "t": "Ready message",
                   "d": "The counter is told when the kitchen presses Ready."
                 },
@@ -5050,6 +5059,16 @@
             "text": "Each product goes to its station's printer. If a printer stops answering, the ticket waits and the counter shows Reprint kitchen."
           },
           {
+            "icon": "phone",
+            "title": "Waiter orders from a phone",
+            "text": "The waiter scans a code once, picks the table and sends the order to the kitchen. There is no app to install. It works on the shop's Wi-Fi, without internet. On the Brand plan."
+          },
+          {
+            "icon": "chart",
+            "title": "Recipe costing",
+            "text": "Write what goes into a dish and see what it costs you and what you earn on it. Every sale takes the ingredients off your stock. In every plan."
+          },
+          {
             "icon": "card",
             "title": "Tax by payment method",
             "text": "Set one rate for cash and another for card or wallets, as provinces require. The counter shows the total for the method chosen."
@@ -5131,6 +5150,14 @@
           {
             "q": "Can waiters log in?",
             "a": "Yes. Cashiers and waiters have their own 4-digit PIN logins, and managers approve the actions that need approval."
+          },
+          {
+            "q": "Can waiters take orders on their own phone?",
+            "a": "Yes, on the Brand plan. The waiter scans a code in ZAP POS once and orders from the phone's browser on the shop's Wi-Fi. A phone can send orders to the kitchen, but it cannot take money, give a discount or cancel an order."
+          },
+          {
+            "q": "Can I see what each dish costs me?",
+            "a": "Yes. Add your ingredients and write the recipe of a dish. ZAP POS shows the cost and your profit, and updates the cost when you buy an ingredient at a new price."
           }
         ],
         "ctaTitle": "Bring ZAP POS to your restaurant",
@@ -9208,6 +9235,20 @@
               "bv": "yes"
             },
             {
+              "f": "Waiter orders from a phone",
+              "d": "Scan a code, pick the table, send to the kitchen. No app to install.",
+              "as": "Yes, Brand plan",
+              "bs": "Yes, mobile app",
+              "bv": "yes"
+            },
+            {
+              "f": "Recipe costing",
+              "d": "What each dish costs you and earns you. Every sale takes its ingredients off your stock.",
+              "as": "Yes",
+              "bs": "Yes",
+              "bv": "yes"
+            },
+            {
               "f": "Sizes and colours",
               "d": "For clothes and shoes: each size and colour has its own barcode, price and stock.",
               "as": "Yes",
@@ -9496,6 +9537,20 @@
               "bv": "no"
             },
             {
+              "f": "Waiter orders from a phone",
+              "d": "Scan a code, pick the table, send to the kitchen. No app to install.",
+              "as": "Yes, Brand plan",
+              "bs": "Yes, waiter tablet app",
+              "bv": "yes"
+            },
+            {
+              "f": "Recipe costing",
+              "d": "What each dish costs you and earns you. Every sale takes its ingredients off your stock.",
+              "as": "Yes",
+              "bs": "Yes",
+              "bv": "yes"
+            },
+            {
               "f": "Sizes and colours",
               "d": "For clothes and shoes: each size and colour has its own barcode, price and stock.",
               "as": "Yes",
@@ -9780,6 +9835,20 @@
             {
               "f": "Kitchen tickets by station",
               "d": "Grill, kitchen and drinks each print their own items.",
+              "as": "Yes",
+              "bs": "Not listed",
+              "bv": "no"
+            },
+            {
+              "f": "Waiter orders from a phone",
+              "d": "Scan a code, pick the table, send to the kitchen. No app to install.",
+              "as": "Yes, Brand plan",
+              "bs": "Not listed",
+              "bv": "no"
+            },
+            {
+              "f": "Recipe costing",
+              "d": "What each dish costs you and earns you. Every sale takes its ingredients off your stock.",
               "as": "Yes",
               "bs": "Not listed",
               "bv": "no"
@@ -10100,6 +10169,20 @@
             {
               "f": "Kitchen tickets by station",
               "d": "Grill, kitchen and drinks each print their own items.",
+              "as": "Yes",
+              "bs": "Not listed",
+              "bv": "no"
+            },
+            {
+              "f": "Waiter orders from a phone",
+              "d": "Scan a code, pick the table, send to the kitchen. No app to install.",
+              "as": "Yes, Brand plan",
+              "bs": "Phone app yes, tables not listed",
+              "bv": "no"
+            },
+            {
+              "f": "Recipe costing",
+              "d": "What each dish costs you and earns you. Every sale takes its ingredients off your stock.",
               "as": "Yes",
               "bs": "Not listed",
               "bv": "no"
@@ -10426,6 +10509,20 @@
               "bv": "yes"
             },
             {
+              "f": "Waiter orders from a phone",
+              "d": "Scan a code, pick the table, send to the kitchen. No app to install.",
+              "as": "Yes, Brand plan",
+              "bs": "Yes",
+              "bv": "yes"
+            },
+            {
+              "f": "Recipe costing",
+              "d": "What each dish costs you and earns you. Every sale takes its ingredients off your stock.",
+              "as": "Yes",
+              "bs": "Yes, as composite items",
+              "bv": "yes"
+            },
+            {
               "f": "Sizes and colours",
               "d": "For clothes and shoes: each size and colour has its own barcode, price and stock.",
               "as": "Yes",
@@ -10685,6 +10782,20 @@
               "bv": "yes"
             },
             {
+              "f": "Waiter orders from a phone",
+              "d": "Scan a code, pick the table, send to the kitchen. No app to install.",
+              "as": "Yes, Brand plan",
+              "bs": "Yes",
+              "bv": "yes"
+            },
+            {
+              "f": "Recipe costing",
+              "d": "What each dish costs you and earns you. Every sale takes its ingredients off your stock.",
+              "as": "Yes",
+              "bs": "Yes, on paid plans",
+              "bv": "yes"
+            },
+            {
               "f": "Sizes and colours",
               "d": "For clothes and shoes: each size and colour has its own barcode, price and stock.",
               "as": "Yes",
@@ -10928,6 +11039,20 @@
               "d": "Grill, kitchen and drinks each print their own items.",
               "as": "Yes",
               "bs": "Not listed",
+              "bv": "no"
+            },
+            {
+              "f": "Waiter orders from a phone",
+              "d": "Scan a code, pick the table, send to the kitchen. No app to install.",
+              "as": "Yes, Brand plan",
+              "bs": "Needs an outside app",
+              "bv": "no"
+            },
+            {
+              "f": "Recipe costing",
+              "d": "What each dish costs you and earns you. Every sale takes its ingredients off your stock.",
+              "as": "Yes",
+              "bs": "Needs an outside app",
               "bv": "no"
             },
             {
@@ -11175,6 +11300,20 @@
               "d": "Grill, kitchen and drinks each print their own items.",
               "as": "Yes",
               "bs": "Yes, stations supported",
+              "bv": "yes"
+            },
+            {
+              "f": "Waiter orders from a phone",
+              "d": "Scan a code, pick the table, send to the kitchen. No app to install.",
+              "as": "Yes, Brand plan",
+              "bs": "Yes",
+              "bv": "yes"
+            },
+            {
+              "f": "Recipe costing",
+              "d": "What each dish costs you and earns you. Every sale takes its ingredients off your stock.",
+              "as": "Yes",
+              "bs": "Yes",
               "bv": "yes"
             },
             {
@@ -11479,6 +11618,20 @@
               "as": "Yes",
               "bs": "Kitchen screen instead",
               "bv": "no"
+            },
+            {
+              "f": "Waiter orders from a phone",
+              "d": "Scan a code, pick the table, send to the kitchen. No app to install.",
+              "as": "Yes, Brand plan",
+              "bs": "Phone app, says a directory",
+              "bv": "yes"
+            },
+            {
+              "f": "Recipe costing",
+              "d": "What each dish costs you and earns you. Every sale takes its ingredients off your stock.",
+              "as": "Yes",
+              "bs": "Yes, takes ingredients off stock",
+              "bv": "yes"
             },
             {
               "f": "Sizes and colours",
@@ -11789,6 +11942,20 @@
               "bv": "no"
             },
             {
+              "f": "Waiter orders from a phone",
+              "d": "Scan a code, pick the table, send to the kitchen. No app to install.",
+              "as": "Yes, Brand plan",
+              "bs": "Not listed",
+              "bv": "no"
+            },
+            {
+              "f": "Recipe costing",
+              "d": "What each dish costs you and earns you. Every sale takes its ingredients off your stock.",
+              "as": "Yes",
+              "bs": "Not listed",
+              "bv": "no"
+            },
+            {
               "f": "Sizes and colours",
               "d": "For clothes and shoes: each size and colour has its own barcode, price and stock.",
               "as": "Yes",
@@ -12080,6 +12247,20 @@
               "bv": "no"
             },
             {
+              "f": "Waiter orders from a phone",
+              "d": "Scan a code, pick the table, send to the kitchen. No app to install.",
+              "as": "Yes, Brand plan",
+              "bs": "Yes, tablet app",
+              "bv": "yes"
+            },
+            {
+              "f": "Recipe costing",
+              "d": "What each dish costs you and earns you. Every sale takes its ingredients off your stock.",
+              "as": "Yes",
+              "bs": "Yes",
+              "bv": "yes"
+            },
+            {
               "f": "Sizes and colours",
               "d": "For clothes and shoes: each size and colour has its own barcode, price and stock.",
               "as": "Yes",
@@ -12280,7 +12461,7 @@
           },
           {
             "q": "Does ZAP POS have tablet ordering for waiters?",
-            "a": "No. ZAP POS bills from Windows counters, with tables, takeaway and delivery bills and kitchen tickets per station."
+            "a": "Yes, on the Brand plan. A waiter opens ZAP POS in the browser of a phone or tablet on the shop's Wi-Fi, picks the table and sends the order to the kitchen. Billing and payment stay on the Windows counters."
           },
           {
             "q": "Which costs less?",
@@ -12368,6 +12549,20 @@
               "d": "Grill, kitchen and drinks each print their own items.",
               "as": "Yes",
               "bs": "Tickets yes, stations not listed",
+              "bv": "no"
+            },
+            {
+              "f": "Waiter orders from a phone",
+              "d": "Scan a code, pick the table, send to the kitchen. No app to install.",
+              "as": "Yes, Brand plan",
+              "bs": "Mobile POS listed",
+              "bv": "yes"
+            },
+            {
+              "f": "Recipe costing",
+              "d": "What each dish costs you and earns you. Every sale takes its ingredients off your stock.",
+              "as": "Yes",
+              "bs": "Not listed",
               "bv": "no"
             },
             {
@@ -12708,6 +12903,20 @@
               "bv": "no"
             },
             {
+              "f": "Waiter orders from a phone",
+              "d": "Scan a code, pick the table, send to the kitchen. No app to install.",
+              "as": "Yes, Brand plan",
+              "bs": "iPad and iPhone app",
+              "bv": "yes"
+            },
+            {
+              "f": "Recipe costing",
+              "d": "What each dish costs you and earns you. Every sale takes its ingredients off your stock.",
+              "as": "Yes",
+              "bs": "Stock yes, recipes not listed",
+              "bv": "no"
+            },
+            {
               "f": "Sizes and colours",
               "d": "For clothes and shoes: each size and colour has its own barcode, price and stock.",
               "as": "Yes",
@@ -12962,6 +13171,20 @@
               "d": "Grill, kitchen and drinks each print their own items.",
               "as": "Yes",
               "bs": "Kitchen screen instead",
+              "bv": "no"
+            },
+            {
+              "f": "Waiter orders from a phone",
+              "d": "Scan a code, pick the table, send to the kitchen. No app to install.",
+              "as": "Yes, Brand plan",
+              "bs": "Mobile POS listed",
+              "bv": "yes"
+            },
+            {
+              "f": "Recipe costing",
+              "d": "What each dish costs you and earns you. Every sale takes its ingredients off your stock.",
+              "as": "Yes",
+              "bs": "Not listed",
               "bv": "no"
             },
             {
@@ -14664,7 +14887,7 @@
         "faq": [
           {
             "q": "Which is the best POS for a restaurant in Pakistan?",
-            "a": "The one that gets through the test order on your own menu. For billing that must not stop, test ZAP POS. For recipes and tablet ordering today, look at Corn POS or Moneypex."
+            "a": "The one that gets through the test order on your own menu. If billing must not stop when the internet drops, test ZAP POS. If you want your own ordering app or website from the same company, look at Corn POS or Nosh."
           },
           {
             "q": "What is KOT in a restaurant?",
@@ -14854,6 +15077,7 @@
               "noTitle": "No, when",
               "yes": [
                 "You need kitchen tickets by station, tables, takeaway and delivery",
+                "Waiters should order from a phone, and you want the cost of every dish",
                 "Your internet drops and billing must not stop",
                 "You need FBR, PRA, SRB or KPRA in the price",
                 "You have several branches with one menu"
@@ -17330,6 +17554,10 @@
           {
             "q": "Can the receipt and the kitchen slip print at the same time on two printers?",
             "a": "Yes. The customer receipt prints at the counter printer, and the kitchen slip prints at the station's own printer."
+          },
+          {
+            "q": "Can a waiter send an order from the table?",
+            "a": "Yes, on the Brand plan. The waiter picks the table on a phone and sends the order. The main PC prints each ticket at its own station, so the main PC must be on."
           }
         ],
         "ctaTitle": "Want to see a ticket print?",
@@ -17492,6 +17720,12 @@
             "title": "Internet down",
             "text": "Tables, bills and kitchen tickets run on your shop network, so the table map keeps working when the internet drops. The cloud catches up later.",
             "pic": "R:•Internet off!|Tables=Working+|Kitchen tickets=Printing+"
+          },
+          {
+            "icon": "phone",
+            "title": "Order from a phone",
+            "text": "On the Brand plan, a waiter opens the table on a phone, adds the dishes and sends them. The same bill is on the counter, ready to pay.",
+            "pic": "R:•Table T4!|Sent from=Bilal's phone|Bill=On the counter+"
           }
         ],
         "faqTitle": "Table map questions",
@@ -19272,7 +19506,7 @@
               {
                 "icon": "drawer",
                 "title": "Restaurants",
-                "text": "Tables, takeaway, delivery, kitchen tickets and a kitchen screen."
+                "text": "Tables, takeaway, delivery, kitchen tickets, a kitchen screen, recipe costing and waiter orders from a phone."
               },
               {
                 "icon": "phone",
