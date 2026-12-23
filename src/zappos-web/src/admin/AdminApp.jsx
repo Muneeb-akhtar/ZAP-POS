@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import Icon, { Logo } from '../components/Icons.jsx'
 import { ThemeToggle } from '../components/Sections.jsx'
+import LoadScreen, { Offline } from '../components/LoadScreen.jsx'
 import { defaultContent } from '../lib/defaults.js'
 import { CONTENT_ID, mergeContent } from '../lib/content.js'
 import { NO_TRACK_KEY } from '../lib/track.js'
@@ -31,6 +32,10 @@ function Shell({ children }) {
     </div>
   )
 }
+
+const OFFLINE = { offlineTitle: "Can't connect right now", offlineText: 'Check your internet. Your data is safe online.', retryButton: 'Try again', retryIn: 'Trying again in {n} sec' }
+const noNet = (msg) => /fetch|network|load failed/i.test(msg) // how browsers word a request that never reached the server
+const reload = () => { if (navigator.onLine !== false) location.reload() } // never swap our screen for the browser's own offline page
 
 function SetupNeeded() {
   return (
@@ -224,10 +229,11 @@ function Panel({ session }) {
     setTimeout(() => setToasts((t) => t.filter((x) => x.id !== id)), kind === 'error' ? 6000 : 2800)
   }, [])
 
+  if (noNet(loadError || biz.error)) return <Offline t={OFFLINE} onRetry={reload} />
   if (loadError || biz.error) {
     return <Shell><div className="adm-box"><h1>Couldn't load your data</h1><p className="adm-error">{loadError || biz.error}</p><p>Run the latest <code>supabase/schema.sql</code> in Supabase → SQL Editor, then reload.</p></div></Shell>
   }
-  if (!draft || !biz.leads) return <Shell><div className="adm-box"><p className="adm-muted">Loading…</p></div></Shell>
+  if (!draft || !biz.leads) return <LoadScreen title="Opening the admin panel" text="Getting your business ready" />
 
   const known = new Set(SECTIONS.flatMap((s) => s.keys))
   const extra = Object.keys(draft).filter((k) => !known.has(k) && !k.startsWith('_'))
@@ -325,6 +331,7 @@ function Panel({ session }) {
 export default function AdminApp() {
   const [session, setSession] = useState(undefined) // undefined = loading
   const [isAdmin, setIsAdmin] = useState(null)
+  const [offline, setOffline] = useState(false)
 
   useEffect(() => {
     if (!supabase) return
@@ -337,14 +344,16 @@ export default function AdminApp() {
   useEffect(() => {
     if (!session) { setIsAdmin(null); return }
     supabase.from('admins').select('user_id').eq('user_id', session.user.id).maybeSingle()
-      .then(({ data }) => {
+      .then(({ data, error }) => {
+        if (error) { setOffline(true); return }   // couldn't ask: not the same as "not an admin"
         setIsAdmin(Boolean(data))
         if (data) try { localStorage.setItem(NO_TRACK_KEY, '1') } catch { /* storage unavailable */ }
       })
   }, [session])
 
   if (!supabase) return <SetupNeeded />
-  if (session === undefined || (session && isAdmin === null)) return <Shell><div className="adm-box"><p className="adm-muted">Loading…</p></div></Shell>
+  if (offline) return <Offline t={OFFLINE} onRetry={reload} />
+  if (session === undefined || (session && isAdmin === null)) return <LoadScreen title="Opening the admin panel" text="Getting your business ready" />
   if (!session) return <Login />
   if (!isAdmin) return <NotAdmin email={session.user.email} />
   return <Panel session={session} />

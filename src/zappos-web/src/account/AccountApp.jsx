@@ -10,7 +10,8 @@ import { BILLING, METHODS, dateFmt, rs, supabase } from '../admin/biz.js'
 import { invoiceNo, invoiceState } from '../invoice/InvoiceDoc.jsx'
 import OwnerConsole from './OwnerConsole.jsx'
 import InstallHint from './InstallHint.jsx'
-import SignInFlow, { Intro, Loading, introDue } from './SignInFlow.jsx'
+import LoadScreen, { Offline } from '../components/LoadScreen.jsx'
+import SignInFlow, { Intro, introDue } from './SignInFlow.jsx'
 import { OWNER_CACHE, isPhone } from './ownerData.js'
 
 // Customer account at /account/: the thunder opening, then sign up, log in, reset password (SignInFlow.jsx), and for a linked owner the owner console
@@ -36,6 +37,8 @@ function Shell({ brand, o, children }) {
     </div>
   )
 }
+
+const WhatsApp = ({ t, links }) => <a className="btn btn-primary btn-lg cta-demo" href={links.whatsapp}><Icon name="whatsappLogo" size={20} fill /> {t.offlineWhatsapp}</a>
 
 function NewPassword({ t, onDone }) {
   const [password, setPassword] = useState('')
@@ -93,8 +96,8 @@ function MyAccount({ t, ti, links, session, brand }) {
   }, [session.user.id])
   const signOut = <button className="btn btn-quiet btn-sm" onClick={() => supabase.auth.signOut()}><Icon name="logout" size={14} /> {t.signOut}</button>
 
-  if (error) return <Shell brand={brand} o={t.owner}><div className="adm-box"><p className="adm-error">{t.error}</p>{signOut}</div></Shell>
-  if (acc === undefined) return <Shell brand={brand} o={t.owner}><div className="adm-box"><p className="adm-muted">…</p></div></Shell>
+  if (error) return <Offline t={t} onRetry={() => { setError(''); load() }}><WhatsApp t={t} links={links} />{signOut}</Offline>
+  if (acc === undefined) return <LoadScreen title={t.openingApp} text={t.loadingText} />
   if (acc === null) {
     return (
       <Shell brand={brand} o={t.owner}><div className="adm-box">
@@ -203,8 +206,8 @@ export default function AccountApp() {
   const t = content.account
   if (intro && supabase) return <Intro t={t} onDone={() => setIntro(false)} />
   let body
-  if (!supabase) body = <div className="adm-box"><p>{t.error}</p></div>
-  else if (session === undefined) return <Loading title={t.openingApp} text={t.loadingText} />
+  if (!supabase) return <Offline t={t} onRetry={() => location.reload()}><WhatsApp t={t} links={links} /></Offline>
+  else if (session === undefined) return <LoadScreen title={t.openingApp} text={t.loadingText} />
   else if (recovering) body = <NewPassword t={t} onDone={() => setRecovering(false)} />
   else if (!session) {
     const want = wantInstall && (wantInstall === 'iphone' ? 'iphone' : 'android')

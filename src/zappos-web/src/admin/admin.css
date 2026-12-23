@@ -1181,7 +1181,6 @@ td .adm-kind + .adm-bill { margin-left: 6px; }
 @keyframes sf-crackle { 0%, 100% { opacity: 0; } 10%, 30%, 55% { opacity: 1; } 20%, 45% { opacity: .1; } }
 @keyframes sf-glow { 0%, 100% { filter: drop-shadow(0 0 6px rgba(255, 214, 10, .45)); } 50% { filter: drop-shadow(0 0 24px rgba(255, 214, 10, .95)); } }
 @keyframes sf-wave { from { transform: translateY(105%); } to { transform: translateY(0); } }
-@keyframes sf-mini { 0%, 40% { stroke-dashoffset: 260; opacity: 0; } 45% { opacity: 1; } 60% { stroke-dashoffset: 0; opacity: 1; } 75%, 100% { stroke-dashoffset: 0; opacity: 0; } }
 @keyframes sf-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
 @keyframes sf-rcp { from { opacity: 0; transform: translate(-50px, 30px) rotate(-14deg); } to { opacity: 1; transform: rotate(-4deg); } }
 @keyframes sf-mon { from { opacity: 0; transform: translateY(40px) scale(.94); } to { opacity: 1; transform: none; } }
@@ -1207,16 +1206,27 @@ td .adm-kind + .adm-bill { margin-left: 6px; }
 .sf-flash { position: absolute; inset: 0; background: #eaf6ff; pointer-events: none; animation: sf-flash 1.2s .55s ease-out both; }
 .sf-wave { position: absolute; left: -15%; right: -15%; bottom: -60px; height: calc(100% + 120px); background: var(--surface); border-radius: 50% 50% 0 0 / 80px 80px 0 0; animation: sf-wave 1s 2.9s cubic-bezier(.6, 0, .2, 1) both; }
 
-/* Frosted cover while signing in or opening */
-.sf-loading { position: fixed; inset: 0; z-index: 40; display: grid; place-content: center; justify-items: center; gap: 8px; text-align: center; padding: 24px;
-  background: rgba(255, 255, 255, .62); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); animation: sf-up .5s ease both; }
-:root[data-theme="dark"] .sf-loading { background: rgba(7, 11, 22, .66); }
-.sf-loading b { font-size: 16px; color: var(--ink); }
-.sf-loading span { font-size: 13px; color: var(--text); }
-.sf-loading-mark { position: relative; width: 84px; height: 112px; display: flex; align-items: flex-end; justify-content: center; margin-bottom: 4px; }
-.sf-mini { position: absolute; top: -18px; left: 12px; }
-.sf-mini path { stroke-dasharray: 260; animation: sf-mini 1.8s ease-out infinite; }
-.sf-loading .sf-glow { animation: sf-glow 2.4s ease-in-out infinite; }
+/* Loading screen (components/LoadScreen.jsx): account and admin, plain ground, no coloured light but the bolt's yellow */
+.ls { min-height: 100vh; min-height: 100dvh; display: grid; align-content: center; justify-items: center; padding: 32px 24px; text-align: center; background: var(--bg-soft); color: var(--ink); }
+:root[data-theme="dark"] .ls { background: var(--bg); }
+.ls-cover, :root[data-theme="dark"] .ls-cover { position: fixed; inset: 0; z-index: 40; background: color-mix(in srgb, var(--surface) 78%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); animation: sf-up .5s ease both; }
+.ls-mark { position: relative; width: 96px; height: 150px; display: flex; align-items: flex-end; justify-content: center; }
+.ls-mark .sf-mark { border-radius: 22px; box-shadow: 0 18px 34px -20px rgba(15, 23, 42, .55); }
+.ls-bolt { position: absolute; left: 18px; top: -6px; }
+.ls-bolt path { stroke-dasharray: 260; animation: ls-strike 3.6s ease-out infinite; }
+.ls-load .sf-mark { animation: ls-lit 3.6s ease-in-out infinite; }
+.ls-title { margin-top: 30px; font: 700 27px/1.15 var(--font-head); letter-spacing: -.02em; }
+.ls-text { max-width: 380px; margin-top: 8px; font-size: 17px; font-weight: 500; line-height: 1.5; }
+.ls-bar { width: 210px; height: 5px; margin-top: 28px; border-radius: 9px; background: color-mix(in srgb, var(--ink) 13%, transparent); overflow: hidden; }
+.ls-bar i { display: block; width: 42%; height: 100%; border-radius: 9px; background: var(--brand-500); animation: ls-run 2.4s cubic-bezier(.45, 0, .55, 1) infinite; }
+.ls-off { position: absolute; right: -10px; bottom: -10px; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--yellow); color: var(--on-paper); }
+.ls-row { display: grid; gap: 10px; width: min(300px, 100%); margin-top: 26px; }
+.ls-row .btn { width: 100%; min-height: 50px; justify-content: center; }
+.ls-row .cta-demo { order: 0; font-size: 16px; }
+.ls-count { margin-top: 14px; font-size: 15px; font-weight: 600; }
+@keyframes ls-strike { 0%, 18% { stroke-dashoffset: 260; opacity: 0; } 24% { opacity: 1; } 40% { stroke-dashoffset: 0; opacity: 1; } 58%, 100% { stroke-dashoffset: 0; opacity: 0; } }
+@keyframes ls-lit { 0%, 34%, 85%, 100% { filter: none; } 46% { filter: drop-shadow(0 0 16px rgba(255, 214, 10, .85)); } }
+@keyframes ls-run { from { transform: translateX(-110%); } to { transform: translateX(250%); } }
 
 /* Layout */
 .sf { min-height: 100vh; min-height: 100dvh; background: var(--surface); color: var(--ink); display: flex; flex-direction: column; }
@@ -1313,7 +1323,7 @@ td .adm-kind + .adm-bill { margin-left: 6px; }
   .sf-back:hover { background: var(--bg-soft); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .sf *, .sf-loading, .sf-loading * { animation: none !important; }
+  .sf *, .ls, .ls * { animation: none !important; }
 }
 
 /* Outreach (email prospects, templates, send) */

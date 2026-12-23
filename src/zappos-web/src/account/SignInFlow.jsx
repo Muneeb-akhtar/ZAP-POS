@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { phoneKey, supabase } from '../admin/biz.js'
+import LoadScreen, { ZapMark } from '../components/LoadScreen.jsx'
 import { BOLT_BRANCHES, BOLT_FAR, BOLT_MAIN } from './bolts.js'
 
 // The owner app's opening and sign-in (design approved 6 Dec 2026, "ZAP POS sign-in screens preview"):
@@ -17,18 +18,6 @@ export const introDue = () => {
 }
 
 // The ZAP logo as on the website (Icons.jsx Logo), with ids of its own so two copies on one page don't clash.
-function ZapMark({ size, id, className = '', draw = false }) {
-  return (
-    <svg className={`sf-mark ${className}`} width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
-      <defs>
-        <linearGradient id={id} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#3AA0F5" /><stop offset="1" stopColor="#0A5FC0" /></linearGradient>
-      </defs>
-      <rect className={draw ? 'sf-tile' : undefined} width="32" height="32" rx="8" fill={`url(#${id})`} />
-      <path className={draw ? 'sf-boltdraw' : undefined} d="M18 4 8 18h7l-2 10 10-14h-7z" fill="#fff" stroke={draw ? '#fff' : undefined} strokeWidth={draw ? 0.8 : undefined} strokeLinejoin="round" />
-    </svg>
-  )
-}
-
 const Sparks = ({ className }) => (
   <svg className={className} viewBox="0 0 190 190" aria-hidden="true">
     <g fill="none" stroke="#ffd60a" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -72,22 +61,6 @@ export function Intro({ t, onDone }) {
       </div>
       <div className="sf-flash" />
       <div className="sf-wave" />
-    </div>
-  )
-}
-
-// Frosted cover with a small bolt striking the logo: a login on its way, or the app opening.
-export function Loading({ title, text }) {
-  return (
-    <div className="sf-loading" role="status" aria-live="polite">
-      <div className="sf-loading-mark">
-        <svg className="sf-mini" width="60" height="70" viewBox="0 0 60 70" aria-hidden="true">
-          <path d="M40 0 L30 26 L40 32 L24 52 L30 56 L20 70" fill="none" stroke="#ffd60a" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-        <ZapMark size={64} id="sf-g-load" className="sf-glow" />
-      </div>
-      <b>{title}</b>
-      {text && <span>{text}</span>}
     </div>
   )
 }
@@ -304,7 +277,7 @@ export default function SignInFlow({ t, links, start, install, getApp, demoUrl }
         {panel}
         {install && <div className="sf-install">{install}</div>}
       </div>
-      {busy && <Loading title={loadingTitle} text={screen === 'forgot' ? '' : t.loadingText} />}
+      {busy && <LoadScreen cover title={loadingTitle} text={screen === 'forgot' ? '' : t.loadingText} />}
     </div>
   )
 }

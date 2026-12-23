@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-24: one loading screen for the account and admin pages
+
+- Owner request: the plain box ("Something went wrong", "…", "Loading…") is replaced by a branded screen he approved in a preview: the ZAP logo struck by a slow yellow bolt over a thin moving line. It also covers the form while a login or sign-up is on its way.
+- No connection: "Can't connect right now", Try again, WhatsApp (account only), and it tries again by itself every 10 seconds.
+- Admin: when the "is this an admin" check can't reach the server, the no-connection screen shows instead of the "not an admin" message.
+- Files: new `components/LoadScreen.jsx` (`LoadScreen`, `Offline`, `ZapMark` moved here), `account/AccountApp.jsx`, `account/SignInFlow.jsx` (`Loading` removed), `admin/AdminApp.jsx`, `admin/admin.css` ("Loading screen" block), `landing-content.json` (`account.offline*`, `retry*`).
+
 ## 2026-12-24: two background colours, no blue glow
 
 - Owner request, his choice from five previews: every page now takes turns between white (`--bg`) and light stone (`--bg-soft`, `#f3f3f1`) with a thin line where they meet; dark mode takes the same turns in two navies.
