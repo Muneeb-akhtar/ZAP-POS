@@ -2269,7 +2269,7 @@
             ]
           }
         ],
-        "updated": "2026-12-17",
+        "updated": "2026-12-23",
         "featuresLook": "cards",
         "story": {
           "title": "A customer pays Rs 3,540",
@@ -4705,7 +4705,8 @@
           "pos-mobile-app",
           "multi-branch-pos",
           "pos-sales-reports"
-        ]
+        ],
+        "updated": "2026-12-23"
       },
       {
         "slug": "download",
@@ -4845,7 +4846,8 @@
           "roman": "Ek hi installer main PC aur har counter ke liye hai. Chand minute mein set up karein aur internet ke saath ya baghair billing karein.",
           "ur": "ایک ہی انسٹالر مین پی سی اور ہر کاؤنٹر کے لیے ہے۔ چند منٹ میں سیٹ اپ کریں اور انٹرنیٹ کے ساتھ یا بغیر بلنگ کریں۔"
         },
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "updated": "2026-12-23"
       },
       {
         "slug": "pharmacy-pos",
@@ -4968,7 +4970,7 @@
           "plans",
           "pos-features"
         ],
-        "updated": "2026-12-15",
+        "updated": "2026-12-23",
         "image": {
           "src": "/media/shops/pharmacy-pos.jpg",
           "alt": "ZAP POS billing screen for a pharmacy (example data)",
@@ -5203,7 +5205,7 @@
             ]
           }
         ],
-        "updated": "2026-12-22",
+        "updated": "2026-12-23",
         "video": {
           "title": "Restaurant software in",
           "titleHighlight": "30 seconds.",
@@ -5364,7 +5366,7 @@
           "width": 1366,
           "height": 768
         },
-        "updated": "2026-12-15",
+        "updated": "2026-12-23",
         "video": {
           "title": "Supermarket software in",
           "titleHighlight": "30 seconds.",
@@ -5525,7 +5527,7 @@
           "width": 1366,
           "height": 768
         },
-        "updated": "2026-12-15",
+        "updated": "2026-12-23",
         "video": {
           "title": "Kiryana store software in",
           "titleHighlight": "30 seconds.",
@@ -5688,7 +5690,7 @@
           "width": 1366,
           "height": 768
         },
-        "updated": "2026-12-22",
+        "updated": "2026-12-23",
         "video": {
           "title": "Bakery & sweets software in",
           "titleHighlight": "30 seconds.",
@@ -5864,7 +5866,7 @@
           "plans",
           "pos-features"
         ],
-        "updated": "2026-12-15",
+        "updated": "2026-12-23",
         "image": {
           "src": "/media/shops/clothing-store-pos.jpg",
           "alt": "ZAP POS billing screen for a clothing store (example data)",
@@ -6023,7 +6025,7 @@
           "plans",
           "pos-features"
         ],
-        "updated": "2026-12-15",
+        "updated": "2026-12-23",
         "image": {
           "src": "/media/shops/shoe-store-pos.jpg",
           "alt": "ZAP POS billing screen for a shoe store (example data)",
@@ -6201,7 +6203,8 @@
           "duration": "PT33S"
         },
         "featuresLook": "photo",
-        "featuresPhoto": "/media/shops/cosmetics.webp"
+        "featuresPhoto": "/media/shops/cosmetics.webp",
+        "updated": "2026-12-23"
       },
       {
         "slug": "mobile-accessories-shop-pos",
@@ -6331,7 +6334,7 @@
           "plans",
           "pos-features"
         ],
-        "updated": "2026-12-15",
+        "updated": "2026-12-23",
         "featuresLook": "photo",
         "featuresPhoto": "/media/shops/mobile.webp"
       },
@@ -6484,7 +6487,8 @@
           "duration": "PT33S"
         },
         "featuresLook": "photo",
-        "featuresPhoto": "/media/shops/hardware.webp"
+        "featuresPhoto": "/media/shops/hardware.webp",
+        "updated": "2026-12-23"
       },
       {
         "slug": "industries",
@@ -6918,7 +6922,7 @@
             ]
           }
         ],
-        "updated": "2026-12-13",
+        "updated": "2026-12-23",
         "featuresLook": "cards"
       },
       {
@@ -7078,7 +7082,8 @@
           "plans",
           "pos-features"
         ],
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "updated": "2026-12-23"
       },
       {
         "slug": "pos-software-lahore",
@@ -9421,7 +9426,7 @@
           "offline-billing",
           "plans"
         ],
-        "updated": "2026-12-22"
+        "updated": "2026-12-23"
       },
       {
         "slug": "zap-pos-vs-moneypex",
@@ -9717,7 +9722,7 @@
           "pharmacy-pos",
           "plans"
         ],
-        "updated": "2026-12-22"
+        "updated": "2026-12-23"
       },
       {
         "slug": "zap-pos-vs-oneclickpos",
@@ -10030,7 +10035,7 @@
         "ctaTitle": "See ZAP POS with the router off",
         "ctaText": "Book a free demo and compare it with whatever you are using now.",
         "published": "2026-11-24",
-        "updated": "2026-12-22"
+        "updated": "2026-12-23"
       },
       {
         "slug": "zap-pos-vs-transactflow",
@@ -10351,7 +10356,7 @@
         "ctaTitle": "See ZAP POS with the router off",
         "ctaText": "Book a free demo and compare it with whatever you are using now.",
         "published": "2026-11-24",
-        "updated": "2026-12-22"
+        "updated": "2026-12-23"
       },
       {
         "slug": "zap-pos-vs-loyverse",
@@ -10610,7 +10615,7 @@
           "offline-billing",
           "plans"
         ],
-        "updated": "2026-12-22"
+        "updated": "2026-12-23"
       },
       {
         "slug": "zap-pos-vs-square",
@@ -10856,7 +10861,7 @@
           "offline-billing",
           "plans"
         ],
-        "updated": "2026-12-22"
+        "updated": "2026-12-23"
       },
       {
         "slug": "zap-pos-vs-shopify-pos",
@@ -11103,7 +11108,7 @@
           "offline-billing",
           "plans"
         ],
-        "updated": "2026-12-22"
+        "updated": "2026-12-23"
       },
       {
         "slug": "zap-pos-vs-cloudpos",
@@ -11406,7 +11411,7 @@
           "offline-billing",
           "plans"
         ],
-        "updated": "2026-12-22"
+        "updated": "2026-12-23"
       },
       {
         "slug": "zap-pos-vs-nosh",
@@ -11721,7 +11726,7 @@
           "zap-pos-vs-corn-pos",
           "zap-pos-vs-foodnerd"
         ],
-        "updated": "2026-12-22"
+        "updated": "2026-12-23"
       },
       {
         "slug": "zap-pos-vs-candela-rms",
@@ -12005,7 +12010,7 @@
           "multi-branch-pos",
           "plans"
         ],
-        "updated": "2026-12-22"
+        "updated": "2026-12-23"
       },
       {
         "slug": "zap-pos-vs-corn-pos",
@@ -12296,7 +12301,7 @@
           "pos-software-price-pakistan",
           "plans"
         ],
-        "updated": "2026-12-22"
+        "updated": "2026-12-23"
       },
       {
         "slug": "zap-pos-vs-hulm",
@@ -12639,7 +12644,7 @@
           "pos-software-price-pakistan",
           "plans"
         ],
-        "updated": "2026-12-22",
+        "updated": "2026-12-23",
         "showVideo": true
       },
       {
@@ -12890,7 +12895,7 @@
           "pos-software-price-pakistan",
           "plans"
         ],
-        "updated": "2026-12-22"
+        "updated": "2026-12-23"
       },
       {
         "slug": "zap-pos-vs-cisepos",
@@ -13163,7 +13168,7 @@
           "offline-billing",
           "plans"
         ],
-        "updated": "2026-12-22"
+        "updated": "2026-12-23"
       },
       {
         "slug": "billing-during-load-shedding",
@@ -16458,7 +16463,8 @@
           "width": 840,
           "height": 442
         },
-        "featuresLook": "map"
+        "featuresLook": "map",
+        "updated": "2026-12-23"
       },
       {
         "slug": "offline-billing",
@@ -16577,7 +16583,7 @@
           "width": 840,
           "height": 442
         },
-        "updated": "2026-12-15",
+        "updated": "2026-12-23",
         "featuresLook": "path",
         "story": {
           "title": "7 PM, and the internet goes",
@@ -16773,7 +16779,8 @@
             }
           ],
           "end": "The shop does not need the cloud to sell. You need it only to watch."
-        }
+        },
+        "updated": "2026-12-23"
       },
       {
         "slug": "multi-counter-pos",
@@ -16907,7 +16914,8 @@
           ],
           "end": "Nobody sells what is not there."
         },
-        "inPlan": "brand"
+        "inPlan": "brand",
+        "updated": "2026-12-23"
       },
       {
         "slug": "multi-branch-pos",
@@ -17070,7 +17078,8 @@
           ],
           "end": "One change, three shops, no phone calls."
         },
-        "inPlan": "brand"
+        "inPlan": "brand",
+        "updated": "2026-12-23"
       },
       {
         "slug": "branch-stock-transfer",
@@ -17205,7 +17214,8 @@
           ],
           "end": "A missing jacket is found the same day, not at the yearly count."
         },
-        "inPlan": "brand"
+        "inPlan": "brand",
+        "updated": "2026-12-23"
       },
       {
         "slug": "kitchen-order-ticket-kot",
@@ -17578,7 +17588,8 @@
             }
           ],
           "end": "One table, one bill, whoever takes the order."
-        }
+        },
+        "updated": "2026-12-23"
       },
       {
         "slug": "purchase-management-software",
@@ -17727,7 +17738,7 @@
           "pos-mobile-app",
           "pos-buying-list-software"
         ],
-        "updated": "2026-12-15",
+        "updated": "2026-12-23",
         "featuresLook": "cards",
         "story": {
           "title": "The cooking oil supplier comes",
@@ -17901,7 +17912,7 @@
           "pos-vs-register-excel",
           "pos-accounting-trial-balance"
         ],
-        "updated": "2026-12-15",
+        "updated": "2026-12-23",
         "featuresLook": "cards",
         "story": {
           "title": "A cashier pays Rs 800 for cleaning",
@@ -18282,7 +18293,8 @@
           ],
           "end": "Your cashier can do his job, but cannot take money out alone."
         },
-        "inPlan": "brand"
+        "inPlan": "brand",
+        "updated": "2026-12-23"
       },
       {
         "slug": "pos-mobile-app",
@@ -18456,7 +18468,7 @@
           "pos-api-for-other-software",
           "owner-web-portal"
         ],
-        "updated": "2026-12-15",
+        "updated": "2026-12-23",
         "featuresLook": "cards",
         "story": {
           "title": "10 PM, at home with tea",
@@ -18615,7 +18627,7 @@
           "download",
           "pos-features"
         ],
-        "updated": "2026-12-12",
+        "updated": "2026-12-23",
         "featuresLook": "cards",
         "story": {
           "title": "What a small shop buys",
@@ -19410,7 +19422,8 @@
           "billing-during-load-shedding",
           "plans",
           "download"
-        ]
+        ],
+        "updated": "2026-12-23"
       },
       {
         "slug": "pos-refund-return-credit-note",
@@ -19518,7 +19531,7 @@
         "ctaTitle": "Want to see a refund done properly?",
         "ctaText": "Book a free demo and we'll show a return with a manager's PIN, the credit note slip and the stock going back.",
         "published": "2026-12-13",
-        "updated": "2026-12-15",
+        "updated": "2026-12-23",
         "shortAnswer": "In ZAP POS a customer return is a refund made from the original bill. A manager enters their PIN, the refund gets its own credit note number, a returned shop product can go back into stock, and a cash refund comes out of the open shift. The original bill is never edited, and a refund can't be more than what was sold, counting earlier refunds.",
         "article": [
           {
@@ -19928,7 +19941,7 @@
             ]
           }
         ],
-        "updated": "2026-12-15",
+        "updated": "2026-12-23",
         "featuresLook": "cards",
         "story": {
           "title": "Ghee sells out every Friday",
@@ -20107,7 +20120,8 @@
             }
           ],
           "end": "She has a reason to come back to you, and no paper card to lose."
-        }
+        },
+        "updated": "2026-12-23"
       },
       {
         "slug": "delivery-rider-management-pos",
@@ -20263,7 +20277,8 @@
           ],
           "end": "No arguments at midnight about who gave how much."
         },
-        "inPlan": "all"
+        "inPlan": "all",
+        "updated": "2026-12-23"
       },
       {
         "slug": "pharmacy-batch-expiry-software",
@@ -20420,7 +20435,8 @@
           ],
           "end": "You lose less stock, and no customer goes home with old medicine."
         },
-        "inPlan": "all"
+        "inPlan": "all",
+        "updated": "2026-12-23"
       },
       {
         "slug": "mobile-shop-imei-pos",
@@ -20749,7 +20765,8 @@
           ],
           "end": "The queue moves, and nobody rounds the price in his head."
         },
-        "inPlan": "all"
+        "inPlan": "all",
+        "updated": "2026-12-23"
       },
       {
         "slug": "pos-accounting-trial-balance",
@@ -21055,7 +21072,8 @@
             }
           ],
           "end": "Ordering takes three calls, not a walk along every shelf."
-        }
+        },
+        "updated": "2026-12-23"
       },
       {
         "slug": "pos-api-for-other-software",
@@ -21217,7 +21235,8 @@
           ],
           "end": "He gets the figures, and you stop typing them twice."
         },
-        "inPlan": "brand"
+        "inPlan": "brand",
+        "updated": "2026-12-23"
       },
       {
         "slug": "shop-type-setup-pos",
@@ -21366,7 +21385,8 @@
             }
           ],
           "end": "It looks made for your shop from the first day."
-        }
+        },
+        "updated": "2026-12-23"
       },
       {
         "slug": "pos-automatic-backup-copy",
@@ -21512,7 +21532,7 @@
             ]
           }
         ],
-        "updated": "2026-12-16",
+        "updated": "2026-12-23",
         "published": "2026-12-15",
         "featuresLook": "path",
         "story": {
@@ -21687,7 +21707,8 @@
             }
           ],
           "end": "Rs 735 can't go through in place of Rs 7,350."
-        }
+        },
+        "updated": "2026-12-23"
       },
       {
         "slug": "clothing-shoe-exchange-pos",
@@ -21837,7 +21858,8 @@
             }
           ],
           "end": "She leaves happy in a minute, and both sizes are still counted right."
-        }
+        },
+        "updated": "2026-12-23"
       },
       {
         "slug": "offline-pos-options-pakistan",
@@ -22137,7 +22159,7 @@
           "how-it-works",
           "pos-for-retail-chains-pakistan"
         ],
-        "updated": "2026-12-16",
+        "updated": "2026-12-23",
         "featuresLook": "cards",
         "story": {
           "title": "You left your phone at home",
@@ -22298,7 +22320,7 @@
           "plans",
           "multi-branch-pos"
         ],
-        "updated": "2026-12-16",
+        "updated": "2026-12-23",
         "featuresLook": "cards",
         "story": {
           "title": "The drawer is Rs 2,000 short",
@@ -22474,7 +22496,7 @@
           "shoe-store-pos",
           "pos-setup-onboarding-support"
         ],
-        "updated": "2026-12-22",
+        "updated": "2026-12-23",
         "featuresLook": "cards",
         "story": {
           "title": "Your fifth branch opens on Friday",
@@ -22638,7 +22660,7 @@
           "shop-type-setup-pos",
           "pos-for-retail-chains-pakistan"
         ],
-        "updated": "2026-12-16",
+        "updated": "2026-12-23",
         "featuresLook": "cards",
         "story": {
           "title": "From WhatsApp to the first bill",
@@ -23155,7 +23177,7 @@
           "width": 1366,
           "height": 768
         },
-        "updated": "2026-12-16",
+        "updated": "2026-12-23",
         "video": {
           "title": "Auto parts shop software in",
           "titleHighlight": "30 seconds.",
@@ -23309,7 +23331,7 @@
           "width": 1366,
           "height": 768
         },
-        "updated": "2026-12-16",
+        "updated": "2026-12-23",
         "video": {
           "title": "Book & stationery shop software in",
           "titleHighlight": "30 seconds.",
@@ -23847,7 +23869,7 @@
           "width": 1366,
           "height": 768
         },
-        "updated": "2026-12-22",
+        "updated": "2026-12-23",
         "video": {
           "title": "Fast food & cafe software in",
           "titleHighlight": "30 seconds.",

@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23: sitemap shows today's date for every page changed today
+- Owner wants all changed pages indexed. 60-odd pages rewritten today, or given the plans, still had an old date or none, so Google could not see the change. `updated` is set on them, and `prerender.mjs` writes `lastmod` from `updated` even when a page has no `published`. Plans, privacy and terms did not change, so their dates did not either.
+
 ## 2026-12-23: every remaining page explained in clear sections, with the plans
 - Owner: "you have not updated each page". The last 23 text pages (FBR guides, tax calculator, how-to guides, Roman Urdu guides, offline and free POS, our story, customers, facts, how we write) were walls of paragraphs. They are now quick answer, tables, numbered steps, cards, plans, questions. Rules, figures, sources and the customers' quotes are unchanged.
 - The plans are on every page except privacy and terms, comparison pages included. Their long text is behind "More details".

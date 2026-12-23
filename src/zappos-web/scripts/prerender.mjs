@@ -136,7 +136,7 @@ for (const p of merged.pages.items) {
 // Sitemap: home + every inner page.
 const indexed = merged.pages.items.filter((p) => !p.noindex)
 // lastmod only where the page carries a real publish date (or `updated`, the day its content really changed); a made-up date would teach Google to ignore the field.
-const lastmod = new Map(indexed.filter((p) => p.published).map((p) => [`${site}/${p.slug}`, p.updated ?? p.published]))
+const lastmod = new Map(indexed.filter((p) => p.updated ?? p.published).map((p) => [`${site}/${p.slug}`, p.updated ?? p.published]))
 const urls = [`${site}/`, ...indexed.map((p) => `${site}/${p.slug}`)]
 await writeFile(resolve(root, 'dist/sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${u}</loc>${lastmod.get(u) ? `<lastmod>${lastmod.get(u)}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`)
 
