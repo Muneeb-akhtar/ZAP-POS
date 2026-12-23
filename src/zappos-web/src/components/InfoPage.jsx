@@ -152,7 +152,7 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
         <section className="ip-block">
           <div className="container">
             <Head title={page.compare.title} />
-            <Compare data={page.compare} labels={pages.compareLabels} />
+            <Compare data={page.compare} labels={pages.compareLabels} whatsapp={links.whatsapp} />
           </div>
         </section>
       )}

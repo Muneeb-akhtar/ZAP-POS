@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-23: comparison pages, second version
+- The 14 "vs" pages: the table has core features first (`compare.rows`, same order on every page), then "Where ZAP POS does more" (`compare.extra`). Each row is `{f, d, as, bs, bv}`: feature, plain explanation, ZAP POS, the other company, yes/no. "Show the details" opens the full sentences (`compare.facts`). The box at the end says why ZAP POS is better (`compare.why`) with a WhatsApp button; the old "pick" cards are gone.
+- Every answer was looked up. "Not listed" means nothing was found, not that it can't be done. Fixes two answers that are wrong on the live site: Oscar has an API, CISePOS lists offline billing.
+- Major features come first on every page (tax, offline, branches, kitchen); price, trial and help last.
+- Held back: rows "Recipe costing" and "Waiter orders from a phone". Add them only once ZAP POS 1.9.206 is released to customers.
+- Files: `Compare.jsx`, `InfoPage.jsx`, `styles.css` (`.cx*`), `admin/sections.js`, `landing-content.json`.
+
 ## 2026-12-23: Comparison pages you can read in seconds
 - Owner request (Mint's comparison page was easier to read than ours). New `components/Compare.jsx`: two price cards, then one short answer per feature with a green tick or red cross, main rows in the same order on all 14 "ZAP POS vs X" pages, then "Pick ZAP POS if... / Pick X if...". The full sentences stay in the page behind "Show the details". `/best-pos-software-pakistan` and `/offline-pos-options-pakistan` use the same table with their own text. Old `.ip-compare` styles removed.
 - Owner rule: no "ask them" or question marks; a feature we cannot find says "No, not listed". Every open point was searched on 23 Dec first, and many were a yes (Hulm, CloudPOS and Foodnerd API; Corn POS, Foodnerd and Shopify offline; Candela and Corn FBR; Oscar and Moneypex shared menus), so tables, answers and `/best-pos-software-pakistan` were corrected.
