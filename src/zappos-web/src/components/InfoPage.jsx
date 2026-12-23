@@ -4,6 +4,7 @@ import { Kicker, Scribble, Squiggle, Barcode } from './Bits.jsx'
 import Pricing from './Pricing.jsx'
 import DownloadLink from './DownloadLink.jsx'
 import TaxCalculator from './TaxCalculator.jsx'
+import Compare from './Compare.jsx'
 import PageFeatures from './PageFeatures.jsx'
 import FeatureList from './FeatureList.jsx'
 import DemoVideo from './DemoVideo.jsx'
@@ -147,6 +148,14 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
           </div>
         </section>
       )}
+      {page.compare && (
+        <section className="ip-block">
+          <div className="container">
+            <Head title={page.compare.title} />
+            <Compare data={page.compare} labels={pages.compareLabels} />
+          </div>
+        </section>
+      )}
       {page.urdu && (
         <section className="ip-block ip-urdu-wrap">
           <div className="container">
@@ -155,24 +164,6 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
               {page.urdu.roman && <p lang="ur-Latn">{page.urdu.roman}</p>}
               <p lang="ur" dir="rtl" className="ip-urdu-ur">{page.urdu.ur}</p>
             </div>
-          </div>
-        </section>
-      )}
-      {page.compare && (
-        <section className="ip-block">
-          <div className="container">
-            <Head title={page.compare.title} />
-            <div className="ip-compare">
-              <div className="ip-cmp-head" aria-hidden="true"><span /><b>{page.compare.columns[0]}</b><b>{page.compare.columns[1]}</b></div>
-              {page.compare.rows.map((r) => (
-                <div key={r.f} className="ip-cmp-row">
-                  <h3>{r.f}</h3>
-                  <p><b>{page.compare.columns[0]}</b>{r.a}</p>
-                  <p><b>{page.compare.columns[1]}</b>{r.b}</p>
-                </div>
-              ))}
-            </div>
-            <p className="ip-cmp-note">{page.compare.note}</p>
           </div>
         </section>
       )}

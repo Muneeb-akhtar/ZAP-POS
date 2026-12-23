@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23: Comparison pages you can read in seconds
+- Owner request (Mint's comparison page was easier to read than ours). New `components/Compare.jsx`: two price cards, then one short answer per feature with a green tick or red cross, main rows in the same order on all 14 "ZAP POS vs X" pages, then "Pick ZAP POS if... / Pick X if...". The full sentences stay in the page behind "Show the details". `/best-pos-software-pakistan` and `/offline-pos-options-pakistan` use the same table with their own text. Old `.ip-compare` styles removed.
+- Owner rule: no "ask them" or question marks; a feature we cannot find says "No, not listed". Every open point was searched on 23 Dec first, and many were a yes (Hulm, CloudPOS and Foodnerd API; Corn POS, Foodnerd and Shopify offline; Candela and Corn FBR; Oscar and Moneypex shared menus), so tables, answers and `/best-pos-software-pakistan` were corrected.
+- Corrected: several pages said every plan has unlimited counters; that is Brand only, Dukaan is one counter. `InfoPage.jsx`, `styles.css`, `landing-content.json`, `admin/sections.js`.
+
 ## 2026-12-23: Log in is the highlighted button in the top menu
 - Owner request: on laptops "Log in" is the blue button and "Download" is a plain link. One Log in button serves every screen size (the separate phone one is gone); on phones it stays an outline so the green demo button leads. Very narrow phones (under 360px) no longer push the menu button past the bar. `Sections.jsx`, `styles.css`.
 
