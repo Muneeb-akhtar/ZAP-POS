@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-23: No grey text on the public website
+- Owner request: "not a single grey text should be left", in day and night mode. `index.html` now has `class="site"`, and `:root.site` sets `--text`, `--lead` and `--muted` to near-black in light mode and white in dark mode, so every section and all extra pages follow. The admin, account and invoice pages keep their softer greys.
+- Fixed greys on black cards, paper slips, the counters panel, small app pictures and the footer were changed the same way. The review cards, the chat phone (deeper blue top bar, bigger times, white question buttons) and the time bar under "A day at your counter" are brighter.
+- The top menu no longer runs past its edge on screens 1101-1179px wide. New text on the public site: never use a grey; use the tokens. `styles.css`, `index.html`.
+
+## 2026-12-23: Top menu words are clearer
+- Owner request: the menu links and "Log in" are pure white in dark mode (`--ink` in light mode), 15px and semi-bold; the open section is bold. `styles.css`.
+
 ## 2026-12-23: Clearer text in the hero picture
 - Owner request: the grey words on the monitor, receipt, paper slips, "3 branches synced" chip and floating feature tiles are brighter in dark mode and darker in light mode (`--muted` and `--text` set on `.hero-stage` only; paper stays white with darker print). Layout, sizes and animation unchanged. `styles.css`.
 
