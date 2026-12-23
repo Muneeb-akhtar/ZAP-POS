@@ -72,19 +72,6 @@ export default function App({ initialContent, path = '/' }) {
     return () => { document.removeEventListener('click', click); io.disconnect() }
   }, [])
 
-  // Hover glow: cards with class "glow" get a soft light that follows the cursor.
-  useEffect(() => {
-    const move = (e) => {
-      const card = e.target.closest?.('.glow')
-      if (!card) return
-      const r = card.getBoundingClientRect()
-      card.style.setProperty('--mx', `${e.clientX - r.left}px`)
-      card.style.setProperty('--my', `${e.clientY - r.top}px`)
-    }
-    document.addEventListener('pointermove', move, { passive: true })
-    return () => document.removeEventListener('pointermove', move)
-  }, [])
-
   const page = path === '/' ? null : c.pages.items.find((p) => `/${p.slug}` === path)
 
   if (page) return (

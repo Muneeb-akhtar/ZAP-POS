@@ -54,7 +54,7 @@ export default function Counters({ data }) {
               const sold = last?.i === i
               const synced = last && !sold
               return (
-                <div className={`till glow ${sold ? 'sold' : ''} ${synced ? 'synced' : ''}`} key={`${i}-${last?.n ?? 0}`}>
+                <div className={`till ${sold ? 'sold' : ''} ${synced ? 'synced' : ''}`} key={`${i}-${last?.n ?? 0}`}>
                   <div className="till-top">
                     <span><Icon name="monitor" size={14} /> Counter 0{i + 1}</span>
                     <span className="till-flag">{sold ? 'Sold!' : synced ? 'Synced' : 'Ready'}</span>

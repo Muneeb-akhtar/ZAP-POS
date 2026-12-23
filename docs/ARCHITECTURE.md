@@ -66,7 +66,7 @@ Rendered by `App.jsx` in this order (plus `WhatsAppFloat.jsx`, the round WhatsAp
 | # | Component | File | JSON key(s) | Anchor | CSS block |
 |---|---|---|---|---|---|
 | 1 | `Navbar` | Sections.jsx | `brand`, `nav`, `links` | n/a | Navbar (floating pill) |
-| 2 | `Hero` | Hero.jsx | `hero`, `brand`, `links` | `#home` | Hero, Monitor frame, HeroWaves (glowing network canvas behind the monitor, all screens; on phones the whole stage is drawn 620px wide and scaled by `--ss`, set in Hero.jsx) |
+| 2 | `Hero` | Hero.jsx | `hero`, `brand`, `links` | `#home` | Hero, Monitor frame (on phones the whole stage is drawn 620px wide and scaled by `--ss`, set in Hero.jsx) |
 | 3 | `Ticker` | Sections.jsx | `ticker` | n/a | Ticker |
 | 4 | `Day` | Day.jsx | `day` | `#day` | A day at the counter |
 | 4b | `Shops` | Shops.jsx, FeatureCards.jsx | `shops` | `#shops` | (second section, right after the hero ticker) Shop types (`.sh-*`), then six black feature cards (`FeatureCards.jsx`, `.sh-feat*`/`.fp*`, black in both themes, each with a sample product piece picked by the feature's icon; two a row on phones, without the pieces): a picture grid (2 columns on phones, 3 on laptops) of nine shop types (kiryana, pharmacy, clothing, restaurant, supermarket, mobile & accessory, salon, bakery, computer); each tile is a black card (`--black-card`, both themes) with a photo of that kind of shop with the ZAP POS billing screen on the counter monitor (`public/media/shops/<id>.webp`, 960x600; salon and computer are the owner's photos without the ZAP POS screen fitted yet, and open `/industries` because they have no page yet), its name and one short line, linking to its page. `shops.items[]`: `id, label, line, href, image`. Under the grid, `.sh-all`: a `btn-outline btn-lg` button `shops.allLabel` to `shops.allHref` (the Business page `/industries`, tracked `shop-types-all`; full width under 600px). Then `shops.featuresTitle` + `shops.features[]` (`icon, title, text`), six feature cards with coloured gradient icons (`.sh-feat*`, colours `.f0`-`.f5`). Keep each line equal to what the product really does |
@@ -122,6 +122,8 @@ Top-level keys: `_note, brand, nav, links, hero, ticker, day, shops, jobs, video
 - Section titles use `title` + `titleHighlight` (the highlight renders blue on its own line).
 
 ## 5. Styling (`styles.css`)
+
+**Background (24 Dec 2026, owner's choice):** sections take turns between white (`--bg`) and light stone (`--bg-soft`); the "Two background colours" block at the end of `styles.css` picks them by order (`:nth-child(odd of …)`), so a new `.ip-block`, `.video-sec`, `.pricing-sec` or `.ct-sec` falls in line by itself. On the home page the stone sections are listed by class. No blue glows or pale blue panels behind sections.
 Order of blocks (search the `/* ---------- Name ---------- */` headers):
 1. Tokens `:root` (colors, shadows, fonts), base, `h2 .hl` convention
 2. Buttons (`btn`, `btn-primary|outline|quiet|glass`, `btn-sm|lg|block`)

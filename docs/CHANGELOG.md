@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-24: two background colours, no blue glow
+
+- Owner request, his choice from five previews: every page now takes turns between white (`--bg`) and light stone (`--bg-soft`, `#f3f3f1`) with a thin line where they meet; dark mode takes the same turns in two navies.
+- The home page starts with stone at "Tell us what you sell"; the sections below take turns from there.
+- No blue light behind anything (owner request): removed the light blue panel behind the plans, the glow and the drifting glowing dots behind the hero monitor (`HeroWaves.jsx` deleted), the blue shadows under the Brand receipt, the blue strip and the blue buttons, the glow in the dark ending, the light that followed the cursor on cards, the blue and violet glow on dark pages, and the blurred blue lights on the login, account and admin pages. The offline switch's warm light and the yellow lightning stay.
+- Files: `src/zappos-web/src/styles.css` (tokens, and the "Two background colours" block at the end), `src/admin/admin.css`, `App.jsx`, `Hero.jsx`, `Counters.jsx`, `InfoPage.jsx`. The tokens are shared with the admin panel and account page, so their light grey-blue is stone too.
+
 ## 2026-12-23: new page, restaurant recipe costing
 - `/restaurant-recipe-costing` (owner asked): one karahi worked out in rupees, how to cost and price a dish, where food goes missing, how it works in ZAP POS 1.9.206, and which POS systems list recipes. Linked from the footer, `/pos-guides`, the restaurant, kitchen ticket, restaurant comparison and all features pages. Prices are marked as examples. Own wording and example, not a competitor's.
 

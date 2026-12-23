@@ -62,7 +62,7 @@ function DownloadCard({ page, links, release }) {
   return (
     <section className="ip-block">
       <div className="container">
-        <div className="ip-download glow">
+        <div className="ip-download">
           <span className="ip-dl-icon"><Icon name="windows" size={34} fill /></span>
           <div>
             <h2>{page.downloadTitle}</h2>

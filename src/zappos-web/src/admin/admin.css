@@ -7,8 +7,8 @@ body { background: var(--bg-soft); }
 :root[data-theme="dark"] body { background: var(--bg); }
 
 /* ---------- Centered screens (login, setup, messages) ---------- */
-.adm-center { min-height: 100vh; min-height: 100dvh; display: grid; align-content: center; justify-items: center; gap: 16px; padding: 24px 16px; background: radial-gradient(700px 420px at 50% 0%, var(--brand-100), transparent 70%), var(--bg-soft); }
-:root[data-theme="dark"] .adm-center { background: radial-gradient(700px 420px at 50% 0%, rgba(43,149,255,.16), transparent 70%), var(--bg); }
+.adm-center { min-height: 100vh; min-height: 100dvh; display: grid; align-content: center; justify-items: center; gap: 16px; padding: 24px 16px; background: var(--bg-soft); }
+:root[data-theme="dark"] .adm-center { background: var(--bg); }
 .adm-center-top { width: 100%; max-width: 420px; display: flex; justify-content: space-between; align-items: center; }
 .adm-brand { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-head); font-weight: 800; font-size: 19px; color: var(--ink); letter-spacing: -.03em; }
 .adm-brand > span { color: var(--brand-500); margin-left: -4px; }
@@ -436,7 +436,7 @@ code { font-family: var(--font-mono); font-size: .88em; padding: 1px 6px; border
 
 /* ============================================================
    Admin look (approved 19 Nov 2026): the website's colours (white, ZAP blue, electric yellow) with frosted glass.
-   White ground with two faint, slow-drifting blobs (blue and yellow) so the glass has something to frost; blue for
+   Plain ground, no coloured light behind (owner request, 24 Dec 2026); blue for
    the open page, buttons, icons and bars; yellow only for small "lightning" moments (title squiggle, the dot on the
    open page, the money card's icon and badge, today's bar, keys ending soon). Numbers count up, bars grow, lines draw,
    rings fill: once per page, about 2 s. Dark mode = the website's navy. Reduced motion: no movement (end of block).
@@ -444,19 +444,13 @@ code { font-family: var(--font-mono); font-size: .88em; padding: 1px 6px; border
 :root, .adm, .adm-center, .adm-sheet-bg {
   --glass: rgba(255, 255, 255, .7); --glass-strong: rgba(255, 255, 255, .88); --glass-line: rgba(228, 233, 240, .95);
   --glass-shadow: 0 1px 2px rgba(15, 23, 42, .05), 0 14px 30px -20px rgba(15, 23, 42, .28); --glass-hover: var(--brand-50);
-  --blob-blue: #b9defd; --blob-sky: #d6e8ff;
 }
 :root[data-theme="dark"], :root[data-theme="dark"] :is(.adm, .adm-center, .adm-sheet-bg) {
   --glass: rgba(15, 24, 41, .62); --glass-strong: rgba(15, 24, 41, .9); --glass-line: rgba(140, 190, 255, .12);
   --glass-shadow: 0 16px 34px -20px rgba(0, 0, 0, .8); --glass-hover: rgba(58, 160, 245, .1);
-  --blob-blue: #0b4c9c; --blob-sky: #0a2f63;
 }
 body:has(.adm) { background: var(--bg); }
 .adm { position: relative; isolation: isolate; background: var(--bg); }
-.adm::before, .adm::after { content: ''; position: fixed; z-index: -1; border-radius: 50%; filter: blur(80px); pointer-events: none; animation: admDrift 26s ease-in-out infinite alternate; }
-.adm::before { width: 560px; height: 560px; left: 160px; top: -220px; background: var(--blob-blue); opacity: .55; }
-.adm::after { width: 420px; height: 420px; right: -140px; top: 38%; background: var(--blob-sky); opacity: .5; animation-duration: 32s; animation-direction: alternate-reverse; }
-@keyframes admDrift { to { transform: translate(50px, 36px) scale(1.06); } }
 
 /* glass surfaces */
 .adm :is(.adm-block, .adm-stat, .adm-table-wrap, .adm-card, .adm-range, .adm-tabs, .adm-blank, .adm-group),
@@ -552,8 +546,6 @@ body:has(.adm) { background: var(--bg); }
 
 /* sign-in: same ground and glass */
 .adm-center { position: relative; isolation: isolate; overflow: hidden; }
-.adm-center::before { content: ''; position: absolute; z-index: -1; width: 520px; height: 520px; left: 50%; top: -240px; transform: translateX(-50%); border-radius: 50%; background: var(--blob-blue); opacity: .55; filter: blur(80px); }
-.adm-center::after { content: ''; position: absolute; z-index: -1; width: 320px; height: 320px; right: -80px; bottom: -120px; border-radius: 50%; background: var(--blob-sky); opacity: .45; filter: blur(80px); }
 .adm-box { background: var(--glass); border: 1px solid var(--glass-line); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); box-shadow: var(--glass-shadow); }
 
 @media (prefers-reduced-motion: reduce) {
@@ -814,7 +806,6 @@ td .adm-kind + .adm-bill { margin-left: 6px; }
 }
 
 /* ---------- Dark glow (20 Nov 2026): depth, glass cards, blue-to-cyan accents. Dark only, calm, no motion. ---------- */
-:root[data-theme="dark"] body { background: radial-gradient(900px 520px at 12% -8%, rgba(43,149,255,.2), transparent 60%), radial-gradient(720px 520px at 96% 6%, rgba(124,92,255,.14), transparent 60%), var(--bg); background-attachment: fixed; }
 :root[data-theme="dark"] .adm-side, :root[data-theme="dark"] .adm-top { background: linear-gradient(180deg, rgba(14,24,48,.82), rgba(8,14,30,.82)); backdrop-filter: blur(14px); }
 :root[data-theme="dark"] :is(.adm-stat, .adm-card, .adm-block, .adm-table-wrap, .adm-box, .adm-row) { background: linear-gradient(180deg, rgba(22,36,68,.62), rgba(12,21,42,.62)); border-color: rgba(120,160,255,.16); box-shadow: 0 1px 0 rgba(255,255,255,.04) inset, 0 18px 40px -22px rgba(0,0,0,.8); }
 :root[data-theme="dark"] .adm-stat { position: relative; overflow: hidden; }
@@ -1229,7 +1220,7 @@ td .adm-kind + .adm-bill { margin-left: 6px; }
 
 /* Layout */
 .sf { min-height: 100vh; min-height: 100dvh; background: var(--surface); color: var(--ink); display: flex; flex-direction: column; }
-.sf-hero { background: var(--brand-50); display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; }
+.sf-hero { background: var(--bg-soft); display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; }
 .sf-hero-words { display: none; }
 .sf-scene-box { display: flex; justify-content: center; align-items: flex-end; height: 420px; overflow: hidden; }
 .sf-panel { flex: 1; display: flex; flex-direction: column; padding: 26px 22px 30px; }
