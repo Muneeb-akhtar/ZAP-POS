@@ -33,7 +33,7 @@ export default function DemoVideo({ data, links }) {
           {data.points.map((t) => <li key={t}><Icon name="check" size={16} />{t}</li>)}
         </ul>
         <div className="video-cta">
-          <a className="btn btn-primary btn-lg" href={links.demo} data-track="demo">{data.cta}<Icon name="arrow" size={18} /></a>
+          <a className="btn btn-primary btn-lg cta-demo" href={links.demo} data-track="demo"><Icon name="whatsappLogo" size={22} fill /> {data.cta}</a>
         </div>
       </div>
     </section>

@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23: The last blue WhatsApp buttons are green
+- Owner found "WhatsApp us" (the box on 89 guide pages) still blue; "Book a free demo" under the videos (20 pages) was too. Both use `.cta-demo` now, checked on all 119 pages. `InfoPage.jsx`, `DemoVideo.jsx`.
+
 ## 2026-12-23: WhatsApp's own green, and the corner button stays a circle
 - Owner request: the green buttons use WhatsApp's colour (`#25d366`, bold white words) instead of the darker green. The corner WhatsApp button no longer opens up by itself on laptops: it is a circle on every page and shows its words on mouse hover only, as before. `styles.css`, `WhatsAppFloat.jsx`, `lib/useBetween.js`.
 

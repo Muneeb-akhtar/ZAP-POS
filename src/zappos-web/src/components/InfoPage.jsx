@@ -260,7 +260,7 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
               <Head title={cta.title} text={cta.text} />
               <div className="ip-shopcta-shops">{ctaShops.map((p) => <a key={p.slug} href={`/${p.slug}`} className="ip-rel"><Icon name={p.icon} size={16} />{p.menu}<Icon name="arrow" size={14} /></a>)}</div>
               <div className="ip-actions">
-                <a href={links.whatsapp} data-track="whatsapp" className="btn btn-primary btn-lg"><Icon name="whatsapp" size={16} /> {cta.whatsappLabel}</a>
+                <a href={links.whatsapp} data-track="whatsapp" className="btn btn-primary btn-lg cta-demo"><Icon name="whatsappLogo" size={22} fill /> {cta.whatsappLabel}</a>
                 {tel && <a href={tel} data-track="call" className="btn btn-outline btn-lg"><Icon name="phone" size={16} /> {callLabel}</a>}
               </div>
             </div>
