@@ -993,6 +993,10 @@
   "whatsappButton": {
     "label": "Chat with us on WhatsApp"
   },
+  "phoneBar": {
+    "demo": "Free demo on WhatsApp",
+    "call": "Call"
+  },
   "finalCta": {
     "title": "Ready when",
     "titleHighlight": "the internet isn't.",

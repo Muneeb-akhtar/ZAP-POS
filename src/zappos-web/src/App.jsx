@@ -13,6 +13,7 @@ import Pricing from './components/Pricing.jsx'
 import Reviews from './components/Reviews.jsx'
 import Faq from './components/Faq.jsx'
 import WhatsAppFloat from './components/WhatsAppFloat.jsx'
+import PhoneBar from './components/PhoneBar.jsx'
 import InfoPage from './components/InfoPage.jsx'
 import { trackClick, trackView, trackVisit } from './lib/track.js'
 import { installerLink, useLatestRelease } from './lib/release.js'
@@ -92,6 +93,7 @@ export default function App({ initialContent, path = '/' }) {
       <main className="inner-page"><InfoPage page={page} pages={c.pages} pricing={c.pricing} video={c.video} finalCta={c.finalCta} brand={c.brand} links={links} release={release} /></main>
       <Footer brand={c.brand} footer={c.footer} links={links} />
       <WhatsAppFloat data={c.whatsappButton} links={links} />
+      <PhoneBar data={c.phoneBar} links={links} phone={c.brand.phone} />
     </>
   )
 
@@ -116,6 +118,7 @@ export default function App({ initialContent, path = '/' }) {
       </main>
       <Footer brand={c.brand} footer={c.footer} links={links} />
       <WhatsAppFloat data={c.whatsappButton} links={links} />
+      <PhoneBar data={c.phoneBar} links={links} phone={c.brand.phone} />
     </>
   )
 }

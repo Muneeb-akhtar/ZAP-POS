@@ -8,6 +8,7 @@ import PageFeatures from './PageFeatures.jsx'
 import FeatureList from './FeatureList.jsx'
 import DemoVideo from './DemoVideo.jsx'
 import { FinalCta } from './Sections.jsx'
+import { telHref } from '../lib/phone.js'
 import { sizeLabel } from '../lib/release.js'
 
 // One template for every inner page (/fbr-invoicing, /plans, /download …), drawn in ZAP's own look: the page's
@@ -16,13 +17,6 @@ import { sizeLabel } from '../lib/release.js'
 // shows only when filled. Everything is plain HTML (no clicks needed), so search engines read every answer.
 
 const TINTS = ['yellow', 'blue', 'mint']
-
-// "0339 0035603" -> "tel:+923390035603", so a phone visitor can call with one tap. A placeholder number gives none.
-const telHref = (phone) => {
-  const d = String(phone ?? '').replace(/\D/g, '')
-  const local = d.startsWith('92') ? d.slice(2) : d.replace(/^0/, '')
-  return local.length === 10 ? `tel:+92${local}` : null
-}
 
 function PageHero({ page, links, tel, callLabel }) {
   const receipt = page.stats?.length > 0
@@ -35,8 +29,8 @@ function PageHero({ page, links, tel, callLabel }) {
           <h1>{page.title} <span className="ip-hl">{page.titleHighlight}<Squiggle /></span></h1>
           <p className="ip-lead">{page.description}</p>
           <div className="ip-actions">
-            <a href={links.demo} data-track="demo" className="btn btn-primary btn-lg">Book a free demo <Icon name="arrow" size={16} /></a>
-            <a href={links.whatsapp} data-track="whatsapp" className="btn btn-outline btn-lg"><Icon name="whatsapp" size={16} /> Ask on WhatsApp</a>
+            <a href={links.demo} data-track="demo" className="btn btn-primary btn-lg cta-demo"><Icon name="whatsappLogo" size={22} fill className="cta-wa" /> Book a free demo <Icon name="arrow" size={16} /></a>
+            <a href={links.whatsapp} data-track="whatsapp" className="btn btn-outline btn-lg cta-ask"><Icon name="whatsapp" size={16} /> Ask on WhatsApp</a>
             {tel && <a href={tel} data-track="call" className="btn btn-outline btn-lg"><Icon name="phone" size={16} /> {callLabel}</a>}
           </div>
         </div>

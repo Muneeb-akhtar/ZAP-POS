@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23: Phone layout made for clicks
+- Owner request. In 30 days 283 phone visitors came, 15 tapped a button and nobody tapped "Download for Windows", the main button there. On phones (720px and below) the WhatsApp demo is now the main button (green, `.cta-demo`) in the hero, on every extra page and in the closing section; the Windows download is second; plan buttons are green; "Log in" is an outline; buttons that open the same WhatsApp chat twice on one screen are hidden.
+- New `components/PhoneBar.jsx`: "Free demo on WhatsApp" and "Call" along the bottom while scrolling, hidden while the first screen's buttons or the closing section are in view. It replaces the round WhatsApp button on phones. Text: `phoneBar` key (Admin -> Links). Taps count as `demo` and `call`.
+- `telHref` moved to `lib/phone.js`. `Hero.jsx`, `InfoPage.jsx`, `Sections.jsx`, `App.jsx`, `styles.css`, `landing-content.json`, `admin/sections.js`. Laptop view unchanged.
+
 ## 2026-12-23: New designs for the features part of 54 pages, no sideways swiping on phones
 - Owner request: the plain icon cards are gone from every extra page. New `components/PageFeatures.jsx` with four looks (`featuresLook`): black cards with a small software picture (27 pages), steps down a line (12), a shop photo with a list (14) and a map (/how-it-works). The small pictures are text in `features[].pic`, so the admin can change them; `pages.sampleNote` says the figures are samples (off on the price page with `featuresNote: false`).
 - Owner rule: on phones nothing swipes sideways; everything flows straight down. Long lists show 4 cards or 6 rows, then "Show all". The home page reviews are one column on phones; the sliding row, its dots and timer were removed (`Reviews.jsx`).

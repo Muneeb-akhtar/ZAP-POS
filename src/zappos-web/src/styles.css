@@ -103,6 +103,9 @@ h2 .hl { display: block; }
 .btn-primary:disabled { background: #cbd5e1; box-shadow: none; }
 .btn-outline { background: var(--surface); color: var(--ink); border: 1.5px solid var(--line); }
 .btn-outline:hover { border-color: var(--ink); }
+/* WhatsApp green, dark enough for white words */
+.btn-wa { background: #0f7d41; color: #fff; box-shadow: 0 12px 26px -12px rgba(15, 125, 65, .8), inset 0 1px 0 rgba(255, 255, 255, .22); }
+.cta-wa, .phone-bar { display: none; }
 .btn-quiet { color: var(--ink); padding-left: 8px; padding-right: 8px; }
 .btn-quiet:hover { color: var(--brand-600); }
 .btn-quiet:hover svg { transform: translateX(3px); }
@@ -1652,7 +1655,6 @@ h2 .hl { display: block; }
   .video-points { margin-top: 26px; gap: 8px; }
   .video-points li { font-size: 14px; padding: 9px 12px; }
   .container { padding: 0 16px; }
-  .rv-grid { margin: 0 -16px; padding: 4px 16px 18px; scroll-padding: 0 16px; }
   .section { padding: 84px 0; }
   .navbar { top: 10px; padding: 0 10px; }
   .nav-actions .btn { padding: 8px 12px; }
@@ -1662,7 +1664,19 @@ h2 .hl { display: block; }
   .nav-actions .nav-login-phone { display: inline-flex; }
   .hero { padding: 112px 0 80px; }
   .lead { font-size: 16.5px; }
-  .hero-actions .btn-primary { flex: 1 1 100%; }
+  /* phones: the WhatsApp demo is the main button everywhere; Windows download is second, because a phone can't run it */
+  .hero-actions .btn, .ip-actions .cta-demo { flex: 1 1 100%; justify-content: center; }
+  :root:root:root .btn.cta-demo { order: -1; min-height: 58px; font-size: 17.5px; background: #0f7d41; color: #fff; box-shadow: 0 12px 26px -12px rgba(15, 125, 65, .8), inset 0 1px 0 rgba(255, 255, 255, .22); }
+  .cta-demo .cta-wa { display: block; } .cta-demo svg:last-child { display: none; }
+  :root:root:root .final-actions .btn-primary { background: rgba(255, 255, 255, .08); color: #fff; border: 1.5px solid rgba(255, 255, 255, .28); box-shadow: none; }
+  :root:root:root .rp-cta { background: #0f7d41; color: #fff; border-color: transparent; min-height: 54px; }
+  :root:root:root .hero-actions .btn-primary { background: var(--surface); color: var(--ink); border: 1.5px solid var(--line); box-shadow: none; }
+  .final-actions .btn { width: 100%; justify-content: center; } .final-stores .store.wa,
+  .cta-ask, .hero-stores .store.wa, .wa-float { display: none; }
+  :root:root:root .nav-actions .nav-login-phone { background: transparent; color: var(--ink); border: 1.5px solid var(--line); box-shadow: none; }
+  .phone-bar { position: fixed; inset: auto 0 0; z-index: 45; display: flex; gap: 10px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -10px 30px -14px rgba(8, 18, 40, .4); visibility: hidden; transform: translateY(100%); transition: transform .45s ease, visibility .45s; }
+  .phone-bar.show { visibility: visible; transform: none; }
+  .phone-bar .btn { justify-content: center; min-height: 52px; padding: 0 16px; font-size: 16.5px; white-space: nowrap; } .phone-bar .btn-wa { flex: 1; }
   .hero-stage { padding: 40px 0 70px; }
   .h-rows { font-size: min(8.4vw, 46px); }
   .hr-row { white-space: normal; } /* the keyword headline is longer than one phone line */
