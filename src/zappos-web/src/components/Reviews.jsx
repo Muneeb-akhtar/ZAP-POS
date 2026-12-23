@@ -1,11 +1,10 @@
-import { useEffect, useRef, useState } from 'react'
 import Icon from './Icons.jsx'
 import { Stars } from './Bits.jsx'
 
 // Reviews as clean, Google-style cards: initials with a small Google mark, name with a tick (all four are confirmed
 // paying customers), the kind of shop (from their own words), stars, the review word for word, and a footer saying it is a Google review.
 // Cards are spread over three columns (each next card into the shortest column) so long and short reviews pack
-// without gaps; phones show one column. The score card counts the reviews by itself.
+// without gaps; phones show one column, straight down (no swiping, owner rule). The score card counts the reviews by itself.
 // Google's "G" mark: these reviews were posted on our Google Business Profile, so the cards say where they come from.
 const GoogleG = ({ size = 16 }) => (
   <svg className="g-logo" width={size} height={size} viewBox="0 0 48 48" aria-hidden="true">
@@ -30,40 +29,7 @@ const columns = (reviews) => {
   return cols.filter((c) => c.length)
 }
 
-// Phones: the cards sit in one row you swipe through (CSS scroll-snap). Dots show which card is in view and jump to
-// one; while the row is on screen it moves to the next card every SLIDE ms until the visitor touches it.
-// Reduced motion: no auto-slide. Desktop: the dots are hidden and nothing moves.
-const SLIDE = 4500
-
 export default function Reviews({ section, reviews }) {
-  const rowRef = useRef(null)
-  const [at, setAt] = useState(0)
-  const [auto, setAuto] = useState(true)
-  const cards = () => [...(rowRef.current?.querySelectorAll('.rv-card') ?? [])]
-  const go = (i) => {
-    const row = rowRef.current, card = cards()[i]
-    if (row && card) row.scrollTo({ left: card.offsetLeft - row.offsetLeft, behavior: 'smooth' })
-  }
-  const onScroll = () => {
-    const row = rowRef.current
-    if (!row) return
-    const list = cards()
-    let best = 0
-    list.forEach((c, i) => { if (Math.abs(c.offsetLeft - row.offsetLeft - row.scrollLeft) < Math.abs(list[best].offsetLeft - row.offsetLeft - row.scrollLeft)) best = i })
-    setAt(best)
-  }
-  useEffect(() => {
-    const row = rowRef.current
-    if (!row || !auto || matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined
-    let seen = false
-    const io = new IntersectionObserver(([e]) => { seen = e.isIntersecting }, { threshold: 0.5 })
-    io.observe(row)
-    const t = setInterval(() => {
-      if (!seen || row.scrollWidth <= row.clientWidth + 4) return // off screen, or desktop (nothing to slide)
-      go((at + 1) % cards().length)
-    }, SLIDE)
-    return () => { clearInterval(t); io.disconnect() }
-  }, [auto, at])
   if (!reviews?.length) return null
   return (
     <section id="reviews" className="section reviews-sec">
@@ -83,7 +49,7 @@ export default function Reviews({ section, reviews }) {
           </div>
         </div>
 
-        <div className="rv-grid" ref={rowRef} onScroll={onScroll} onTouchStart={() => setAuto(false)} onPointerDown={() => setAuto(false)}>
+        <div className="rv-grid">
           {columns(reviews).map((col, c) => (
             <div className="rv-col" key={c}>
               {col.map(({ r, i }) => (
@@ -98,11 +64,6 @@ export default function Reviews({ section, reviews }) {
                 </figure>
               ))}
             </div>
-          ))}
-        </div>
-        <div className="rv-dots" role="tablist" aria-label="Reviews">
-          {reviews.map((r, i) => (
-            <button key={i} type="button" role="tab" aria-selected={i === at} aria-label={r.name} className={i === at ? 'on' : ''} onClick={() => { setAuto(false); go(i) }} />
           ))}
         </div>
       </div>

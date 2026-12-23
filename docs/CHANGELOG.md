@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23: New designs for the features part of 54 pages, no sideways swiping on phones
+- Owner request: the plain icon cards are gone from every extra page. New `components/PageFeatures.jsx` with four looks (`featuresLook`): black cards with a small software picture (27 pages), steps down a line (12), a shop photo with a list (14) and a map (/how-it-works). The small pictures are text in `features[].pic`, so the admin can change them; `pages.sampleNote` says the figures are samples (off on the price page with `featuresNote: false`).
+- Owner rule: on phones nothing swipes sideways; everything flows straight down. Long lists show 4 cards or 6 rows, then "Show all". The home page reviews are one column on phones; the sliding row, its dots and timer were removed (`Reviews.jsx`).
+- Removed the old `.ip-card`, `.ip-soon`, `.ip-ic`, `.rv-dots` styles and `pages.soonLabel`. `InfoPage.jsx`, `FeatureCards.jsx` (exports `QR`), `styles.css`, `landing-content.json`, `admin/sections.js`.
+
 ## 2026-12-23: No grey text in the admin panel, owner app and invoice pages
 - Owner request. `--text`, `--lead` and `--muted` are now near-black (light) and white (dark) for every page, so `:root.site` and `class="site"` on `index.html` are gone. Fixed greys in `admin.css` (chips, ranks, table heads, "or" line) and on the invoice document (`invoice.css`) follow; faded text (`opacity`) in chips, cards and replaced/cancelled rows is full strength, those rows have a soft background instead.
 - New token `--hint` (blue) for example words inside empty boxes (`::placeholder`).

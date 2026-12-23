@@ -4,6 +4,7 @@ import { Kicker, Scribble, Squiggle, Barcode } from './Bits.jsx'
 import Pricing from './Pricing.jsx'
 import DownloadLink from './DownloadLink.jsx'
 import TaxCalculator from './TaxCalculator.jsx'
+import PageFeatures from './PageFeatures.jsx'
 import FeatureList from './FeatureList.jsx'
 import DemoVideo from './DemoVideo.jsx'
 import { FinalCta } from './Sections.jsx'
@@ -219,16 +220,7 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
         <section className="ip-block">
           <div className="container">
             <Head title={page.featuresTitle} text={page.featuresText} />
-            <div className="ip-grid">
-              {page.features.map((f) => (
-                <div key={f.title} className={`ip-card glow ${f.soon ? 'soon' : ''}`}>
-                  {f.soon && <span className="ip-soon">{pages.soonLabel}</span>}
-                  <span className="ip-ic"><Icon name={f.icon} size={20} /></span>
-                  <h3>{f.title}</h3>
-                  <p>{withLinks(f.text)}</p>
-                </div>
-              ))}
-            </div>
+            <PageFeatures page={page} pages={pages} withLinks={withLinks} />
           </div>
         </section>
       )}

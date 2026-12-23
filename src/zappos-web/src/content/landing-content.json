@@ -2126,32 +2126,38 @@
           {
             "icon": "receipt",
             "title": "FBR number and QR on the receipt",
-            "text": "The receipt waits a few seconds for FBR's invoice number and prints it with a QR code the customer can scan to verify."
+            "text": "The receipt waits a few seconds for FBR's invoice number and prints it with a QR code the customer can scan to verify.",
+            "pic": "Q:FBR invoice|No. 001043|Total Rs 13,310"
           },
           {
             "icon": "card",
             "title": "Tax by how the customer pays",
-            "text": "One rate each for cash, card, JazzCash, Easypaisa and bank transfer. A bill paid two ways uses the higher rate."
+            "text": "One rate each for cash, card, JazzCash, Easypaisa and bank transfer. A bill paid two ways uses the higher rate.",
+            "pic": "R:Cash=16%|Card=5%|Bill paid two ways=16%!"
           },
           {
             "icon": "wifi",
             "title": "No internet? Keep billing",
-            "text": "The bill is saved with a note that it will be sent, and goes to FBR by itself once the connection is back."
+            "text": "The bill is saved with a note that it will be sent, and goes to FBR by itself once the connection is back.",
+            "pic": "R:•Internet off!|Bill #1043=Will be sent!|Bill #1042=Sent to FBR+"
           },
           {
             "icon": "check",
             "title": "Never sent twice",
-            "text": "A bill that got no answer is marked unsure and is only sent again when you choose. A refused bill keeps FBR's reason."
+            "text": "A bill that got no answer is marked unsure and is only sent again when you choose. A refused bill keeps FBR's reason.",
+            "pic": "R:Bill #1041=Sent+|Bill #1042=Unsure: check!|Bill #1043=Sent+"
           },
           {
             "icon": "tag",
             "title": "Refunds as credit notes",
-            "text": "Returns go to FBR as credit notes against the original bill, so both records agree."
+            "text": "Returns go to FBR as credit notes against the original bill, so both records agree.",
+            "pic": "S:CREDIT NOTE|*LHR-CN-2026-0012|For bill #1036|Refund Rs 2,980"
           },
           {
             "icon": "id",
             "title": "NTN, STRN and PCT codes",
-            "text": "Your NTN and STRN print on every receipt, with your tax office (FBR, PRA, SRB or KPRA) and a PCT code for products without their own."
+            "text": "Your NTN and STRN print on every receipt, with your tax office (FBR, PRA, SRB or KPRA) and a PCT code for products without their own.",
+            "pic": "S:YOUR SHOP NAME|NTN 0000000-0|STRN 00-00-0000-000-00|Tax office: PRA"
           }
         ],
         "stepsTitle": "Switching it on",
@@ -2278,7 +2284,8 @@
             ]
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-17",
+        "featuresLook": "cards"
       },
       {
         "slug": "fbr-pos-integration-guide",
@@ -2969,32 +2976,38 @@
           {
             "icon": "wifi",
             "title": "Billing without internet",
-            "text": "Counters keep billing when the internet drops, and sync when it returns."
+            "text": "Counters keep billing when the internet drops, and sync when it returns.",
+            "pic": "R:•Internet off!|Bill #1043=Saved+|Bill #1044=Saved+"
           },
           {
             "icon": "scan",
             "title": "Barcodes and labels",
-            "text": "USB barcode scanners, your own barcodes and printed shelf or product labels."
+            "text": "USB barcode scanners, your own barcodes and printed shelf or product labels.",
+            "pic": "L:Milk 1 L|Rs 290"
           },
           {
             "icon": "printer",
             "title": "Receipt printers",
-            "text": "Standard thermal receipt printers and cash drawers."
+            "text": "Standard thermal receipt printers and cash drawers.",
+            "pic": "S:YOUR SHOP|Milk 1 L × 2     580|*TOTAL       Rs 580|Thank you"
           },
           {
             "icon": "box",
             "title": "Stock and purchases",
-            "text": "Inventory, purchases, expenses and supplier ledgers in one place."
+            "text": "Inventory, purchases, expenses and supplier ledgers in one place.",
+            "pic": "R:Stock in=+120+|Supplier owed=Rs 8,000!|Expenses=Rs 4,500"
           },
           {
             "icon": "chart",
             "title": "Daily reports",
-            "text": "Sales, top products and cash drawer totals for every day."
+            "text": "Sales, top products and cash drawer totals for every day.",
+            "pic": "F:Sales today|Rs 86,400"
           },
           {
             "icon": "download",
             "title": "Automatic updates",
-            "text": "New versions arrive by themselves and install when no bill is open."
+            "text": "New versions arrive by themselves and install when no bill is open.",
+            "pic": "R:New version=Ready+|Bill open=Waits!|Bill closed=Installs+"
           }
         ],
         "faqTitle": "Plan questions",
@@ -3088,7 +3101,8 @@
             "text": "A custom price based on your real branch count. Everything in Brand, plus a central warehouse, on-site setup and staff training, custom reports, priority support and your own account manager. Made for clothing chains, shoe brands and retail groups."
           }
         ],
-        "updated": "2026-12-12"
+        "updated": "2026-12-12",
+        "featuresLook": "cards"
       },
       {
         "slug": "pos-features",
@@ -4185,32 +4199,38 @@
           {
             "icon": "cart",
             "title": "Billing screen",
-            "text": "Fast product tiles, search, barcode scanning, holds, discounts and returns."
+            "text": "Fast product tiles, search, barcode scanning, holds, discounts and returns.",
+            "pic": "R:Milk 1 L × 2=580|Sugar 1 kg=150|Total=Rs 730+"
           },
           {
             "icon": "printer",
             "title": "Receipt and kitchen printers",
-            "text": "Thermal receipts at the counter, tickets straight to kitchen printers."
+            "text": "Thermal receipts at the counter, tickets straight to kitchen printers.",
+            "pic": "R:Counter=Receipt+|Kitchen=Ticket+|BBQ=Ticket+"
           },
           {
             "icon": "drawer",
             "title": "Cash drawer and shifts",
-            "text": "Opens with the sale, and counts cash in and out for every shift."
+            "text": "Opens with the sale, and counts cash in and out for every shift.",
+            "pic": "R:Opening cash=Rs 5,000|Cash sales=Rs 21,000|In the drawer=Rs 26,000+"
           },
           {
             "icon": "tag",
             "title": "Label studio",
-            "text": "Print barcode labels in common label sizes."
+            "text": "Print barcode labels in common label sizes.",
+            "pic": "L:Denim jacket, L|Rs 3,450"
           },
           {
             "icon": "server",
             "title": "Nightly backups",
-            "text": "The main PC backs up the shop every night and keeps the last two weeks."
+            "text": "The main PC backs up the shop every night and keeps the last two weeks.",
+            "pic": "R:Last night=Saved+|Night before=Saved+|Kept for=2 weeks"
           },
           {
             "icon": "download",
             "title": "Automatic updates",
-            "text": "Counters get new versions from the main PC, never in the middle of a bill."
+            "text": "Counters get new versions from the main PC, never in the middle of a bill.",
+            "pic": "R:New version=Ready+|Bill open=Waits!|Bill closed=Installs+"
           }
         ],
         "stepsTitle": "Set up in four steps",
@@ -4298,7 +4318,8 @@
           "title": "Urdu mein · اردو میں",
           "roman": "Ek hi installer main PC aur har counter ke liye hai. Chand minute mein set up karein aur internet ke saath ya baghair billing karein.",
           "ur": "ایک ہی انسٹالر مین پی سی اور ہر کاؤنٹر کے لیے ہے۔ چند منٹ میں سیٹ اپ کریں اور انٹرنیٹ کے ساتھ یا بغیر بلنگ کریں۔"
-        }
+        },
+        "featuresLook": "cards"
       },
       {
         "slug": "pharmacy-pos",
@@ -4447,7 +4468,9 @@
           "ldDescription": "A 30-second look at ZAP POS for a pharmacy: fast billing, expiring products, purchases and suppliers and udhaar (example data).",
           "uploadDate": "2026-12-17T15:00:00+05:00",
           "duration": "PT33S"
-        }
+        },
+        "featuresLook": "photo",
+        "featuresPhoto": "/media/shops/pharmacy.webp"
       },
       {
         "slug": "restaurant-pos",
@@ -4674,7 +4697,9 @@
           "ldDescription": "A 30-second look at ZAP POS for a restaurant: table bills, table map, kitchen tickets and every order (example data).",
           "uploadDate": "2026-12-17T15:00:00+05:00",
           "duration": "PT33S"
-        }
+        },
+        "featuresLook": "photo",
+        "featuresPhoto": "/media/shops/restaurant.webp"
       },
       {
         "slug": "supermarket-pos",
@@ -4833,7 +4858,9 @@
           "ldDescription": "A 30-second look at ZAP POS for a supermarket: barcode billing, every counter, barcode labels and expiry (example data).",
           "uploadDate": "2026-12-17T15:00:00+05:00",
           "duration": "PT33S"
-        }
+        },
+        "featuresLook": "photo",
+        "featuresPhoto": "/media/shops/supermarket.webp"
       },
       {
         "slug": "kiryana-store-pos",
@@ -4992,7 +5019,9 @@
           "ldDescription": "A 30-second look at ZAP POS for a kiryana store: quick billing, udhaar, purchases and expiry (example data).",
           "uploadDate": "2026-12-17T15:00:00+05:00",
           "duration": "PT33S"
-        }
+        },
+        "featuresLook": "photo",
+        "featuresPhoto": "/media/shops/kiryana.webp"
       },
       {
         "slug": "bakery-pos",
@@ -5153,7 +5182,9 @@
           "ldDescription": "A 30-second look at ZAP POS for a bakery: by kg or piece, expiry, labels and best sellers (example data).",
           "uploadDate": "2026-12-17T15:00:00+05:00",
           "duration": "PT33S"
-        }
+        },
+        "featuresLook": "photo",
+        "featuresPhoto": "/media/shops/bakery.webp"
       },
       {
         "slug": "clothing-store-pos",
@@ -5333,7 +5364,9 @@
           "ldDescription": "A 30-second look at ZAP POS for a clothing store: fast billing, sizes and colours, exchanges and barcode tags (example data).",
           "uploadDate": "2026-12-17T15:00:00+05:00",
           "duration": "PT33S"
-        }
+        },
+        "featuresLook": "photo",
+        "featuresPhoto": "/media/shops/clothing.webp"
       },
       {
         "slug": "shoe-store-pos",
@@ -5490,7 +5523,9 @@
           "ldDescription": "A 30-second look at ZAP POS for a shoe store: fast billing, sizes, exchanges and box tags (example data).",
           "uploadDate": "2026-12-17T15:00:00+05:00",
           "duration": "PT33S"
-        }
+        },
+        "featuresLook": "photo",
+        "featuresPhoto": "/media/shops/shoe.webp"
       },
       {
         "slug": "cosmetics-store-pos",
@@ -5638,7 +5673,9 @@
           "ldDescription": "A 30-second look at ZAP POS for a cosmetics store: barcode billing, expiry, labels and best sellers (example data).",
           "uploadDate": "2026-12-17T15:00:00+05:00",
           "duration": "PT33S"
-        }
+        },
+        "featuresLook": "photo",
+        "featuresPhoto": "/media/shops/cosmetics.webp"
       },
       {
         "slug": "mobile-accessories-shop-pos",
@@ -5768,7 +5805,9 @@
           "plans",
           "pos-features"
         ],
-        "updated": "2026-12-15"
+        "updated": "2026-12-15",
+        "featuresLook": "photo",
+        "featuresPhoto": "/media/shops/mobile.webp"
       },
       {
         "slug": "hardware-store-pos",
@@ -5917,7 +5956,9 @@
           "ldDescription": "A 30-second look at ZAP POS for a hardware store: fast billing, contractor udhaar, purchases and barcode labels (example data).",
           "uploadDate": "2026-12-17T15:00:00+05:00",
           "duration": "PT33S"
-        }
+        },
+        "featuresLook": "photo",
+        "featuresPhoto": "/media/shops/hardware.webp"
       },
       {
         "slug": "industries",
@@ -6192,62 +6233,74 @@
           {
             "icon": "scan",
             "title": "Scan or tap to bill",
-            "text": "USB barcode scanners, your own barcodes, or tap items on the screen."
+            "text": "USB barcode scanners, your own barcodes, or tap items on the screen.",
+            "pic": "R:Milk 1 L × 2=580|Sugar 1 kg=150|Total=Rs 730+"
           },
           {
             "icon": "printer",
             "title": "Printed receipts",
-            "text": "Standard thermal receipt printers and cash drawers, with your shop's name, NTN and STRN on the receipt."
+            "text": "Standard thermal receipt printers and cash drawers, with your shop's name, NTN and STRN on the receipt.",
+            "pic": "S:YOUR SHOP NAME|NTN 0000000-0|STRN 00-00-0000-000-00|*TOTAL Rs 730"
           },
           {
             "icon": "receipt",
             "title": "FBR invoices",
-            "text": "FBR's invoice number and QR code printed on the receipt, and bills sent to FBR."
+            "text": "FBR's invoice number and QR code printed on the receipt, and bills sent to FBR.",
+            "pic": "Q:FBR invoice|No. 001043|Total Rs 13,310"
           },
           {
             "icon": "card",
             "title": "Cash, card or wallet",
-            "text": "Take each payment method, with a separate tax rate per method where your province requires it."
+            "text": "Take each payment method, with a separate tax rate per method where your province requires it.",
+            "pic": "P:*Cash|Card|Wallet||R:To pay=Rs 730+"
           },
           {
             "icon": "refresh",
             "title": "Returns as credit notes",
-            "text": "Refunds are recorded as credit notes, never by deleting the bill."
+            "text": "Refunds are recorded as credit notes, never by deleting the bill.",
+            "pic": "S:CREDIT NOTE|*LHR-CN-2026-0012|For bill #1036|Refund Rs 2,980"
           },
           {
             "icon": "users",
             "title": "Customer and supplier records",
-            "text": "Keep customers and suppliers with their account balances, and record payments received at the counter."
+            "text": "Keep customers and suppliers with their account balances, and record payments received at the counter.",
+            "pic": "R:Hina owes=Rs 1,200!|Supplier: you owe=Rs 8,000!|Bilal=Settled+"
           },
           {
             "icon": "wifiOff",
             "title": "Bills without internet",
-            "text": "The internet is never needed to make a bill; everything syncs later."
+            "text": "The internet is never needed to make a bill; everything syncs later.",
+            "pic": "R:•Internet off!|Bill #1043=Saved+|Bill #1044=Saved+"
           },
           {
             "icon": "chart",
             "title": "Daily reports",
-            "text": "Sales, top products and cash drawer totals for every day."
+            "text": "Sales, top products and cash drawer totals for every day.",
+            "pic": "F:Sales today|Rs 86,400"
           },
           {
             "icon": "tag",
             "title": "Offers and coupons",
-            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set."
+            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set.",
+            "pic": "R:Buy 2, get 1=Free+|Coupon EID10=10% off+|Ends=31 Dec"
           },
           {
             "icon": "card",
             "title": "Split payment",
-            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar."
+            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar.",
+            "pic": "R:Cash=Rs 2,000|Card=Rs 1,500|Udhaar=Rs 500!"
           },
           {
             "icon": "users",
             "title": "Udhaar with a limit",
-            "text": "Put all or part of a bill on the customer's account, up to the limit you set."
+            "text": "Put all or part of a bill on the customer's account, up to the limit you set.",
+            "pic": "R:Limit=Rs 5,000|Owes now=Rs 3,200!|Can still add=Rs 1,800+"
           },
           {
             "icon": "receipt",
             "title": "Your logo on the receipt",
-            "text": "Add your own logo, and your own lines at the top and bottom."
+            "text": "Add your own logo, and your own lines at the top and bottom.",
+            "pic": "S:*YOUR LOGO|Your shop name|Your own line on top|Thank you, come again"
           }
         ],
         "showVideo": true,
@@ -6328,7 +6381,8 @@
             ]
           }
         ],
-        "updated": "2026-12-13"
+        "updated": "2026-12-13",
+        "featuresLook": "cards"
       },
       {
         "slug": "retail-pos-software-pakistan",
@@ -6378,67 +6432,80 @@
           {
             "icon": "scan",
             "title": "Barcode billing",
-            "text": "Scan your products' barcodes or print your own labels."
+            "text": "Scan your products' barcodes or print your own labels.",
+            "pic": "L:Cotton shirt, M|Rs 1,490"
           },
           {
             "icon": "tag",
             "title": "Sizes and colours",
-            "text": "Each size and colour is its own item with its own barcode and stock, for clothing and shoes."
+            "text": "Each size and colour is its own item with its own barcode and stock, for clothing and shoes.",
+            "pic": "P:S|M|*L|XL|XXL||R:Navy, size L=4 left+"
           },
           {
             "icon": "box",
             "title": "Stock and purchases",
-            "text": "Stock updates with every sale and every purchase from a supplier."
+            "text": "Stock updates with every sale and every purchase from a supplier.",
+            "pic": "R:Bought=+24+|Sold today=−6|In stock=42"
           },
           {
             "icon": "users",
             "title": "Cashier logins",
-            "text": "Each cashier signs in; discounts and cancellations can need a manager's approval."
+            "text": "Each cashier signs in; discounts and cancellations can need a manager's approval.",
+            "pic": "R:Ali, cashier=PIN ••••|Sana, cashier=PIN ••••|Bilal, manager=Approves+"
           },
           {
             "icon": "refresh",
             "title": "Returns as credit notes",
-            "text": "Refunds are recorded properly, never by deleting a bill."
+            "text": "Refunds are recorded properly, never by deleting a bill.",
+            "pic": "S:CREDIT NOTE|*LHR-CN-2026-0012|For bill #1036|Refund Rs 2,980"
           },
           {
             "icon": "receipt",
             "title": "FBR receipts",
-            "text": "FBR's invoice number and QR code printed on the bill."
+            "text": "FBR's invoice number and QR code printed on the bill.",
+            "pic": "Q:FBR invoice|No. 001043|Total Rs 13,310"
           },
           {
             "icon": "wifiOff",
             "title": "Billing without internet",
-            "text": "Counters keep billing when the internet drops and sync later."
+            "text": "Counters keep billing when the internet drops and sync later.",
+            "pic": "R:•Internet off!|Bill #1043=Saved+|Bill #1044=Saved+"
           },
           {
             "icon": "phone",
             "title": "Owner app",
-            "text": "See the day's sales on your phone (Brand plan)."
+            "text": "See the day's sales on your phone (Brand plan).",
+            "pic": "F:Sales today|Rs 86,400"
           },
           {
             "icon": "tag",
             "title": "Offers and coupons",
-            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set."
+            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set.",
+            "pic": "R:Buy 2, get 1=Free+|Coupon EID10=10% off+|Ends=31 Dec"
           },
           {
             "icon": "card",
             "title": "Split payment",
-            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar."
+            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar.",
+            "pic": "R:Cash=Rs 2,000|Card=Rs 1,500|Udhaar=Rs 500!"
           },
           {
             "icon": "users",
             "title": "Udhaar with a limit",
-            "text": "Put all or part of a bill on the customer's account, up to the limit you set."
+            "text": "Put all or part of a bill on the customer's account, up to the limit you set.",
+            "pic": "R:Limit=Rs 5,000|Owes now=Rs 3,200!|Can still add=Rs 1,800+"
           },
           {
             "icon": "briefcase",
             "title": "Wholesale prices",
-            "text": "Switch one bill to your wholesale prices. The receipt says WHOLESALE."
+            "text": "Switch one bill to your wholesale prices. The receipt says WHOLESALE.",
+            "pic": "S:*WHOLESALE|Shirt × 12    14,400|TOTAL     Rs 14,400"
           },
           {
             "icon": "star",
             "title": "Loyalty points",
-            "text": "Regular customers earn points on bills and use them to pay."
+            "text": "Regular customers earn points on bills and use them to pay.",
+            "pic": "R:Points before=120|Earned on this bill=+7+|Points now=127"
           }
         ],
         "showVideo": true,
@@ -6473,7 +6540,8 @@
           "pos-hardware",
           "plans",
           "pos-features"
-        ]
+        ],
+        "featuresLook": "cards"
       },
       {
         "slug": "pos-software-lahore",
@@ -7751,22 +7819,26 @@
           {
             "icon": "tag",
             "title": "About Rs 1,000 a month",
-            "text": "The lowest published price we found: Tier3 POS at Rs 1,000 a month. Check what it covers for your counters and branches."
+            "text": "The lowest published price we found: Tier3 POS at Rs 1,000 a month. Check what it covers for your counters and branches.",
+            "pic": "T:From=1,000=Rs a month"
           },
           {
             "icon": "box",
             "title": "About Rs 2,000 to 5,000: one shop",
-            "text": "Nosh Starter Rs 1,999 per branch, ZAP POS Dukaan from Rs 2,299 (billed yearly), Mint POS from Rs 2,499 (billed yearly), Amanat POS Rs 4,999 per location. ZAP POS Dukaan sits here, with offline billing, inventory, purchases, reports and a daily cloud backup."
+            "text": "Nosh Starter Rs 1,999 per branch, ZAP POS Dukaan from Rs 2,299 (billed yearly), Mint POS from Rs 2,499 (billed yearly), Amanat POS Rs 4,999 per location. ZAP POS Dukaan sits here, with offline billing, inventory, purchases, reports and a daily cloud backup.",
+            "pic": "T:From=2,000=Rs a month|To=5,000=one shop"
           },
           {
             "icon": "layers",
             "title": "About Rs 5,000 to 9,000 per branch: several counters and branches",
-            "text": "ZAP POS Brand at Rs 5,199 a month per branch billed yearly and HysabOne from Rs 6,563 (billed yearly), with unlimited counters, the owner app, every branch on one dashboard and stock transfers."
+            "text": "ZAP POS Brand at Rs 5,199 a month per branch billed yearly and HysabOne from Rs 6,563 (billed yearly), with unlimited counters, the owner app, every branch on one dashboard and stock transfers.",
+            "pic": "T:From=5,000=Rs a branch|To=9,000=a month"
           },
           {
             "icon": "star",
             "title": "Custom: 4 or more branches",
-            "text": "Large chains get a quote: ZAP POS Enterprise and Nosh Pro are priced on request, based on the branches you have."
+            "text": "Large chains get a quote: ZAP POS Enterprise and Nosh Pro are priced on request, based on the branches you have.",
+            "pic": "T:4 or more=Quote=for your branches"
           }
         ],
         "showPricing": true,
@@ -7879,7 +7951,9 @@
           "offline-pos-options-pakistan",
           "free-pos-software-pakistan"
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-17",
+        "featuresLook": "cards",
+        "featuresNote": false
       },
       {
         "slug": "pos-vs-register-excel",
@@ -11090,7 +11164,8 @@
           "alt": "ZAP POS counter screen connected to the main PC, with an open bill and a synced status",
           "width": 840,
           "height": 442
-        }
+        },
+        "featuresLook": "map"
       },
       {
         "slug": "offline-billing",
@@ -11133,32 +11208,38 @@
           {
             "icon": "wifi",
             "title": "No internet needed",
-            "text": "Billing, printing, stock and reports all run on your shop network. The cloud catches up later."
+            "text": "Billing, printing, stock and reports all run on your shop network. The cloud catches up later.",
+            "pic": "R:Billing=Works+|Printing=Works+|Reports=Works+"
           },
           {
             "icon": "monitor",
             "title": "Counters on their own",
-            "text": "If the main PC goes off, counters keep billing, print receipts and kitchen tickets, and keep a safe record of every step."
+            "text": "If the main PC goes off, counters keep billing, print receipts and kitchen tickets, and keep a safe record of every step.",
+            "pic": "R:•Main PC off!|Counter 1=Billing+|Counter 2=Billing+"
           },
           {
             "icon": "receipt",
             "title": "Numbers that never clash",
-            "text": "Each counter has its own offline bill numbers and a reserved block of invoice numbers, so no two bills share a number."
+            "text": "Each counter has its own offline bill numbers and a reserved block of invoice numbers, so no two bills share a number.",
+            "pic": "R:Counter 1=C1-07|Counter 2=C2-07|Same number twice=Never+"
           },
           {
             "icon": "check",
             "title": "Synced once, exactly",
-            "text": "When the main PC is back, each offline bill is saved exactly as sold, once, however many times it is sent."
+            "text": "When the main PC is back, each offline bill is saved exactly as sold, once, however many times it is sent.",
+            "pic": "R:Sent 1st time=Saved+|Sent again=Already saved+|Copies=1"
           },
           {
             "icon": "box",
             "title": "Stock stays right",
-            "text": "Offline counters tell each other what they sold, so the out-of-stock check keeps working."
+            "text": "Offline counters tell each other what they sold, so the out-of-stock check keeps working.",
+            "pic": "R:Counter 1 sold=2|Counter 2 sold=1|Left for all=9+"
           },
           {
             "icon": "lock",
             "title": "Licence works offline",
-            "text": "Your licence key carries its own end date, so a dead connection never locks the counter."
+            "text": "Your licence key carries its own end date, so a dead connection never locks the counter.",
+            "pic": "R:Internet=Off!|Licence until=31 Dec|Billing=Open+"
           }
         ],
         "faqTitle": "Offline questions",
@@ -11203,7 +11284,8 @@
           "width": 840,
           "height": 442
         },
-        "updated": "2026-12-15"
+        "updated": "2026-12-15",
+        "featuresLook": "path"
       },
       {
         "slug": "pos-cloud-sync",
@@ -11253,42 +11335,50 @@
           {
             "icon": "monitor",
             "title": "Counter to main PC",
-            "text": "Each counter sends its bills to the main PC over the shop network. No internet is used for this."
+            "text": "Each counter sends its bills to the main PC over the shop network. No internet is used for this.",
+            "pic": "R:Counter 1=Sent+|Counter 2=Sent+|Internet used=None"
           },
           {
             "icon": "wifiOff",
             "title": "Counters bill on their own",
-            "text": "If the main PC goes off, counters keep billing and keep a safe record of every bill, then send them when the main PC is back."
+            "text": "If the main PC goes off, counters keep billing and keep a safe record of every bill, then send them when the main PC is back.",
+            "pic": "R:•Main PC off!|Counter 1: bills kept=6|Main PC back=All sent+"
           },
           {
             "icon": "check",
             "title": "Every bill saved once",
-            "text": "Each bill carries its own id, so sending it again after a dropped connection never makes a second copy."
+            "text": "Each bill carries its own id, so sending it again after a dropped connection never makes a second copy.",
+            "pic": "R:Bill sent=Saved+|Sent again=Same bill+|Copies=1"
           },
           {
             "icon": "cloud",
             "title": "Branch to cloud",
-            "text": "The main PC sends the branch's changes to the ZAP cloud about every 30 seconds when the internet is on. Nothing is skipped; when the internet is off, changes wait and go later."
+            "text": "The main PC sends the branch's changes to the ZAP cloud about every 30 seconds when the internet is on. Nothing is skipped; when the internet is off, changes wait and go later.",
+            "pic": "R:Last sync=12 s ago+|Waiting=0|Skipped=0"
           },
           {
             "icon": "box",
             "title": "Stock stays right offline",
-            "text": "While the main PC is off, counters tell each other what they sold over the shop network, so the out-of-stock check keeps working."
+            "text": "While the main PC is off, counters tell each other what they sold over the shop network, so the out-of-stock check keeps working.",
+            "pic": "R:Counter 1 sold=2|Counter 2 sold=1|Left for all=9+"
           },
           {
             "icon": "refresh",
             "title": "Sync problems are shown, not hidden",
-            "text": "The main PC shows any counter holding unsent bills and any bill it refused, with the reason. Refused bills stay on the counter and can be sent again."
+            "text": "The main PC shows any counter holding unsent bills and any bill it refused, with the reason. Refused bills stay on the counter and can be sent again.",
+            "pic": "R:Counter 2: unsent=3!|Refused=1−|Why=Shown+"
           },
           {
             "icon": "receipt",
             "title": "FBR bills catch up too",
-            "text": "Bills for FBR are queued and sent when the connection returns, and the FBR invoice number is recorded against each bill."
+            "text": "Bills for FBR are queued and sent when the connection returns, and the FBR invoice number is recorded against each bill.",
+            "pic": "R:Bill #1043=Queued!|Internet back=Sent+|FBR number=On the bill+"
           },
           {
             "icon": "phone",
             "title": "Your phone stays current",
-            "text": "Sales, top sellers, low stock, customers, purchases and stock transfers reach the owner app with each sync."
+            "text": "Sales, top sellers, low stock, customers, purchases and stock transfers reach the owner app with each sync.",
+            "pic": "F:Sales today|Rs 86,400"
           }
         ],
         "stepsTitle": "What happens to one bill",
@@ -11342,7 +11432,8 @@
           "multi-branch-pos",
           "pos-mobile-app",
           "cloud-pos-vs-offline-pos"
-        ]
+        ],
+        "featuresLook": "cards"
       },
       {
         "slug": "multi-counter-pos",
@@ -11377,32 +11468,38 @@
           {
             "icon": "monitor",
             "title": "Live across counters",
-            "text": "A sale, a price change or new stock on one PC shows on every other within seconds."
+            "text": "A sale, a price change or new stock on one PC shows on every other within seconds.",
+            "pic": "T:Counter 1=12=in stock|Counter 2=12=in stock|Counter 3=12=in stock"
           },
           {
             "icon": "close",
             "title": "No overselling",
-            "text": "A counted product can't be billed beyond its stock, on any counter."
+            "text": "A counted product can't be billed beyond its stock, on any counter.",
+            "pic": "R:In stock=1|Counter 1 sells=Sold+|Counter 2 tries=Refused−"
           },
           {
             "icon": "id",
             "title": "Staff PIN logins",
-            "text": "Each cashier, waiter and manager has a 4-digit PIN, and each bill records who made it."
+            "text": "Each cashier, waiter and manager has a 4-digit PIN, and each bill records who made it.",
+            "pic": "R:Ali=PIN ••••|Bill #1043=Made by Ali|Bill #1044=Made by Sana"
           },
           {
             "icon": "lock",
             "title": "Manager approvals",
-            "text": "Refunds, big discounts and unpairing a counter need a manager's or the owner's PIN."
+            "text": "Refunds, big discounts and unpairing a counter need a manager's or the owner's PIN.",
+            "pic": "R:Refund Rs 2,980=Asks!|Manager PIN=••••|Approved=Once+"
           },
           {
             "icon": "chart",
             "title": "Hide earnings from counters",
-            "text": "The owner can keep sales totals and profit to the main PC, and hide cost prices from staff."
+            "text": "The owner can keep sales totals and profit to the main PC, and hide cost prices from staff.",
+            "pic": "R:Sales total=Hidden!|Profit=Hidden!|Cost price=Hidden!"
           },
           {
             "icon": "drawer",
             "title": "A drawer per shift",
-            "text": "Each counter's shift counts its own cash in and out, with the name of who opened it."
+            "text": "Each counter's shift counts its own cash in and out, with the name of who opened it.",
+            "pic": "R:Counter 1, Ali=Rs 26,000|Counter 2, Sana=Rs 14,500|Counter 3=No shift"
           }
         ],
         "faqTitle": "Multi-counter questions",
@@ -11445,7 +11542,8 @@
           "alt": "ZAP POS counter screen showing the main PC connection and an open bill",
           "width": 840,
           "height": 442
-        }
+        },
+        "featuresLook": "cards"
       },
       {
         "slug": "multi-branch-pos",
@@ -11488,47 +11586,56 @@
           {
             "icon": "server",
             "title": "A main PC in every branch",
-            "text": "Each branch keeps its own data and keeps billing whatever happens to the internet or to the other branches."
+            "text": "Each branch keeps its own data and keeps billing whatever happens to the internet or to the other branches.",
+            "pic": "R:Gulberg=Main PC+|DHA=Main PC+|Johar Town=Main PC+"
           },
           {
             "icon": "receipt",
             "title": "Invoice numbers per branch",
-            "text": "Each branch has its own invoice series, so two branches can never print the same number."
+            "text": "Each branch has its own invoice series, so two branches can never print the same number.",
+            "pic": "R:Gulberg=GUL-0412|DHA=DHA-0412|Same number=Never+"
           },
           {
             "icon": "monitor",
             "title": "As many counters as each branch needs",
-            "text": "Every branch gets its own counters sharing live stock within the branch."
+            "text": "Every branch gets its own counters sharing live stock within the branch.",
+            "pic": "T:Gulberg=4=counters|DHA=2=counters|Johar=3=counters"
           },
           {
             "icon": "card",
             "title": "Tax and FBR per branch",
-            "text": "Each branch has its own tax rates and its own FBR or PRA settings."
+            "text": "Each branch has its own tax rates and its own FBR or PRA settings.",
+            "pic": "R:Gulberg=Punjab: PRA|Clifton=Sindh: SRB|Islamabad=FBR"
           },
           {
             "icon": "chart",
             "title": "All branches on one screen",
-            "text": "See today's sales, bills, cash, top sellers and low stock of every branch together from your phone or the web, after signing in at zappos.pk/account."
+            "text": "See today's sales, bills, cash, top sellers and low stock of every branch together from your phone or the web, after signing in at zappos.pk/account.",
+            "pic": "B:Gulberg|486,900|100;Main Branch|412,600|85;DHA|340,500|70"
           },
           {
             "icon": "box",
             "title": "Send stock between branches",
-            "text": "Move stock from one of your branches to another with a numbered slip. It leaves the sender at once, and the receiving branch counts what arrived."
+            "text": "Move stock from one of your branches to another with a numbered slip. It leaves the sender at once, and the receiving branch counts what arrived.",
+            "pic": "R:Gulberg sends=10|DHA counted=10+|Slip=LHR-2026-0007"
           },
           {
             "icon": "layers",
             "title": "One product list for all branches",
-            "text": "Change a product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own."
+            "text": "Change a product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
+            "pic": "R:Tea, new price=Rs 120|Gulberg=Updated+|DHA=Updated+"
           },
           {
             "icon": "key",
             "title": "API for other software",
-            "text": "Make a key on the owner page and another program can read every branch's products, sales and stock over the internet. Read only. See [POS API](/pos-api-for-other-software)."
+            "text": "Make a key on the owner page and another program can read every branch's products, sales and stock over the internet. Read only. See [POS API](/pos-api-for-other-software).",
+            "pic": "R:Key: Accounts=On+|Products=Read|Change anything=No−"
           },
           {
             "icon": "phone",
             "title": "Change products from your phone",
-            "text": "Add a product, change a price or correct a branch's stock in the [owner app](/pos-mobile-app)."
+            "text": "Add a product, change a price or correct a branch's stock in the [owner app](/pos-mobile-app).",
+            "pic": "R:Shirt price=Rs 1,490|Sent from=Your phone|Main PC=Done+"
           }
         ],
         "faqTitle": "Branch questions",
@@ -11574,7 +11681,8 @@
           "pos-for-retail-chains-pakistan",
           "owner-web-portal",
           "pos-features"
-        ]
+        ],
+        "featuresLook": "cards"
       },
       {
         "slug": "branch-stock-transfer",
@@ -11617,27 +11725,32 @@
           {
             "icon": "box",
             "title": "Send",
-            "text": "A manager picks the branch, scans or searches the products and presses Send. The stock leaves that branch at once and a slip prints. Sending works even when the internet is down; it is delivered at the next sync."
+            "text": "A manager picks the branch, scans or searches the products and presses Send. The stock leaves that branch at once and a slip prints. Sending works even when the internet is down; it is delivered at the next sync.",
+            "pic": "R:To=DHA|Jacket=10|Slip=Printed+"
           },
           {
             "icon": "receipt",
             "title": "A number you can trace",
-            "text": "Slips are numbered like LHR-2026-0007, per branch and per year. A cancelled number is kept, so there are no unexplained gaps."
+            "text": "Slips are numbered like LHR-2026-0007, per branch and per year. A cancelled number is kept, so there are no unexplained gaps.",
+            "pic": "S:TRANSFER SLIP|*LHR-2026-0007|Gulberg to DHA|10 units"
           },
           {
             "icon": "check",
             "title": "Receive and count",
-            "text": "The receiving branch sees the transfer as incoming, counts what really arrived and receives it into stock. Fewer units than sent is recorded as short and shown to the owner."
+            "text": "The receiving branch sees the transfer as incoming, counts what really arrived and receives it into stock. Fewer units than sent is recorded as short and shown to the owner.",
+            "pic": "R:Sent=10|Counted=8|Short=2−"
           },
           {
             "icon": "server",
             "title": "Cancel or send back",
-            "text": "The sender can cancel a transfer that has not been received, and the receiver can send it all back. Either way the stock returns to the sender. Both need internet so the two branches cannot disagree."
+            "text": "The sender can cancel a transfer that has not been received, and the receiver can send it all back. Either way the stock returns to the sender. Both need internet so the two branches cannot disagree.",
+            "pic": "R:Not received yet=Cancel|Received by mistake=Send back|Stock=Returns+"
           },
           {
             "icon": "chart",
             "title": "Visible to the owner",
-            "text": "The owner console at zappos.pk/account lists the transfers between the shop's branches: on the way, received, short, cancelled or sent back."
+            "text": "The owner console at zappos.pk/account lists the transfers between the shop's branches: on the way, received, short, cancelled or sent back.",
+            "pic": "R:LHR-2026-0007=Received+|LHR-2026-0008=On the way!|LHR-2026-0009=2 short−"
           }
         ],
         "faqTitle": "Stock transfer questions",
@@ -11679,7 +11792,8 @@
           "plans",
           "how-it-works",
           "pos-for-retail-chains-pakistan"
-        ]
+        ],
+        "featuresLook": "path"
       },
       {
         "slug": "kitchen-order-ticket-kot",
@@ -11723,42 +11837,50 @@
           {
             "icon": "layers",
             "title": "Stations",
-            "text": "Make a station for each place food is made (kitchen, tandoor, BBQ, juice bar) and give it a network printer. Set a station on a category once and new products in it get that station."
+            "text": "Make a station for each place food is made (kitchen, tandoor, BBQ, juice bar) and give it a network printer. Set a station on a category once and new products in it get that station.",
+            "pic": "R:Kitchen=Printer 1+|Tandoor=Printer 2+|Juice bar=Printer 3+"
           },
           {
             "icon": "printer",
             "title": "One ticket per station",
-            "text": "Sending an order prints a separate ticket at each station with only its items. Products with no station, like bottled drinks, are not sent to the kitchen."
+            "text": "Sending an order prints a separate ticket at each station with only its items. Products with no station, like bottled drinks, are not sent to the kitchen.",
+            "pic": "R:Karahi=Kitchen|Naan × 4=Tandoor|Water=Not sent"
           },
           {
             "icon": "receipt",
             "title": "What the ticket shows",
-            "text": "Order number, station name, table number or TAKEAWAY or DELIVERY, the counter and time, then each item with its quantity."
+            "text": "Order number, station name, table number or TAKEAWAY or DELIVERY, the counter and time, then each item with its quantity.",
+            "pic": "S:*ORDER #18|KITCHEN · TABLE T4|C1 · 8:42 PM|1 × Chicken karahi"
           },
           {
             "icon": "plus",
             "title": "Add-on tickets",
-            "text": "Items added to an order that was already sent print as ADD-ON to the same order number, so the kitchen knows it is the same table."
+            "text": "Items added to an order that was already sent print as ADD-ON to the same order number, so the kitchen knows it is the same table.",
+            "pic": "S:*ADD-ON · ORDER #18|TANDOOR · TABLE T4|2 × Naan"
           },
           {
             "icon": "refresh",
             "title": "Printer trouble",
-            "text": "If a station's printer does not answer, ZAP POS tries once more. If it still fails, the ticket waits, the counter shows which station could not print, and Reprint kitchen sends it once the printer is fixed."
+            "text": "If a station's printer does not answer, ZAP POS tries once more. If it still fails, the ticket waits, the counter shows which station could not print, and Reprint kitchen sends it once the printer is fixed.",
+            "pic": "R:Tandoor=No answer−|Ticket=Waits!|Reprint kitchen=Sent+"
           },
           {
             "icon": "wifiOff",
             "title": "Main PC off",
-            "text": "Counters send tickets straight to the kitchen printers, so tickets still print when the main PC is off. The order gets a counter number like C2-07 that stays the same on the slip, the ticket and the record."
+            "text": "Counters send tickets straight to the kitchen printers, so tickets still print when the main PC is off. The order gets a counter number like C2-07 that stays the same on the slip, the ticket and the record.",
+            "pic": "R:•Main PC off!|Order=C2-07|Kitchen ticket=Printed+"
           },
           {
             "icon": "edit",
             "title": "Kitchen notes and add-ons",
-            "text": "Type a note like \"less spicy\" or pick add-ons like extra cheese, with their price, and they print under the item on the kitchen ticket."
+            "text": "Type a note like \"less spicy\" or pick add-ons like extra cheese, with their price, and they print under the item on the kitchen ticket.",
+            "pic": "S:1 × Zinger burger|+ Extra cheese|*less spicy"
           },
           {
             "icon": "monitor",
             "title": "Kitchen screen",
-            "text": "A PC or big screen in the kitchen shows every order. Press Ready and the counter is told."
+            "text": "A PC or big screen in the kitchen shows every order. Press Ready and the counter is told.",
+            "pic": "R:Order #18=Cooking!|Order #17=Ready+|Counter=Told+"
           }
         ],
         "faqTitle": "Kitchen ticket questions",
@@ -11848,7 +11970,8 @@
           "shop-type-setup-pos",
           "pos-features"
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-23",
+        "featuresLook": "path"
       },
       {
         "slug": "restaurant-table-management",
@@ -11891,32 +12014,38 @@
           {
             "icon": "grid",
             "title": "Your tables, as buttons",
-            "text": "A manager adds each table once with its name, like T1, T2 or Family 3. The table map shows them all in order, green for free and amber for busy."
+            "text": "A manager adds each table once with its name, like T1, T2 or Family 3. The table map shows them all in order, green for free and amber for busy.",
+            "pic": "P:T1|*T2|T3|*T4|Family 3||R:T2 and T4=Busy!"
           },
           {
             "icon": "receipt",
             "title": "Tap to open",
-            "text": "A free table starts a new dine-in bill for it. A busy table opens its running bill, so the waiter can add the next round or the cashier can take payment."
+            "text": "A free table starts a new dine-in bill for it. A busy table opens its running bill, so the waiter can add the next round or the cashier can take payment.",
+            "pic": "R:T3, free=New bill+|T4, busy=Opens its bill!"
           },
           {
             "icon": "monitor",
             "title": "Seen on every counter",
-            "text": "A busy table shows its order number and which counter opened it, on every counter in the restaurant, so nobody starts a second bill for it."
+            "text": "A busy table shows its order number and which counter opened it, on every counter in the restaurant, so nobody starts a second bill for it.",
+            "pic": "R:T4=Order #18!|Opened on=Counter 1|Seen on=Every counter+"
           },
           {
             "icon": "lock",
             "title": "One bill per table",
-            "text": "The main PC allows only one open bill per table. If a second counter tries, it gets the table's existing bill instead."
+            "text": "The main PC allows only one open bill per table. If a second counter tries, it gets the table's existing bill instead.",
+            "pic": "R:T4 on Counter 1=Bill #18|T4 on Counter 2=Same bill+|Second bill=Never"
           },
           {
             "icon": "printer",
             "title": "Kitchen tickets",
-            "text": "Send the order and each kitchen station prints only its own items. Items added later print as ADD-ON to the same order number."
+            "text": "Send the order and each kitchen station prints only its own items. Items added later print as ADD-ON to the same order number.",
+            "pic": "S:*ORDER #18 · T4|BBQ|4 × Seekh kabab"
           },
           {
             "icon": "wifiOff",
             "title": "Internet down",
-            "text": "Tables, bills and kitchen tickets run on your shop network, so the table map keeps working when the internet drops. The cloud catches up later."
+            "text": "Tables, bills and kitchen tickets run on your shop network, so the table map keeps working when the internet drops. The cloud catches up later.",
+            "pic": "R:•Internet off!|Tables=Working+|Kitchen tickets=Printing+"
           }
         ],
         "faqTitle": "Table map questions",
@@ -11989,7 +12118,8 @@
           "offline-billing",
           "bakery-pos",
           "pos-hardware"
-        ]
+        ],
+        "featuresLook": "path"
       },
       {
         "slug": "purchase-management-software",
@@ -12032,32 +12162,38 @@
           {
             "icon": "receipt",
             "title": "Enter a supplier bill",
-            "text": "Pick the supplier, type the bill number and date, then scan or search each item and enter the quantity, cost and any discount."
+            "text": "Pick the supplier, type the bill number and date, then scan or search each item and enter the quantity, cost and any discount.",
+            "pic": "R:Supplier bill=S-55|Rice 5 kg × 20=Rs 42,000|Discount=Rs 500"
           },
           {
             "icon": "box",
             "title": "Stock goes up at once",
-            "text": "Saving the bill adds the items to stock and sets their cost price, so the next sale already uses the new cost."
+            "text": "Saving the bill adds the items to stock and sets their cost price, so the next sale already uses the new cost.",
+            "pic": "R:Rice before=6|Bill saved=+20+|In stock now=26"
           },
           {
             "icon": "calendar",
             "title": "Expiry on each line",
-            "text": "Each line can carry the expiry date printed on the stock, so the bill shows which batch expires when."
+            "text": "Each line can carry the expiry date printed on the stock, so the bill shows which batch expires when.",
+            "pic": "R:Milk × 24=Exp 30 Jan|Yogurt, 12=Exp 5 Jan!|Rice, 20=Exp Dec 2027"
           },
           {
             "icon": "tag",
             "title": "New sale price",
-            "text": "If the new stock needs a new selling price, enter it on the same line. A very big jump is refused there and changed in Inventory with a manager's OK, which catches typing mistakes."
+            "text": "If the new stock needs a new selling price, enter it on the same line. A very big jump is refused there and changed in Inventory with a manager's OK, which catches typing mistakes.",
+            "pic": "R:Old price=Rs 2,150|New price=Rs 2,250+|Rs 22,500=Refused−"
           },
           {
             "icon": "users",
             "title": "Supplier books",
-            "text": "Every bill and every payment goes into that supplier's book. The balance shows \"You owe\" or \"Settled\" at a glance."
+            "text": "Every bill and every payment goes into that supplier's book. The balance shows \"You owe\" or \"Settled\" at a glance.",
+            "pic": "R:Test Traders=You owe 8,000!|City Foods=Settled+|Last paid=Rs 15,000"
           },
           {
             "icon": "phone",
             "title": "On the owner app",
-            "text": "The owner sees suppliers with their balances, their books and recent purchases on the phone, for every branch."
+            "text": "The owner sees suppliers with their balances, their books and recent purchases on the phone, for every branch.",
+            "pic": "F:You owe suppliers|Rs 48,000"
           }
         ],
         "faqTitle": "Purchase and supplier questions",
@@ -12132,7 +12268,8 @@
           "pos-mobile-app",
           "pos-buying-list-software"
         ],
-        "updated": "2026-12-15"
+        "updated": "2026-12-15",
+        "featuresLook": "cards"
       },
       {
         "slug": "expense-tracking-software",
@@ -12175,32 +12312,38 @@
           {
             "icon": "receipt",
             "title": "Record an expense",
-            "text": "Pick a category such as Rent, Bills, Salary, Transport, Shop supplies, Cleaning, Staff food or Repairs, then the amount, how it was paid and a note."
+            "text": "Pick a category such as Rent, Bills, Salary, Transport, Shop supplies, Cleaning, Staff food or Repairs, then the amount, how it was paid and a note.",
+            "pic": "P:Rent|Bills|*Transport|Cleaning||R:Paid in cash=Rs 850"
           },
           {
             "icon": "scan",
             "title": "Receipt photo",
-            "text": "Attach a photo of the bill or receipt, so the owner can check it later without searching paper."
+            "text": "Attach a photo of the bill or receipt, so the owner can check it later without searching paper.",
+            "pic": "R:Electricity bill=Rs 18,400|Photo=Attached+"
           },
           {
             "icon": "calendar",
             "title": "Monthly repeats",
-            "text": "Set rent or a fixed bill to repeat on a day of the month, then record it with one press. It is never recorded twice for the same month."
+            "text": "Set rent or a fixed bill to repeat on a day of the month, then record it with one press. It is never recorded twice for the same month.",
+            "pic": "R:Rent, day 1=Rs 60,000|December=Recorded+|Twice a month=Never"
           },
           {
             "icon": "users",
             "title": "Salaries",
-            "text": "Pay an employee as a payroll expense. The salary owed and the amount paid go on that employee's own book."
+            "text": "Pay an employee as a payroll expense. The salary owed and the amount paid go on that employee's own book.",
+            "pic": "R:Ali, salary=Rs 35,000|Paid=Rs 20,000+|Still owed=Rs 15,000!"
           },
           {
             "icon": "drawer",
             "title": "Cash from the drawer",
-            "text": "An expense paid from a counter's drawer lowers that shift's expected cash, so the day-end count still matches."
+            "text": "An expense paid from a counter's drawer lowers that shift's expected cash, so the day-end count still matches.",
+            "pic": "R:Drawer had=Rs 26,000|Tea, milk=−850|Expected now=Rs 25,150+"
           },
           {
             "icon": "chart",
             "title": "Against your sales",
-            "text": "Expenses appear in the reports next to sales and gross profit, so you see the net profit for any period."
+            "text": "Expenses appear in the reports next to sales and gross profit, so you see the net profit for any period.",
+            "pic": "R:Gross profit=Rs 96,000|Expenses=Rs 41,000|Net profit=Rs 55,000+"
           }
         ],
         "faqTitle": "Expense questions",
@@ -12275,7 +12418,8 @@
           "pos-vs-register-excel",
           "pos-accounting-trial-balance"
         ],
-        "updated": "2026-12-15"
+        "updated": "2026-12-15",
+        "featuresLook": "cards"
       },
       {
         "slug": "pos-sales-reports",
@@ -12318,37 +12462,44 @@
           {
             "icon": "chart",
             "title": "Business analytics",
-            "text": "Sales, returns, gross revenue, cost of goods sold, gross profit, expenses and net profit, with \"out of every Rs 100 you sold\" how much you kept."
+            "text": "Sales, returns, gross revenue, cost of goods sold, gross profit, expenses and net profit, with \"out of every Rs 100 you sold\" how much you kept.",
+            "pic": "R:Sales=Rs 412,600|Costs=Rs 346,600|You kept=Rs 66,000+"
           },
           {
             "icon": "star",
             "title": "Best sellers",
-            "text": "Your top products by amount and quantity, and sales by category, for any period."
+            "text": "Your top products by amount and quantity, and sales by category, for any period.",
+            "pic": "B:Denim jacket|20,700|100;Cotton shirt|14,900|72;Sports cap|8,900|43"
           },
           {
             "icon": "card",
             "title": "How customers paid",
-            "text": "Sales split by cash, card, bank transfer, JazzCash and EasyPaisa."
+            "text": "Sales split by cash, card, bank transfer, JazzCash and EasyPaisa.",
+            "pic": "B:Cash|301,200|100;Card|71,400|24;JazzCash|40,000|14"
           },
           {
             "icon": "calendar",
             "title": "Busiest hours",
-            "text": "Bills per hour of the day, so you know when to put more staff on the counter."
+            "text": "Bills per hour of the day, so you know when to put more staff on the counter.",
+            "pic": "C:4,7,6,9,12,18,26,31,24,14|Bills by hour, 1 PM to 10 PM"
           },
           {
             "icon": "drawer",
             "title": "Shift reports",
-            "text": "Each cashier's shift: sales by payment method, refunds, cash put in and taken out, drawer openings, expected and counted cash."
+            "text": "Each cashier's shift: sales by payment method, refunds, cash put in and taken out, drawer openings, expected and counted cash.",
+            "pic": "R:Expected=Rs 26,000|Counted=Rs 25,900|Difference=−100−"
           },
           {
             "icon": "download",
             "title": "Save as Excel",
-            "text": "Save the business figures, the bills list or the parties list as an Excel file in one press."
+            "text": "Save the business figures, the bills list or the parties list as an Excel file in one press.",
+            "pic": "R:Business figures=.xlsx+|Bills list=.xlsx+|Parties=.xlsx+"
           },
           {
             "icon": "users",
             "title": "Partners and profit sharing",
-            "text": "Give each partner a share, make a profit statement for a period and record what each one was paid."
+            "text": "Give each partner a share, make a profit statement for a period and record what each one was paid.",
+            "pic": "R:Partner A, 60%=Rs 33,000|Partner B, 40%=Rs 22,000|Paid=Recorded+"
           }
         ],
         "faqTitle": "Report questions",
@@ -12426,7 +12577,8 @@
           "pos-api-for-other-software",
           "pos-features"
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-23",
+        "featuresLook": "cards"
       },
       {
         "slug": "cashier-roles-manager-approval",
@@ -12470,32 +12622,38 @@
           {
             "icon": "user",
             "title": "Own PIN for everyone",
-            "text": "Each person logs in with their own 4-digit PIN. Every bill, discount, reprint and drawer opening records who did it."
+            "text": "Each person logs in with their own 4-digit PIN. Every bill, discount, reprint and drawer opening records who did it.",
+            "pic": "R:Ali=PIN ••••|Discount, bill #1043=Ali|Reprint, bill #1040=Sana"
           },
           {
             "icon": "users",
             "title": "Four roles",
-            "text": "Owner, manager, cashier and waiter. Owners and managers manage staff, items and tables; the shop's rules, like the discount limit, are the owner's alone."
+            "text": "Owner, manager, cashier and waiter. Owners and managers manage staff, items and tables; the shop's rules, like the discount limit, are the owner's alone.",
+            "pic": "P:Owner|Manager|*Cashier|Waiter||R:Change the rules=Owner only"
           },
           {
             "icon": "key",
             "title": "Manager PIN for risky steps",
-            "text": "Refunds, discounts above the limit, removing food the kitchen already has, cancelling such an order, cash pay-outs and big price changes ask for a manager's PIN."
+            "text": "Refunds, discounts above the limit, removing food the kitchen already has, cancelling such an order, cash pay-outs and big price changes ask for a manager's PIN.",
+            "pic": "R:Refund=Asks PIN!|Cash pay-out=Asks PIN!|Normal sale=Goes on+"
           },
           {
             "icon": "lock",
             "title": "Can't be faked",
-            "text": "The approval is made by the main PC only after it checks the manager's PIN. It is good for one action, once, and expires in 2 minutes."
+            "text": "The approval is made by the main PC only after it checks the manager's PIN. It is good for one action, once, and expires in 2 minutes.",
+            "pic": "R:PIN checked=Main PC+|Good for=One action|Ends in=2 minutes!"
           },
           {
             "icon": "drawer",
             "title": "Cash drawer",
-            "text": "Opening the drawer without a sale needs a reason and is logged per cashier. Taking cash out needs a manager and a reason, and is counted in the shift's expected cash."
+            "text": "Opening the drawer without a sale needs a reason and is logged per cashier. Taking cash out needs a manager and a reason, and is counted in the shift's expected cash.",
+            "pic": "R:No-sale open=Reason!|Ali=2 today|Cash taken out=Manager+"
           },
           {
             "icon": "chart",
             "title": "Daily control report",
-            "text": "Each morning the owner sees voids, cancels, reprints, no-sale openings, discounts, price changes, refunds and cash differences, with names."
+            "text": "Each morning the owner sees voids, cancels, reprints, no-sale openings, discounts, price changes, refunds and cash differences, with names.",
+            "pic": "R:Cancelled=3|No-sale openings=2!|Cash difference=−100−"
           }
         ],
         "faqTitle": "Roles and approval questions",
@@ -12569,7 +12727,8 @@
           "restaurant-pos",
           "pos-discount-control",
           "pos-activity-log-staff-tracking"
-        ]
+        ],
+        "featuresLook": "cards"
       },
       {
         "slug": "pos-mobile-app",
@@ -12619,57 +12778,68 @@
           {
             "icon": "chart",
             "title": "Today's sales, in plain words",
-            "text": "Today's total, bills, cash, refunds, discounts and cancelled bills, compared with the same day last week, plus the last 7 days."
+            "text": "Today's total, bills, cash, refunds, discounts and cancelled bills, compared with the same day last week, plus the last 7 days.",
+            "pic": "F:Sales today|Rs 86,400"
           },
           {
             "icon": "server",
             "title": "Every branch, side by side",
-            "text": "A ranked list of your branches. Tap one to see its day, its top sellers and what is running low."
+            "text": "A ranked list of your branches. Tap one to see its day, its top sellers and what is running low.",
+            "pic": "B:Gulberg|486,900|100;Main Branch|412,600|85;DHA|340,500|70"
           },
           {
             "icon": "box",
             "title": "Stock at a glance",
-            "text": "Items out of stock or running low across all branches, and stock transfers that are on the way."
+            "text": "Items out of stock or running low across all branches, and stock transfers that are on the way.",
+            "pic": "R:Milk 1 L=Out−|Rice 5 kg=3 left!|On the way=1 transfer"
           },
           {
             "icon": "tag",
             "title": "Products and categories",
-            "text": "See every product with its category, price and stock, branch by branch. Add a product with a photo, change a price or correct stock from the phone."
+            "text": "See every product with its category, price and stock, branch by branch. Add a product with a photo, change a price or correct stock from the phone.",
+            "pic": "R:Denim jacket=Rs 3,450|Clothes, Gulberg=12 left+|Sports cap=Rs 890"
           },
           {
             "icon": "id",
             "title": "Customers, suppliers and ledger",
-            "text": "See who owes you and whom you owe, each party's ledger, and the purchases entered at the shop."
+            "text": "See who owes you and whom you owe, each party's ledger, and the purchases entered at the shop.",
+            "pic": "R:Hina owes you=Rs 1,200!|You owe City Foods=Rs 8,000!|Bilal=Settled+"
           },
           {
             "icon": "lock",
             "title": "Open or close a shift",
-            "text": "Open or close a counter's shift from the app. Someone still counts the cash at the counter."
+            "text": "Open or close a counter's shift from the app. Someone still counts the cash at the counter.",
+            "pic": "R:Counter 1=Open+|Opening cash=Rs 5,000|Counter 2=Closed"
           },
           {
             "icon": "plus",
             "title": "Add a product",
-            "text": "Add a new product from your phone, with its price and category."
+            "text": "Add a new product from your phone, with its price and category.",
+            "pic": "R:Name=Summer kurta|Price=Rs 2,250|Sent to=Gulberg+"
           },
           {
             "icon": "edit",
             "title": "Change a price",
-            "text": "Change a price from the Stock tab without going to the shop."
+            "text": "Change a price from the Stock tab without going to the shop.",
+            "pic": "R:Shirt was=Rs 1,390|Shirt now=Rs 1,490+|Main PC=Done+"
           },
           {
             "icon": "box",
             "title": "Fix or write off stock",
-            "text": "Correct a stock count or write off damaged stock from the phone."
+            "text": "Correct a stock count or write off damaged stock from the phone.",
+            "pic": "R:Count was=14|Damaged=−2−|Count now=12+"
           },
           {
             "icon": "cart",
             "title": "Bill a sale",
-            "text": "Bill a sale from an open shift on your phone."
+            "text": "Bill a sale from an open shift on your phone.",
+            "pic": "R:Cotton shirt × 1=1,490|Paid=Cash|Counter 1=Billed+"
           },
           {
             "icon": "receipt",
             "title": "Buying list by vendor",
-            "text": "See what is low or out and who to order it from, grouped by vendor."
+            "text": "See what is low or out and who to order it from, grouped by vendor.",
+            "pic": "R:City Foods=6 items|Test Traders=4 items|To buy=10!"
           }
         ],
         "stepsTitle": "Installing it",
@@ -12732,7 +12902,8 @@
           "pos-api-for-other-software",
           "owner-web-portal"
         ],
-        "updated": "2026-12-15"
+        "updated": "2026-12-15",
+        "featuresLook": "cards"
       },
       {
         "slug": "pos-hardware",
@@ -12767,37 +12938,44 @@
           {
             "icon": "receipt",
             "title": "Receipt printers",
-            "text": "Thermal printers on 80 mm or 58 mm paper, by USB or on the network. The receipt is laid out for your paper width."
+            "text": "Thermal printers on 80 mm or 58 mm paper, by USB or on the network. The receipt is laid out for your paper width.",
+            "pic": "P:*80 mm|58 mm||R:Connect by=USB or network"
           },
           {
             "icon": "printer",
             "title": "Kitchen printers",
-            "text": "Network printers for each kitchen station. If one stops answering, its tickets wait and print again with Reprint kitchen."
+            "text": "Network printers for each kitchen station. If one stops answering, its tickets wait and print again with Reprint kitchen.",
+            "pic": "R:Kitchen=Printing+|Tandoor=Waits!|Reprint kitchen=Ready"
           },
           {
             "icon": "scan",
             "title": "Barcode scanners",
-            "text": "Standard USB scanners. Settings can time a test scan to show if a scanner is slow."
+            "text": "Standard USB scanners. Settings can time a test scan to show if a scanner is slow.",
+            "pic": "R:Test scan=Read+|Speed=Good+|Plug in by=USB"
           },
           {
             "icon": "tag",
             "title": "Label printers",
-            "text": "Barcode and price labels in common sizes, from 28×19 mm to 4×6 in, plus weighing-scale labels and your own custom size."
+            "text": "Barcode and price labels in common sizes, from 28×19 mm to 4×6 in, plus weighing-scale labels and your own custom size.",
+            "pic": "L:Shelf label|Rs 290"
           },
           {
             "icon": "drawer",
             "title": "Cash drawers",
-            "text": "A drawer connected to the receipt printer, with cash counted per shift."
+            "text": "A drawer connected to the receipt printer, with cash counted per shift.",
+            "pic": "R:Sale paid=Opens+|Counted=Every shift|Connects to=Receipt printer"
           },
           {
             "icon": "settings",
             "title": "Device check",
-            "text": "Settings › General shows whether the receipt printer, kitchen printers and scanner are connected, without printing anything."
+            "text": "Settings › General shows whether the receipt printer, kitchen printers and scanner are connected, without printing anything.",
+            "pic": "R:Receipt printer=Connected+|Kitchen printer=Connected+|Scanner=Connected+"
           },
           {
             "icon": "receipt",
             "title": "Your logo on the receipt",
-            "text": "Add your own logo, and your own lines at the top and bottom."
+            "text": "Add your own logo, and your own lines at the top and bottom.",
+            "pic": "S:*YOUR LOGO|Your shop name|Your own line on top|Thank you, come again"
           }
         ],
         "specsTitle": "A typical counter",
@@ -12859,7 +13037,8 @@
           "download",
           "pos-features"
         ],
-        "updated": "2026-12-12"
+        "updated": "2026-12-12",
+        "featuresLook": "cards"
       },
       {
         "slug": "about",
@@ -13441,32 +13620,38 @@
           {
             "icon": "receipt",
             "title": "Its own credit note number",
-            "text": "Every refund gets a credit note number from its own series (branch code, CN, year, then a running number). It is printed on a slip and kept with the original bill."
+            "text": "Every refund gets a credit note number from its own series (branch code, CN, year, then a running number). It is printed on a slip and kept with the original bill.",
+            "pic": "S:CREDIT NOTE|*LHR-CN-2026-0012|For bill #1036|Refund Rs 2,980"
           },
           {
             "icon": "key",
             "title": "Manager PIN every time",
-            "text": "A cashier can't refund alone. The main PC checks a manager's or owner's PIN and the approval works for that one refund only. A reason must be written."
+            "text": "A cashier can't refund alone. The main PC checks a manager's or owner's PIN and the approval works for that one refund only. A reason must be written.",
+            "pic": "R:Cashier alone=Not allowed−|Manager PIN=••••|Reason=Written+"
           },
           {
             "icon": "box",
             "title": "Product back into stock",
-            "text": "Choose per item whether a returned shop product goes back on the shelf. Food and other made-to-order items are not put back into stock."
+            "text": "Choose per item whether a returned shop product goes back on the shelf. Food and other made-to-order items are not put back into stock.",
+            "pic": "R:Cotton shirt=Back on shelf+|Burger=Not returned|Shirt stock=+1+"
           },
           {
             "icon": "lock",
             "title": "Never more than was sold",
-            "text": "A refund can't go above what was sold on that bill, counting earlier refunds. Partly returning a bill in two visits works, and the total stays inside what the customer paid."
+            "text": "A refund can't go above what was sold on that bill, counting earlier refunds. Partly returning a bill in two visits works, and the total stays inside what the customer paid.",
+            "pic": "R:Sold=3|Returned before=1|Can return=2!"
           },
           {
             "icon": "tag",
             "title": "Discounts shared out fairly",
-            "text": "If the bill had a discount, the refund returns what the customer actually paid for those items, with tax included when it was added on top."
+            "text": "If the bill had a discount, the refund returns what the customer actually paid for those items, with tax included when it was added on top.",
+            "pic": "R:Price=Rs 1,000|Discount given=Rs 100|Refund=Rs 900+"
           },
           {
             "icon": "drawer",
             "title": "Cash comes from the open shift",
-            "text": "A cash refund comes out of the drawer of the shift that is open on that counter, so the end-of-day count still adds up. Refunds can also be paid back by card, JazzCash, Easypaisa or bank."
+            "text": "A cash refund comes out of the drawer of the shift that is open on that counter, so the end-of-day count still adds up. Refunds can also be paid back by card, JazzCash, Easypaisa or bank.",
+            "pic": "R:Drawer had=Rs 26,000|Cash refund=−900−|Expected now=Rs 25,100+"
           }
         ],
         "faqTitle": "Refund and return questions",
@@ -13544,7 +13729,8 @@
           "offline-billing",
           "how-to-count-stock-in-a-shop",
           "clothing-shoe-exchange-pos"
-        ]
+        ],
+        "featuresLook": "cards"
       },
       {
         "slug": "pos-discount-control",
@@ -13587,37 +13773,44 @@
           {
             "icon": "tag",
             "title": "A discount on the bill",
-            "text": "On the bill screen the cashier presses Discount (F7) and types the amount in rupees. The total, tax and receipt update straight away."
+            "text": "On the bill screen the cashier presses Discount (F7) and types the amount in rupees. The total, tax and receipt update straight away.",
+            "pic": "R:Subtotal=Rs 2,000|Discount (F7)=−100|Total=Rs 1,900+"
           },
           {
             "icon": "lock",
             "title": "Your limit, your number",
-            "text": "Under Settings, Discounts, the owner sets the largest discount a cashier may give alone, as a percentage of the bill. Quick picks are 0, 5, 10, 15 and 20%."
+            "text": "Under Settings, Discounts, the owner sets the largest discount a cashier may give alone, as a percentage of the bill. Quick picks are 0, 5, 10, 15 and 20%.",
+            "pic": "P:0%|*5%|10%|15%|20%||R:Cashier alone=Up to 5%+"
           },
           {
             "icon": "key",
             "title": "Manager PIN for more",
-            "text": "Above the limit, the counter asks for a manager's PIN when the cashier pays. The approval is for that one bill only."
+            "text": "Above the limit, the counter asks for a manager's PIN when the cashier pays. The approval is for that one bill only.",
+            "pic": "R:Discount 12%=Above limit!|Manager PIN=••••|This bill only=Approved+"
           },
           {
             "icon": "receipt",
             "title": "Shown on the receipt",
-            "text": "The discount appears on the printed receipt, so the customer and the owner both see what was given."
+            "text": "The discount appears on the printed receipt, so the customer and the owner both see what was given.",
+            "pic": "S:Subtotal    2,000|Discount     −100|*TOTAL   Rs 1,900"
           },
           {
             "icon": "edit",
             "title": "Price change limit",
-            "text": "Editing a product's price has its own limit. A change larger than the limit is refused, which stops 5000 instead of 500."
+            "text": "Editing a product's price has its own limit. A change larger than the limit is refused, which stops 5000 instead of 500.",
+            "pic": "R:Price now=Rs 500|Typed=Rs 5,000|Saved=Refused−"
           },
           {
             "icon": "users",
             "title": "Only the owner changes limits",
-            "text": "A manager can approve a big discount at the counter, but only the owner can change the limits themselves."
+            "text": "A manager can approve a big discount at the counter, but only the owner can change the limits themselves.",
+            "pic": "R:Owner=Can change+|Manager=Approves only|Cashier=No−"
           },
           {
             "icon": "tag",
             "title": "Offers and coupons",
-            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set."
+            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set.",
+            "pic": "R:Buy 2, get 1=Free+|Coupon EID10=10% off+|Ends=31 Dec"
           }
         ],
         "faqTitle": "Discount questions",
@@ -13698,7 +13891,8 @@
             ]
           }
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-23",
+        "featuresLook": "cards"
       },
       {
         "slug": "low-stock-alert-software",
@@ -13741,32 +13935,38 @@
           {
             "icon": "box",
             "title": "A level for each product",
-            "text": "In the product's details, type the quantity at which it counts as low, for example 10 packs. Stock tracking must be on for that product."
+            "text": "In the product's details, type the quantity at which it counts as low, for example 10 packs. Stock tracking must be on for that product.",
+            "pic": "R:Rice 5 kg=6 packs|Counts as low at=10|Status=Low!"
           },
           {
             "icon": "layers",
             "title": "Set it for a whole category",
-            "text": "Give a category a low-stock level once and new products in it start with the same number, which you can still change."
+            "text": "Give a category a low-stock level once and new products in it start with the same number, which you can still change.",
+            "pic": "R:Drinks=Low at 12|New: Lemon soda=12+|New: Cola 1.5 L=12+"
           },
           {
             "icon": "grid",
             "title": "Sizes and colours",
-            "text": "Clothes and shoes can have a level for each size and colour, so a missing 42 doesn't hide behind a full shelf of 40s."
+            "text": "Clothes and shoes can have a level for each size and colour, so a missing 42 doesn't hide behind a full shelf of 40s.",
+            "pic": "R:Size 40=9 left+|Size 41=5 left+|Size 42=Out−"
           },
           {
             "icon": "search",
             "title": "Filter in Inventory",
-            "text": "Pick Low stock, Out of stock or Stock not counted in the status filter to see just those products."
+            "text": "Pick Low stock, Out of stock or Stock not counted in the status filter to see just those products.",
+            "pic": "P:*Low stock|Out of stock|Not counted||R:Showing=7 products!"
           },
           {
             "icon": "phone",
             "title": "On the owner app",
-            "text": "The owner's phone shows the low-stock items for each branch, next to that branch's sales today."
+            "text": "The owner's phone shows the low-stock items for each branch, next to that branch's sales today.",
+            "pic": "R:Gulberg=7 low!|DHA=2 out−|Johar Town=OK+"
           },
           {
             "icon": "download",
             "title": "Take it to the supplier",
-            "text": "Export the product list to Excel or CSV, and enter the supplier's bill in [Purchases](/purchase-management-software) when the stock arrives."
+            "text": "Export the product list to Excel or CSV, and enter the supplier's bill in [Purchases](/purchase-management-software) when the stock arrives.",
+            "pic": "R:Product list=.xlsx+|Send to=Supplier|Bill entered=Purchases+"
           }
         ],
         "faqTitle": "Low stock questions",
@@ -13848,7 +14048,8 @@
             ]
           }
         ],
-        "updated": "2026-12-15"
+        "updated": "2026-12-15",
+        "featuresLook": "cards"
       },
       {
         "slug": "pos-loyalty-points-software",
@@ -13891,32 +14092,38 @@
           {
             "icon": "user",
             "title": "Points on the customer",
-            "text": "Each customer has their own points. They are looked after for you when you pick the customer on the bill."
+            "text": "Each customer has their own points. They are looked after for you when you pick the customer on the bill.",
+            "pic": "R:Hina=127 points+|Bilal=40 points|Omar=0 points"
           },
           {
             "icon": "cart",
             "title": "Seen on the bill",
-            "text": "The cashier sees the customer's points on the bill screen before payment."
+            "text": "The cashier sees the customer's points on the bill screen before payment.",
+            "pic": "R:Customer=Hina|Points=127+|Bill=Rs 1,490"
           },
           {
             "icon": "card",
             "title": "Use points to pay",
-            "text": "The customer can use points as part of payment. A bill that is sent twice does not take the points twice."
+            "text": "The customer can use points as part of payment. A bill that is sent twice does not take the points twice.",
+            "pic": "R:Bill=Rs 1,490|Points used=−100|To pay=Less+"
           },
           {
             "icon": "receipt",
             "title": "Printed on the receipt",
-            "text": "The receipt shows the points used and the points earned on that bill."
+            "text": "The receipt shows the points used and the points earned on that bill.",
+            "pic": "S:YOUR SHOP|Points used       100|Points earned       7|*Thank you"
           },
           {
             "icon": "settings",
             "title": "Set in Settings",
-            "text": "The owner switches loyalty on and sets how it works in Settings."
+            "text": "The owner switches loyalty on and sets how it works in Settings.",
+            "pic": "R:Loyalty=On+|Set by=Owner|Where=Settings"
           },
           {
             "icon": "wifi",
             "title": "Works offline",
-            "text": "Billing carries on when the internet is down, and the points follow when the connection is back."
+            "text": "Billing carries on when the internet is down, and the points follow when the connection is back.",
+            "pic": "R:•Internet off!|Bill=Saved+|Points=Follow later"
           }
         ],
         "faqTitle": "Questions shop owners ask",
@@ -13973,7 +14180,8 @@
               "Each payment in ZAP POS carries its own number. If a bill is sent twice because the network dropped, the points are not taken or given twice."
             ]
           }
-        ]
+        ],
+        "featuresLook": "path"
       },
       {
         "slug": "delivery-rider-management-pos",
@@ -14016,32 +14224,38 @@
           {
             "icon": "pin",
             "title": "Send out with a rider",
-            "text": "Pick the order, pick the rider, and send it out. The order shows as on the road."
+            "text": "Pick the order, pick the rider, and send it out. The order shows as on the road.",
+            "pic": "R:Order #31=Rs 1,450|Rider=Asad|Status=On the road!"
           },
           {
             "icon": "check",
             "title": "Delivered or not",
-            "text": "When the rider is back, the order is marked delivered or not delivered."
+            "text": "When the rider is back, the order is marked delivered or not delivered.",
+            "pic": "R:Order #31=Delivered+|Order #32=Not delivered−|Order #33=On the road!"
           },
           {
             "icon": "users",
             "title": "Your riders",
-            "text": "Keep a list of riders. Each rider has their own cash record."
+            "text": "Keep a list of riders. Each rider has their own cash record.",
+            "pic": "R:Asad=2 orders|Kamran=1 order|Bilal=Free+"
           },
           {
             "icon": "cart",
             "title": "Cash owed",
-            "text": "See how much cash each rider is carrying for orders they delivered."
+            "text": "See how much cash each rider is carrying for orders they delivered.",
+            "pic": "R:Asad carries=Rs 2,900!|Kamran carries=Rs 1,450!|Bilal=Rs 0+"
           },
           {
             "icon": "card",
             "title": "Cash handed in",
-            "text": "When a rider hands the cash in, it is recorded, and what they owe goes down."
+            "text": "When a rider hands the cash in, it is recorded, and what they owe goes down.",
+            "pic": "R:Asad owed=Rs 2,900|Handed in=Rs 2,900+|Owes now=Rs 0+"
           },
           {
             "icon": "printer",
             "title": "Kitchen and counter",
-            "text": "Delivery orders sit with takeaway and table orders. Kitchen slips print at the kitchen station."
+            "text": "Delivery orders sit with takeaway and table orders. Kitchen slips print at the kitchen station.",
+            "pic": "S:*ORDER #31 · DELIVERY|KITCHEN|2 × Zinger burger"
           }
         ],
         "faqTitle": "Questions shop owners ask",
@@ -14098,7 +14312,8 @@
               "Riders often collect cash. ZAP POS adds up what each rider owes from the orders they delivered, and takes off what they hand in, so the owner can see who has what."
             ]
           }
-        ]
+        ],
+        "featuresLook": "path"
       },
       {
         "slug": "pharmacy-batch-expiry-software",
@@ -14141,32 +14356,38 @@
           {
             "icon": "box",
             "title": "Receive a batch",
-            "text": "In Inventory, Receive a batch records the medicine, the quantity and that batch's expiry date."
+            "text": "In Inventory, Receive a batch records the medicine, the quantity and that batch's expiry date.",
+            "pic": "R:Test tablets=200|Batch=B-114|Expiry=Mar 2028+"
           },
           {
             "icon": "calendar",
             "title": "Expiry on each batch",
-            "text": "The expiry date belongs to the batch, not to the whole product."
+            "text": "The expiry date belongs to the batch, not to the whole product.",
+            "pic": "R:Batch B-098=Exp Jan 2027!|Batch B-114=Exp Mar 2028+"
           },
           {
             "icon": "search",
             "title": "Search by salt",
-            "text": "At the counter the cashier can search by salt name and see the medicines that contain it."
+            "text": "At the counter the cashier can search by salt name and see the medicines that contain it.",
+            "pic": "R:Search=Salt name|Brand A=In stock+|Brand B=In stock+"
           },
           {
             "icon": "tag",
             "title": "Expiry warnings",
-            "text": "The pharmacy page shows warnings before the date, and an expired item cannot be sold."
+            "text": "The pharmacy page shows warnings before the date, and an expired item cannot be sold.",
+            "pic": "R:Batch B-098=30 days left!|Expired batch=Can’t be sold−"
           },
           {
             "icon": "layers",
             "title": "Strips, boxes and cartons",
-            "text": "Sell a strip, a box or a carton from the same product."
+            "text": "Sell a strip, a box or a carton from the same product.",
+            "pic": "P:*Strip|Box|Carton||R:Box takes=10 strips"
           },
           {
             "icon": "receipt",
             "title": "FBR and PRA invoicing",
-            "text": "Pharmacy bills carry the real invoice number and QR code."
+            "text": "Pharmacy bills carry the real invoice number and QR code.",
+            "pic": "Q:FBR invoice|No. 001043|Total Rs 13,310"
           }
         ],
         "faqTitle": "Questions shop owners ask",
@@ -14224,7 +14445,8 @@
               "Customers often ask for a salt, and the counter has several brands. With the salt search the cashier types the salt and sees the medicines that contain it."
             ]
           }
-        ]
+        ],
+        "featuresLook": "cards"
       },
       {
         "slug": "mobile-shop-imei-pos",
@@ -14378,7 +14600,9 @@
             ]
           }
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-23",
+        "featuresLook": "photo",
+        "featuresPhoto": "/media/shops/mobile.webp"
       },
       {
         "slug": "weighing-scale-pos-pakistan",
@@ -14421,32 +14645,38 @@
           {
             "icon": "scan",
             "title": "Kilo or Gram",
-            "text": "Pick Kilo or Gram when weighing loose items."
+            "text": "Pick Kilo or Gram when weighing loose items.",
+            "pic": "P:*Kilo|Gram||R:Almonds 250 g=Rs 875+"
           },
           {
             "icon": "zap",
             "title": "Quick weights",
-            "text": "Tap 100 g, 250 g, 500 g, 1 kg or 2 kg instead of typing."
+            "text": "Tap 100 g, 250 g, 500 g, 1 kg or 2 kg instead of typing.",
+            "pic": "P:100 g|*250 g|500 g|1 kg|2 kg||R:Sugar 250 g=Rs 38"
           },
           {
             "icon": "monitor",
             "title": "Read from scale",
-            "text": "If a scale is set on a COM port, a button reads the weight from the scale."
+            "text": "If a scale is set on a COM port, a button reads the weight from the scale.",
+            "pic": "R:Scale=0.750 kg+|Price a kilo=Rs 1,200|Amount=Rs 900+"
           },
           {
             "icon": "settings",
             "title": "Set it up once",
-            "text": "In Settings, Business tools, Weighing scale."
+            "text": "In Settings, Business tools, Weighing scale.",
+            "pic": "R:Business tools=Weighing scale|Port=COM3|Test read=OK+"
           },
           {
             "icon": "tag",
             "title": "Shelf and scale labels",
-            "text": "The label designer has a 58 by 40 mm size for weighing scale labels."
+            "text": "The label designer has a 58 by 40 mm size for weighing scale labels.",
+            "pic": "L:Almonds 250 g|Rs 875"
           },
           {
             "icon": "wifi",
             "title": "Works offline",
-            "text": "Billing continues when the internet is down."
+            "text": "Billing continues when the internet is down.",
+            "pic": "R:•Internet off!|Bill #1043=Saved+|Bill #1044=Saved+"
           }
         ],
         "faqTitle": "Questions shop owners ask",
@@ -14497,7 +14727,8 @@
               "With ZAP POS the cashier picks a unit and taps a quick weight, or reads the weight from the scale when it is connected."
             ]
           }
-        ]
+        ],
+        "featuresLook": "cards"
       },
       {
         "slug": "pos-accounting-trial-balance",
@@ -14540,37 +14771,44 @@
           {
             "icon": "chart",
             "title": "Trial balance",
-            "text": "See each account with its debits and credits."
+            "text": "See each account with its debits and credits.",
+            "pic": "R:Cash=301,200 debit|Sales=412,600 credit|Books=Balance+"
           },
           {
             "icon": "calendar",
             "title": "Put a day in the books",
-            "text": "One step takes that day's sales into the ledger."
+            "text": "One step takes that day's sales into the ledger.",
+            "pic": "R:22 December=In the books+|23 December=Ready!"
           },
           {
             "icon": "edit",
             "title": "Your own entries",
-            "text": "Write an entry with two accounts and an amount."
+            "text": "Write an entry with two accounts and an amount.",
+            "pic": "R:Rent=60,000 debit|Cash=60,000 credit|Entry=Balanced+"
           },
           {
             "icon": "refresh",
             "title": "Reverse, do not delete",
-            "text": "A wrong entry is reversed. The original stays on record."
+            "text": "A wrong entry is reversed. The original stays on record.",
+            "pic": "R:Entry 14=Reversed!|Entry 15=Reverses 14|Deleted=Never+"
           },
           {
             "icon": "receipt",
             "title": "Latest entries",
-            "text": "See the most recent entries with a Reverse option."
+            "text": "See the most recent entries with a Reverse option.",
+            "pic": "R:Entry 16, sales=Reverse|Entry 15, reverse=Done+|Entry 14, rent=Reversed!"
           },
           {
             "icon": "lock",
             "title": "Owner tools",
-            "text": "Found in Settings, Business tools."
+            "text": "Found in Settings, Business tools.",
+            "pic": "R:Settings=Business tools|Opens for=Owner+|Cashier=No−"
           },
           {
             "icon": "users",
             "title": "Partners and profit sharing",
-            "text": "Give each partner a share, make a profit statement for a period and record what each one was paid."
+            "text": "Give each partner a share, make a profit statement for a period and record what each one was paid.",
+            "pic": "R:Partner A, 60%=Rs 33,000|Partner B, 40%=Rs 22,000|Paid=Recorded+"
           }
         ],
         "faqTitle": "Questions shop owners ask",
@@ -14623,7 +14861,8 @@
             ]
           }
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-23",
+        "featuresLook": "cards"
       },
       {
         "slug": "pos-buying-list-software",
@@ -14666,32 +14905,38 @@
           {
             "icon": "box",
             "title": "From your stock",
-            "text": "Items that are low or out come onto the list."
+            "text": "Items that are low or out come onto the list.",
+            "pic": "R:Rice 5 kg=3 left!|Milk 1 L=Out−|On the list=2"
           },
           {
             "icon": "users",
             "title": "A usual vendor per product",
-            "text": "Set the vendor you normally buy each product from."
+            "text": "Set the vendor you normally buy each product from.",
+            "pic": "R:Rice 5 kg=City Foods|Milk 1 L=Test Dairy|Set once=Saved+"
           },
           {
             "icon": "layers",
             "title": "Grouped by vendor",
-            "text": "The list is grouped by vendor, so one phone call covers one vendor."
+            "text": "The list is grouped by vendor, so one phone call covers one vendor.",
+            "pic": "R:City Foods=6 items|Test Dairy=4 items|Calls to make=2+"
           },
           {
             "icon": "phone",
             "title": "On the owner app",
-            "text": "See the buying list on your phone, grouped by vendor."
+            "text": "See the buying list on your phone, grouped by vendor.",
+            "pic": "R:City Foods=6 items|Test Dairy=4 items|To buy=10!"
           },
           {
             "icon": "tag",
             "title": "Last price",
-            "text": "The last buying price helps when you place the order."
+            "text": "The last buying price helps when you place the order.",
+            "pic": "R:Rice, last bought=Rs 2,100|From=City Foods|On=12 Dec"
           },
           {
             "icon": "wifi",
             "title": "Works offline",
-            "text": "Stock and billing continue without internet."
+            "text": "Stock and billing continue without internet.",
+            "pic": "R:•Internet off!|Bill #1043=Saved+|Bill #1044=Saved+"
           }
         ],
         "faqTitle": "Questions shop owners ask",
@@ -14742,7 +14987,8 @@
               "Each line names the vendor. You set a usual vendor on the product, and if there is none, ZAP POS uses the vendor of the last purchase."
             ]
           }
-        ]
+        ],
+        "featuresLook": "path"
       },
       {
         "slug": "pos-api-for-other-software",
@@ -14785,42 +15031,50 @@
           {
             "icon": "key",
             "title": "Make a key",
-            "text": "In Settings, Business tools, make a key and give it a name."
+            "text": "In Settings, Business tools, make a key and give it a name.",
+            "pic": "R:Name=Accounts|Key=zap_••••••|Status=On+"
           },
           {
             "icon": "lock",
             "title": "Read only",
-            "text": "A key can read products, sales and the buying list. It cannot change them."
+            "text": "A key can read products, sales and the buying list. It cannot change them.",
+            "pic": "R:Products=Read+|Sales=Read+|Change=Not allowed−"
           },
           {
             "icon": "edit",
             "title": "Copied once",
-            "text": "The key is shown when it is made. Copy it then."
+            "text": "The key is shown when it is made. Copy it then.",
+            "pic": "R:New key=Shown once!|Copy it=Copied+|Later=Hidden"
           },
           {
             "icon": "trash",
             "title": "Switch off",
-            "text": "Turn a key off and the program loses access."
+            "text": "Turn a key off and the program loses access.",
+            "pic": "R:Old website=Off−|Accounts=On+|Works at once=Yes"
           },
           {
             "icon": "layers",
             "title": "A key per program",
-            "text": "Make one key for each program so you can stop one without stopping the others."
+            "text": "Make one key for each program so you can stop one without stopping the others.",
+            "pic": "R:Accounts=Key 1+|Website=Key 2+|Reports=Key 3+"
           },
           {
             "icon": "server",
             "title": "From your server",
-            "text": "The API runs on your main PC, the ZAP Server."
+            "text": "The API runs on your main PC, the ZAP Server.",
+            "pic": "R:Runs on=Main PC+|Network=Your shop|Called=ZAP Server"
           },
           {
             "icon": "phone",
             "title": "Keys on the owner page",
-            "text": "On the Brand plan, the owner page at zappos.pk/account has API keys too. Those keys work over the internet, not only on the shop's network."
+            "text": "On the Brand plan, the owner page at zappos.pk/account has API keys too. Those keys work over the internet, not only on the shop's network.",
+            "pic": "R:Owner page=API keys|Plan=Brand|Works over=Internet+"
           },
           {
             "icon": "server",
             "title": "Every branch in one call",
-            "text": "A key from the owner page reads all your branches: products with stock, bills, day totals, low stock and your one menu for all branches. Up to 120 calls a minute."
+            "text": "A key from the owner page reads all your branches: products with stock, bills, day totals, low stock and your one menu for all branches. Up to 120 calls a minute.",
+            "pic": "R:Gulberg=Included+|DHA=Included+|Limit=120 a minute"
           }
         ],
         "faqTitle": "Questions shop owners ask",
@@ -14871,7 +15125,8 @@
               "The key can only read products, sales and the buying list, so it cannot alter a bill."
             ]
           }
-        ]
+        ],
+        "featuresLook": "path"
       },
       {
         "slug": "shop-type-setup-pos",
@@ -14914,32 +15169,38 @@
           {
             "icon": "grid",
             "title": "One choice at setup",
-            "text": "After the licence step you pick a card: Food, Health or Shops. One tap, and a line under the cards says what it sets up."
+            "text": "After the licence step you pick a card: Food, Health or Shops. One tap, and a line under the cards says what it sets up.",
+            "pic": "P:Food|*Health|Shops||R:Sets up=Pharmacy+"
           },
           {
             "icon": "edit",
             "title": "Your shop's own words",
-            "text": "The same feature is called what your trade calls it, such as Menu for a restaurant and Medicines for a pharmacy."
+            "text": "The same feature is called what your trade calls it, such as Menu for a restaurant and Medicines for a pharmacy.",
+            "pic": "R:Restaurant sees=Menu|Pharmacy sees=Medicines|Shop sees=Products"
           },
           {
             "icon": "layers",
             "title": "Starter categories",
-            "text": "Sample categories are filled in for your trade, so you do not start from empty."
+            "text": "Sample categories are filled in for your trade, so you do not start from empty.",
+            "pic": "P:Tablets|Syrups|Creams|Baby care||R:Ready to use=Yes+"
           },
           {
             "icon": "receipt",
             "title": "Receipt closing line",
-            "text": "The receipt ends with a line that suits the shop type."
+            "text": "The receipt ends with a line that suits the shop type.",
+            "pic": "S:*TOTAL     Rs 730|Get well soon"
           },
           {
             "icon": "printer",
             "title": "Kitchen station for food shops",
-            "text": "A food shop starts with a Kitchen station. You type the kitchen printer's address in Settings."
+            "text": "A food shop starts with a Kitchen station. You type the kitchen printer's address in Settings.",
+            "pic": "R:Kitchen station=Made+|Printer address=You type it"
           },
           {
             "icon": "settings",
             "title": "Change it any time",
-            "text": "Settings, Shop options. The choice is yours and is never locked."
+            "text": "Settings, Shop options. The choice is yours and is never locked.",
+            "pic": "R:Settings=Shop options|Shop type=Change|Locked=Never+"
           }
         ],
         "faqTitle": "Questions shop owners ask",
@@ -14990,7 +15251,8 @@
               "Nothing is locked by the choice. If a restaurant also wants stock counting or expiry dates for cheese and meat, they are one tap away."
             ]
           }
-        ]
+        ],
+        "featuresLook": "path"
       },
       {
         "slug": "pos-automatic-backup-copy",
@@ -15033,32 +15295,38 @@
           {
             "icon": "server",
             "title": "Nightly backup",
-            "text": "The main PC backs up the shop every night at 03:30 and keeps the last two weeks on the PC."
+            "text": "The main PC backs up the shop every night at 03:30 and keeps the last two weeks on the PC.",
+            "pic": "R:Every night=03:30|Last night=Saved+|Kept on the PC=2 weeks"
           },
           {
             "icon": "cloud",
             "title": "Copy in ZAP's cloud",
-            "text": "After the backup, a copy goes to ZAP's own private cloud storage. ZAP keeps the newest 30 nightly backups for each branch."
+            "text": "After the backup, a copy goes to ZAP's own private cloud storage. ZAP keeps the newest 30 nightly backups for each branch.",
+            "pic": "R:On this PC=Saved+|In ZAP’s cloud=Saved+|Kept=30 nights"
           },
           {
             "icon": "refresh",
             "title": "Tries again",
-            "text": "No internet at night? ZAP POS tries again every 30 minutes. Billing is never held up."
+            "text": "No internet at night? ZAP POS tries again every 30 minutes. Billing is never held up.",
+            "pic": "R:03:30=No internet!|04:00=Trying again!|04:30=Copied+"
           },
           {
             "icon": "check",
             "title": "Checked copy",
-            "text": "Each backup carries a check number, so a copy that does not match is never trusted."
+            "text": "Each backup carries a check number, so a copy that does not match is never trusted.",
+            "pic": "R:Check number=Matches+|Copy=Trusted+|No match=Never used−"
           },
           {
             "icon": "cloud",
             "title": "A second folder too",
-            "text": "Also pick a folder that Google Drive or OneDrive syncs, or a USB drive. Every backup is copied there as well."
+            "text": "Also pick a folder that Google Drive or OneDrive syncs, or a USB drive. Every backup is copied there as well.",
+            "pic": "R:Google Drive=Copied+|USB drive=Copied+"
           },
           {
             "icon": "settings",
             "title": "Switch on or off",
-            "text": "In Settings, Shop options, \"Backup in ZAP's cloud\" shows when the last copy went and lets the owner turn it off."
+            "text": "In Settings, Shop options, \"Backup in ZAP's cloud\" shows when the last copy went and lets the owner turn it off.",
+            "pic": "R:Cloud backup=On+|Last copy=Today 03:34|Set by=Owner"
           }
         ],
         "faqTitle": "Questions shop owners ask",
@@ -15131,7 +15399,8 @@
           }
         ],
         "updated": "2026-12-16",
-        "published": "2026-12-15"
+        "published": "2026-12-15",
+        "featuresLook": "path"
       },
       {
         "slug": "pos-card-machine-payment",
@@ -15174,32 +15443,38 @@
           {
             "icon": "card",
             "title": "Amount goes to the machine",
-            "text": "The cashier picks Card and ZAP sends the amount and bill number to the machine."
+            "text": "The cashier picks Card and ZAP sends the amount and bill number to the machine.",
+            "pic": "R:Bill #1043=Rs 1,900|Sent to=Card machine+"
           },
           {
             "icon": "check",
             "title": "Closes on approval",
-            "text": "The bill closes as card only on a clear approval with a reference."
+            "text": "The bill closes as card only on a clear approval with a reference.",
+            "pic": "R:Approved=Yes+|Reference=••4417|Bill=Closed+"
           },
           {
             "icon": "lock",
             "title": "No guessing",
-            "text": "If the machine does not approve, the bill stays open."
+            "text": "If the machine does not approve, the bill stays open.",
+            "pic": "R:Machine says=No answer!|Bill=Stays open|Marked paid=No−"
           },
           {
             "icon": "edit",
             "title": "Or type the code",
-            "text": "Without a machine link, the cashier types the approval code as before."
+            "text": "Without a machine link, the cashier types the approval code as before.",
+            "pic": "R:Approval code=You type it|Bill=Closed+"
           },
           {
             "icon": "settings",
             "title": "Set in Settings",
-            "text": "Settings, Business tools, Card machine takes the address your bank gives."
+            "text": "Settings, Business tools, Card machine takes the address your bank gives.",
+            "pic": "R:Settings=Business tools|Card machine=Bank’s address"
           },
           {
             "icon": "receipt",
             "title": "Safe to repeat",
-            "text": "Each payment carries its own number, so a repeated send does not charge twice."
+            "text": "Each payment carries its own number, so a repeated send does not charge twice.",
+            "pic": "R:Sent=Once|Sent again=Same payment+|Charged twice=Never"
           }
         ],
         "faqTitle": "Questions shop owners ask",
@@ -15250,7 +15525,8 @@
               "This depends on the gateway your bank provides, so check your machine with us first."
             ]
           }
-        ]
+        ],
+        "featuresLook": "path"
       },
       {
         "slug": "clothing-shoe-exchange-pos",
@@ -15293,32 +15569,38 @@
           {
             "icon": "swap",
             "title": "Exchange in the Return window",
-            "text": "Open the Return window and choose Exchange."
+            "text": "Open the Return window and choose Exchange.",
+            "pic": "P:Return|*Exchange||R:From bill=#1036"
           },
           {
             "icon": "receipt",
             "title": "The return is recorded",
-            "text": "The return is recorded as cash out against the original bill."
+            "text": "The return is recorded as cash out against the original bill.",
+            "pic": "R:Shirt, size M=Back+|Cash out=Rs 1,490|Bill=#1036"
           },
           {
             "icon": "cart",
             "title": "The new item at full price",
-            "text": "The new item is billed at full price."
+            "text": "The new item is billed at full price.",
+            "pic": "R:Shirt, size L=Rs 1,490|New bill=#1051+"
           },
           {
             "icon": "box",
             "title": "Sizes and colours",
-            "text": "Each size and colour is its own item, so the right pair goes back and the right pair goes out."
+            "text": "Each size and colour is its own item, so the right pair goes back and the right pair goes out.",
+            "pic": "R:Size M=+1 in stock+|Size L=−1 in stock|Colour=Navy"
           },
           {
             "icon": "lock",
             "title": "Manager approval",
-            "text": "Returns follow the shop's approval rules."
+            "text": "Returns follow the shop's approval rules.",
+            "pic": "R:Return=Asks!|Manager PIN=••••|Approved=Yes+"
           },
           {
             "icon": "wifi",
             "title": "Works offline",
-            "text": "Billing continues when the internet is down."
+            "text": "Billing continues when the internet is down.",
+            "pic": "R:•Internet off!|Bill #1043=Saved+|Bill #1044=Saved+"
           }
         ],
         "faqTitle": "Questions shop owners ask",
@@ -15370,7 +15652,8 @@
               "The return is recorded as cash out and the new item is billed at full price."
             ]
           }
-        ]
+        ],
+        "featuresLook": "path"
       },
       {
         "slug": "offline-pos-options-pakistan",
@@ -15553,32 +15836,38 @@
           {
             "icon": "chart",
             "title": "Today's sales, every branch",
-            "text": "The day's sales for all your branches together, so you know how the day is going without calling anyone."
+            "text": "The day's sales for all your branches together, so you know how the day is going without calling anyone.",
+            "pic": "F:All branches, today|Rs 1,240,000"
           },
           {
             "icon": "server",
             "title": "Each branch on its own",
-            "text": "Open one branch to see its own figures. Each branch is a separate shop with its own main PC."
+            "text": "Open one branch to see its own figures. Each branch is a separate shop with its own main PC.",
+            "pic": "B:Gulberg|486,900|100;Main Branch|412,600|85;DHA|340,500|70"
           },
           {
             "icon": "receipt",
             "title": "Plan, invoices and payments",
-            "text": "See which plan you are on and until when, the invoices ZAP made for you and the payments recorded."
+            "text": "See which plan you are on and until when, the invoices ZAP made for you and the payments recorded.",
+            "pic": "R:Plan=Brand+|Until=31 Jan|Last payment=Recorded+"
           },
           {
             "icon": "lock",
             "title": "Your own login",
-            "text": "You sign in with the same email and password you use in ZAP POS, and you see only your own branches."
+            "text": "You sign in with the same email and password you use in ZAP POS, and you see only your own branches.",
+            "pic": "R:Email=Same as ZAP POS|You see=Your branches+|Others=Never"
           },
           {
             "icon": "phone",
             "title": "The same on your phone",
-            "text": "The same address opens on a phone and installs as the [owner app](/pos-mobile-app) on Android and iPhone."
+            "text": "The same address opens on a phone and installs as the [owner app](/pos-mobile-app) on Android and iPhone.",
+            "pic": "R:Android=Installs+|iPhone=Installs+|Computer=Browser+"
           },
           {
             "icon": "cloud",
             "title": "Kept up to date by each branch",
-            "text": "Each branch's main PC sends its figures whenever it has internet, so the portal shows the latest figures it received."
+            "text": "Each branch's main PC sends its figures whenever it has internet, so the portal shows the latest figures it received.",
+            "pic": "R:Gulberg=1 min ago+|DHA=2 min ago+|Johar Town=Internet off!"
           }
         ],
         "stepsTitle": "Getting started",
@@ -15633,7 +15922,8 @@
           "how-it-works",
           "pos-for-retail-chains-pakistan"
         ],
-        "updated": "2026-12-16"
+        "updated": "2026-12-16",
+        "featuresLook": "cards"
       },
       {
         "slug": "pos-activity-log-staff-tracking",
@@ -15683,32 +15973,38 @@
           {
             "icon": "users",
             "title": "A name on every action",
-            "text": "Each person logs in with their own PIN. Every bill, discount, reprint and drawer opening records who did it."
+            "text": "Each person logs in with their own PIN. Every bill, discount, reprint and drawer opening records who did it.",
+            "pic": "R:Ali=Discount, #1043|Sana=Reprint, #1040|Ali=Opened drawer"
           },
           {
             "icon": "lock",
             "title": "Manager approvals, saved",
-            "text": "Refunds, discounts above the limit, cash pay-outs and big price changes need a manager's PIN. The approval is for one action, once, and it is saved with the manager's name."
+            "text": "Refunds, discounts above the limit, cash pay-outs and big price changes need a manager's PIN. The approval is for one action, once, and it is saved with the manager's name.",
+            "pic": "R:Refund Rs 2,980=Approved+|By=Bilal, manager|Good for=One action"
           },
           {
             "icon": "receipt",
             "title": "Nothing is deleted",
-            "text": "Bills, payments and refunds are voided or reversed with a reason. The original stays on record with its number."
+            "text": "Bills, payments and refunds are voided or reversed with a reason. The original stays on record with its number.",
+            "pic": "R:Bill #1036=Cancelled!|Reason=Saved+|Deleted=Never"
           },
           {
             "icon": "chart",
             "title": "Daily control report",
-            "text": "Each morning the owner sees voids, cancels, reprints, no-sale drawer openings, discounts, price changes, refunds and cash differences, with names."
+            "text": "Each morning the owner sees voids, cancels, reprints, no-sale drawer openings, discounts, price changes, refunds and cash differences, with names.",
+            "pic": "R:Cancelled=3|No-sale openings=2!|Cash difference=−100−"
           },
           {
             "icon": "settings",
             "title": "Switch a person off",
-            "text": "When a staff member leaves, switch their login off once. It stops on every counter, and their past actions stay under their name."
+            "text": "When a staff member leaves, switch their login off once. It stops on every counter, and their past actions stay under their name.",
+            "pic": "R:Ali’s login=Off−|Counters 1 to 4=Stopped+|Old bills=Keep his name"
           },
           {
             "icon": "server",
             "title": "Checked by the main PC",
-            "text": "Manager and owner PINs are checked on the main PC and are never saved on a counter."
+            "text": "Manager and owner PINs are checked on the main PC and are never saved on a counter.",
+            "pic": "R:PIN typed on=Counter 2|Checked by=Main PC+|Saved on counter=Never"
           }
         ],
         "stepsTitle": "Setting it up",
@@ -15763,7 +16059,8 @@
           "plans",
           "multi-branch-pos"
         ],
-        "updated": "2026-12-16"
+        "updated": "2026-12-16",
+        "featuresLook": "cards"
       },
       {
         "slug": "pos-for-retail-chains-pakistan",
@@ -15813,42 +16110,50 @@
           {
             "icon": "wifiOff",
             "title": "Each branch bills alone",
-            "text": "Every branch has its own main PC and counters on its own network. A branch's internet dropping never stops its billing."
+            "text": "Every branch has its own main PC and counters on its own network. A branch's internet dropping never stops its billing.",
+            "pic": "R:Gulberg=Internet off!|Gulberg=Still billing+|DHA=Billing+"
           },
           {
             "icon": "box",
             "title": "Stock transfers between branches",
-            "text": "A branch sends stock to another branch, which counts it in. Both keep a record, and any shortfall is recorded, never hidden. See [branch stock transfer](/branch-stock-transfer)."
+            "text": "A branch sends stock to another branch, which counts it in. Both keep a record, and any shortfall is recorded, never hidden. See [branch stock transfer](/branch-stock-transfer).",
+            "pic": "R:Gulberg sends=10|DHA counted=8|Short=2−"
           },
           {
             "icon": "phone",
             "title": "All branches in one app",
-            "text": "The [owner app](/pos-mobile-app) and the [web portal](/owner-web-portal) show every branch's sales, bills, cash and stock."
+            "text": "The [owner app](/pos-mobile-app) and the [web portal](/owner-web-portal) show every branch's sales, bills, cash and stock.",
+            "pic": "F:All branches, today|Rs 1,240,000"
           },
           {
             "icon": "users",
             "title": "Staff roles and approvals",
-            "text": "Owner, manager, cashier and waiter roles with manager PINs for risky steps. See the [activity log](/pos-activity-log-staff-tracking)."
+            "text": "Owner, manager, cashier and waiter roles with manager PINs for risky steps. See the [activity log](/pos-activity-log-staff-tracking).",
+            "pic": "P:Owner|*Manager|Cashier|Waiter||R:Refund=Manager PIN!"
           },
           {
             "icon": "layers",
             "title": "Central warehouse and custom reports",
-            "text": "On the Enterprise plan, a central warehouse and custom reports are built for your chain. They are set up for you, not a standard screen in the app."
+            "text": "On the Enterprise plan, a central warehouse and custom reports are built for your chain. They are set up for you, not a standard screen in the app.",
+            "pic": "R:Warehouse=Built for you|Reports=Built for you|Plan=Enterprise"
           },
           {
             "icon": "call",
             "title": "People who set it up with you",
-            "text": "Enterprise includes on-site setup and training, priority support and a dedicated account manager."
+            "text": "Enterprise includes on-site setup and training, priority support and a dedicated account manager.",
+            "pic": "R:On-site setup=Included+|Training=Included+|Plan=Enterprise"
           },
           {
             "icon": "layers",
             "title": "One product list for all branches",
-            "text": "Change a product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own."
+            "text": "Change a product's name, price or category once on the owner page and every branch's main PC updates within about a minute. Stock and cost stay each branch's own.",
+            "pic": "R:Tea, new price=Rs 120|Gulberg=Updated+|DHA=Updated+"
           },
           {
             "icon": "key",
             "title": "API for other software",
-            "text": "Make a key on the owner page and another program can read every branch's products, sales and stock over the internet. Read only. See [POS API](/pos-api-for-other-software)."
+            "text": "Make a key on the owner page and another program can read every branch's products, sales and stock over the internet. Read only. See [POS API](/pos-api-for-other-software).",
+            "pic": "R:Key: Accounts=On+|Products=Read|Change anything=No−"
           }
         ],
         "stepsTitle": "How a chain starts",
@@ -15906,7 +16211,8 @@
           "shoe-store-pos",
           "pos-setup-onboarding-support"
         ],
-        "updated": "2026-12-22"
+        "updated": "2026-12-22",
+        "featuresLook": "cards"
       },
       {
         "slug": "pos-setup-onboarding-support",
@@ -15956,32 +16262,38 @@
           {
             "icon": "windows",
             "title": "One installer for Windows",
-            "text": "ZAP POS is a single program for Windows PCs. The same program sets up the main PC and the counters."
+            "text": "ZAP POS is a single program for Windows PCs. The same program sets up the main PC and the counters.",
+            "pic": "R:ZapPos.exe=1 file|Main PC=Installs+|Counters=Installs+"
           },
           {
             "icon": "box",
             "title": "Bring your product list",
-            "text": "Save your list from Excel as a CSV file and import it, instead of typing every item."
+            "text": "Save your list from Excel as a CSV file and import it, instead of typing every item.",
+            "pic": "R:products.csv=450 rows|Import=Done+|Typed by hand=0"
           },
           {
             "icon": "printer",
             "title": "Printers and scanners",
-            "text": "Connect your receipt printer and barcode scanner. See [POS hardware](/pos-hardware)."
+            "text": "Connect your receipt printer and barcode scanner. See [POS hardware](/pos-hardware).",
+            "pic": "R:Receipt printer=Connected+|Scanner=Connected+"
           },
           {
             "icon": "whatsapp",
             "title": "WhatsApp support",
-            "text": "Brand and Enterprise customers get WhatsApp support. You can also message us from the website."
+            "text": "Brand and Enterprise customers get WhatsApp support. You can also message us from the website.",
+            "pic": "R:Brand=WhatsApp support+|Enterprise=WhatsApp support+"
           },
           {
             "icon": "settings",
             "title": "Help inside the app",
-            "text": "The app's Support screen has a Send diagnostics button, which sends us what we need to find the problem."
+            "text": "The app's Support screen has a Send diagnostics button, which sends us what we need to find the problem.",
+            "pic": "R:Support=Send diagnostics|Sent to=ZAP team+"
           },
           {
             "icon": "users",
             "title": "Dedicated onboarding",
-            "text": "Brand includes dedicated support and onboarding. Enterprise includes on-site setup and training, priority support and a dedicated account manager."
+            "text": "Brand includes dedicated support and onboarding. Enterprise includes on-site setup and training, priority support and a dedicated account manager.",
+            "pic": "R:Brand=Onboarding+|Enterprise=On-site setup+"
           }
         ],
         "stepsTitle": "From install to first bill",
@@ -16040,7 +16352,8 @@
           "shop-type-setup-pos",
           "pos-for-retail-chains-pakistan"
         ],
-        "updated": "2026-12-16"
+        "updated": "2026-12-16",
+        "featuresLook": "cards"
       },
       {
         "slug": "pos-software-hyderabad",
@@ -16543,7 +16856,9 @@
           "ldDescription": "A 30-second look at ZAP POS for an auto parts shop: fast billing, mechanic udhaar, purchases and part labels (example data).",
           "uploadDate": "2026-12-17T15:00:00+05:00",
           "duration": "PT33S"
-        }
+        },
+        "featuresLook": "photo",
+        "featuresPhoto": "/media/shops/auto-parts.webp"
       },
       {
         "slug": "stationery-bookshop-pos",
@@ -16695,7 +17010,9 @@
           "ldDescription": "A 30-second look at ZAP POS for a stationery & book shop: fast billing, barcode labels, purchases and best sellers (example data).",
           "uploadDate": "2026-12-17T15:00:00+05:00",
           "duration": "PT33S"
-        }
+        },
+        "featuresLook": "photo",
+        "featuresPhoto": "/media/shops/stationery.webp"
       },
       {
         "slug": "pos-software-sahiwal",
@@ -17223,7 +17540,9 @@
           "ldDescription": "A 30-second look at ZAP POS for a cafe or fast food shop: quick orders, kitchen tickets, tables and best sellers (example data).",
           "uploadDate": "2026-12-17T15:00:00+05:00",
           "duration": "PT33S"
-        }
+        },
+        "featuresLook": "photo",
+        "featuresPhoto": "/media/shops/fast-food.webp"
       },
       {
         "slug": "free-pos-software-pakistan",
@@ -17348,42 +17667,50 @@
           {
             "icon": "scan",
             "title": "Fast billing",
-            "text": "Scan the box, search by name or tap a tile. The total and change are worked out for you."
+            "text": "Scan the box, search by name or tap a tile. The total and change are worked out for you.",
+            "pic": "R:Toy car × 2=700|Balloons, dozen=250|Total=Rs 950+"
           },
           {
             "icon": "tag",
             "title": "Your own price tags",
-            "text": "Make a barcode for toys that have none and print labels, so every helper charges the same price."
+            "text": "Make a barcode for toys that have none and print labels, so every helper charges the same price.",
+            "pic": "L:Toy car|Rs 350"
           },
           {
             "icon": "box",
             "title": "Single or by the box",
-            "text": "Give a product a pack, like a dozen balloons, with its own barcode and price. Selling the box takes the right number off the stock."
+            "text": "Give a product a pack, like a dozen balloons, with its own barcode and price. Selling the box takes the right number off the stock.",
+            "pic": "P:Single|*Box of 12||R:Stock=−12"
           },
           {
             "icon": "chart",
             "title": "Low stock and buying list",
-            "text": "Set a low-stock level and get a buying list grouped by vendor, so you order before the holidays, not after."
+            "text": "Set a low-stock level and get a buying list grouped by vendor, so you order before the holidays, not after.",
+            "pic": "R:Toy car=2 left!|Buy from=Test Toys|On the list=Yes+"
           },
           {
             "icon": "lock",
             "title": "Discounts with a limit",
-            "text": "Set the largest discount a cashier can give alone. A bigger one needs a manager's PIN and is logged."
+            "text": "Set the largest discount a cashier can give alone. A bigger one needs a manager's PIN and is logged.",
+            "pic": "R:Cashier alone=Up to 5%|This discount=12%!|Manager PIN=Needed!"
           },
           {
             "icon": "refresh",
             "title": "Returns from the bill",
-            "text": "A return is made from the original bill with a manager's PIN and its own credit note number."
+            "text": "A return is made from the original bill with a manager's PIN and its own credit note number.",
+            "pic": "S:CREDIT NOTE|*LHR-CN-2026-0012|For bill #1036|Refund Rs 2,980"
           },
           {
             "icon": "tag",
             "title": "Offers and coupons",
-            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set."
+            "text": "Sale prices, percent off, buy some get some free and coupon codes, between the dates you set.",
+            "pic": "R:Buy 2, get 1=Free+|Coupon EID10=10% off+|Ends=31 Dec"
           },
           {
             "icon": "card",
             "title": "Split payment",
-            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar."
+            "text": "One bill paid in parts: some cash, some card or wallet, and the rest on udhaar.",
+            "pic": "R:Cash=Rs 2,000|Card=Rs 1,500|Udhaar=Rs 500!"
           }
         ],
         "showVideo": true,
@@ -17463,7 +17790,8 @@
           "plans",
           "pos-features"
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-23",
+        "featuresLook": "cards"
       },
       {
         "slug": "size-colour-inventory-software",
@@ -17506,37 +17834,44 @@
           {
             "icon": "grid",
             "title": "Make the list once",
-            "text": "Type the sizes and the colours, press Make the list, and every combination becomes its own row."
+            "text": "Type the sizes and the colours, press Make the list, and every combination becomes its own row.",
+            "pic": "P:S|M|L|Navy|White||R:Rows made=6+"
           },
           {
             "icon": "tag",
             "title": "A barcode tag per size",
-            "text": "Use the maker's barcode or press Make missing barcodes, then print a tag for each size from the same window."
+            "text": "Use the maker's barcode or press Make missing barcodes, then print a tag for each size from the same window.",
+            "pic": "L:Shirt, navy, L|Rs 1,490"
           },
           {
             "icon": "box",
             "title": "Own stock and warning",
-            "text": "Each size has its own stock and low-stock level, so a finished size shows even when the shelf looks full."
+            "text": "Each size has its own stock and low-stock level, so a finished size shows even when the shelf looks full.",
+            "pic": "R:Navy, M=8 left+|Navy, L=2 left!|Navy, XL=Out−"
           },
           {
             "icon": "scan",
             "title": "One tap at the counter",
-            "text": "Tap the product to open the size picker, or scan the size's own tag to skip it. Sizes with none left can't be picked."
+            "text": "Tap the product to open the size picker, or scan the size's own tag to skip it. Sizes with none left can't be picked.",
+            "pic": "P:S|M|*L|XL||R:XL=None left−"
           },
           {
             "icon": "card",
             "title": "Same price or its own",
-            "text": "Leave a size's price empty to follow the product's price, or give a bigger size its own price."
+            "text": "Leave a size's price empty to follow the product's price, or give a bigger size its own price.",
+            "pic": "R:S, M, L=Rs 1,490|XXL=Rs 1,690|Empty price=Same as product"
           },
           {
             "icon": "edit",
             "title": "Rename the options",
-            "text": "Size and Colour are only the default names. Use Waist and Length, or shoe sizes 6 to 11."
+            "text": "Size and Colour are only the default names. Use Waist and Length, or shoe sizes 6 to 11.",
+            "pic": "P:*Waist|*Length||R:Waist 32, length 30=1 row"
           },
           {
             "icon": "check",
             "title": "Tick sizes and colours",
-            "text": "Tick S to 3XL, waist, chest or kids sizes and ready colours instead of typing them."
+            "text": "Tick S to 3XL, waist, chest or kids sizes and ready colours instead of typing them.",
+            "pic": "P:*S|*M|*L|*XL|2XL|3XL||R:Rows made=12+"
           }
         ],
         "published": "2026-12-17",
@@ -17616,12 +17951,14 @@
           "clothing-store-pos-guide",
           "pos-features"
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-23",
+        "featuresLook": "cards"
       }
     ],
     "shortLabel": "Short answer",
     "homeLabel": "Home",
-    "soonLabel": "Coming soon",
-    "brandPlanLabel": "Brand plan"
+    "brandPlanLabel": "Brand plan",
+    "sampleNote": "Sample figures, shown for illustration.",
+    "moreLabel": "Show all {n}"
   }
 }
