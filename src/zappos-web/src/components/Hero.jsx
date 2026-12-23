@@ -187,7 +187,7 @@ export default function Hero({ hero, brand, links, release }) {
 
           <div className="hero-actions">
             <DownloadLink href={links.windowsInstaller} className="btn btn-primary btn-lg"><Icon name="windows" size={16} fill /> {hero.primaryCta}</DownloadLink>
-            <a href={links.demo} data-track="demo" className="btn btn-quiet btn-lg cta-demo"><Icon name="whatsappLogo" size={22} fill className="cta-wa" /> {hero.secondaryCta} <Icon name="arrow" size={16} /></a>
+            <a href={links.demo} data-track="demo" className="btn btn-quiet btn-lg cta-demo"><Icon name="whatsappLogo" size={22} fill /> {hero.secondaryCta}</a>
           </div>
 
           {release && <p className="dl-note">{hero.downloadNote} · Version {release.version} · {sizeLabel(release.size)}</p>}

@@ -105,7 +105,10 @@ h2 .hl { display: block; }
 .btn-outline:hover { border-color: var(--ink); }
 /* WhatsApp green, dark enough for white words */
 .btn-wa { background: #0f7d41; color: #fff; box-shadow: 0 12px 26px -12px rgba(15, 125, 65, .8), inset 0 1px 0 rgba(255, 255, 255, .22); }
-.cta-wa, .phone-bar { display: none; }
+.phone-bar { display: none; }
+/* The WhatsApp demo button is green on every screen: hero, extra pages, plans and closing section (owner request, 23 Dec 2026) */
+:root:root:root :is(.cta-demo, .rp-cta) { background: #0f7d41; color: #fff; border-color: transparent; box-shadow: 0 12px 26px -12px rgba(15, 125, 65, .8), inset 0 1px 0 rgba(255, 255, 255, .22); }
+.btn.cta-demo { padding: 15px 24px; }
 .btn-quiet { color: var(--ink); padding-left: 8px; padding-right: 8px; }
 .btn-quiet:hover { color: var(--brand-600); }
 .btn-quiet:hover svg { transform: translateX(3px); }
@@ -1197,17 +1200,18 @@ h2 .hl { display: block; }
 /* ---------- Inner pages (/fbr-invoicing, /plans, /download …: components/InfoPage.jsx) ----------
    ZAP's own look: facts on a receipt, problems as sticky notes, steps as paper tickets, needs as stickers,
    FAQ as a WhatsApp chat, then the night section. */
-.ip-hero { padding: 150px 0 50px; }
+.ip-hero { padding: 118px 0 50px; }
 .ip-hero-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 64px; align-items: center; }
 .ip-hero-solo { text-align: center; }
 .ip-hero-solo .ip-crumbs, .ip-hero-solo .ip-actions { justify-content: center; }
 .ip-hero-solo .ip-lead { margin: 0 auto; }
-.ip-crumbs { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); margin-bottom: 22px; }
+.ip-crumbs { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); margin-bottom: 16px; }
 .ip-crumbs a { color: var(--brand-600); font-weight: 600; }
-.ip-hero h1 { font-size: clamp(40px, 5.2vw, 72px); margin: 22px 0 26px; }
+/* sized so the demo button is on the first screen of a normal laptop (1366 x 650 inside the browser) */
+.ip-hero h1 { font-size: clamp(40px, 3.75vw, 64px); margin: 16px 0 20px; }
 .ip-hl { position: relative; display: inline-block; color: var(--brand-500); }
-.ip-lead { max-width: 640px; font-size: 19px; line-height: 1.6; color: var(--text); }
-.ip-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.ip-lead { max-width: 660px; font-size: 18px; line-height: 1.55; color: var(--text); }
+.ip-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
 .ip-receipt { padding: 26px 24px 20px; transform: rotate(2deg); max-width: 360px; justify-self: center; width: 100%; }
 .ip-receipt .rp-head { text-align: center; }
 .ip-rlines { display: grid; gap: 10px; font-size: 13px; }
@@ -1457,7 +1461,7 @@ h2 .hl { display: block; }
 .inner-page .final h2 { font-size: clamp(36px, 5.4vw, 68px); }
 
 /* ---------- WhatsApp floating button ---------- */
-.wa-float { position: fixed; right: 18px; bottom: 22px; z-index: 40; display: inline-flex; align-items: center; justify-content: center; height: 58px; min-width: 58px; padding: 0 14px; border-radius: 999px; background: #25d366; color: #fff; box-shadow: 0 14px 30px -10px rgba(37, 211, 102, .7), 0 4px 10px rgba(0, 0, 0, .18); }
+.wa-float { position: fixed; right: 18px; bottom: 22px; z-index: 40; display: inline-flex; align-items: center; justify-content: center; height: 58px; min-width: 58px; padding: 0 14px; border-radius: 999px; background: #0f7d41; color: #fff; box-shadow: 0 14px 30px -10px rgba(37, 211, 102, .7), 0 4px 10px rgba(0, 0, 0, .18); }
 /* Blink: a green ring spreads out and fades every 2 s, and the button brightens with it (off for reduced motion) */
 .wa-float { animation: waBlink 2s ease-out infinite; }
 @keyframes waBlink {
@@ -1467,6 +1471,8 @@ h2 .hl { display: block; }
 }
 @media (prefers-reduced-motion: reduce) { .wa-float { animation: none; } }
 .wa-float-label { max-width: 0; margin-left: 0; overflow: hidden; opacity: 0; white-space: nowrap; font-weight: 700; font-size: 15px; transition: max-width .3s, margin .3s, opacity .2s; }
+/* laptops: past the first screen the words show too, so it reads as a button; round again at the closing section */
+@media (min-width: 1101px) { .wa-float { transition: padding .45s ease; } .wa-float.wide { padding: 0 22px 0 16px; } .wide .wa-float-label { max-width: 260px; margin-left: 10px; opacity: 1; font-size: 16px; } }
 .wa-float:focus-visible { outline: 3px solid var(--brand-500); outline-offset: 3px; }
 
 /* ---------- Reduced motion ---------- */
@@ -1666,10 +1672,9 @@ h2 .hl { display: block; }
   .lead { font-size: 16.5px; }
   /* phones: the WhatsApp demo is the main button everywhere; Windows download is second, because a phone can't run it */
   .hero-actions .btn, .ip-actions .cta-demo { flex: 1 1 100%; justify-content: center; }
-  :root:root:root .btn.cta-demo { order: -1; min-height: 58px; font-size: 17.5px; background: #0f7d41; color: #fff; box-shadow: 0 12px 26px -12px rgba(15, 125, 65, .8), inset 0 1px 0 rgba(255, 255, 255, .22); }
-  .cta-demo .cta-wa { display: block; } .cta-demo svg:last-child { display: none; }
+  .btn.cta-demo { order: -1; min-height: 58px; font-size: 17.5px; }
   :root:root:root .final-actions .btn-primary { background: rgba(255, 255, 255, .08); color: #fff; border: 1.5px solid rgba(255, 255, 255, .28); box-shadow: none; }
-  :root:root:root .rp-cta { background: #0f7d41; color: #fff; border-color: transparent; min-height: 54px; }
+  .rp-cta { min-height: 54px; }
   :root:root:root .hero-actions .btn-primary { background: var(--surface); color: var(--ink); border: 1.5px solid var(--line); box-shadow: none; }
   .final-actions .btn { width: 100%; justify-content: center; } .final-stores .store.wa,
   .cta-ask, .hero-stores .store.wa, .wa-float { display: none; }
@@ -1755,6 +1760,7 @@ h2 .hl { display: block; }
 
   /* WhatsApp floating button: shows its label */
   .wa-float:hover .wa-float-label { max-width: 220px; margin-left: 10px; opacity: 1; }
+  :root:root:root :is(.cta-demo, .rp-cta):hover { background: #0b6735; color: #fff; }
 
   /* Four jobs: cards lift */
   .job { transition: transform .2s ease, border-color .2s ease; }

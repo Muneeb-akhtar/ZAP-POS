@@ -29,7 +29,7 @@ function PageHero({ page, links, tel, callLabel }) {
           <h1>{page.title} <span className="ip-hl">{page.titleHighlight}<Squiggle /></span></h1>
           <p className="ip-lead">{page.description}</p>
           <div className="ip-actions">
-            <a href={links.demo} data-track="demo" className="btn btn-primary btn-lg cta-demo"><Icon name="whatsappLogo" size={22} fill className="cta-wa" /> Book a free demo <Icon name="arrow" size={16} /></a>
+            <a href={links.demo} data-track="demo" className="btn btn-primary btn-lg cta-demo"><Icon name="whatsappLogo" size={22} fill /> Book a free demo</a>
             <a href={links.whatsapp} data-track="whatsapp" className="btn btn-outline btn-lg cta-ask"><Icon name="whatsapp" size={16} /> Ask on WhatsApp</a>
             {tel && <a href={tel} data-track="call" className="btn btn-outline btn-lg"><Icon name="phone" size={16} /> {callLabel}</a>}
           </div>

@@ -177,7 +177,7 @@ export function FinalCta({ data, links, brand }) {
         <p>{data.description}</p>
         <div className="final-actions">
           <DownloadLink href={links.windowsInstaller} className="btn btn-primary btn-lg"><Icon name="windows" size={16} fill /> {data.primary}</DownloadLink>
-          <a href={links.demo} data-track="demo" className="btn btn-glass btn-lg cta-demo"><Icon name="whatsappLogo" size={22} fill className="cta-wa" /> {data.secondary} <Icon name="arrow" size={16} /></a>
+          <a href={links.demo} data-track="demo" className="btn btn-glass btn-lg cta-demo"><Icon name="whatsappLogo" size={22} fill /> {data.secondary}</a>
         </div>
         <div className="final-stores">
           <a href={links.googlePlay} data-track="android" className="store"><Icon name="android" size={34} fill /><span><small>{data.appSmall}</small>{data.android}</span></a>

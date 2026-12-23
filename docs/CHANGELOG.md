@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23: Laptop layout made for clicks
+- Owner request. The WhatsApp demo button is solid green on every screen size (`.cta-demo`; also the plan buttons, `.rp-cta`): green = WhatsApp, blue = download. On the home page Download stays first on laptops.
+- Extra pages: smaller headline and top space, so the demo button is on the first screen of a normal laptop (1366 x 650); it was below it on 61 of 118 pages, now on 1 (/supermarket-pos).
+- The corner WhatsApp button shows its words between the first screen and the closing section, and is round elsewhere so it covers nothing in the hero. `lib/useBetween.js` is shared with `PhoneBar`. `Hero.jsx`, `InfoPage.jsx`, `Sections.jsx`, `WhatsAppFloat.jsx`, `styles.css`.
+
 ## 2026-12-23: Phone layout made for clicks
 - Owner request. In 30 days 283 phone visitors came, 15 tapped a button and nobody tapped "Download for Windows", the main button there. On phones (720px and below) the WhatsApp demo is now the main button (green, `.cta-demo`) in the hero, on every extra page and in the closing section; the Windows download is second; plan buttons are green; "Log in" is an outline; buttons that open the same WhatsApp chat twice on one screen are hidden.
 - New `components/PhoneBar.jsx`: "Free demo on WhatsApp" and "Call" along the bottom while scrolling, hidden while the first screen's buttons or the closing section are in view. It replaces the round WhatsApp button on phones. Text: `phoneBar` key (Admin -> Links). Taps count as `demo` and `call`.
