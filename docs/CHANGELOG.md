@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23: three headings now say the words people search
+- `/offline-billing`, `/multi-branch-pos` and `/billing-software-pakistan` had headings without their keyword. Owner approved the new ones. Competitors hold page 1 for these searches (checked on Google Pakistan the same day). No new pages for keywords that already have one.
+
 ## 2026-12-23: sitemap shows today's date for every page changed today
 - Owner wants all changed pages indexed. 60-odd pages rewritten today, or given the plans, still had an old date or none, so Google could not see the change. `updated` is set on them, and `prerender.mjs` writes `lastmod` from `updated` even when a page has no `published`. Plans, privacy and terms did not change, so their dates did not either.
 
