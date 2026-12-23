@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23: Log in is the highlighted button in the top menu
+- Owner request: on laptops "Log in" is the blue button and "Download" is a plain link. One Log in button serves every screen size (the separate phone one is gone); on phones it stays an outline so the green demo button leads. Very narrow phones (under 360px) no longer push the menu button past the bar. `Sections.jsx`, `styles.css`.
+
 ## 2026-12-23: The last blue WhatsApp buttons are green
 - Owner found "WhatsApp us" (the box on 89 guide pages) still blue; "Book a free demo" under the videos (20 pages) was too. Both use `.cta-demo` now, checked on all 119 pages. `InfoPage.jsx`, `DemoVideo.jsx`.
 

@@ -176,9 +176,8 @@ h2 .hl { display: block; }
 .nav-links > a.on { font-weight: 700; }
 .nav-links > a.nav-mobile-only { display: none; }
 .nav-actions { display: flex; align-items: center; gap: 6px; }
-.nav-login { white-space: nowrap; font-size: 15px; font-weight: 600; color: var(--ink); padding: 8px 12px; }
-.nav-login:hover { color: var(--brand-600); }
-.nav-actions .nav-login-phone { display: none; }
+.nav-dl { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; font-size: 15px; font-weight: 600; color: var(--ink); padding: 8px 12px; }
+.nav-dl:hover { color: var(--brand-600); }
 .menu-btn { display: none; }
 
 /* ---------- Hero ---------- */
@@ -1357,7 +1356,7 @@ h2 .hl { display: block; }
 .fx-words { text-align: right; } .fx-words h3 { font-size: 24px; line-height: 1.2; letter-spacing: -.02em; } .fx-words p { margin-top: 6px; font-size: 16.5px; line-height: 1.55; color: var(--text); }
 .fx-path .fp { grid-column: auto; align-self: center; width: min(360px, 100%); margin: 0; height: 152px; border-bottom: 1px solid var(--black-line); border-radius: 18px; overflow: hidden; color: #fff; background: var(--black-card); box-shadow: var(--shadow); }
 .fx-path li:nth-child(even) .fx-words { order: 3; text-align: left; } .fx-path li:nth-child(even) .fx-ic { order: 2; } .fx-path li:nth-child(even) .fp { order: 1; justify-self: end; }
-@media (max-width: 359px) { .fx-cards .fp { padding-inline: 11px; font-size: 12px; } .fx-cards .fp-rows p { gap: 8px; } .fx-cards .fp-slip { gap: 9px; padding: 0 9px; } .fx-cards .fp-slip svg { width: 66px; height: 66px; } .fx-cards .fp-slip b { font-size: 13px; } .fx-cards .fp-slip :is(small, span) { font-size: 10.5px; } }
+@media (max-width: 359px) { .nav-login .icon { display: none; } .nav-pill, .nav-actions { gap: 4px; } .fx-cards .fp { padding-inline: 11px; font-size: 12px; } .fx-cards .fp-rows p { gap: 8px; } .fx-cards .fp-slip { gap: 9px; padding: 0 9px; } .fx-cards .fp-slip svg { width: 66px; height: 66px; } .fx-cards .fp-slip b { font-size: 13px; } .fx-cards .fp-slip :is(small, span) { font-size: 10.5px; } }
 /* photo + ruled list */
 .fx-photo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: 56px; align-items: start; }
 .fx-shot { position: sticky; top: 104px; border-radius: 28px; overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow-lg); }
@@ -1483,7 +1482,7 @@ h2 .hl { display: block; }
   .nav-pill { gap: 10px; }
   .nav-links { gap: 0; }
   .nav-links > a { padding: 8px 7px; font-size: 14px; gap: 6px; }
-  .nav-login { padding: 8px 6px; font-size: 14px; }
+  .nav-dl { padding: 8px 6px; font-size: 14px; }
 }
 
 /* The top menu folds into the ☰ button once its links no longer fit on one line */
@@ -1492,7 +1491,7 @@ h2 .hl { display: block; }
   .nav-links.open { display: flex; }
   .nav-links > a { padding: 12px 14px; font-size: 16px; border-radius: 12px; }
   .nav-links > a.nav-mobile-only { display: flex; }
-  .nav-login { display: none; }
+  .nav-dl { display: none; }
   .menu-btn { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--bg-soft); color: var(--ink); }
   .nav-pill { gap: 8px; }
   .nav-actions { margin-left: auto; }
@@ -1662,10 +1661,8 @@ h2 .hl { display: block; }
   .section { padding: 84px 0; }
   .navbar { top: 10px; padding: 0 10px; }
   .nav-actions .btn { padding: 8px 12px; }
-  .nav-actions .nav-dl { display: none; }
   .hero-stores { display: grid; grid-template-columns: 1fr 1fr; }
   .hero-stores .store.wa { grid-column: 1 / -1; justify-content: center; }
-  .nav-actions .nav-login-phone { display: inline-flex; }
   .hero { padding: 112px 0 80px; }
   .lead { font-size: 16.5px; }
   /* phones: the WhatsApp demo is the main button everywhere; Windows download is second, because a phone can't run it */
@@ -1676,7 +1673,7 @@ h2 .hl { display: block; }
   :root:root:root .hero-actions .btn-primary { background: var(--surface); color: var(--ink); border: 1.5px solid var(--line); box-shadow: none; }
   .final-actions .btn { width: 100%; justify-content: center; } .final-stores .store.wa,
   .cta-ask, .hero-stores .store.wa, .wa-float { display: none; }
-  :root:root:root .nav-actions .nav-login-phone { background: transparent; color: var(--ink); border: 1.5px solid var(--line); box-shadow: none; }
+  :root:root:root .nav-actions .nav-login { background: transparent; color: var(--ink); border: 1.5px solid var(--line); box-shadow: none; }
   .phone-bar { position: fixed; inset: auto 0 0; z-index: 45; display: flex; gap: 10px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -10px 30px -14px rgba(8, 18, 40, .4); visibility: hidden; transform: translateY(100%); transition: transform .45s ease, visibility .45s; }
   .phone-bar.show { visibility: visible; transform: none; }
   .phone-bar .btn { justify-content: center; min-height: 52px; padding: 0 16px; font-size: 16.5px; white-space: nowrap; } .phone-bar .btn-wa { flex: 1; }
@@ -1787,7 +1784,7 @@ h2 .hl { display: block; }
   .nav-links > a { position: relative; }
   .nav-links > a::after { content: ''; position: absolute; left: 50%; right: 50%; bottom: 3px; height: 2px; border-radius: 2px; background: var(--brand-500); transition: left .25s, right .25s; }
   .nav-links > a:hover::after { left: 14px; right: 14px; }
-  .nav-login { transition: color .2s; }
+  .nav-dl { transition: color .2s; }
 
   /* Hero: monitor tilts toward the cursor; layers move at different depths */
   .hero-monitor { transition: transform .5s cubic-bezier(.2,.8,.2,1); transform: perspective(1400px) rotateY(calc(var(--px) * 8deg)) rotateX(calc(var(--py) * -6deg)); }
@@ -1906,7 +1903,7 @@ h2 .hl { display: block; }
 /* Navbar: dark glass */
 :root[data-theme="dark"] .nav-pill { background: rgba(10,16,30,.72); border-color: rgba(255,255,255,.07); box-shadow: 0 10px 30px -14px rgba(0,0,0,.8), inset 0 1px 0 rgba(255,255,255,.04); }
 :root[data-theme="dark"] .navbar.scrolled .nav-pill { background: rgba(10,16,30,.9); }
-:root[data-theme="dark"] .nav-links > a, :root[data-theme="dark"] .nav-login { color: #fff; }
+:root[data-theme="dark"] .nav-links > a, :root[data-theme="dark"] .nav-dl { color: #fff; }
 :root[data-theme="dark"] .nav-links > a:hover { background: rgba(255,255,255,.06); }
 :root[data-theme="dark"] .footer .brand-accent, :root[data-theme="dark"] .brand-accent { color: var(--brand-400); }
 
