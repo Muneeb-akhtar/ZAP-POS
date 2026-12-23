@@ -48,6 +48,17 @@ const spacedPhone = (p = '') => (/^\d{11}$/.test(p) ? `${p.slice(0, 4)} ${p.slic
 
 const slipAmounts = ['2,980', '890', '5,990', '3,450', '1,490', '2,250']
 
+// The calm shape behind the scene (owner's choice, 24 Dec 2026): a wide curve in the page's second colour with two thin
+// lines following it. Stretches with the section; not on phones and
+// tablets (one column), where it cut behind the text.
+const HeroCurve = () => (
+  <svg className="hero-curve" viewBox="0 0 1366 850" preserveAspectRatio="none" aria-hidden="true">
+    <path className="f" d="M611 -40C691 260 831 520 1071 610S1491 700 1691 690V-40Z" />
+    <path className="l" d="M551 -40C639 290 791 570 1047 664S1491 756 1691 746" />
+    <path className="l far" d="M491 -40C587 320 751 620 1023 718S1491 812 1691 802" />
+  </svg>
+)
+
 export default function Hero({ hero, brand, links, release }) {
   const [phase, setPhase] = useState('online')
   const [bills, setBills] = useState(0)
@@ -148,6 +159,7 @@ export default function Hero({ hero, brand, links, release }) {
 
   return (
     <section id="home" className={`hero is-${phase}`}>
+      <HeroCurve />
       {storm && (
         <svg className="hero-bolt" viewBox="0 230 260 370" aria-hidden="true">
           <defs><filter id="hb-blur" x="-50%" y="-10%" width="200%" height="120%"><feGaussianBlur stdDeviation="7" /></filter></defs>

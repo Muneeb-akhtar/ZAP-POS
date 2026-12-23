@@ -194,6 +194,11 @@ h2 .hl { display: block; }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 
 /* Internet OFF: warm "offline" glow over the hero, screen glitches as the connection drops */
+.hero-curve { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; transition: opacity .8s; }
+.hero-curve .f { fill: var(--bg-soft); }
+.hero-curve .l { fill: none; stroke: color-mix(in srgb, var(--ink) 17%, var(--bg)); vector-effect: non-scaling-stroke; }
+.hero-curve .far { stroke: color-mix(in srgb, var(--ink) 10%, var(--bg)); }
+.hero.is-offline .hero-curve { opacity: .35; }   /* lets the warm offline light through */
 .hero::before { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .8s; background: radial-gradient(900px 600px at 82% 30%, #ffe1bf 0%, transparent 65%), radial-gradient(500px 360px at 10% 90%, #ffedd5 0%, transparent 70%); }
 .hero.is-offline::before { opacity: 1; }
 .hero.is-offline .hero-monitor .monitor-screen { animation: glitch .6s steps(1) 1; box-shadow: 0 0 0 1px rgba(234,88,12,.3), 0 30px 70px -24px rgba(234,88,12,.55), var(--shadow-lg); }
@@ -347,7 +352,7 @@ h2 .hl { display: block; }
 @media (min-width: 1101px) and (max-width: 1319px) { .net-note { font-size: 20px; white-space: nowrap; } } /* the switch note stays on one line */
 @media (min-width: 1540px) {
   /* as far out as the page edge allows, up to clear of the monitor */
-  .fc3, .fc4, .fc5 { right: max(-104px, calc(584px - 50vw)); }
+  .fc3, .fc4, .fc5 { right: max(-132px, calc(584px - 50vw)); }
 }
 @media (min-width: 600px) { .hero .hero-stage { padding-top: 124px; } }
 /* the one-row tiles use the top edge, so the sync chip drops to the bottom-right corner of the stage */
@@ -1712,6 +1717,7 @@ h2 .hl { display: block; }
   .nav-pill { gap: 8px; }
   .nav-actions { margin-left: auto; }
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+  .hero-curve { display: none; }
   .hero-stage { max-width: 680px; width: 100%; margin: 0 auto; }
   .counters-head, .hw-inner, .faq-grid { grid-template-columns: 1fr; gap: 24px; }
   .chat { justify-self: start; }

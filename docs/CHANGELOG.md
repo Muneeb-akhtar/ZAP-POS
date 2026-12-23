@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-24: a soft curve behind the hero scene
+
+- Owner's choice from three rounds of previews (he turned down dots, lines, a panel, shop photos and a map): a wide curve in the page's second colour behind the monitor, with two thin lines following it. No glow. Not on phones and tablets (one column), where it cut behind the text and looked odd to him. With the Internet switch off it fades so the warm light shows.
+- Wide screens (1540px and up): the right-hand feature tiles moved out, so the "3 branches synced" label no longer overlaps "Multi-branch".
+- Files: `components/Hero.jsx` (`HeroCurve`), `styles.css` (`.hero-curve`).
+
 ## 2026-12-24: screen frames stand out in dark mode
 
 - Owner request: device frames melted into the dark background. His choice from four previews: the hero monitor is black with a thin silver edge on a silver stand; the video, the "Why shops pick" laptop and the login picture's monitor match it. The phones and the FAQ chat keep their dark frame (he tried light grey and preferred the original). Light mode is unchanged. Files: `styles.css` (dark block), `admin/admin.css`.
