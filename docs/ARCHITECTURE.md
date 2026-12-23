@@ -133,7 +133,7 @@ Order of blocks (search the `/* ---------- Name ---------- */` headers):
 
 **Themes:** light tokens in `:root`, dark tokens in `:root[data-theme="dark"]` (right after `:root`); per-section dark twins for hard-coded colors in the "Dark theme: section-by-section" block near the end, then the `.theme-toggle` styles. Theme tokens beyond the palette: `--surface` (cards), `--solid` (bezels/frames), `--on-paper` (text on paper/stickers/yellow), `--sticker-shadow`. `index.html` has an inline script that sets `data-theme` before first paint (localStorage `zap-theme`, else **light**: light is the default everywhere (website, admin, account, invoice) and dark shows only after the visitor picks it with the toggle; the device setting is ignored; owner decision 25 Nov 2026, replacing dark-by-default). `Sections.jsx` `ThemeToggle` (in the navbar) flips it, saves the choice, saves the visitor's choice, and uses the View Transitions API for a circular reveal from the button (instant fallback / reduced motion).
 
-Key tokens: `--brand-50…700`, `--yellow #ffd60a`, `--night #060c1a`, `--night-2`, `--paper`, `--ink`, `--text`, `--muted`, `--line`, `--tint`; fonts `--font` (Inter), `--font-head` (Bricolage Grotesque Variable), `--font-mono` (JetBrains Mono), `--font-hand` (Caveat).
+Key tokens: `--brand-50…700`, `--yellow #ffd60a`, `--night #060c1a`, `--night-2`, `--paper`, `--ink`, `--text`, `--muted` (both the same near-black / white: no grey text), `--hint` (blue example words in empty boxes), `--line`, `--tint`; fonts `--font` (Inter), `--font-head` (Bricolage Grotesque Variable), `--font-mono` (JetBrains Mono), `--font-hand` (Caveat).
 
 Gotchas:
 - `.paper` uses `filter: drop-shadow` so the zig-zag pseudo-elements get shadows; don't add `overflow: hidden` to it.

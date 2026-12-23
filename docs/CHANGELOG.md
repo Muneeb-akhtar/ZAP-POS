@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23: No grey text in the admin panel, owner app and invoice pages
+- Owner request. `--text`, `--lead` and `--muted` are now near-black (light) and white (dark) for every page, so `:root.site` and `class="site"` on `index.html` are gone. Fixed greys in `admin.css` (chips, ranks, table heads, "or" line) and on the invoice document (`invoice.css`) follow; faded text (`opacity`) in chips, cards and replaced/cancelled rows is full strength, those rows have a soft background instead.
+- New token `--hint` (blue) for example words inside empty boxes (`::placeholder`).
+- Checked with made-up data: 114 views (every admin and owner screen, laptop and phone, both modes). `styles.css`, `admin/admin.css`, `invoice/invoice.css`, `index.html`.
+
 ## 2026-12-23: No grey text on the public website
 - Owner request: "not a single grey text should be left", in day and night mode. `index.html` now has `class="site"`, and `:root.site` sets `--text`, `--lead` and `--muted` to near-black in light mode and white in dark mode, so every section and all extra pages follow. The admin, account and invoice pages keep their softer greys.
 - Fixed greys on black cards, paper slips, the counters panel, small app pictures and the footer were changed the same way. The review cards, the chat phone (deeper blue top bar, bigger times, white question buttons) and the time bar under "A day at your counter" are brighter.

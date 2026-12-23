@@ -6,9 +6,11 @@
    ============================================================ */
 :root {
   --ink: #0b1220;
-  --text: #475569;
-  --lead: #1e293b;   /* intro lines that must read clearly */
-  --muted: #64748b;
+  /* no grey text anywhere (owner request, 23 Dec 2026): all three are near-black here and white in dark mode */
+  --text: #0b1220;
+  --lead: #0b1220;
+  --muted: #0b1220;
+  --hint: #0a5cb0;      /* example words inside empty boxes: blue, so they don't look typed in */
   --line: #e4e9f0;
   --bg: #fbfcfe;
   --bg-soft: #f6f9fc;
@@ -49,10 +51,11 @@
    Paper things (receipts, sticky notes, stickers) stay paper. */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --ink: #eef3fb;
-  --text: #a5b3c8;
-  --lead: #eaf2fc;
-  --muted: #7385a0;
+  --ink: #fff;
+  --text: #fff;
+  --lead: #fff;
+  --muted: #fff;
+  --hint: #9fd0ff;
   --line: #1d2a44;
   --bg: #070b16;
   --bg-soft: #0d1527;
@@ -77,14 +80,10 @@
   --shadow-lg: 0 36px 80px -28px rgba(0, 0, 0, .9);
 }
 
-/* Public website only (index.html has class="site"): no grey text: near-black in light mode, white in dark mode
-   (owner request, 23 Dec 2026). The admin, account and invoice pages keep the softer greys. */
-:root.site { --text: #0b1220; --lead: #0b1220; --muted: #0b1220; }
-:root.site[data-theme="dark"] { --ink: #fff; --text: #fff; --lead: #fff; --muted: #fff; }
-
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; scroll-padding-top: 100px; overflow-x: clip; }
 body { font-family: var(--font); color: var(--text); background: var(--bg); line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+::placeholder { color: var(--hint); opacity: 1; }
 a { color: inherit; text-decoration: none; }
 ul, ol { list-style: none; }
 button { font: inherit; cursor: pointer; border: 0; background: none; color: inherit; }
