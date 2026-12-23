@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-23: guides rebuilt in the same style as the "13 best POS" page
+- Owner: the guide pages and the Guides list were not bringing clicks. Names now use the words people search.
+- Rebuilt as long guides: `/pos-software-price-pakistan` (price list), `/clothing-store-pos-guide`, `/pharmacy-pos-software-guide`, `/how-to-manage-multiple-shop-branches`. New: `/restaurant-pos-comparison-pakistan`, `/shoe-sizes-to-order`, `/kiryana-billing-software-pakistan`. `/pos-guides` is cards in six groups. The footer's Guides list has the new names; "ZAP POS facts" moved to Help.
+- `BuyGuide.jsx` draws `guide.sections[]` by `kind`, so a guide needs no new code. Competitor facts are the ones on the comparison pages; example sums are marked as examples.
+- Owner: the first draft was too close to a competitor's guides. Openings, headings, examples, names and addresses were rewritten to be our own, on the "13 best POS" page as well. Rule: a competitor's page may show what people search for; never reuse its wording, headings or examples.
+- Owner approved the names in the Guides list ("6 best restaurant POS in Pakistan", "POS software prices in Pakistan: 11 compared"...). A number in a name must equal the systems in that page's table.
+- Fixed: on phones the top bar covered the title of a long guide (also on the "13 best POS" page).
+- Files: `BuyGuide.jsx`, `styles.css` (`.bg*`), `landing-content.json`.
+
 ## 2026-12-23: "13 best POS software in Pakistan" page rebuilt as a long guide
 - Owner: guides should look like a real buying guide and use the words people search ("13 best POS in Pakistan comparison").
 - `/best-pos-software-pakistan` keeps its address. New layout `components/BuyGuide.jsx` (`page.guide`, `.bg*`): quick answer, comparison table (cards on phones), best POS for each business, each system in brief, 8 checks, where ZAP POS fits and does not, prices, questions, cities; contents and a WhatsApp card at the side on wide screens.
