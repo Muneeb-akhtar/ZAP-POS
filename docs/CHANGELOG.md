@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-23: Clearer text in the hero picture
+- Owner request: the grey words on the monitor, receipt, paper slips, "3 branches synced" chip and floating feature tiles are brighter in dark mode and darker in light mode (`--muted` and `--text` set on `.hero-stage` only; paper stays white with darker print). Layout, sizes and animation unchanged. `styles.css`.
+
+## 2026-12-23: Clearer text in "A day at your counter"
+- Owner request: every grey word in the section (times, numbers, closed headings, and the small text inside the ZAP POS window, phone and day bar) is brighter in dark mode and darker in light mode. Done by setting `--muted` and `--text` on `.day` only; sizes and layout unchanged. `styles.css`.
+
+## 2026-12-23: Section labels are clearer
+- Owner request: the small label above each heading (`.kicker`) is 13px, white in dark mode and deep blue in light mode, with a brighter icon (the hero's bolt is yellow in dark mode). `styles.css`.
+
 ## 2026-12-23: Small notes beside buttons are readable
 - Owner request: the version line under the Download button is bigger and uses `--lead` instead of grey; the three points under the Internet switch are 16px, bold, with bigger green ticks; the three points under the video match them; the words around the circle in "Why shops pick ZAP POS" are bigger and clear (design and ball unchanged); the plan receipts use dark, bolder ink and the footer (description, contacts, links, bottom line, icons) is near-white and bigger; same clearer colour for "Same login as the POS app" and the version line on `/download`. `styles.css`.
 
