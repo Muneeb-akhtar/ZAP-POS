@@ -1247,6 +1247,8 @@ td .adm-kind + .adm-bill { margin-left: 6px; }
 .sf-shine { position: absolute; top: 0; left: 0; width: 90px; height: 100%; background: rgba(255, 255, 255, .28); pointer-events: none; animation: sf-shine 1.6s 1.6s ease-in-out both; }
 .sf-neck { position: absolute; left: 175px; top: 238px; width: 40px; height: 62px; background: var(--solid); opacity: .9; animation: sf-up .8s .35s both; }
 .sf-base { position: absolute; left: 125px; top: 296px; width: 140px; height: 14px; border-radius: 7px; background: var(--solid); animation: sf-up .8s .4s both; }
+:root[data-theme="dark"] .sf-monitor { background: #0a0c11; border: 2px solid #aeb7c4; }
+:root[data-theme="dark"] :is(.sf-neck, .sf-base) { background: #aeb7c4; }
 .sf-receipt-float { position: absolute; left: 14px; top: 198px; animation: sf-float 4.5s 2s ease-in-out infinite; }
 .sf-receipt { width: 124px; box-sizing: border-box; padding: 10px 10px 8px; background: #fffdf8; color: var(--on-paper); border-radius: 3px; display: grid;
   box-shadow: 0 14px 26px -14px rgba(11, 18, 32, .5); font: 7.5px/1.55 var(--font-mono); animation: sf-rcp 1.1s .75s cubic-bezier(.2, .8, .2, 1) both; }

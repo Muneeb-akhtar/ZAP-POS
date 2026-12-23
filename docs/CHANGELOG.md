@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-24: screen frames stand out in dark mode
+
+- Owner request: device frames melted into the dark background. His choice from four previews: the hero monitor is black with a thin silver edge on a silver stand; the video, the "Why shops pick" laptop and the login picture's monitor match it. The phones and the FAQ chat keep their dark frame (he tried light grey and preferred the original). Light mode is unchanged. Files: `styles.css` (dark block), `admin/admin.css`.
+
 ## 2026-12-24: one loading screen for the account and admin pages
 
 - Owner request: the plain box ("Something went wrong", "…", "Loading…") is replaced by a branded screen he approved in a preview: the ZAP logo struck by a slow yellow bolt over a thin moving line. It also covers the form while a login or sign-up is on its way.

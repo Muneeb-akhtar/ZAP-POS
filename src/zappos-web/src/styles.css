@@ -370,8 +370,6 @@ h2 .hl { display: block; }
     background: linear-gradient(180deg, rgba(15, 23, 42, .28), rgba(15, 23, 42, 0) 38%), linear-gradient(180deg, rgba(236, 239, 244, 0) 55%, #eceff4 100%), linear-gradient(90deg, #a9b2bf, #d6dce4 25%, #eef1f5 45%, #cfd5de 68%, #b2bac6 88%, #a1abb8); }
   .hero-monitor .monitor-base { position: relative; z-index: 1; width: 46%; height: 20px; margin-top: -9px; border-radius: 0; -webkit-mask: var(--stand-foot) 0 0 / 100% 100% no-repeat; mask: var(--stand-foot) 0 0 / 100% 100% no-repeat;
     background: linear-gradient(180deg, #eceff4 0, #dde2e9 40%, #bcc4cf 72%, #8c96a5 100%); }
-  :root[data-theme="dark"] .hero-monitor .monitor-neck { background: linear-gradient(180deg, rgba(0, 0, 0, .4), rgba(0, 0, 0, 0) 40%), linear-gradient(180deg, rgba(142, 155, 180, 0) 55%, #8e9bb4 100%), linear-gradient(90deg, #3d4961, #6f7e9b 26%, #93a1ba 45%, #62718e 68%, #4a566e 88%, #38445a); }
-  :root[data-theme="dark"] .hero-monitor .monitor-base { background: linear-gradient(180deg, #8e9bb4 0, #7783a0 40%, #55627c 72%, #2f3a4e 100%); box-shadow: none; }
   :root[data-theme="dark"] .hero-monitor::after { background: radial-gradient(ellipse at 50% 50%, rgba(0, 0, 0, .7), rgba(0, 0, 0, 0) 70%); }
 }
 
@@ -2115,9 +2113,11 @@ h2 .hl { display: block; }
 
 /* Hero: the offline glow turns amber */
 :root[data-theme="dark"] .hero::before { background: radial-gradient(900px 600px at 82% 30%, rgba(234,88,12,.22) 0%, transparent 62%), radial-gradient(500px 360px at 10% 90%, rgba(251,146,60,.10) 0%, transparent 70%); }
-:root[data-theme="dark"] .monitor-screen { box-shadow: 0 0 0 1px rgba(255,255,255,.07), var(--shadow-lg); }
-:root[data-theme="dark"] .monitor-neck { background: linear-gradient(90deg, #1a2336, #2a364e, #1a2336); }
-:root[data-theme="dark"] .monitor-base { background: linear-gradient(180deg, #2a364e, #121a2b); box-shadow: 0 16px 30px -10px rgba(0,0,0,.8); }
+/* Dark mode, so nothing melts into the night (owner's choice, 24 Dec 2026): big screens are black with a thin silver
+   edge, the monitor on a silver stand. Phones and the chat keep their own dark frame (he preferred it). */
+:root[data-theme="dark"] :is(.monitor-screen, .video-frame, .wl-screen) { background: #0a0c11; box-shadow: 0 0 0 2px #aeb7c4, var(--shadow-lg); }
+:root[data-theme="dark"] .wl-screen { box-shadow: 0 0 0 1px #aeb7c4; }
+:root[data-theme="dark"] :is(.monitor-neck, .monitor-base) { filter: brightness(.88); }
 :root[data-theme="dark"] .app { background: #0b1324; }
 :root[data-theme="dark"] .app-rail { background: #09101e; }
 :root[data-theme="dark"] .bill-thumb { background: linear-gradient(135deg, #17325c, #1f4c8c); }
