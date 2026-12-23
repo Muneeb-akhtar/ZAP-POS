@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23: Small notes beside buttons are readable
+- Owner request: the version line under the Download button is bigger and uses `--lead` instead of grey; the three points under the Internet switch are 16px, bold, with bigger green ticks; the three points under the video match them; the words around the circle in "Why shops pick ZAP POS" are bigger and clear (design and ball unchanged); the plan receipts use dark, bolder ink and the footer (description, contacts, links, bottom line, icons) is near-white and bigger; same clearer colour for "Same login as the POS app" and the version line on `/download`. `styles.css`.
+
 ## 2026-12-23: Closing section text is easier to read
 - Owner request: the line under "Ready when the internet isn't." is bigger (19 to 23px), bolder and near-white instead of grey, on every page that ends with it. Words unchanged. `styles.css` (`.final p`).
 - So did every other section intro on the home page (shop types, jobs, video, counters, plans, questions); the hero's description keeps its size and only gets the clearer colour.
