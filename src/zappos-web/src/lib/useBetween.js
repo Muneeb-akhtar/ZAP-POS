@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 
 // True while the visitor is between the first screen's own buttons and the closing section, which has the same ones.
-// The phone bar and the corner WhatsApp button use it, so they never repeat or cover those.
+// The phone bar uses it, so it never repeats those.
 export default function useBetween() {
   const [show, setShow] = useState(false)
   useEffect(() => {

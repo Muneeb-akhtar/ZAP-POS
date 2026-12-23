@@ -103,11 +103,11 @@ h2 .hl { display: block; }
 .btn-primary:disabled { background: #cbd5e1; box-shadow: none; }
 .btn-outline { background: var(--surface); color: var(--ink); border: 1.5px solid var(--line); }
 .btn-outline:hover { border-color: var(--ink); }
-/* WhatsApp green, dark enough for white words */
-.btn-wa { background: #0f7d41; color: #fff; box-shadow: 0 12px 26px -12px rgba(15, 125, 65, .8), inset 0 1px 0 rgba(255, 255, 255, .22); }
+/* WhatsApp's own green (owner request, 23 Dec 2026) */
+.btn-wa { background: #25d366; color: #fff; font-weight: 700; box-shadow: 0 12px 26px -12px rgba(37, 211, 102, .8), inset 0 1px 0 rgba(255, 255, 255, .22); }
 .phone-bar { display: none; }
 /* The WhatsApp demo button is green on every screen: hero, extra pages, plans and closing section (owner request, 23 Dec 2026) */
-:root:root:root :is(.cta-demo, .rp-cta) { background: #0f7d41; color: #fff; border-color: transparent; box-shadow: 0 12px 26px -12px rgba(15, 125, 65, .8), inset 0 1px 0 rgba(255, 255, 255, .22); }
+:root:root:root :is(.cta-demo, .rp-cta) { background: #25d366; color: #fff; font-weight: 700; border-color: transparent; box-shadow: 0 12px 26px -12px rgba(37, 211, 102, .8), inset 0 1px 0 rgba(255, 255, 255, .22); }
 .btn.cta-demo { padding: 15px 24px; }
 .btn-quiet { color: var(--ink); padding-left: 8px; padding-right: 8px; }
 .btn-quiet:hover { color: var(--brand-600); }
@@ -1461,7 +1461,7 @@ h2 .hl { display: block; }
 .inner-page .final h2 { font-size: clamp(36px, 5.4vw, 68px); }
 
 /* ---------- WhatsApp floating button ---------- */
-.wa-float { position: fixed; right: 18px; bottom: 22px; z-index: 40; display: inline-flex; align-items: center; justify-content: center; height: 58px; min-width: 58px; padding: 0 14px; border-radius: 999px; background: #0f7d41; color: #fff; box-shadow: 0 14px 30px -10px rgba(37, 211, 102, .7), 0 4px 10px rgba(0, 0, 0, .18); }
+.wa-float { position: fixed; right: 18px; bottom: 22px; z-index: 40; display: inline-flex; align-items: center; justify-content: center; height: 58px; min-width: 58px; padding: 0 14px; border-radius: 999px; background: #25d366; color: #fff; box-shadow: 0 14px 30px -10px rgba(37, 211, 102, .7), 0 4px 10px rgba(0, 0, 0, .18); }
 /* Blink: a green ring spreads out and fades every 2 s, and the button brightens with it (off for reduced motion) */
 .wa-float { animation: waBlink 2s ease-out infinite; }
 @keyframes waBlink {
@@ -1471,8 +1471,6 @@ h2 .hl { display: block; }
 }
 @media (prefers-reduced-motion: reduce) { .wa-float { animation: none; } }
 .wa-float-label { max-width: 0; margin-left: 0; overflow: hidden; opacity: 0; white-space: nowrap; font-weight: 700; font-size: 15px; transition: max-width .3s, margin .3s, opacity .2s; }
-/* laptops: past the first screen the words show too, so it reads as a button; round again at the closing section */
-@media (min-width: 1101px) { .wa-float { transition: padding .45s ease; } .wa-float.wide { padding: 0 22px 0 16px; } .wide .wa-float-label { max-width: 260px; margin-left: 10px; opacity: 1; font-size: 16px; } }
 .wa-float:focus-visible { outline: 3px solid var(--brand-500); outline-offset: 3px; }
 
 /* ---------- Reduced motion ---------- */
@@ -1760,7 +1758,7 @@ h2 .hl { display: block; }
 
   /* WhatsApp floating button: shows its label */
   .wa-float:hover .wa-float-label { max-width: 220px; margin-left: 10px; opacity: 1; }
-  :root:root:root :is(.cta-demo, .rp-cta):hover { background: #0b6735; color: #fff; }
+  :root:root:root :is(.cta-demo, .rp-cta):hover { background: #1fbd5a; color: #fff; }
 
   /* Four jobs: cards lift */
   .job { transition: transform .2s ease, border-color .2s ease; }

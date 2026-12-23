@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23: WhatsApp's own green, and the corner button stays a circle
+- Owner request: the green buttons use WhatsApp's colour (`#25d366`, bold white words) instead of the darker green. The corner WhatsApp button no longer opens up by itself on laptops: it is a circle on every page and shows its words on mouse hover only, as before. `styles.css`, `WhatsAppFloat.jsx`, `lib/useBetween.js`.
+
 ## 2026-12-23: Laptop layout made for clicks
 - Owner request. The WhatsApp demo button is solid green on every screen size (`.cta-demo`; also the plan buttons, `.rp-cta`): green = WhatsApp, blue = download. On the home page Download stays first on laptops.
 - Extra pages: smaller headline and top space, so the demo button is on the first screen of a normal laptop (1366 x 650); it was below it on 61 of 118 pages, now on 1 (/supermarket-pos).
