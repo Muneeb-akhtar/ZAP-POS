@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-23: feature pages explain in a clear order, and every page shows the plans
+- Owner: our pages did not explain properly and had no plans. Feature pages now go: problem, how it works, one worked example, more details (closed until pressed), Urdu, plans, questions. Before, long text came first.
+- The sticky notes ("what goes wrong") are gone from all 48 pages that had them (owner request): the problems are a plain list with red crosses and the answer in a green box beside it (`.pb*`).
+- New `components/Explain.jsx`: `Story` (`page.story`, on 34 feature pages) and `More`. The plans are the full receipts from the Plans page (`Pricing.jsx`, owner request). `page.inPlan` (`all` or `brand`) says which plan a feature needs; it is left out where the plan table does not say.
+- The plans show on every page that explains or sells something, except comparison pages (they have both prices) and `pages.noPlans`. Business guides use it in place of a price paragraph.
+- The "Run a shop?" box shows on text pages only. Example names and sums are made up; the behaviour is what each feature page already states.
+- Files: `Explain.jsx`, `InfoPage.jsx`, `BuyGuide.jsx`, `Pricing.jsx`, `styles.css` (`.ex*`, `.pb*`), `landing-content.json`.
+
 ## 2026-12-23: city pages redesigned
 - Owner: the Lahore page was a wall of text next to a competitor's. All 18 city pages use the new `components/CityPage.jsx` (`page.city`, shared words in `pages.city`, `.ct*`): shop photo with an example bill, four facts, the city's own markets as photo cards, FBR or the province's tax office, the plans, setup in three steps, questions, other cities. Heading and Google title are "Best POS software in <city>".
 - The old wording said ZAP POS "is used" in named markets; the new page only says who it is for. Market names are places, not customers.

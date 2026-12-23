@@ -52,7 +52,7 @@ function ReceiptPlan({ p, annual, links, labels }) {
   )
 }
 
-export default function Pricing({ data, links }) {
+export default function Pricing({ data, links, note }) {
   const [annual, setAnnual] = useState(true) // yearly shown first (owner request, 25 Nov 2026)
   const [open, setOpen] = useState(false)
   const cell = (v) =>
@@ -65,7 +65,7 @@ export default function Pricing({ data, links }) {
         <div className="pricing-head">
           <Kicker icon="tag">{data.kicker}</Kicker>
           <h2>{data.title} <span className="hl">{data.titleHighlight}</span></h2>
-          <p>{data.description}</p>
+          <p>{note && <b>{note} </b>}{data.description}</p>
           <div className="toggle-row">
             <div className="toggle" role="tablist">
               <button role="tab" aria-selected={!annual} className={!annual ? 'on' : ''} onClick={() => setAnnual(false)}>Monthly</button>

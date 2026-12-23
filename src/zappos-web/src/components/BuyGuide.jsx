@@ -97,9 +97,9 @@ const KINDS = {
   ),
 }
 
-export function GuideTop({ page, links, dateLabel, withLinks }) {
+export function GuideTop({ page, plansToc, links, dateLabel, withLinks }) {
   const g = page.guide
-  const toc = [...g.sections, ...(page.showPricing ? [{ id: 'pricing', toc: g.priceToc }] : []), ...(page.faq?.length ? [g.faq] : [])]
+  const toc = [...g.sections, ...(page.showPricing ? [{ id: 'pricing', toc: g.priceToc }] : plansToc ? [{ id: 'pricing', toc: plansToc }] : []), ...(page.faq?.length ? [g.faq] : [])]
   return (
     <div className="container bg">
       <div className="bg-main">

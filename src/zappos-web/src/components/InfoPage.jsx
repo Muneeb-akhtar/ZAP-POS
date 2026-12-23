@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import Icon from './Icons.jsx'
-import { Kicker, Scribble, Squiggle, Barcode } from './Bits.jsx'
+import { Kicker, Squiggle, Barcode } from './Bits.jsx'
 import Pricing from './Pricing.jsx'
 import DownloadLink from './DownloadLink.jsx'
 import TaxCalculator from './TaxCalculator.jsx'
@@ -8,6 +8,7 @@ import Compare from './Compare.jsx'
 import PageFeatures from './PageFeatures.jsx'
 import { GuideTop, GuideEnd } from './BuyGuide.jsx'
 import CityPage from './CityPage.jsx'
+import { Story, More } from './Explain.jsx'
 import FeatureList from './FeatureList.jsx'
 import DemoVideo from './DemoVideo.jsx'
 import { FinalCta } from './Sections.jsx'
@@ -15,11 +16,9 @@ import { telHref } from '../lib/phone.js'
 import { sizeLabel } from '../lib/release.js'
 
 // One template for every inner page (/fbr-invoicing, /plans, /download …), drawn in ZAP's own look: the page's
-// facts print on a receipt, problems are sticky notes, steps are paper tickets, needs are stickers, the FAQ is a
+// facts print on a receipt, problems are a plain list beside the answer, steps are paper tickets, needs are stickers, the FAQ is a
 // WhatsApp chat and the page ends with the night section. All text comes from the `pages` content key; each block
 // shows only when filled. Everything is plain HTML (no clicks needed), so search engines read every answer.
-
-const TINTS = ['yellow', 'blue', 'mint']
 
 function PageHero({ page, links, tel, callLabel }) {
   const receipt = page.stats?.length > 0
@@ -100,13 +99,26 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
   const tel = telHref(brand.phone)
   const callLabel = `${pages.callLabel} ${brand.phone}`
   if (page.city) return <CityPage {...{ page, pages, pricing, finalCta, brand, links, tel, callLabel, related, withLinks }} />
+  const urdu = page.urdu && !page.guide && (
+    <section className="ip-block ip-urdu-wrap">
+      <div className="container">
+        <div className="ip-urdu">
+          <span className="ip-urdu-label">{page.urdu.title}</span>
+          {page.urdu.roman && <p lang="ur-Latn">{page.urdu.roman}</p>}
+          <p lang="ur" dir="rtl" className="ip-urdu-ur">{page.urdu.ur}</p>
+        </div>
+      </div>
+    </section>
+  )
+  // The plans, on every page that explains or sells something and has no prices of its own
+  const plans = !page.showPricing && !page.compare && !pages.noPlans.includes(page.slug)
   // Guides (pages with an article) are read by people who searched a question; this box shows a shop owner the
   // page for their kind of shop and how to reach a person.
-  const cta = page.article?.length ? pages.shopCta : null
+  const cta = page.article?.length && !page.features?.length ? pages.shopCta : null
   const ctaShops = cta?.shops?.map((slug) => pages.items.find((p) => p.slug === slug)).filter(Boolean) ?? []
   return (
     <>
-      {page.guide ? <GuideTop page={page} links={links} dateLabel={dateLabel} withLinks={withLinks} /> : <PageHero page={page} links={links} tel={tel} callLabel={callLabel} />}
+      {page.guide ? <GuideTop page={page} plansToc={plans && pages.planNotes.toc} links={links} dateLabel={dateLabel} withLinks={withLinks} /> : <PageHero page={page} links={links} tel={tel} callLabel={callLabel} />}
       {page.shortAnswer && (
         <section className="ip-block ip-short-wrap">
           <div className="container">
@@ -159,22 +171,13 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
           </div>
         </section>
       )}
-      {page.urdu && !page.guide && (
-        <section className="ip-block ip-urdu-wrap">
-          <div className="container">
-            <div className="ip-urdu">
-              <span className="ip-urdu-label">{page.urdu.title}</span>
-              {page.urdu.roman && <p lang="ur-Latn">{page.urdu.roman}</p>}
-              <p lang="ur" dir="rtl" className="ip-urdu-ur">{page.urdu.ur}</p>
-            </div>
-          </div>
-        </section>
-      )}
+      {!page.features?.length && urdu}
       {page.showDownload && <DownloadCard page={page} links={links} release={release} />}
       {page.showPricing && <Pricing data={pricing} links={links} />}
+      {page.guide && plans && <Pricing data={pricing} links={links} />}
       {page.guide && <GuideEnd page={page} pages={pages} withLinks={withLinks} />}
 
-      {page.article?.length > 0 && (
+      {page.article?.length > 0 && !page.features?.length && (
         <section className="ip-block">
           <article className="container ip-article">
             {page.published && <p className="ip-byline">By {pages.author?.name ? `${pages.author.name}, ${pages.author.role}` : 'the ZAP POS team'} · Published <time dateTime={page.published}>{dateLabel(page.published)}</time>{page.updated && <> · Updated <time dateTime={page.updated}>{dateLabel(page.updated)}</time></>}</p>}
@@ -190,17 +193,12 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
 
       {page.problems?.length > 0 && (
         <section className="ip-block">
-          <div className="container">
-            <Head title={page.problemsTitle} />
-            <div className="ip-notes">
-              {page.problems.map((t, i) => (
-                <figure key={t} className={`note ${TINTS[i % TINTS.length]} n${i % 3}`}>
-                  <span className="tape" aria-hidden="true" />
-                  <blockquote>{t}</blockquote>
-                </figure>
-              ))}
+          <div className="container pb">
+            <div>
+              <h2>{page.problemsTitle}</h2>
+              {page.solvedLine && <p className="pb-fix"><Icon name="check" size={20} />{page.solvedLine}</p>}
             </div>
-            {page.solvedLine && <div className="ip-solved"><Scribble dir="up">{page.solvedLine}</Scribble></div>}
+            <ul>{page.problems.map((t) => <li key={t}><i className="cx-mark no"><Icon name="close" size={14} /></i>{t}</li>)}</ul>
           </div>
         </section>
       )}
@@ -213,6 +211,8 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
           </div>
         </section>
       )}
+
+      {page.story && <Story story={page.story} label={pages.storyLabel} />}
 
       {/* the same one-minute demo as the home page: the real app running, downloaded only when played */}
       {page.showVideo && video && <DemoVideo data={page.video ? { ...video, ...page.video } : video} links={links} />}
@@ -247,6 +247,10 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
           </div>
         </section>
       )}
+
+      {page.features?.length > 0 && page.article?.length > 0 && <More title={pages.moreTitle} article={page.article} withLinks={withLinks} />}
+      {page.features?.length > 0 && urdu}
+      {plans && !page.guide && <Pricing data={pricing} links={links} note={pages.planNotes[page.inPlan]} />}
 
       {cta && (
         <section className="ip-block">

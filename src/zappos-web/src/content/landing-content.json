@@ -2285,7 +2285,31 @@
           }
         ],
         "updated": "2026-12-17",
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "A customer pays Rs 3,540",
+          "lead": "The internet has been slow all day.",
+          "steps": [
+            {
+              "t": "The bill goes to FBR",
+              "x": "ZAP POS waits a few seconds for FBR's number."
+            },
+            {
+              "t": "It comes back",
+              "x": "The number and a QR code print on the receipt."
+            },
+            {
+              "t": "The next bill gets no internet",
+              "x": "It prints with a note that it will be sent."
+            },
+            {
+              "t": "The internet is back",
+              "x": "That bill goes to FBR by itself."
+            }
+          ],
+          "end": "The queue never waits for FBR, and your bills still reach it."
+        },
+        "inPlan": "all"
       },
       {
         "slug": "fbr-pos-integration-guide",
@@ -13521,16 +13545,6 @@
                 "You want table booking for guests online",
                 "You want your own ordering website from the same company"
               ]
-            },
-            {
-              "kind": "text",
-              "id": "price",
-              "toc": "What it costs",
-              "title": "What a restaurant POS costs",
-              "p": [
-                "ZAP POS Dukaan is Rs 2,299 a month billed yearly, or Rs 2,499 if you pay monthly, for one shop and one counter. Brand is Rs 5,199 a month for each branch billed yearly, or Rs 5,499 if you pay monthly, with as many counters as you need.",
-                "FBR is included, there is no setup fee, and you can try it free for 7 days without a card. See [all plans](/plans)."
-              ]
             }
           ],
           "faq": {
@@ -13703,16 +13717,6 @@
               "no": [
                 "You want counters on an iPad or Android tablet",
                 "You need an online store from the same company"
-              ]
-            },
-            {
-              "kind": "text",
-              "id": "price",
-              "toc": "What it costs",
-              "title": "What it costs",
-              "p": [
-                "ZAP POS Dukaan is Rs 2,299 a month billed yearly, or Rs 2,499 if you pay monthly, for one shop and one counter. Brand is Rs 5,199 a month for each branch billed yearly, or Rs 5,499 if you pay monthly, with as many counters as you need.",
-                "FBR is included, there is no setup fee, and you can try it free for 7 days without a card. See [all plans](/plans)."
               ]
             }
           ],
@@ -13943,16 +13947,6 @@
                 "You want something free",
                 "You only need a udhaar notebook app"
               ]
-            },
-            {
-              "kind": "text",
-              "id": "price",
-              "toc": "What it costs",
-              "title": "What it costs",
-              "p": [
-                "ZAP POS Dukaan is Rs 2,299 a month billed yearly, or Rs 2,499 if you pay monthly, for one shop and one counter.",
-                "FBR is included, there is no setup fee, and you can try it free for 7 days without a card. See [all plans](/plans)."
-              ]
             }
           ],
           "faq": {
@@ -14158,16 +14152,6 @@
                 "You want counters on an iPad or Android tablet",
                 "You need an online store from the same company"
               ]
-            },
-            {
-              "kind": "text",
-              "id": "price",
-              "toc": "What it costs",
-              "title": "What it costs",
-              "p": [
-                "ZAP POS Dukaan is Rs 2,299 a month billed yearly, or Rs 2,499 if you pay monthly, for one shop and one counter. Brand is Rs 5,199 a month for each branch billed yearly, or Rs 5,499 if you pay monthly, with as many counters as you need.",
-                "FBR is included, there is no setup fee, and you can try it free for 7 days without a card. See [all plans](/plans)."
-              ]
             }
           ],
           "faq": {
@@ -14347,16 +14331,6 @@
               "no": [
                 "You need software for a hospital, a lab or doctors",
                 "You want counters on an iPad or Android tablet"
-              ]
-            },
-            {
-              "kind": "text",
-              "id": "price",
-              "toc": "What it costs",
-              "title": "What it costs",
-              "p": [
-                "ZAP POS Dukaan is Rs 2,299 a month billed yearly, or Rs 2,499 if you pay monthly, for one shop and one counter. Brand is Rs 5,199 a month for each branch billed yearly, or Rs 5,499 if you pay monthly, with as many counters as you need.",
-                "FBR is included, there is no setup fee, and you can try it free for 7 days without a card. See [all plans](/plans)."
               ]
             }
           ],
@@ -15061,7 +15035,31 @@
           "height": 442
         },
         "updated": "2026-12-15",
-        "featuresLook": "path"
+        "featuresLook": "path",
+        "story": {
+          "title": "7 PM, and the internet goes",
+          "lead": "The shop is full. The PC and router are on a UPS, but the line is dead.",
+          "steps": [
+            {
+              "t": "The cashier keeps scanning",
+              "x": "He may not even notice."
+            },
+            {
+              "t": "Receipts print",
+              "x": "Each with its own number, and stock goes down."
+            },
+            {
+              "t": "Then the main PC goes off too",
+              "x": "The other counters keep billing by themselves."
+            },
+            {
+              "t": "Everything comes back",
+              "x": "Each bill is saved once, exactly as it was sold."
+            }
+          ],
+          "end": "You find out about the internet from your phone, not from an angry queue."
+        },
+        "inPlan": "all"
       },
       {
         "slug": "pos-cloud-sync",
@@ -15209,7 +15207,30 @@
           "pos-mobile-app",
           "cloud-pos-vs-offline-pos"
         ],
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "You are at a wedding in another city",
+          "lead": "The shop is open and you want to know how it is going.",
+          "steps": [
+            {
+              "t": "A bill is made",
+              "x": "It is saved on the shop's main PC first."
+            },
+            {
+              "t": "About 30 seconds later",
+              "x": "The main PC sends it to the cloud."
+            },
+            {
+              "t": "You open the app",
+              "x": "Today's sales are there."
+            },
+            {
+              "t": "The shop loses internet",
+              "x": "Billing goes on. The app catches up later."
+            }
+          ],
+          "end": "The shop does not need the cloud to sell. You need it only to watch."
+        }
       },
       {
         "slug": "multi-counter-pos",
@@ -15319,7 +15340,31 @@
           "width": 840,
           "height": 442
         },
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "One bag left, two counters",
+          "lead": "Two customers want the same last bag.",
+          "steps": [
+            {
+              "t": "Counter 1 scans it",
+              "x": "The bag is on his bill."
+            },
+            {
+              "t": "He takes the money",
+              "x": "Stock goes to zero on every counter."
+            },
+            {
+              "t": "Counter 2 scans one too",
+              "x": "The screen says it is out of stock."
+            },
+            {
+              "t": "Both close their shifts",
+              "x": "Each cashier counts his own drawer."
+            }
+          ],
+          "end": "Nobody sells what is not there."
+        },
+        "inPlan": "brand"
       },
       {
         "slug": "multi-branch-pos",
@@ -15458,7 +15503,31 @@
           "owner-web-portal",
           "pos-features"
         ],
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "You raise the price of milk",
+          "lead": "You have three branches and you are at home.",
+          "steps": [
+            {
+              "t": "Change it once",
+              "x": "On the owner page, from Rs 290 to Rs 300."
+            },
+            {
+              "t": "About a minute later",
+              "x": "All three branches bill Rs 300."
+            },
+            {
+              "t": "One branch has no internet?",
+              "x": "It keeps billing and gets the new price when it is back."
+            },
+            {
+              "t": "In the evening",
+              "x": "You see all three branches' sales on one screen."
+            }
+          ],
+          "end": "One change, three shops, no phone calls."
+        },
+        "inPlan": "brand"
       },
       {
         "slug": "branch-stock-transfer",
@@ -15569,7 +15638,31 @@
           "how-it-works",
           "pos-for-retail-chains-pakistan"
         ],
-        "featuresLook": "path"
+        "featuresLook": "path",
+        "story": {
+          "title": "Gulberg needs 10 jackets",
+          "lead": "DHA has 25 of them.",
+          "steps": [
+            {
+              "t": "DHA sends 10",
+              "x": "A slip prints with its own number. DHA now has 15."
+            },
+            {
+              "t": "They are on the way",
+              "x": "You can see it on your phone."
+            },
+            {
+              "t": "Gulberg counts 9",
+              "x": "It receives 9, and 1 is written as short."
+            },
+            {
+              "t": "You ask about the one",
+              "x": "You have the slip number, the day and both counts."
+            }
+          ],
+          "end": "A missing jacket is found the same day, not at the yearly count."
+        },
+        "inPlan": "brand"
       },
       {
         "slug": "kitchen-order-ticket-kot",
@@ -15747,7 +15840,31 @@
           "pos-features"
         ],
         "updated": "2026-12-23",
-        "featuresLook": "path"
+        "featuresLook": "path",
+        "story": {
+          "title": "Table 4 orders dinner",
+          "lead": "One chicken karahi, four naan and two fresh limes. Here is who gets what.",
+          "steps": [
+            {
+              "t": "The waiter sends the order",
+              "x": "He types it once, on the counter or the table map."
+            },
+            {
+              "t": "Three tickets print",
+              "x": "The kitchen gets the karahi. The tandoor gets 4 naan. The juice counter gets 2 limes."
+            },
+            {
+              "t": "They ask for 2 more naan",
+              "x": "Only the tandoor gets a ticket. It says ADD-ON and has the same order number."
+            },
+            {
+              "t": "The tandoor printer runs out of paper",
+              "x": "The counter shows a warning. Someone changes the roll and presses Reprint kitchen."
+            }
+          ],
+          "end": "Nobody shouts across the kitchen, nothing is cooked twice, and no order is lost."
+        },
+        "inPlan": "all"
       },
       {
         "slug": "restaurant-table-management",
@@ -15895,7 +16012,30 @@
           "bakery-pos",
           "pos-hardware"
         ],
-        "featuresLook": "path"
+        "featuresLook": "path",
+        "story": {
+          "title": "Saturday night, 9 PM",
+          "lead": "Twelve tables, two counters, and a family waiting at the door.",
+          "steps": [
+            {
+              "t": "The host looks at the screen",
+              "x": "T3 is green, so it is free. The family sits down in seconds."
+            },
+            {
+              "t": "The waiter taps T3",
+              "x": "A bill opens for that table. T3 turns amber on every counter."
+            },
+            {
+              "t": "They order dessert later",
+              "x": "He taps T3 again. The dessert goes on the same bill."
+            },
+            {
+              "t": "They pay at counter 2",
+              "x": "The bill is already there. T3 turns green again."
+            }
+          ],
+          "end": "One table, one bill, whoever takes the order."
+        }
       },
       {
         "slug": "purchase-management-software",
@@ -16045,7 +16185,31 @@
           "pos-buying-list-software"
         ],
         "updated": "2026-12-15",
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "The cooking oil supplier comes",
+          "lead": "He leaves 10 cartons and a bill for Rs 58,000. You pay Rs 30,000 today.",
+          "steps": [
+            {
+              "t": "Enter his bill",
+              "x": "Pick the supplier, scan the oil, type 10 and the cost."
+            },
+            {
+              "t": "Stock goes up",
+              "x": "The 10 cartons can be sold at once, at the new cost."
+            },
+            {
+              "t": "Write the payment",
+              "x": "Rs 30,000 goes into his book."
+            },
+            {
+              "t": "Check any time",
+              "x": "His page says you owe Rs 28,000."
+            }
+          ],
+          "end": "Next month, when he says a different number, you open his book."
+        },
+        "inPlan": "all"
       },
       {
         "slug": "expense-tracking-software",
@@ -16195,7 +16359,30 @@
           "pos-accounting-trial-balance"
         ],
         "updated": "2026-12-15",
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "A cashier pays Rs 800 for cleaning",
+          "lead": "The cash comes out of the counter drawer.",
+          "steps": [
+            {
+              "t": "He writes it down",
+              "x": "Cleaning, Rs 800, cash from the drawer, with a photo of the slip."
+            },
+            {
+              "t": "The drawer knows",
+              "x": "The cash expected at night goes down by Rs 800."
+            },
+            {
+              "t": "At closing",
+              "x": "The count matches, and nobody is blamed for a missing Rs 800."
+            },
+            {
+              "t": "End of the month",
+              "x": "The Rs 800 is in the report, taken off your profit."
+            }
+          ],
+          "end": "Small expenses stop hiding, so the profit you see is the real one."
+        }
       },
       {
         "slug": "pos-sales-reports",
@@ -16354,7 +16541,31 @@
           "pos-features"
         ],
         "updated": "2026-12-23",
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "What did we earn in November?",
+          "lead": "Sales were Rs 900,000. That is not what you earned.",
+          "steps": [
+            {
+              "t": "Take off what the goods cost",
+              "x": "Rs 738,000. That leaves Rs 162,000."
+            },
+            {
+              "t": "Take off rent, bills and salaries",
+              "x": "Rs 105,000. That leaves Rs 57,000."
+            },
+            {
+              "t": "See it per Rs 100",
+              "x": "You kept about Rs 6 from every Rs 100 you sold."
+            },
+            {
+              "t": "Look at the best sellers",
+              "x": "See which few items bring in most of your sales."
+            }
+          ],
+          "end": "You decide with numbers, not with a feeling."
+        },
+        "inPlan": "all"
       },
       {
         "slug": "cashier-roles-manager-approval",
@@ -16504,7 +16715,31 @@
           "pos-discount-control",
           "pos-activity-log-staff-tracking"
         ],
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "A customer wants Rs 1,500 back",
+          "lead": "The cashier is alone at the counter. The manager is at the back.",
+          "steps": [
+            {
+              "t": "The cashier starts the refund",
+              "x": "ZAP POS asks for a manager's PIN and a reason."
+            },
+            {
+              "t": "The manager types his PIN",
+              "x": "It works for this one refund only, and only for 2 minutes."
+            },
+            {
+              "t": "The money goes back",
+              "x": "The refund is saved with both names."
+            },
+            {
+              "t": "Next morning",
+              "x": "You see it in the daily control report."
+            }
+          ],
+          "end": "Your cashier can do his job, but cannot take money out alone."
+        },
+        "inPlan": "brand"
       },
       {
         "slug": "pos-mobile-app",
@@ -16679,7 +16914,31 @@
           "owner-web-portal"
         ],
         "updated": "2026-12-15",
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "10 PM, at home with tea",
+          "lead": "You did not go to the shop today.",
+          "steps": [
+            {
+              "t": "Open the app",
+              "x": "Sales are Rs 84,000, more than the same day last week."
+            },
+            {
+              "t": "Tap a branch",
+              "x": "See its best sellers and what is low."
+            },
+            {
+              "t": "A price is wrong",
+              "x": "Change it from the Stock tab."
+            },
+            {
+              "t": "The last shift closes",
+              "x": "The cash that was counted is there too."
+            }
+          ],
+          "end": "You know how the day went without calling anyone."
+        },
+        "inPlan": "brand"
       },
       {
         "slug": "pos-hardware",
@@ -16814,7 +17073,31 @@
           "pos-features"
         ],
         "updated": "2026-12-12",
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "What a small shop buys",
+          "lead": "One counter, and nothing special.",
+          "steps": [
+            {
+              "t": "A Windows PC",
+              "x": "Windows 10 or 11. You may already have one."
+            },
+            {
+              "t": "A thermal printer",
+              "x": "80 mm or 58 mm, from any local market."
+            },
+            {
+              "t": "A USB scanner",
+              "x": "Plug it in and it types the barcode."
+            },
+            {
+              "t": "A cash drawer",
+              "x": "It plugs into the printer and opens when you take cash."
+            }
+          ],
+          "end": "Send us the model of what you have before you buy anything new."
+        },
+        "inPlan": "all"
       },
       {
         "slug": "about",
@@ -17506,7 +17789,30 @@
           "how-to-count-stock-in-a-shop",
           "clothing-shoe-exchange-pos"
         ],
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "One of three shirts comes back",
+          "lead": "The bill was Rs 6,000 with a 10% discount, so he paid Rs 5,400.",
+          "steps": [
+            {
+              "t": "Find the bill",
+              "x": "Search the bill and pick the one shirt."
+            },
+            {
+              "t": "The amount is worked out",
+              "x": "Each shirt was Rs 2,000, so he gets Rs 1,800, not Rs 2,000."
+            },
+            {
+              "t": "The manager approves",
+              "x": "He types his PIN and the reason."
+            },
+            {
+              "t": "A credit note prints",
+              "x": "The shirt goes back on the shelf and into stock."
+            }
+          ],
+          "end": "He gets back what he paid, and the drawer still matches at night."
+        }
       },
       {
         "slug": "pos-discount-control",
@@ -17668,7 +17974,30 @@
           }
         ],
         "updated": "2026-12-23",
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "\"Bhai, thora kam karein\"",
+          "lead": "The bill is Rs 4,000. You allow cashiers 5%.",
+          "steps": [
+            {
+              "t": "He gives Rs 150 off",
+              "x": "That is under 5%, so the bill goes through."
+            },
+            {
+              "t": "Another Rs 4,000 bill, and he wants Rs 600 off",
+              "x": "That is 15%. The counter asks for a manager's PIN."
+            },
+            {
+              "t": "The manager says yes or no",
+              "x": "A yes is for this bill only."
+            },
+            {
+              "t": "It prints on the receipt",
+              "x": "You and the customer both see what was given."
+            }
+          ],
+          "end": "Your cashier can still be kind, but only up to the limit you set."
+        }
       },
       {
         "slug": "low-stock-alert-software",
@@ -17825,7 +18154,30 @@
           }
         ],
         "updated": "2026-12-15",
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "Ghee sells out every Friday",
+          "lead": "You sell about 12 packs a week, and the supplier takes 3 days.",
+          "steps": [
+            {
+              "t": "Set the level",
+              "x": "Tell ZAP POS to warn you at 10 packs."
+            },
+            {
+              "t": "Tuesday",
+              "x": "Stock falls to 10. Ghee joins the low stock list."
+            },
+            {
+              "t": "You call the supplier",
+              "x": "You saw it on your phone, before the shelf was empty."
+            },
+            {
+              "t": "Friday",
+              "x": "The new cartons are already in."
+            }
+          ],
+          "end": "The customer finds the ghee, and does not go to the next shop."
+        }
       },
       {
         "slug": "pos-loyalty-points-software",
@@ -17957,7 +18309,30 @@
             ]
           }
         ],
-        "featuresLook": "path"
+        "featuresLook": "path",
+        "story": {
+          "title": "Mrs Khan shops every week",
+          "lead": "She has collected 200 points.",
+          "steps": [
+            {
+              "t": "The cashier picks her name",
+              "x": "Her points show on the bill."
+            },
+            {
+              "t": "She uses some of them",
+              "x": "They come off this bill as part of the payment."
+            },
+            {
+              "t": "The receipt shows both",
+              "x": "Points used, and points earned today."
+            },
+            {
+              "t": "Next week",
+              "x": "Her new total is waiting on the bill."
+            }
+          ],
+          "end": "She has a reason to come back to you, and no paper card to lose."
+        }
       },
       {
         "slug": "delivery-rider-management-pos",
@@ -18089,7 +18464,31 @@
             ]
           }
         ],
-        "featuresLook": "path"
+        "featuresLook": "path",
+        "story": {
+          "title": "Bilal takes out three orders",
+          "lead": "They are worth Rs 1,850, Rs 2,400 and Rs 950, all cash on delivery.",
+          "steps": [
+            {
+              "t": "Send them out",
+              "x": "Pick the orders and pick Bilal. They show as on the road."
+            },
+            {
+              "t": "He delivers two",
+              "x": "One customer is not home, so that Rs 950 order is marked not delivered."
+            },
+            {
+              "t": "See what he owes",
+              "x": "Rs 4,250, for the two orders he delivered."
+            },
+            {
+              "t": "He hands in the cash",
+              "x": "It is written down, and he owes nothing."
+            }
+          ],
+          "end": "No arguments at midnight about who gave how much."
+        },
+        "inPlan": "all"
       },
       {
         "slug": "pharmacy-batch-expiry-software",
@@ -18222,7 +18621,31 @@
             ]
           }
         ],
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "Two boxes of the same syrup",
+          "lead": "One expires in January. The other expires in October.",
+          "steps": [
+            {
+              "t": "Receive both",
+              "x": "Each box is saved with its own date."
+            },
+            {
+              "t": "A warning comes",
+              "x": "The January box is on the list before its date."
+            },
+            {
+              "t": "You return it to the distributor",
+              "x": "While he still takes it back."
+            },
+            {
+              "t": "If one is missed",
+              "x": "The counter refuses to sell it after its date."
+            }
+          ],
+          "end": "You lose less stock, and no customer goes home with old medicine."
+        },
+        "inPlan": "all"
       },
       {
         "slug": "mobile-shop-imei-pos",
@@ -18378,7 +18801,30 @@
         ],
         "updated": "2026-12-23",
         "featuresLook": "photo",
-        "featuresPhoto": "/media/shops/mobile.webp"
+        "featuresPhoto": "/media/shops/mobile.webp",
+        "story": {
+          "title": "A customer comes back with a dead phone",
+          "lead": "He says he bought it here four months ago.",
+          "steps": [
+            {
+              "t": "Search the IMEI",
+              "x": "You see the bill it was sold on."
+            },
+            {
+              "t": "Check the warranty",
+              "x": "It had 12 months, so it is still covered."
+            },
+            {
+              "t": "He wants a new phone instead",
+              "x": "Take the old one in and take its price off the new bill."
+            },
+            {
+              "t": "He pays part now",
+              "x": "The rest goes into monthly installments, with a list of what is still to come."
+            }
+          ],
+          "end": "You know which phone you sold, to whom, and what he still owes."
+        }
       },
       {
         "slug": "weighing-scale-pos-pakistan",
@@ -18504,7 +18950,31 @@
             ]
           }
         ],
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "250 grams of almonds",
+          "lead": "The price is Rs 3,200 a kilo, and six people are waiting.",
+          "steps": [
+            {
+              "t": "Put the almonds on the scale",
+              "x": "Press the button and the weight comes to the screen."
+            },
+            {
+              "t": "No scale connected?",
+              "x": "Tap 250 g instead."
+            },
+            {
+              "t": "The price is worked out",
+              "x": "Rs 800. No calculator."
+            },
+            {
+              "t": "Stock goes down by 250 g",
+              "x": "Not by one packet."
+            }
+          ],
+          "end": "The queue moves, and nobody rounds the price in his head."
+        },
+        "inPlan": "all"
       },
       {
         "slug": "pos-accounting-trial-balance",
@@ -18638,7 +19108,30 @@
           }
         ],
         "updated": "2026-12-23",
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "Your accountant wants the books",
+          "lead": "You have 30 days of sales and no evening to type them.",
+          "steps": [
+            {
+              "t": "Put a day in the books",
+              "x": "One step takes that day's sales into the ledger."
+            },
+            {
+              "t": "Add what is missing",
+              "x": "Write your own entry, such as a bank charge of Rs 1,200."
+            },
+            {
+              "t": "Made a mistake?",
+              "x": "Reverse it. The first entry stays on record."
+            },
+            {
+              "t": "Open the trial balance",
+              "x": "Every account, with its debits and credits."
+            }
+          ],
+          "end": "You give him one page, not a bag of slips."
+        }
       },
       {
         "slug": "pos-buying-list-software",
@@ -18764,7 +19257,30 @@
             ]
           }
         ],
-        "featuresLook": "path"
+        "featuresLook": "path",
+        "story": {
+          "title": "Sunday evening, before you order",
+          "lead": "Eleven items are low, from three suppliers.",
+          "steps": [
+            {
+              "t": "Open the buying list",
+              "x": "The eleven items are already on it."
+            },
+            {
+              "t": "They are sorted by supplier",
+              "x": "Five from the first, four from the second, two from the third."
+            },
+            {
+              "t": "Check the last price",
+              "x": "You know if he is asking for more today."
+            },
+            {
+              "t": "Make three calls",
+              "x": "Read the list out. Done."
+            }
+          ],
+          "end": "Ordering takes three calls, not a walk along every shelf."
+        }
       },
       {
         "slug": "pos-api-for-other-software",
@@ -18902,7 +19418,31 @@
             ]
           }
         ],
-        "featuresLook": "path"
+        "featuresLook": "path",
+        "story": {
+          "title": "Your accountant uses other software",
+          "lead": "He needs your sales every morning.",
+          "steps": [
+            {
+              "t": "Make a key",
+              "x": "Give it his name, so you know what it is for."
+            },
+            {
+              "t": "Send it to his developer",
+              "x": "His program reads your day totals by itself."
+            },
+            {
+              "t": "He cannot change anything",
+              "x": "The key can only read."
+            },
+            {
+              "t": "You change accountants",
+              "x": "Switch his key off. Your other keys keep working."
+            }
+          ],
+          "end": "He gets the figures, and you stop typing them twice."
+        },
+        "inPlan": "brand"
       },
       {
         "slug": "shop-type-setup-pos",
@@ -19028,7 +19568,30 @@
             ]
           }
         ],
-        "featuresLook": "path"
+        "featuresLook": "path",
+        "story": {
+          "title": "Two shops on one street",
+          "lead": "One sells medicine. One sells burgers. Both install ZAP POS today.",
+          "steps": [
+            {
+              "t": "The pharmacy picks Health",
+              "x": "Its list is called Medicines, with medicine categories ready."
+            },
+            {
+              "t": "The burger shop picks Food",
+              "x": "Its list is called Menu, and a kitchen station is waiting."
+            },
+            {
+              "t": "Both print a bill",
+              "x": "Each ends with a line that suits the shop."
+            },
+            {
+              "t": "Changed your mind?",
+              "x": "Pick another type in Settings, Shop options."
+            }
+          ],
+          "end": "It looks made for your shop from the first day."
+        }
       },
       {
         "slug": "pos-automatic-backup-copy",
@@ -19176,7 +19739,31 @@
         ],
         "updated": "2026-12-16",
         "published": "2026-12-15",
-        "featuresLook": "path"
+        "featuresLook": "path",
+        "story": {
+          "title": "Your main PC stops working",
+          "lead": "It is Monday morning, and three years of bills were on it.",
+          "steps": [
+            {
+              "t": "Last night at 03:30",
+              "x": "ZAP POS saved the whole shop by itself."
+            },
+            {
+              "t": "A copy went to the cloud",
+              "x": "So it is safe even if the PC is not."
+            },
+            {
+              "t": "The internet was off?",
+              "x": "It tried again every 30 minutes until the copy went."
+            },
+            {
+              "t": "You get a new PC",
+              "x": "Message us. We help you bring the shop back from the last backup."
+            }
+          ],
+          "end": "You lose a PC, not three years of your shop."
+        },
+        "inPlan": "all"
       },
       {
         "slug": "pos-card-machine-payment",
@@ -19302,7 +19889,30 @@
             ]
           }
         ],
-        "featuresLook": "path"
+        "featuresLook": "path",
+        "story": {
+          "title": "A Rs 7,350 bill on card",
+          "lead": "Typing the amount on the card machine by hand is where mistakes happen.",
+          "steps": [
+            {
+              "t": "The cashier picks Card",
+              "x": "ZAP POS sends Rs 7,350 to the machine."
+            },
+            {
+              "t": "The customer taps his card",
+              "x": "The bank says yes and gives a reference."
+            },
+            {
+              "t": "The bill closes",
+              "x": "The reference is saved with it."
+            },
+            {
+              "t": "The bank says no?",
+              "x": "The bill stays open. Nothing is marked as paid."
+            }
+          ],
+          "end": "Rs 735 can't go through in place of Rs 7,350."
+        }
       },
       {
         "slug": "clothing-shoe-exchange-pos",
@@ -19429,7 +20039,30 @@
             ]
           }
         ],
-        "featuresLook": "path"
+        "featuresLook": "path",
+        "story": {
+          "title": "\"Isko large mein de dein\"",
+          "lead": "She bought a Medium on Monday. She needs a Large.",
+          "steps": [
+            {
+              "t": "Open her bill",
+              "x": "Choose Exchange and pick the Medium."
+            },
+            {
+              "t": "The Medium goes back",
+              "x": "Stock of the Medium goes up by one."
+            },
+            {
+              "t": "Scan the Large",
+              "x": "It is billed in the same step."
+            },
+            {
+              "t": "Pay only the difference",
+              "x": "If the price is the same, nobody pays anything."
+            }
+          ],
+          "end": "She leaves happy in a minute, and both sizes are still counted right."
+        }
       },
       {
         "slug": "offline-pos-options-pakistan",
@@ -19699,7 +20332,31 @@
           "pos-for-retail-chains-pakistan"
         ],
         "updated": "2026-12-16",
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "You left your phone at home",
+          "lead": "But there is a laptop in the office.",
+          "steps": [
+            {
+              "t": "Open zappos.pk/account",
+              "x": "Sign in with the email you use in ZAP POS."
+            },
+            {
+              "t": "See today",
+              "x": "All your branches, added together."
+            },
+            {
+              "t": "Open one branch",
+              "x": "Only its own figures."
+            },
+            {
+              "t": "Check your plan",
+              "x": "When it ends, and what you have paid."
+            }
+          ],
+          "end": "Your shop is one login away, on any computer."
+        },
+        "inPlan": "brand"
       },
       {
         "slug": "pos-activity-log-staff-tracking",
@@ -19836,7 +20493,31 @@
           "multi-branch-pos"
         ],
         "updated": "2026-12-16",
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "The drawer is Rs 2,000 short",
+          "lead": "Three people used that counter today.",
+          "steps": [
+            {
+              "t": "Open the control report",
+              "x": "It lists every refund, discount and drawer opening."
+            },
+            {
+              "t": "Look at that shift",
+              "x": "The drawer was opened twice without a sale."
+            },
+            {
+              "t": "See the name and the reason",
+              "x": "Each opening has both."
+            },
+            {
+              "t": "Ask one person",
+              "x": "Not all three."
+            }
+          ],
+          "end": "You ask the right question, and honest staff are not blamed."
+        },
+        "inPlan": "brand"
       },
       {
         "slug": "pos-for-retail-chains-pakistan",
@@ -19988,7 +20669,30 @@
           "pos-setup-onboarding-support"
         ],
         "updated": "2026-12-22",
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "Your fifth branch opens on Friday",
+          "lead": "You already have four.",
+          "steps": [
+            {
+              "t": "Install the main PC",
+              "x": "The new branch bills on its own from the first day."
+            },
+            {
+              "t": "The product list is ready",
+              "x": "The same names and prices as the other four."
+            },
+            {
+              "t": "Send the opening stock",
+              "x": "With a numbered slip, counted when it arrives."
+            },
+            {
+              "t": "Friday night",
+              "x": "Five branches in one list, with the new one next to the old ones."
+            }
+          ],
+          "end": "A new branch joins the chain. It does not become a new problem."
+        }
       },
       {
         "slug": "pos-setup-onboarding-support",
@@ -20129,7 +20833,30 @@
           "pos-for-retail-chains-pakistan"
         ],
         "updated": "2026-12-16",
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "From WhatsApp to the first bill",
+          "lead": "A shop with 600 items in an Excel file.",
+          "steps": [
+            {
+              "t": "Send a message",
+              "x": "Tell us what you sell and which PC you have."
+            },
+            {
+              "t": "Install ZAP POS",
+              "x": "One program. We stay with you on WhatsApp."
+            },
+            {
+              "t": "Bring in the 600 items",
+              "x": "Save the Excel as CSV and import it."
+            },
+            {
+              "t": "Connect and print",
+              "x": "The printer, the scanner, and your first bill."
+            }
+          ],
+          "end": "You start with your own items, not with an empty screen."
+        }
       },
       {
         "slug": "pos-software-hyderabad",
@@ -21746,7 +22473,31 @@
           "pos-features"
         ],
         "updated": "2026-12-23",
-        "featuresLook": "cards"
+        "featuresLook": "cards",
+        "story": {
+          "title": "A new kurta arrives",
+          "lead": "It comes in 4 sizes and 3 colours, so there are 12 kinds to count.",
+          "steps": [
+            {
+              "t": "Type the sizes and colours",
+              "x": "Press Make the list. All 12 rows appear."
+            },
+            {
+              "t": "Print the tags",
+              "x": "One barcode for each size and colour."
+            },
+            {
+              "t": "Sell a Large Blue",
+              "x": "Only the Large Blue goes down."
+            },
+            {
+              "t": "Someone asks for Small Black",
+              "x": "You see it on the screen: 2 left."
+            }
+          ],
+          "end": "You stop saying \"let me check in the back\"."
+        },
+        "inPlan": "all"
       }
     ],
     "shortLabel": "Short answer",
@@ -21878,6 +22629,23 @@
           "text": "Cakes by the piece and biscuits by the kilo."
         }
       }
+    },
+    "storyLabel": "For example",
+    "moreTitle": "More details",
+    "noPlans": [
+      "about",
+      "zap-pos-customers",
+      "editorial-policy",
+      "privacy",
+      "terms",
+      "zap-pos-facts",
+      "plans",
+      "pos-guides"
+    ],
+    "planNotes": {
+      "toc": "ZAP POS plans",
+      "all": "This feature is in every plan.",
+      "brand": "This feature needs the Brand plan."
     }
   }
 }

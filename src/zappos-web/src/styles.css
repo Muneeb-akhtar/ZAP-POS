@@ -1085,19 +1085,6 @@ h2 .hl { display: block; }
 /* the button is a 24px tap target; the visible dot is drawn inside it */
 .rv-card blockquote { flex: 1; margin: 0; font-size: 16.5px; font-weight: 500; line-height: 1.65; color: var(--text); text-wrap: pretty; }
 .rv-card.short blockquote { font-family: var(--font-head); font-size: 21px; font-weight: 600; line-height: 1.35; letter-spacing: -.015em; color: var(--ink); }
-.note { position: relative; padding: 34px 26px 24px; min-height: 250px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 18px 30px -18px rgba(15,23,42,.45), 0 2px 0 rgba(0,0,0,.04); transition: transform .25s; }
-.note:hover { transform: rotate(0) scale(1.03) !important; z-index: 1; }
-.note.yellow { background: #fff3b0; }
-.note.blue { background: #d9ecff; }
-.note.mint { background: #d6f5e4; }
-.n0 { transform: rotate(-2.5deg); }
-.n1 { transform: rotate(1.8deg) translateY(14px); }
-.n2 { transform: rotate(-1deg); }
-.tape { position: absolute; top: -13px; left: 50%; width: 96px; height: 28px; margin-left: -48px; background: rgba(255,255,255,.55); border: 1px solid rgba(255,255,255,.7); transform: rotate(-4deg); box-shadow: 0 1px 2px rgba(0,0,0,.06); }
-.note blockquote { font-family: var(--font-hand); font-size: 27px; line-height: 1.15; color: #1f2937; flex: 1; }
-.note figcaption { display: grid; border-top: 1px dashed rgba(15,23,42,.18); padding-top: 10px; }
-.note figcaption b { color: var(--on-paper); font-size: 14px; }
-.note figcaption small { font-size: 12px; color: #0b1220; }
 
 /* ---------- FAQ as WhatsApp chat ---------- */
 .faq-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 64px; align-items: center; }
@@ -1430,6 +1417,58 @@ h2 .hl { display: block; }
   .bg-any tbody th { font-size: 19px; }
   .bg-any td { font-size: 15px; }
 }
+/* What goes wrong, and our answer beside it (InfoPage.jsx) */
+.pb { display: grid; grid-template-columns: 1fr 1.25fr; gap: 28px 60px; align-items: start; }
+.pb h2 { font-size: clamp(28px, 3.1vw, 42px); }
+.pb-fix { display: flex; gap: 12px; margin-top: 22px; padding: 18px 20px; border-radius: 16px; background: color-mix(in srgb, #16a34a 13%, var(--surface)); font-size: 17.5px; font-weight: 650; line-height: 1.5; }
+.pb-fix svg { flex: none; margin-top: 3px; color: #16a34a; }
+.pb ul { list-style: none; margin: 0; padding: 6px 26px; border: 1px solid var(--line); border-radius: 22px; background: var(--surface); }
+.pb li { display: flex; gap: 15px; padding: 18px 0; font-size: 17.5px; line-height: 1.5; }
+.pb li + li { border-top: 1px solid var(--line); }
+.pb li .cx-mark { flex: none; margin-top: 1px; }
+
+.pricing-sec { overflow-x: clip; }
+.ip-block + .pricing-sec, .bg + .pricing-sec { margin-top: 36px; }
+
+/* Explain.jsx: a worked example, longer text behind a press */
+.ex { display: grid; grid-template-columns: 1fr 1.25fr; gap: 34px 60px; padding: 52px 54px; border: 1px solid var(--line); border-radius: 30px; background: var(--surface); }
+.ex-label { display: inline-block; padding: 5px 13px; border-radius: 9px; background: var(--yellow); color: var(--on-paper); font-size: 14.5px; font-weight: 700; }
+.ex h2 { font-size: clamp(28px, 3.1vw, 42px); margin: 14px 0 12px; }
+.ex-say > p { font-size: 18.5px; line-height: 1.6; }
+.ex ol { list-style: none; margin: 0; padding: 0; display: grid; }
+.ex li { position: relative; display: flex; gap: 17px; padding-bottom: 22px; }
+.ex li:last-child { padding-bottom: 0; }
+.ex li:not(:last-child)::before { content: ''; position: absolute; left: 18px; top: 40px; bottom: 2px; width: 2px; background: var(--brand-400); }
+.ex .bg-num { background: #0b5cc4; }
+.ex h3 { font-size: 20px; line-height: 1.25; margin-bottom: 4px; }
+.ex li p { font-size: 16.5px; line-height: 1.55; }
+.ex-end { grid-column: 1 / -1; display: flex; gap: 12px; padding: 18px 22px; border-radius: 16px; background: color-mix(in srgb, #16a34a 13%, var(--surface)); font-size: 18px; font-weight: 650; line-height: 1.45; }
+.ex-end svg { flex: none; margin-top: 3px; color: #16a34a; }
+.ex-more { max-width: 860px; }
+.ex-more h2 { font-size: clamp(26px, 2.7vw, 36px); margin-bottom: 16px; }
+.ex-more details { border-top: 1px solid var(--line); }
+.ex-more details:last-child { border-bottom: 1px solid var(--line); }
+.ex-more summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; padding: 12px 0; cursor: pointer; list-style: none; }
+.ex-more summary::-webkit-details-marker { display: none; }
+.ex-more summary svg { flex: none; color: var(--brand-600); }
+.ex-more details[open] summary svg { transform: rotate(180deg); }
+.ex-more h3 { font-size: 19.5px; line-height: 1.3; }
+.ex-more details p { font-size: 17px; line-height: 1.7; padding-bottom: 14px; }
+.ex-more p a { color: var(--brand-600); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 900px) {
+  .ex { grid-template-columns: 1fr; padding: 34px; }
+  .pb { grid-template-columns: 1fr; gap: 20px; }
+  .pb > div { display: contents; }
+  .pb ul { order: 1; }
+  .pb-fix { order: 2; margin-top: 0; }
+}
+@media (max-width: 700px) {
+  .pb ul { padding: 2px 18px; }
+  .pb li { padding: 15px 0; font-size: 16.5px; }
+  .ex { padding: 24px 20px; border-radius: 24px; gap: 26px; }
+  .ex-end { padding: 16px; font-size: 17px; }
+}
+
 /* City pages (CityPage.jsx): /pos-software-lahore and the other cities */
 .ct-hero { display: grid; grid-template-columns: 1fr 1.05fr; align-items: center; gap: 56px; padding-top: 128px; padding-bottom: 30px; }
 .ct-hero h1 { font-size: clamp(38px, 4.6vw, 66px); line-height: 1.04; margin: 14px 0 20px; }
@@ -1505,11 +1544,6 @@ h2 .hl { display: block; }
   .ct-steps li { padding: 17px; }
 }
 
-.ip-notes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px 28px; padding: 20px 8px 0; }
-.ip-notes .note { min-height: 0; padding: 30px 22px 22px; }
-.ip-notes blockquote { font-size: 24px; }
-.ip-solved { display: flex; justify-content: center; margin-top: 30px; }
-.ip-solved .scribble { font-size: 24px; text-align: center; }
 /* What a page's features look like (PageFeatures.jsx): map, cards or photo */
 .fx-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
 .fx-cards > li { grid-column: span 2; }
@@ -1693,7 +1727,6 @@ h2 .hl { display: block; }
 
 @media (max-width: 900px) {
   .ip-hero-grid { grid-template-columns: 1fr; gap: 46px; }
-  .ip-notes { grid-template-columns: 1fr 1fr; }
   .ip-tickets { grid-template-columns: 1fr 1fr; }
   .ip-download { grid-template-columns: auto 1fr; }
   .ip-download .btn { grid-column: 1 / -1; justify-content: center; }
@@ -1810,7 +1843,6 @@ h2 .hl { display: block; }
   .cmp-cell.featured { background: transparent; }
   .cmp-group { padding-left: 18px; }
 
-  .n1 { transform: rotate(1.8deg); }
   .reviews-head { flex-direction: column; align-items: flex-start; }
   /* phones: one column, straight down in reading order */
   .rv-grid { display: flex; flex-direction: column; gap: 12px; }
@@ -1824,7 +1856,7 @@ h2 .hl { display: block; }
   .ip-hero { padding: 120px 0 24px; }
   .ip-lead { font-size: 17px; }
   .ip-block { padding: 36px 0; }
-  .ip-notes, .ip-tickets { grid-template-columns: 1fr; }
+  .ip-tickets { grid-template-columns: 1fr; }
   .ip-tickets li { transform: none !important; }
   .ip-download { grid-template-columns: 1fr; text-align: center; justify-items: center; padding: 24px 20px; }
   .ip-actions .btn { width: 100%; justify-content: center; }
@@ -2040,11 +2072,6 @@ h2 .hl { display: block; }
   .cmp-row:hover { background: #f8fbff; }
   .cmp-row:hover .yes { animation: pop .35s ease; }
 
-  /* Sticky notes: lift off the board, tape flutters */
-  .note { transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s; }
-  .note:hover { box-shadow: 0 30px 40px -20px rgba(15,23,42,.5); }
-  .note:hover .tape { animation: flutter .6s ease; }
-  @keyframes flutter { 30% { transform: rotate(-9deg) translateY(-2px); } 60% { transform: rotate(-1deg); } }
 
   /* WhatsApp FAQ */
   .chat-chips button:hover:not(:disabled) { box-shadow: 0 6px 14px -8px rgba(11,132,240,.6); }
@@ -2143,10 +2170,6 @@ h2 .hl { display: block; }
 :root[data-theme="dark"] .rplan.featured .rp-total .amt b { color: #0a74d6; }
 
 /* Reviews: notes pinned to a dark board */
-:root[data-theme="dark"] .note { box-shadow: 0 24px 40px -18px rgba(0,0,0,.85); }
-:root[data-theme="dark"] .note.yellow { background: #f4e7a1; }
-:root[data-theme="dark"] .note.blue { background: #cfe2f8; }
-:root[data-theme="dark"] .note.mint { background: #cdeedb; }
 
 /* FAQ: WhatsApp's own dark look */
 :root[data-theme="dark"] .chat { box-shadow: 0 0 0 1px rgba(255,255,255,.06), var(--shadow-lg); }
@@ -2178,7 +2201,6 @@ h2 .hl { display: block; }
 @media (hover: hover) and (pointer: fine) {
   :root[data-theme="dark"] .cmp-row:hover { background: rgba(255,255,255,.03); }
   :root[data-theme="dark"] .btn-outline:hover { box-shadow: 0 10px 22px -12px rgba(0,0,0,.8); }
-  :root[data-theme="dark"] .note:hover { box-shadow: 0 34px 50px -20px rgba(0,0,0,.9); }
   :root[data-theme="dark"] .rplan:hover .paper { filter: drop-shadow(0 30px 44px rgba(0,0,0,.8)); }
 }
 
