@@ -1954,6 +1954,10 @@
             "href": "/restaurant-pos-comparison-pakistan"
           },
           {
+            "label": "Restaurant recipe costing",
+            "href": "/restaurant-recipe-costing"
+          },
+          {
             "label": "KOT system for restaurants",
             "href": "/kitchen-order-ticket-kot"
           },
@@ -4139,7 +4143,8 @@
                 },
                 {
                   "t": "Recipe costing",
-                  "d": "What each dish costs you and earns you. Sales take the ingredients off stock."
+                  "d": "What each dish costs you and earns you. Sales take the ingredients off stock.",
+                  "link": "/restaurant-recipe-costing"
                 },
                 {
                   "t": "Ready message",
@@ -5066,7 +5071,7 @@
           {
             "icon": "chart",
             "title": "Recipe costing",
-            "text": "Write what goes into a dish and see what it costs you and what you earn on it. Every sale takes the ingredients off your stock. In every plan."
+            "text": "Write what goes into a dish and see what it costs you and what you earn on it. Every sale takes the ingredients off your stock. In every plan. See [recipe costing](/restaurant-recipe-costing)."
           },
           {
             "icon": "card",
@@ -5169,6 +5174,7 @@
         },
         "related": [
           "fast-food-pos",
+          "restaurant-recipe-costing",
           "restaurant-table-management",
           "kitchen-order-ticket-kot",
           "fbr-pos-integration-guide",
@@ -14878,6 +14884,7 @@
         "ctaText": "Book a free demo and we will do it on your own menu.",
         "related": [
           "restaurant-pos",
+          "restaurant-recipe-costing",
           "kitchen-order-ticket-kot",
           "restaurant-table-management",
           "fast-food-pos",
@@ -15094,6 +15101,340 @@
             "toc": "Questions people ask",
             "title": "Questions about restaurant POS"
           }
+        }
+      },
+      {
+        "slug": "restaurant-recipe-costing",
+        "menu": "Restaurant recipe costing",
+        "icon": "chart",
+        "kicker": "Guide",
+        "published": "2026-12-23",
+        "updated": "2026-12-23",
+        "seoTitle": "Restaurant Recipe Costing in Pakistan: Cost of Every Dish",
+        "seoDescription": "What does one chicken karahi really cost you? Recipe costing worked out in rupees, how to set your menu price, and POS software that does it on every sale.",
+        "title": "Restaurant recipe costing:",
+        "titleHighlight": "what does one karahi really cost you?",
+        "description": "You know the price on your menu. Do you know what goes into the plate? Here is how to work it out in rupees, and how to keep it right when chicken goes up.",
+        "ctaTitle": "See the cost of your own dish",
+        "ctaText": "Book a free demo. Send us one recipe and we will show what it costs and earns.",
+        "related": [
+          "restaurant-pos",
+          "restaurant-pos-comparison-pakistan",
+          "kitchen-order-ticket-kot",
+          "pos-buying-list-software",
+          "how-to-calculate-shop-profit",
+          "purchase-management-software"
+        ],
+        "faq": [
+          {
+            "q": "What is recipe costing?",
+            "a": "Adding up what every ingredient in one dish costs you. Take that away from the menu price and you see what the dish earns."
+          },
+          {
+            "q": "How do I calculate food cost?",
+            "a": "Food cost = cost of the ingredients ÷ menu price × 100. A dish that costs Rs 937 and sells for Rs 1,850 has a food cost of 51%."
+          },
+          {
+            "q": "Should I count gas, rent and salaries in a recipe?",
+            "a": "No. Keep the recipe to ingredients and packing, such as a takeaway box. Rent, gas and salaries are expenses for the month. See [shop profit](/how-to-calculate-shop-profit)."
+          },
+          {
+            "q": "Does ZAP POS take ingredients off stock by itself?",
+            "a": "Yes. Once a dish has a recipe, every sale takes its ingredients off your stock."
+          },
+          {
+            "q": "What happens when chicken gets more expensive?",
+            "a": "Enter the purchase at the new price. ZAP POS works out the cost of every dish that uses chicken again. Bills you already made keep the cost they had."
+          },
+          {
+            "q": "Which plan has recipe costing?",
+            "a": "All of them, from Dukaan at Rs 2,299 a month billed yearly."
+          }
+        ],
+        "guide": {
+          "by": "By the ZAP POS team",
+          "read": "6 min read",
+          "tocTitle": "On this page",
+          "side": {
+            "title": "Want your menu costed?",
+            "text": "Send us one recipe on WhatsApp and we will show you how it looks in ZAP POS.",
+            "button": "Ask on WhatsApp"
+          },
+          "quickLabel": "Quick answer",
+          "quick": "Write down every ingredient in one dish, how much goes in, and what you pay for it. Add it up. In our example a chicken karahi costs Rs 937 to make and sells for Rs 1,850, so it earns Rs 913 before rent, gas and salaries.",
+          "faq": {
+            "id": "questions",
+            "toc": "Questions people ask",
+            "title": "Recipe costing questions"
+          },
+          "sections": [
+            {
+              "kind": "table",
+              "id": "one-karahi",
+              "toc": "One karahi, worked out",
+              "title": "One chicken karahi, worked out",
+              "head": [
+                "What goes in",
+                "Cost"
+              ],
+              "rows": [
+                [
+                  "Chicken, 1 kg",
+                  "Rs 680"
+                ],
+                [
+                  "Tomatoes, 500 g",
+                  "Rs 60"
+                ],
+                [
+                  "Cooking oil, 200 ml",
+                  "Rs 112"
+                ],
+                [
+                  "Ginger and garlic, 50 g",
+                  "Rs 30"
+                ],
+                [
+                  "Green chillies, 50 g",
+                  "Rs 10"
+                ],
+                [
+                  "Masala, 30 g",
+                  "Rs 45"
+                ],
+                [
+                  "It costs you",
+                  "Rs 937"
+                ],
+                [
+                  "Menu price, before tax",
+                  "Rs 1,850"
+                ],
+                [
+                  "It earns",
+                  "Rs 913"
+                ]
+              ],
+              "note": "Example prices: chicken Rs 680 a kilo, tomatoes Rs 120, oil Rs 560 a litre, ginger and garlic Rs 600, chillies Rs 200, masala Rs 1,500. Use what you pay today."
+            },
+            {
+              "kind": "check",
+              "id": "cost-any-dish",
+              "toc": "Cost any dish",
+              "title": "How to cost any dish on your menu",
+              "items": [
+                [
+                  "Stand beside the cook",
+                  "Write what really goes in, not what the recipe book says."
+                ],
+                [
+                  "Weigh it",
+                  "A handful is not an amount. Use grams and millilitres."
+                ],
+                [
+                  "Use the price you paid",
+                  "Look at the last bill from your supplier."
+                ],
+                [
+                  "Add the small things",
+                  "Oil, masala, garnish, and the box for takeaway."
+                ],
+                [
+                  "Take it off the menu price",
+                  "Without the tax, because the tax is not yours."
+                ]
+              ]
+            },
+            {
+              "kind": "table",
+              "id": "chicken-goes-up",
+              "toc": "When chicken goes up",
+              "title": "Chicken goes up by Rs 120 a kilo. Now what?",
+              "head": [
+                "The same karahi",
+                "Before",
+                "After"
+              ],
+              "rows": [
+                [
+                  "It costs you",
+                  "Rs 937",
+                  "Rs 1,057"
+                ],
+                [
+                  "Menu price",
+                  "Rs 1,850",
+                  "Rs 1,850"
+                ],
+                [
+                  "It earns",
+                  "Rs 913",
+                  "Rs 793"
+                ],
+                [
+                  "Food cost",
+                  "51%",
+                  "57%"
+                ]
+              ],
+              "tight": true,
+              "note": "If you sell 20 karahis a day, that is Rs 2,400 less every day, or Rs 72,000 in a month. The menu looks the same, and nobody tells you."
+            },
+            {
+              "kind": "table",
+              "id": "which-dish-earns",
+              "toc": "Which dish earns more?",
+              "title": "Your best seller may not be your best earner",
+              "head": [
+                "Dish",
+                "Costs you",
+                "Price",
+                "Earns"
+              ],
+              "rows": [
+                [
+                  "Chicken karahi",
+                  "Rs 937",
+                  "Rs 1,850",
+                  "Rs 913"
+                ],
+                [
+                  "Daal mash",
+                  "Rs 140",
+                  "Rs 480",
+                  "Rs 340"
+                ],
+                [
+                  "Mint margarita",
+                  "Rs 60",
+                  "Rs 280",
+                  "Rs 220"
+                ]
+              ],
+              "note": "Example figures. The karahi earns the most on one plate. But four mint margaritas earn nearly as much, for Rs 240 of ingredients."
+            },
+            {
+              "kind": "text",
+              "id": "set-the-price",
+              "toc": "Set the price",
+              "title": "How to set a menu price",
+              "p": [
+                "Decide what part of the price may go on ingredients. Then divide: cost ÷ that part = price. If a karahi costs Rs 937 and you want ingredients to be 45% of the price, 937 ÷ 0.45 is about Rs 2,080.",
+                "Then look at the restaurant next door. If nobody will pay that, change the portion or the recipe before you change the price."
+              ]
+            },
+            {
+              "kind": "cards",
+              "id": "where-food-goes",
+              "toc": "Where the food goes",
+              "title": "The recipe is right, but the chicken is still missing",
+              "cards": [
+                {
+                  "icon": "users",
+                  "title": "Big hands",
+                  "text": "One cook uses 1 kilo, another uses 1.2. Weigh the portion."
+                },
+                {
+                  "icon": "close",
+                  "title": "Burnt and wrong dishes",
+                  "text": "Cooked, thrown away and never written down."
+                },
+                {
+                  "icon": "drawer",
+                  "title": "Food with no bill",
+                  "text": "Staff meals and plates for friends. Write each one down."
+                },
+                {
+                  "icon": "box",
+                  "title": "Short deliveries",
+                  "text": "You paid for 20 kilos and got 18. Weigh it at the door."
+                }
+              ],
+              "text": "Count one ingredient each night. If the shelf has less than the system says, one of these is why."
+            },
+            {
+              "kind": "check",
+              "id": "in-zap-pos",
+              "toc": "In ZAP POS",
+              "title": "How it works in ZAP POS",
+              "items": [
+                [
+                  "Add what your kitchen buys",
+                  "By the kilo, litre or piece, with what you pay."
+                ],
+                [
+                  "Open a dish and press Recipe",
+                  "Type the amounts in grams, millilitres or pieces."
+                ],
+                [
+                  "See the cost at once",
+                  "What the dish costs you, what it earns, and the food cost in percent."
+                ],
+                [
+                  "Sell it",
+                  "Every sale takes the ingredients off your stock."
+                ],
+                [
+                  "Enter your next purchase",
+                  "If the price changed, every dish that uses it is worked out again."
+                ],
+                [
+                  "Buy before it runs out",
+                  "It says how many more you can make and what runs out first. Low ingredients go on your [buying list](/pos-buying-list-software)."
+                ]
+              ],
+              "text": "Recipe costing came in version 1.9.206 and is in every plan. Only the owner or a manager can change a recipe."
+            },
+            {
+              "kind": "table",
+              "id": "pos-with-recipes",
+              "toc": "POS with recipe costing",
+              "title": "POS software in Pakistan with recipes",
+              "head": [
+                "POS software",
+                "Recipes",
+                "Price starts at"
+              ],
+              "rows": [
+                [
+                  "ZAP POS",
+                  "+Yes, in every plan",
+                  "Rs 2,299 a month, billed yearly"
+                ],
+                [
+                  "CloudPOS",
+                  "+Yes",
+                  "Rs 25,000 a year"
+                ],
+                [
+                  "Corn POS",
+                  "+Yes",
+                  "Not published"
+                ],
+                [
+                  "Mint POS",
+                  "+Yes",
+                  "Rs 2,499 a month, billed yearly"
+                ],
+                [
+                  "Moneypex",
+                  "+Yes",
+                  "Rs 2,500 a month"
+                ],
+                [
+                  "Nosh",
+                  "+Yes",
+                  "Rs 1,999 a month per branch"
+                ],
+                [
+                  "Oscar POS",
+                  "+Yes",
+                  "Free to start"
+                ]
+              ],
+              "note": "ZAP POS is our own product, so it is first. The others are in alphabetical order, from their own pages in December 2026. Ask each one which plan has recipes."
+            }
+          ]
         }
       },
       {
@@ -16412,6 +16753,12 @@
                   "slug": "restaurant-pos-comparison-pakistan"
                 },
                 {
+                  "icon": "chart",
+                  "title": "Restaurant recipe costing",
+                  "text": "What one karahi costs you, in rupees.",
+                  "slug": "restaurant-recipe-costing"
+                },
+                {
                   "icon": "printer",
                   "title": "KOT system for restaurants",
                   "text": "Each dish goes to the cook who makes it.",
@@ -17610,6 +17957,7 @@
         },
         "related": [
           "restaurant-table-management",
+          "restaurant-recipe-costing",
           "restaurant-pos",
           "bakery-pos",
           "pos-hardware",

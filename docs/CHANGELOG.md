@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23: new page, restaurant recipe costing
+- `/restaurant-recipe-costing` (owner asked): one karahi worked out in rupees, how to cost and price a dish, where food goes missing, how it works in ZAP POS 1.9.206, and which POS systems list recipes. Linked from the footer, `/pos-guides`, the restaurant, kitchen ticket, restaurant comparison and all features pages. Prices are marked as examples. Own wording and example, not a competitor's.
+
 ## 2026-12-23: recipe costing and waiter phones are on the site
 - ZAP POS 1.9.206 is released to all shops and the owner tested it, so the two held rows are on the 14 comparison pages, and the features are on the restaurant, kitchen ticket, table map, all features and facts pages. Recipe costing is in every plan; waiter phones need Brand and the main PC on.
 - Corrected answers that were out of date: Corn POS page ("no tablet ordering") and the restaurant comparison ("for recipes and tablet ordering, look at...").
