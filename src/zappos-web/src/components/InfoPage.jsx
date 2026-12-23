@@ -6,7 +6,7 @@ import DownloadLink from './DownloadLink.jsx'
 import TaxCalculator from './TaxCalculator.jsx'
 import Compare from './Compare.jsx'
 import PageFeatures from './PageFeatures.jsx'
-import { GuideTop, GuideEnd } from './BuyGuide.jsx'
+import { GuideTop, GuideEnd, Sections } from './BuyGuide.jsx'
 import CityPage from './CityPage.jsx'
 import { Story, More } from './Explain.jsx'
 import FeatureList from './FeatureList.jsx'
@@ -99,7 +99,7 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
   const tel = telHref(brand.phone)
   const callLabel = `${pages.callLabel} ${brand.phone}`
   if (page.city) return <CityPage {...{ page, pages, pricing, finalCta, brand, links, tel, callLabel, related, withLinks }} />
-  const urdu = page.urdu && !page.guide && (
+  const urdu = page.urdu && (
     <section className="ip-block ip-urdu-wrap">
       <div className="container">
         <div className="ip-urdu">
@@ -110,20 +110,18 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
       </div>
     </section>
   )
+  // the same one-minute demo as the home page: the real app running, downloaded only when played
+  const demo = page.showVideo && video && <DemoVideo data={page.video ? { ...video, ...page.video } : video} links={links} />
   // The plans, on every page that explains or sells something and has no prices of its own
-  const plans = !page.showPricing && !page.compare && !pages.noPlans.includes(page.slug)
-  // Guides (pages with an article) are read by people who searched a question; this box shows a shop owner the
-  // page for their kind of shop and how to reach a person.
-  const cta = page.article?.length && !page.features?.length ? pages.shopCta : null
-  const ctaShops = cta?.shops?.map((slug) => pages.items.find((p) => p.slug === slug)).filter(Boolean) ?? []
+  const plans = !page.showPricing && !pages.noPlans.includes(page.slug)
   return (
     <>
       {page.guide ? <GuideTop page={page} plansToc={plans && pages.planNotes.toc} links={links} dateLabel={dateLabel} withLinks={withLinks} /> : <PageHero page={page} links={links} tel={tel} callLabel={callLabel} />}
       {page.shortAnswer && (
         <section className="ip-block ip-short-wrap">
           <div className="container">
-            <div className="ip-short paper zz zz-top">
-              <span className="ip-short-label">{page.shortLabel ?? pages.shortLabel}</span>
+            <div className="bg-quick">
+              <h2>{page.shortLabel ?? pages.shortLabel}</h2>
               <p>{page.shortAnswer}</p>
             </div>
           </div>
@@ -171,13 +169,16 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
           </div>
         </section>
       )}
-      {!page.features?.length && urdu}
       {page.showDownload && <DownloadCard page={page} links={links} release={release} />}
       {page.showPricing && <Pricing data={pricing} links={links} />}
+      {page.guide && demo}
+      {page.guide && urdu}
       {page.guide && plans && <Pricing data={pricing} links={links} />}
       {page.guide && <GuideEnd page={page} pages={pages} withLinks={withLinks} />}
 
-      {page.article?.length > 0 && !page.features?.length && (
+      {page.sections && <div className="ip-block"><div className="container bg-solo"><Sections items={page.sections} withLinks={withLinks} /></div></div>}
+
+      {page.article?.length > 0 && !page.features?.length && !page.sections && !page.compare && (
         <section className="ip-block">
           <article className="container ip-article">
             {page.published && <p className="ip-byline">By {pages.author?.name ? `${pages.author.name}, ${pages.author.role}` : 'the ZAP POS team'} · Published <time dateTime={page.published}>{dateLabel(page.published)}</time>{page.updated && <> · Updated <time dateTime={page.updated}>{dateLabel(page.updated)}</time></>}</p>}
@@ -214,8 +215,7 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
 
       {page.story && <Story story={page.story} label={pages.storyLabel} />}
 
-      {/* the same one-minute demo as the home page: the real app running, downloaded only when played */}
-      {page.showVideo && video && <DemoVideo data={page.video ? { ...video, ...page.video } : video} links={links} />}
+      {!page.guide && demo}
 
       {page.steps?.length > 0 && (
         <section className="ip-block">
@@ -248,24 +248,9 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
         </section>
       )}
 
-      {page.features?.length > 0 && page.article?.length > 0 && <More title={pages.moreTitle} article={page.article} withLinks={withLinks} />}
-      {page.features?.length > 0 && urdu}
+      {(page.features?.length > 0 || page.compare) && page.article?.length > 0 && <More title={pages.moreTitle} article={page.article} withLinks={withLinks} />}
+      {!page.guide && urdu}
       {plans && !page.guide && <Pricing data={pricing} links={links} note={pages.planNotes[page.inPlan]} />}
-
-      {cta && (
-        <section className="ip-block">
-          <div className="container">
-            <div className="ip-shopcta">
-              <Head title={cta.title} text={cta.text} />
-              <div className="ip-shopcta-shops">{ctaShops.map((p) => <a key={p.slug} href={`/${p.slug}`} className="ip-rel"><Icon name={p.icon} size={16} />{p.menu}<Icon name="arrow" size={14} /></a>)}</div>
-              <div className="ip-actions">
-                <a href={links.whatsapp} data-track="whatsapp" className="btn btn-primary btn-lg cta-demo"><Icon name="whatsappLogo" size={22} fill /> {cta.whatsappLabel}</a>
-                {tel && <a href={tel} data-track="call" className="btn btn-outline btn-lg"><Icon name="phone" size={16} /> {callLabel}</a>}
-              </div>
-            </div>
-          </div>
-        </section>
-      )}
 
       {page.faq?.length > 0 && !page.guide && (
         <section className="ip-block">

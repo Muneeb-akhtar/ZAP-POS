@@ -3,7 +3,7 @@ import { Squiggle } from './Bits.jsx'
 
 // A long guide (`page.guide`), such as /best-pos-software-pakistan: title, quick answer, then `guide.sections`, each with its
 // `kind`, `id`, `toc` (name in the contents) and `title`. On a wide screen the contents and a WhatsApp card stay beside the
-// text. On a phone each table row becomes a card, so nothing scrolls sideways.
+// text. `page.sections` shows the same kinds of section on a page with its own hero, such as the tax calculator. On a phone each table row becomes a card, so nothing scrolls sideways.
 
 const Mark = ({ v }) => (v ? <i className={`cx-mark ${v}`}><Icon name={v === 'yes' ? 'check' : 'close'} size={14} /></i> : null)
 const isOurs = (name) => name === 'ZAP POS'
@@ -32,10 +32,11 @@ const KINDS = {
       <p className="bg-note">{s.note}</p>
     </>
   ),
-  // any other table: `head` and `rows` of plain words; a cell may start with "+" (tick) or "-" (cross)
+  // any other table: `head` and `rows` of plain words; a cell may start with "+" (tick) or "-" (cross).
+  // Two columns, or `tight` (short figures), stay a table on phones; wider ones become cards.
   table: ({ s }) => (
     <>
-      <table className="bg-table bg-any">
+      <table className={`bg-table ${s.head.length === 2 || s.tight ? 'bg-flat' : 'bg-any'}`}>
         <thead><tr>{s.head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
         <tbody>
           {s.rows.map(([name, ...cells]) => (
@@ -97,6 +98,11 @@ const KINDS = {
   ),
 }
 
+export const Sections = ({ items, withLinks }) => items.map((s) => {
+  const Kind = KINDS[s.kind]
+  return <section key={s.id} id={s.id}><h2>{s.title}</h2>{s.text && <p className="bg-intro">{withLinks(s.text)}</p>}<Kind s={s} withLinks={withLinks} /></section>
+})
+
 export function GuideTop({ page, plansToc, links, dateLabel, withLinks }) {
   const g = page.guide
   const toc = [...g.sections, ...(page.showPricing ? [{ id: 'pricing', toc: g.priceToc }] : plansToc ? [{ id: 'pricing', toc: plansToc }] : []), ...(page.faq?.length ? [g.faq] : [])]
@@ -113,10 +119,7 @@ export function GuideTop({ page, plansToc, links, dateLabel, withLinks }) {
         {g.quick && <div className="bg-quick"><h2>{g.quickLabel}</h2><p>{g.quick}</p></div>}
         {g.honest && <p className="bg-honest">{g.honest}</p>}
 
-        {g.sections.map((s) => {
-          const Kind = KINDS[s.kind]
-          return <section key={s.id} id={s.id}><h2>{s.title}</h2>{s.text && <p className="bg-intro">{withLinks(s.text)}</p>}<Kind s={s} withLinks={withLinks} /></section>
-        })}
+        <Sections items={g.sections} withLinks={withLinks} />
       </div>
 
       <aside className="bg-side">

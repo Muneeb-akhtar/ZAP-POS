@@ -90,7 +90,6 @@ const LABELS = {
   calculator: 'Sales tax calculator (words, rates and the extra-tax percent; only on /sales-tax-calculator)',
   relatedTitle: 'Title above the links to other pages',
   callLabel: 'Word before the phone number on the Call buttons (e.g. "Call")',
-  shopCta: 'Box on guide pages: links to shop-type pages, WhatsApp and Call',
   whatsappLabel: 'WhatsApp button text',
   groups: 'Link columns',
   article: 'Article sections (guides)',

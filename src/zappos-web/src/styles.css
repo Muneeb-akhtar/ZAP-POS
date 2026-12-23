@@ -1210,9 +1210,6 @@ h2 .hl { display: block; }
 .ip-rthanks { display: block; text-align: center; margin-top: 8px; font-size: 11px; letter-spacing: .1em; color: #0b1220; }
 .ip-block { padding: 56px 0; }
 .ip-short-wrap { padding-top: 20px; }
-.ip-short { max-width: 760px; margin: 0 auto; padding: 22px 26px 24px; transform: rotate(-.6deg); }
-.ip-short-label { display: inline-block; font-family: var(--font-hand); font-size: 26px; font-weight: 700; color: #075fb3; transform: rotate(-2deg); margin-bottom: 6px; }
-.ip-short p { font-family: var(--font); font-size: 18px; line-height: 1.65; color: #1f2937; }
 
 /* Every feature on one page (/pos-features): groups that open and close */
 .fl { display: grid; gap: 16px; }
@@ -1330,6 +1327,11 @@ h2 .hl { display: block; }
 .ip-head p { margin-top: 12px; color: var(--text); font-size: 17px; }
 /* Long buying guide with contents at the side (components/BuyGuide.jsx) */
 .bg { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 52px; padding-block: 122px 64px; }
+.bg-solo { max-width: 960px; }
+.bg-solo section + section { margin-top: 60px; }
+.bg-solo section { scroll-margin-top: 104px; }
+.bg-solo h2 { font-size: clamp(26px, 2.6vw, 36px); margin-bottom: 20px; }
+.bg-solo h3 { font-size: 19px; line-height: 1.25; }
 .bg section { margin-top: 64px; scroll-margin-top: 104px; }
 .bg h1 { font-size: clamp(36px, 3.7vw, 56px); margin: 10px 0 18px; }
 .bg h2, .bg-end h2 { font-size: clamp(26px, 2.6vw, 36px); margin-bottom: 20px; }
@@ -1337,7 +1339,9 @@ h2 .hl { display: block; }
 .bg-by { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: 20px; font-size: 15px; font-weight: 600; }
 .bg-logo { display: grid; place-items: center; width: 28px; height: 28px; margin-right: -6px; border-radius: 8px; background: var(--brand-600); color: #fff; }
 .bg-quick { margin-top: 34px; padding: 24px 26px; border: 1px solid var(--brand-400); border-left-width: 6px; border-radius: 18px; background: var(--surface); }
-.bg .bg-quick h2 { font-size: 20px; margin-bottom: 8px; color: var(--brand-600); }
+.ip-short-wrap .container { max-width: 960px; }
+.ip-short-wrap .bg-quick { margin-top: 0; }
+.bg .bg-quick h2, .ip-short-wrap .bg-quick h2 { font-size: 20px; margin-bottom: 8px; color: var(--brand-600); }
 .bg-quick p { font-size: 18.5px; line-height: 1.65; }
 .bg-honest, .bg-note { margin-top: 16px; font-size: 15.5px; line-height: 1.6; }
 .bg-intro { margin: -8px 0 18px; font-size: 17px; line-height: 1.6; }
@@ -1346,7 +1350,7 @@ h2 .hl { display: block; }
 .bg-text a, .bg-intro a, .bg-card p a { color: var(--brand-600); text-decoration: underline; text-underline-offset: 3px; }
 .bg-table { width: 100%; border-collapse: separate; border-spacing: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); overflow: hidden; font-size: 15.5px; line-height: 1.4; }
 .bg-table th, .bg-table td { padding: 15px 14px; text-align: left; vertical-align: top; border-top: 1px solid var(--line); }
-.bg-table thead th { border-top: 0; background: var(--brand-600); color: #fff; font-size: 14.5px; }
+.bg-table thead th { border-top: 0; background: #0b5cc4; color: #fff; font-size: 14.5px; }
 .bg-table tbody th { font-family: var(--font-head); font-size: 17px; }
 .bg-table tbody th small { display: block; font-family: var(--font); font-size: 13px; color: var(--brand-600); }
 .bg-table td > span { display: flex; gap: 8px; }
@@ -1370,7 +1374,7 @@ h2 .hl { display: block; }
 .bg-check { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .bg-check li { display: flex; gap: 17px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
 .bg-check p { margin-top: 5px; font-size: 16.5px; line-height: 1.55; }
-.bg-num { display: grid; place-items: center; flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--brand-600); color: #fff; font-size: 17px; }
+.bg-num { display: grid; place-items: center; flex: none; width: 38px; height: 38px; border-radius: 50%; background: #0b5cc4; color: #fff; font-size: 17px; }
 .bg-fit ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 11px; font-size: 16px; line-height: 1.45; }
 .bg-fit li { display: flex; gap: 10px; }
 .bg-fit svg { flex: none; margin-top: 3px; color: var(--brand-600); }
@@ -1398,24 +1402,29 @@ h2 .hl { display: block; }
   .bg-quick { padding: 18px; }
   .bg-quick p { font-size: 17.5px; }
   .bg-grid, .bg-brief { grid-template-columns: 1fr; }
-  .bg-table, .bg-table tbody, .bg-table tr, .bg-table th, .bg-table td { display: block; }
-  .bg-table { border: 0; background: none; border-radius: 0; }
-  .bg-table thead { display: none; }
-  .bg-table tr { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; margin-bottom: 11px; padding: 14px 15px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
-  .bg-table .ours { border: 2px solid var(--brand-500); }
-  .bg-table .ours > * { background: none; }
-  .bg-table tbody th, .bg-table td { padding: 0; border: 0; }
+  .bg-table:not(.bg-flat), .bg-table:not(.bg-flat) tbody, .bg-table:not(.bg-flat) tr, .bg-table:not(.bg-flat) th, .bg-table:not(.bg-flat) td { display: block; }
+  .bg-table:not(.bg-flat) { border: 0; background: none; border-radius: 0; }
+  .bg-table:not(.bg-flat) thead { display: none; }
+  .bg-table:not(.bg-flat) tr { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; margin-bottom: 11px; padding: 14px 15px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+  .bg-table:not(.bg-flat) .ours { border: 2px solid var(--brand-500); }
+  .bg-table:not(.bg-flat) .ours > * { background: none; }
+  .bg-table:not(.bg-flat) tbody th, .bg-table:not(.bg-flat) td { padding: 0; border: 0; }
   .bg-sys tbody th { order: 1; font-size: 19px; }
   .bg-sys td { order: 3; font-size: 15px; }
   .bg-sys td:last-child { order: 2; text-align: right; }
   .bg-sys td:nth-child(4) { order: 4; grid-column: 1 / -1; }
   .bg-sys td:nth-child(4) > span { display: inline; }
-  .bg-table td::before { content: attr(data-l); display: block; margin-bottom: 3px; font-size: 13px; font-weight: 700; color: var(--brand-600); }
+  .bg-table:not(.bg-flat) td::before { content: attr(data-l); display: block; margin-bottom: 3px; font-size: 13px; font-weight: 700; color: var(--brand-600); }
   .bg-sys td:nth-child(4)::before { display: inline; content: attr(data-l) ": "; }
   .bg-sys td:last-child::before { content: none; }
   .bg-any tbody th, .bg-any td:nth-child(2):nth-last-child(1), .bg-any td:nth-child(4):nth-last-child(1) { grid-column: 1 / -1; }
   .bg-any tbody th { font-size: 19px; }
   .bg-any td { font-size: 15px; }
+  .bg-flat { font-size: 15px; }
+  .bg-flat th, .bg-flat td { padding: 12px 13px; }
+  .bg-flat td:nth-child(n+2):not(:nth-child(2):last-child) { white-space: nowrap; }
+  .bg-flat th:nth-child(1):nth-last-child(2) { width: 44%; }
+  .bg-flat tbody th { font-size: 15.5px; line-height: 1.3; }
 }
 /* What goes wrong, and our answer beside it (InfoPage.jsx) */
 .pb { display: grid; grid-template-columns: 1fr 1.25fr; gap: 28px 60px; align-items: start; }
@@ -1439,7 +1448,6 @@ h2 .hl { display: block; }
 .ex li { position: relative; display: flex; gap: 17px; padding-bottom: 22px; }
 .ex li:last-child { padding-bottom: 0; }
 .ex li:not(:last-child)::before { content: ''; position: absolute; left: 18px; top: 40px; bottom: 2px; width: 2px; background: var(--brand-400); }
-.ex .bg-num { background: #0b5cc4; }
 .ex h3 { font-size: 20px; line-height: 1.25; margin-bottom: 4px; }
 .ex li p { font-size: 16.5px; line-height: 1.55; }
 .ex-end { grid-column: 1 / -1; display: flex; gap: 12px; padding: 18px 22px; border-radius: 16px; background: color-mix(in srgb, #16a34a 13%, var(--surface)); font-size: 18px; font-weight: 650; line-height: 1.45; }
@@ -1514,7 +1522,6 @@ h2 .hl { display: block; }
 .ct-steps li { padding: 22px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); }
 .ct-steps h3 { font-size: 19px; margin-bottom: 5px; }
 .ct .pricing-sec { margin-top: 88px; }
-.ct .bg-num { background: #0b5cc4; }
 .ct .ip-related { margin-top: 56px; }
 .ct-sec .ip-actions { justify-content: flex-start; }
 .ct-faq { grid-template-columns: 1fr 1fr; align-items: start; }
@@ -1673,10 +1680,6 @@ h2 .hl { display: block; }
 .ip-related > div { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
 .ip-rel { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); color: var(--ink); font-weight: 600; font-size: 14px; }
 .ip-rel svg:first-child { color: var(--brand-500); }
-.ip-shopcta { text-align: center; padding: 32px 24px; border-radius: 20px; background: var(--surface); border: 1px solid var(--line); }
-.ip-shopcta .ip-head { margin-bottom: 18px; }
-.ip-shopcta-shops { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
-.ip-shopcta .ip-actions { justify-content: center; margin-top: 24px; }
 .chat-who small a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .inner-page .final h2 { font-size: clamp(36px, 5.4vw, 68px); }
 

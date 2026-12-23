@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-23: every remaining page explained in clear sections, with the plans
+- Owner: "you have not updated each page". The last 23 text pages (FBR guides, tax calculator, how-to guides, Roman Urdu guides, offline and free POS, our story, customers, facts, how we write) were walls of paragraphs. They are now quick answer, tables, numbered steps, cards, plans, questions. Rules, figures, sources and the customers' quotes are unchanged.
+- The plans are on every page except privacy and terms, comparison pages included. Their long text is behind "More details".
+- "Short answer" is a plain box, not tilted paper. The "Run a shop?" box (`pages.shopCta`) is removed. Two-column tables stay tables on phones, so pages are shorter.
+- Files: `BuyGuide.jsx`, `InfoPage.jsx`, `styles.css`, `landing-content.json`, `admin/sections.js`, `prerender.mjs`.
+
 ## 2026-12-23: feature pages explain in a clear order, and every page shows the plans
 - Owner: our pages did not explain properly and had no plans. Feature pages now go: problem, how it works, one worked example, more details (closed until pressed), Urdu, plans, questions. Before, long text came first.
 - The sticky notes ("what goes wrong") are gone from all 48 pages that had them (owner request): the problems are a plain list with red crosses and the answer in a green box beside it (`.pb*`).
