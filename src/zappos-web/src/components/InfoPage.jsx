@@ -7,6 +7,7 @@ import TaxCalculator from './TaxCalculator.jsx'
 import Compare from './Compare.jsx'
 import PageFeatures from './PageFeatures.jsx'
 import { GuideTop, GuideEnd } from './BuyGuide.jsx'
+import CityPage from './CityPage.jsx'
 import FeatureList from './FeatureList.jsx'
 import DemoVideo from './DemoVideo.jsx'
 import { FinalCta } from './Sections.jsx'
@@ -98,6 +99,7 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
   const related = pick?.length ? pick : [...pages.items.slice(at + 1), ...pages.items.slice(0, at)].slice(0, 6)
   const tel = telHref(brand.phone)
   const callLabel = `${pages.callLabel} ${brand.phone}`
+  if (page.city) return <CityPage {...{ page, pages, pricing, finalCta, brand, links, tel, callLabel, related, withLinks }} />
   // Guides (pages with an article) are read by people who searched a question; this box shows a shop owner the
   // page for their kind of shop and how to reach a person.
   const cta = page.article?.length ? pages.shopCta : null

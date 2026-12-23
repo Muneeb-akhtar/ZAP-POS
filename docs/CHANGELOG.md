@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23: city pages redesigned
+- Owner: the Lahore page was a wall of text next to a competitor's. All 18 city pages use the new `components/CityPage.jsx` (`page.city`, shared words in `pages.city`, `.ct*`): shop photo with an example bill, four facts, the city's own markets as photo cards, FBR or the province's tax office, the plans, setup in three steps, questions, other cities. Heading and Google title are "Best POS software in <city>".
+- The old wording said ZAP POS "is used" in named markets; the new page only says who it is for. Market names are places, not customers.
+- Files: `CityPage.jsx`, `InfoPage.jsx`, `styles.css`, `landing-content.json`.
+
 ## 2026-12-23: guides rebuilt in the same style as the "13 best POS" page
 - Owner: the guide pages and the Guides list were not bringing clicks. Names now use the words people search.
 - Rebuilt as long guides: `/pos-software-price-pakistan` (price list), `/clothing-store-pos-guide`, `/pharmacy-pos-software-guide`, `/how-to-manage-multiple-shop-branches`. New: `/restaurant-pos-comparison-pakistan`, `/shoe-sizes-to-order`, `/kiryana-billing-software-pakistan`. `/pos-guides` is cards in six groups. The footer's Guides list has the new names; "ZAP POS facts" moved to Help.

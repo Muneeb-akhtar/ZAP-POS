@@ -1430,6 +1430,81 @@ h2 .hl { display: block; }
   .bg-any tbody th { font-size: 19px; }
   .bg-any td { font-size: 15px; }
 }
+/* City pages (CityPage.jsx): /pos-software-lahore and the other cities */
+.ct-hero { display: grid; grid-template-columns: 1fr 1.05fr; align-items: center; gap: 56px; padding-top: 128px; padding-bottom: 30px; }
+.ct-hero h1 { font-size: clamp(38px, 4.6vw, 66px); line-height: 1.04; margin: 14px 0 20px; }
+.ct-hero .ip-actions { justify-content: flex-start; }
+.ct-stage { position: relative; padding-bottom: 124px; }
+.ct-stage img { display: block; width: 100%; height: auto; border-radius: 26px; }
+.ct-bill { position: absolute; left: -26px; bottom: 0; width: 236px; padding: 18px 18px 22px; font-family: var(--font-mono); font-size: 13.5px; color: var(--on-paper); }
+.ct-bill > b { display: block; font-size: 16px; }
+.ct-bill > small { font-size: 12.5px; color: inherit; }
+.ct-bill p { display: flex; justify-content: space-between; gap: 10px; }
+.ct-bill .ct-total { font-size: 17px; font-weight: 700; }
+.ct-bill .ct-off { justify-content: flex-start; align-items: center; gap: 7px; margin-top: 8px; font-weight: 700; color: #15803d; }
+.ct-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 30px; }
+.ct-facts > div { display: flex; gap: 13px; padding: 20px; border-radius: 18px; background: #0b5cc4; color: #fff; }
+.ct-facts svg { flex: none; margin-top: 2px; color: var(--yellow); }
+.ct-facts p { font-size: 15px; line-height: 1.45; }
+.ct-facts b { display: block; font-family: var(--font-head); font-size: 19px; line-height: 1.2; margin-bottom: 3px; }
+.ct-sec { margin-top: 88px; }
+.ct-sec h2 { font-size: clamp(28px, 3vw, 42px); margin-bottom: 14px; }
+.ct-sub { font-size: 18px; line-height: 1.55; max-width: 680px; margin-bottom: 26px; }
+.ct-places { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.ct-places a { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; background: var(--surface); color: var(--text); }
+.ct-places img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+.ct-places a > div { padding: 16px 18px 20px; }
+.ct-pin { display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 700; color: var(--brand-600); }
+.ct-pin svg { flex: none; }
+.ct-places h3 { font-size: 20px; margin: 5px 0 6px; }
+.ct-places p { font-size: 15.5px; line-height: 1.5; }
+.ct-more { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 16px; font-weight: 700; color: var(--brand-600); }
+.ct-tax { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.ct-tax > div { padding: 28px; border: 1px solid var(--line); border-radius: 22px; background: var(--surface); font-size: 16.5px; line-height: 1.6; }
+.ct-who { font-size: 18px; font-weight: 700; }
+.ct-office { display: flex; align-items: center; gap: 12px; margin: 6px 0 12px; font-family: var(--font-head); font-size: 40px; font-weight: 700; line-height: 1.15; color: var(--brand-600); }
+.ct-tax a, .ct-local a, .ct-faq a { color: var(--brand-600); text-decoration: underline; text-underline-offset: 3px; }
+.ct-note { margin-top: 14px; font-size: 15px; }
+.ct-local { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+.ct-local h2 { font-size: clamp(26px, 2.5vw, 34px); }
+.ct-local > div > p { font-size: 17.5px; line-height: 1.7; }
+.ct-local .ip-urdu-ur { margin-top: 18px; }
+.ct-local ol, .ct-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+.ct-local li, .ct-steps li { display: flex; gap: 15px; font-size: 16.5px; line-height: 1.55; }
+.ct-steps { grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 26px; }
+.ct-steps li { padding: 22px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); }
+.ct-steps h3 { font-size: 19px; margin-bottom: 5px; }
+.ct .pricing-sec { margin-top: 88px; }
+.ct .bg-num { background: #0b5cc4; }
+.ct .ip-related { margin-top: 56px; }
+.ct-sec .ip-actions { justify-content: flex-start; }
+.ct-faq { grid-template-columns: 1fr 1fr; align-items: start; }
+@media (max-width: 1080px) {
+  .ct-hero { grid-template-columns: 1fr; gap: 34px; padding-top: 108px; }
+  .ct-bill { left: 18px; }
+  .ct-facts, .ct-places { grid-template-columns: 1fr 1fr; }
+  .ct-local { grid-template-columns: 1fr; gap: 44px; }
+}
+@media (max-width: 700px) {
+  .container.ct-hero { padding-top: 96px; }
+  .ct-stage { padding-bottom: 0; }
+  .ct-stage img { aspect-ratio: 16 / 11; object-fit: cover; border-radius: 20px; }
+  .ct-bill { position: relative; left: auto; width: auto; margin: -46px 18px 0; }
+  .ct-facts { gap: 10px; margin-top: 24px; }
+  .ct-facts > div { flex-direction: column; gap: 8px; padding: 15px; }
+  .ct-facts b { font-size: 17px; }
+  .ct-sec, .ct .pricing-sec { margin-top: 60px; }
+  .ct-places, .ct-tax, .ct-steps, .ct-faq { grid-template-columns: 1fr; gap: 11px; }
+  .ct-places a { flex-direction: row; border-radius: 16px; }
+  .ct-places img { flex: none; width: 104px; height: auto; aspect-ratio: auto; object-position: 60% 50%; }
+  .ct-places a > div { padding: 13px 14px; min-width: 0; }
+  .ct-places h3 { font-size: 18px; margin: 3px 0; }
+  .ct-places p { font-size: 15px; }
+  .ct-tax > div { padding: 20px; }
+  .ct-office { font-size: 32px; }
+  .ct-steps li { padding: 17px; }
+}
+
 .ip-notes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px 28px; padding: 20px 8px 0; }
 .ip-notes .note { min-height: 0; padding: 30px 22px 22px; }
 .ip-notes blockquote { font-size: 24px; }
