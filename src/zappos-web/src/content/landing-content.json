@@ -1946,7 +1946,7 @@
             "href": "/pos-guides"
           },
           {
-            "label": "Choosing a POS",
+            "label": "13 best POS in Pakistan",
             "href": "/best-pos-software-pakistan"
           },
           {
@@ -7439,348 +7439,503 @@
       },
       {
         "slug": "best-pos-software-pakistan",
-        "menu": "Choosing a POS",
+        "menu": "13 best POS in Pakistan",
         "icon": "search",
-        "seoTitle": "Best POS Software in Pakistan (2027): 17 Systems Compared",
-        "seoDescription": "An honest comparison of 17 POS systems sold in Pakistan: offline billing, FBR, branches and PKR prices, with a source for each fact, plus 10 questions to ask.",
-        "kicker": "Buyer's guide",
-        "title": "Choosing POS software",
-        "titleHighlight": "in Pakistan, the right way.",
-        "description": "Ten questions to ask before you pay for any POS, from what happens when the internet drops to who answers when something goes wrong at 9 PM. Written for shop owners, not IT people.",
-        "article": [
-          {
-            "h": "Start with how your shop really runs",
-            "p": [
-              "Before comparing features, write down three things: how many counters you bill from, how many branches you have or plan to open, and what you sell (packed goods with [barcode](/barcode-system-for-your-shop)s, loose items by weight, medicines with expiry dates, food that goes to a kitchen). Every question below is easier once you know this."
-            ]
-          },
-          {
-            "h": "How this comparison was made",
-            "p": [
-              "This guide is published by ZAP POS, which is one of the 17 products compared, so read it knowing that. Every fact about another product (price, offline billing, FBR, branches) comes from that company's own public website or listing, checked on the date shown, and we name the source next to it. Where a company doesn't publish something, we say so instead of guessing.",
-              "We don't rank the others or call any of them bad: each suits some shops better than others. Prices change, so confirm them with the seller before you buy. How we write and check pages is in our [editorial policy](/editorial-policy). Spotted something out of date? Message us on WhatsApp and we'll correct it."
-            ]
-          },
-          {
-            "h": "17 POS systems sold in Pakistan, compared",
-            "p": [
-              "Here is each system in a few lines, from each company's own public pages and our side-by-side comparisons (each linked, with the date we checked it). Where a company's page does not say something, we write that it is not stated. Prices change, so confirm with each company."
-            ]
-          },
-          {
-            "h": "ZAP POS (ours)",
-            "p": [
-              "Installed on your own Windows PCs; one main PC per branch, counters bill over the shop network. Billing never needs the internet, and counters keep billing on their own if the main PC goes off. FBR and PRA invoicing with FBR's number and QR code on the receipt; owner app on Android and iPhone. ZAP POS's own plans: Dukaan Rs 2,299 a month billed yearly (1 shop, 1 counter), or Rs 2,499 if you pay monthly. Brand Rs 5,199 a month per branch billed yearly, or Rs 5,499 if you pay monthly, with unlimited counters. Enterprise custom. See [our plans](/plans)."
-            ]
-          },
-          {
-            "h": "Mint POS",
-            "p": [
-              "Mint POS is an offline-first POS for Windows PCs for retail and restaurants, with FBR invoices, many counters and branches, and an owner app on Android and iPhone. Mint POS's own plans: its Solo plan (1 shop, 1 counter) is Rs 2,499 a month billed yearly, or Rs 3,499 if paid monthly; its Zanjeer plan (per branch) is Rs 6,999 a month billed yearly, or Rs 8,999 monthly; Enterprise is on quote. These are Mint POS prices, not ZAP POS prices, according to mintpos.pk (read 7 December 2026)."
-            ]
-          },
-          {
-            "h": "Oscar POS",
-            "p": [
-              "How it runs: A cloud platform, according to its site. Its pages also say it works online and offline. When the internet drops: Its restaurant page says billing continues when the internet is unstable and syncs once back online. Its clothing page does not mention offline. FBR: Says every invoice is auto-reported to FBR in real time, with a QR code on the receipt. Price: Marketed as free to start, with free POS software on its clothing page. Paid plans are not stated on the pages we read. Full side-by-side: [ZAP POS vs Oscar POS](/zap-pos-vs-oscar-pos)."
-            ]
-          },
-          {
-            "h": "Moneypex",
-            "p": [
-              "How it runs: Cloud-based, with a one-time desktop option, and a 100% offline desktop app at a price on request, per its site. When the internet drops: Lists offline and online mode, and says sales are recorded offline and synced when the internet returns. FBR: Lists FBR integration. Its restaurant page lists FBR, PRA and SRB tax sync. Price: Its site lists a Standard plan at PKR 2,500 a month with a 7-day free trial and 10% off yearly billing. Extra items such as FBR integration are priced separately on some pages. Full side-by-side: [ZAP POS vs Moneypex](/zap-pos-vs-moneypex)."
-            ]
-          },
-          {
-            "h": "HisaabPOS",
-            "p": [
-              "How it runs: One account across a web browser, an Android app and a Windows counter app, according to its site. The Windows app is listed on the Microsoft Store and as an .exe installer. When the internet drops: Its site says the counter app keeps selling when the internet drops and catches up by itself. FBR: Lists both FBR Digital Invoicing and FBR POS Integration, with the invoice number and QR code printed on the receipt. Price (read 6 December 2026): Starter Rs 1,000 a month (1 location, 3 users), Growth Rs 2,500 (3 locations, 10 users), Business Rs 5,000 (5 locations, 10 users) and Pro Rs 20,000 (unlimited locations and users), billed monthly, with discounts for longer billing. Its site offers a 1-month free trial; the trial days shown on each plan differ (30, 14, 7 and 14). A side-by-side page with ZAP POS is not written yet."
-            ]
-          },
-          {
-            "h": "Hulm POS",
-            "p": [
-              "How it runs: Cloud-based, according to its site, with offline billing and automatic cloud sync. When the internet drops: Its site lists offline billing with auto cloud-sync. FBR: FBR-integrated invoices; its site also explains SRB and PRA integration. Price: From PKR 2,500 a month per user, 90-day free trial on its home page. A directory listing says optional data migration is PKR 10,000 and training PKR 5,000. Full side-by-side: [ZAP POS vs Hulm POS](/zap-pos-vs-hulm)."
-            ]
-          },
-          {
-            "h": "Candela RMS",
-            "p": [
-              "How it runs: Downloadable retail software with a free version to try, according to its site. Other listings mention a cloud server option for multi-store data. When the internet drops: An older company brochure says each shop can run on its own. FBR: Its Software Advice listing says FBR-approved invoicing is included. Price: Not published on the pages we read; a free version can be downloaded. Full side-by-side: [ZAP POS vs Candela RMS](/zap-pos-vs-candela-rms)."
-            ]
-          },
-          {
-            "h": "Nosh",
-            "p": [
-              "How it runs: A cloud-based system, according to its site, with a POS that switches to offline mode. When the internet drops: Says it switches to offline mode by itself, billing and printing carry on, and orders sync when back online. FBR: Says each bill goes to FBR, PRA, SRB or KPRA with the official number and QR code. Tax integration is listed on the Pro plan. Price: Starter Rs 1,999 and Growth Rs 4,999 a month per branch, Pro custom; plus one-time onboarding of Rs 5,000 to Rs 15,000. Prices exclude taxes. Full side-by-side: [ZAP POS vs Nosh](/zap-pos-vs-nosh)."
-            ]
-          },
-          {
-            "h": "Corn POS",
-            "p": [
-              "How it runs: Cloud-based, according to its site, with centralized management for all outlets. When the internet drops: Its site lists an advanced offline mode. FBR: Its site lists FBR, PRA and SRB integration. Price: Not published on the pages we read. A directory listing shows a 7-day trial. Full side-by-side: [ZAP POS vs Corn POS](/zap-pos-vs-corn-pos)."
-            ]
-          },
-          {
-            "h": "Foodnerd",
-            "p": [
-              "How it runs: Cloud-based POS, with an iPad app (Orderdock). When the internet drops: A software directory says it works online and offline. FBR: Says it is integrated with FBR. Price: From US$34.99 a month on its Software Advice listing, with a free trial. Full side-by-side: [ZAP POS vs Foodnerd](/zap-pos-vs-foodnerd)."
-            ]
-          },
-          {
-            "h": "CloudPOS",
-            "p": [
-              "How it runs: Sold as a cloud POS. Its page says it works in online and offline modes. When the internet drops: Its page says offline sales sync once the connection is back. An Offline Point of Sale add-on is listed at PKR 5,000 per system, and the page does not say whether offline is included in each plan. FBR: FBR, SRB and KPRA tax integration is listed. It is included in its Enterprise plan and sold as a PKR 20,000 add-on otherwise. Price: Basic PKR 25,000 a year plus PKR 10,000 setup (one branch, one user). Business Pro PKR 50,000 plus PKR 20,000 setup. Enterprise PKR 80,000 plus PKR 35,000 setup. A minimum one-year contract on all plans. Full side-by-side: [ZAP POS vs CloudPOS](/zap-pos-vs-cloudpos)."
-            ]
-          },
-          {
-            "h": "OneClickPOS",
-            "p": [
-              "How it runs: Its own pages describe it as cloud-based POS software. Its GoodFirms listing describes offline POS without cloud dependency, on Windows. When the internet drops: Its listing describes offline POS that does not depend on the cloud. FBR: Says it provides fully licensed FBR POS integration software, with every transaction reported to FBR's system. Price: Its own plans are not stated on the pages we read. Its blog guides give general market ranges, not its own price list, such as PKR 2,000 to 3,500 a month for small shops. Full side-by-side: [ZAP POS vs OneClickPOS](/zap-pos-vs-oneclickpos)."
-            ]
-          },
-          {
-            "h": "TransactFlow",
-            "p": [
-              "How it runs: Says it works 100% offline and lists real-time cloud sync. Its listings say it is available on desktop and mobile. When the internet drops: Says it works 100% offline and syncs automatically when the connection returns. FBR: Says it is FBR integrated and FBR compliant, and lists DRAP compliance for pharmacies. Price: Its city pages say plans start from PKR 1,500 a month, and its pharmacy page lists monthly and yearly billing with 20% off yearly. A blog on its site estimates PKR 4,000 to 6,000 a month plus a one-time setup of PKR 15,000 to 25,000 for a pharmacy. Full side-by-side: [ZAP POS vs TransactFlow](/zap-pos-vs-transactflow)."
-            ]
-          },
-          {
-            "h": "CISePOS",
-            "p": [
-              "How it runs: Cloud-based, according to directory listings. When the internet drops: Its SoftwareSuggest listing says it can work offline. FBR: Not listed. Price: From $79 a month according to a SoftwareSuggest listing; not checked on its own site. Full side-by-side: [ZAP POS vs CISePOS](/zap-pos-vs-cisepos)."
-            ]
-          },
-          {
-            "h": "Loyverse",
-            "p": [
-              "How it runs: Its pricing page says you sell from a phone, tablet or supported POS device, with a web back office. When the internet drops: Its site lists offline sales among its features; sales sync when the connection returns. FBR: FBR is not mentioned on the pages we read. Price: Free to use. Optional add-ons per store: employee management and advanced inventory are each US$25 a month or US$250 a year, and unlimited sales history is US$5 a month or US$50 a year. Full side-by-side: [ZAP POS vs Loyverse](/zap-pos-vs-loyverse)."
-            ]
-          },
-          {
-            "h": "Shopify POS",
-            "p": [
-              "How it runs: Apps for phone and tablet, tied to your Shopify store. When the internet drops: Its help pages say you can go on selling if you were already logged in. FBR: FBR is not mentioned on the pages we read. Price: POS Lite is free with a Shopify plan. POS Pro is US$89 a month per location, billed in US dollars, with a 14-day free trial. Full side-by-side: [ZAP POS vs Shopify POS](/zap-pos-vs-shopify-pos)."
-            ]
-          },
-          {
-            "h": "Square POS",
-            "p": [
-              "How it runs: Phone, tablet or Square hardware, with a web dashboard. When the internet drops: Its help pages describe offline payments in the countries where Square takes cards. FBR: FBR is not mentioned on the pages we read. Price: The POS app is free in most countries. We did not check its other plan prices. Full side-by-side: [ZAP POS vs Square POS](/zap-pos-vs-square)."
-            ]
-          },
-          {
-            "h": "How to choose: 10 questions to ask",
-            "p": [
-              "Whichever names are on your list, put each one through these questions."
-            ]
-          },
-          {
-            "h": "1. Does billing stop when the internet drops?",
-            "p": [
-              "In Pakistan the router often goes off during [load shedding](/billing-during-load-shedding), even when the PC is on a UPS. Some POS systems keep everything online and stop billing without internet. Ask where the shop's data is kept. If it is on your own PC, billing can continue offline and sync later.",
-              "In the demo, unplug the internet and make a bill. If the queue would stop in your shop, it will stop in the demo too."
-            ]
-          },
-          {
-            "h": "2. Is it ready for FBR or PRA?",
-            "p": [
-              "If you are required to report sales, the POS should send each bill to FBR (or your provincial authority) and print the invoice number and QR code on the receipt. Ask three follow-ups: what happens to reporting when the internet is down, how refunds are reported, and how it avoids sending the same bill twice."
-            ]
-          },
-          {
-            "h": "3. Can several counters share one stock?",
-            "p": [
-              "With more than one counter, every counter should see the same stock within seconds, and an item that has run out should not be billed twice. Ask what happens when the main PC is switched off: do the other counters stop, or keep billing?"
-            ]
-          },
-          {
-            "h": "4. Will your printers and scanners work?",
-            "p": [
-              "Most shops use standard thermal receipt printers, USB barcode scanners and cash drawers. Some also need label printers or kitchen printers. Bring your own hardware details to the demo and ask to see a receipt and a label print."
-            ]
-          },
-          {
-            "h": "5. Does it fit the way you sell?",
-            "p": [
-              "Check the details that matter to your trade: packs like dozens and cartons, items sold by weight, expiry dates for medicines and food, kitchen stations for restaurants, and sizes and colours for clothing and shoes. A POS that can't model your products forces staff to work around it."
-            ]
-          },
-          {
-            "h": "6. Who controls discounts and cancellations?",
-            "p": [
-              "Most cash leaks at the counter: discounts below cost, cancelled bills and quiet refunds. Look for staff logins, manager approval for big discounts, and a record of every cancelled order with who did it."
-            ]
-          },
-          {
-            "h": "7. What happens to your data?",
-            "p": [
-              "Ask where backups are kept, how often they are taken, and how a restore works if a PC's disk fails. Your sales history is your business record, so make sure you can export it."
-            ]
-          },
-          {
-            "h": "8. Are the prices clear, in rupees?",
-            "p": [
-              "Ask for the monthly and yearly price in PKR, what changes when you add counters or branches, and whether there are setup or hardware fees. Write it down so you can compare like with like."
-            ]
-          },
-          {
-            "h": "9. Who helps you, and how fast?",
-            "p": [
-              "Setup, training and the odd problem on a busy evening all need a person who answers. Ask how support works (WhatsApp, phone, visits), in which language, and how updates are delivered."
-            ]
-          },
-          {
-            "h": "10. Test it like a real rush",
-            "p": [
-              "Ask the seller to let you bill 20 items quickly, make a refund, apply a discount, close a shift and print a receipt, with the internet unplugged for part of it. Ten minutes of this tells you more than any brochure."
-            ]
-          },
-          {
-            "h": "Where ZAP POS fits",
-            "p": [
-              "ZAP POS was built around these questions: billing keeps going without internet, FBR and PRA invoicing is built in, many counters share live stock, and it works with standard printers and scanners. Today it runs on Windows PCs. Clothing and shoe shops can stock by size and colour. Owners see every branch, its stock, customers and cash drawers in the ZAP POS owner app on Android and iPhone.",
-              "Not sure what POS means? Read [POS kya hota hai](/pos-software-kya-hai) in simple Roman Urdu first."
-            ]
-          }
-        ],
+        "seoTitle": "13 Best POS Software in Pakistan (2027 Comparison)",
+        "seoDescription": "Compare the 13 best POS software in Pakistan: offline billing, FBR, branches and price in rupees, plus the best POS for restaurants, clothing and pharmacy.",
+        "kicker": "Comparison guide",
+        "title": "13 best POS software in Pakistan:",
+        "titleHighlight": "2027 comparison",
+        "description": "Offline billing, FBR and prices in rupees, side by side, so you can pick the right POS for your shop in ten minutes.",
         "faqTitle": "Quick answers",
         "faq": [
           {
-            "q": "What is the best POS software in Pakistan?",
-            "a": "The best POS is the one that fits your shop. For most Pakistani shops that means billing that works without internet, FBR or PRA invoicing if you must report sales, prices in rupees and support on WhatsApp. Use the ten questions on this page in every demo."
+            "q": "Which is the best POS software in Pakistan?",
+            "a": "There is no single best one for every shop. For billing that must not stop without internet, look at ZAP POS, Mint POS or TransactFlow. For the lowest monthly price, HisaabPOS. For restaurants, compare ZAP POS, Corn POS and Nosh."
           },
           {
-            "q": "Do I need internet to use POS software?",
-            "a": "Not with an offline-first POS. The shop's data stays on your own PC, billing works without internet, and the cloud is updated when the connection returns."
+            "q": "What is the price of POS software in Pakistan?",
+            "a": "The monthly plans on this page start at Rs 1,000, and most are between Rs 1,500 and Rs 7,000 for one shop or branch. Ask about setup, extra users and FBR, because some companies charge for them separately."
           },
           {
-            "q": "Does every shop need FBR integration?",
-            "a": "No. It is required for certain businesses, such as Tier-1 retailers, and many restaurants under provincial rules. Ask your tax advisor whether it applies to you."
+            "q": "Which POS software works offline in Pakistan?",
+            "a": "All 13 say they work offline in some way, but not equally. Some keep your data on your own PC; others switch to an offline mode and sync later. Unplug the internet in the demo to see the difference."
           },
           {
-            "q": "What hardware does a POS need?",
-            "a": "Usually a Windows PC, a thermal receipt printer, a USB barcode scanner and a cash drawer. Shops with more than one counter add a PC for each counter on the same network."
+            "q": "Which POS is FBR integrated?",
+            "a": "All 13 list FBR on their pages or listings. Some include it in every plan and others charge extra or keep it for a higher plan. Ask to see a real invoice with the FBR number and QR code."
+          },
+          {
+            "q": "Is there free POS software in Pakistan?",
+            "a": "Oscar POS says it is free to start and Candela RMS has a free version to download. Loyverse is free too, but we did not find FBR on its pages. See [free POS software](/free-pos-software-pakistan)."
+          },
+          {
+            "q": "Which POS is best for a small shop?",
+            "a": "One that is cheap for one counter and works in load shedding. Compare HisaabPOS from Rs 1,000, TransactFlow from Rs 1,500 and ZAP POS Dukaan at Rs 2,299 a month billed yearly."
           }
         ],
-        "ctaTitle": "Put ZAP POS through the test",
-        "ctaText": "Book a free demo and try every question on this page with your own products.",
+        "ctaTitle": "Test ZAP POS with these 8 checks",
+        "ctaText": "Book a free demo and try every check on this page with your own products.",
         "published": "2026-11-23",
-        "shortAnswer": "The best POS for a Pakistani shop keeps billing when the internet drops, reports to FBR or PRA if you are required to, works with standard printers and scanners, shows its prices in rupees and has a real person to help on WhatsApp. Test all of this in a demo with the internet unplugged.",
         "urdu": {
           "title": "Urdu mein · اردو میں",
           "roman": "POS kharidne se pehle dus sawal poochein: internet band ho to kya hota hai, FBR ke liye tayyar hai ya nahi, aur madad kaun deta hai.",
           "ur": "پوس خریدنے سے پہلے دس سوال پوچھیں: انٹرنیٹ بند ہو تو کیا ہوتا ہے، ایف بی آر کے لیے تیار ہے یا نہیں، اور مدد کون دیتا ہے۔"
         },
         "related": [
-          "pos-guides",
-          "cloud-pos-vs-offline-pos",
-          "zap-pos-vs-oscar-pos",
-          "zap-pos-vs-moneypex",
-          "fbr-pos-integration-guide",
-          "what-is-pos-software",
-          "about",
           "pos-software-price-pakistan",
-          "zap-pos-vs-hulm",
-          "zap-pos-vs-candela-rms",
-          "free-pos-software-pakistan"
+          "free-pos-software-pakistan",
+          "cloud-pos-vs-offline-pos",
+          "fbr-pos-integration-guide",
+          "restaurant-pos",
+          "clothing-store-pos"
         ],
-        "updated": "2026-12-18",
-        "compare": {
-          "title": "Best for, at a glance",
-          "columns": [
-            "Best for",
-            "Starts at"
-          ],
-          "rows": [
-            {
-              "f": "ZAP POS (ours)",
-              "a": "Shops that must keep billing when the internet drops, and owners with several branches.",
-              "b": "Rs 2,299 a month, billed yearly (or Rs 2,499 if paid monthly). Brand: Rs 5,199 a month per branch, billed yearly."
-            },
-            {
-              "f": "Mint POS",
-              "a": "Retail and restaurants billing from Windows PCs, offline-first.",
-              "b": "Mint POS Solo: Rs 2,499 a month, billed yearly (Rs 3,499 if paid monthly), per mintpos.pk."
-            },
-            {
-              "f": "HisaabPOS",
-              "a": "Small shops that want a low monthly price and apps for web, Android and Windows.",
-              "b": "Rs 1,000 a month (Starter, 1 location, 3 users)."
-            },
-            {
-              "f": "Oscar POS",
-              "a": "Shops that want a cloud system with a low starting cost and a steady internet connection.",
-              "b": "Marketed as free to start. Paid plans not stated on the pages we read."
-            },
-            {
-              "f": "Moneypex",
-              "a": "Shops that want a cloud POS, with a one-time desktop option.",
-              "b": "PKR 2,500 a month (Standard plan)."
-            },
-            {
-              "f": "Hulm POS",
-              "a": "Businesses that pay by user and branch and want offline billing with cloud sync.",
-              "b": "From PKR 2,500 a month per user."
-            },
-            {
-              "f": "Candela RMS",
-              "a": "Retail stores that want to try a free download first.",
-              "b": "Not published. A free version can be downloaded."
-            },
-            {
-              "f": "Nosh",
-              "a": "Cloud users who want it to switch to offline mode by itself.",
-              "b": "Rs 1,999 a month per branch (Starter), plus one-time onboarding."
-            },
-            {
-              "f": "Corn POS",
-              "a": "Businesses managing several outlets from one place.",
-              "b": "Not published on the pages we read. A 7-day trial is listed."
-            },
-            {
-              "f": "Foodnerd",
-              "a": "Cloud POS users who want an iPad app.",
-              "b": "From US$34.99 a month, per its Software Advice listing."
-            },
-            {
-              "f": "CloudPOS",
-              "a": "Businesses that are fine with a one-year contract.",
-              "b": "PKR 25,000 a year plus PKR 10,000 setup (Basic)."
-            },
-            {
-              "f": "OneClickPOS",
-              "a": "Shops that want FBR-integrated POS. Ask whether you get cloud or offline.",
-              "b": "Not stated on its own pages."
-            },
-            {
-              "f": "TransactFlow",
-              "a": "Shops and pharmacies that want offline billing with cloud sync.",
-              "b": "From PKR 1,500 a month, per its city pages."
-            },
-            {
-              "f": "CISePOS",
-              "a": "Cloud POS, as described on directory listings.",
-              "b": "From $79 a month, per a SoftwareSuggest listing."
-            },
-            {
-              "f": "Loyverse",
-              "a": "Small shops that want a free app and do not need FBR on the pages we read.",
-              "b": "Free. Optional add-ons from US$5 a month."
-            },
-            {
-              "f": "Shopify POS",
-              "a": "Shops that already sell on Shopify.",
-              "b": "POS Lite is free with a Shopify plan. POS Pro is US$89 a month per location."
-            },
-            {
-              "f": "Square POS",
-              "a": "Shops that sell from a phone, tablet or Square hardware.",
-              "b": "The POS app is free in most countries."
-            }
-          ],
-          "note": "Taken from each company's own public pages and listings, read in early December 2026. Prices are with yearly billing where the company offers it. Details and sources for each one are below. Prices change, so confirm with each company."
-        }
+        "updated": "2026-12-23",
+        "guide": {
+          "by": "By the ZAP POS team",
+          "read": "12 min read",
+          "tocTitle": "In this guide",
+          "side": {
+            "title": "Not sure which one fits?",
+            "text": "Tell us your kind of shop and city. We answer on WhatsApp, also if ZAP POS is not right for you.",
+            "button": "Ask on WhatsApp"
+          },
+          "quickLabel": "Quick answer",
+          "quick": "The best POS software in Pakistan depends on your shop. If your internet drops often, pick one that bills from your own PC: ZAP POS, Mint POS or TransactFlow. For the lowest monthly price, look at HisaabPOS from Rs 1,000. For a cloud system, look at Oscar POS, Moneypex or Hulm POS. For restaurants, compare ZAP POS, Corn POS and Nosh.",
+          "honest": "ZAP POS is our own product, so it is first in the table. The others are in alphabetical order, not ranked. Their facts come from their own public pages and listings, read in December 2026. Something wrong? Message us and we will correct it.",
+          "table": {
+            "id": "comparison-table",
+            "toc": "Comparison table",
+            "title": "13 best POS software in Pakistan: comparison table",
+            "head": [
+              "POS software",
+              "Works without internet",
+              "FBR and tax",
+              "Runs on",
+              "Price starts at"
+            ],
+            "rows": [
+              {
+                "name": "ZAP POS",
+                "off": {
+                  "v": "yes",
+                  "t": "Yes. Counters also bill if the main PC is off"
+                },
+                "fbr": {
+                  "v": "yes",
+                  "t": "FBR, PRA, SRB, KPRA"
+                },
+                "runs": "Windows PC, owner app on phone",
+                "price": "Rs 2,299 a month",
+                "note": "billed yearly"
+              },
+              {
+                "name": "CloudPOS",
+                "off": {
+                  "v": "yes",
+                  "t": "Yes, may need an add-on"
+                },
+                "fbr": {
+                  "v": "yes",
+                  "t": "FBR, SRB, KPRA. Extra on some plans"
+                },
+                "runs": "Cloud",
+                "price": "Rs 25,000 a year",
+                "note": "plus Rs 10,000 setup"
+              },
+              {
+                "name": "Candela RMS",
+                "off": {
+                  "v": "yes",
+                  "t": "Yes, runs in each shop"
+                },
+                "fbr": {
+                  "v": "yes",
+                  "t": "FBR, PRA"
+                },
+                "runs": "Windows",
+                "price": "Not published",
+                "note": "free version to try"
+              },
+              {
+                "name": "Corn POS",
+                "off": {
+                  "v": "yes",
+                  "t": "Yes, offline mode"
+                },
+                "fbr": {
+                  "v": "yes",
+                  "t": "FBR, PRA, SRB"
+                },
+                "runs": "Cloud and tablet apps",
+                "price": "Not published",
+                "note": "trial listed"
+              },
+              {
+                "name": "Foodnerd",
+                "off": {
+                  "v": "yes",
+                  "t": "Yes, says a directory"
+                },
+                "fbr": {
+                  "v": "yes",
+                  "t": "FBR"
+                },
+                "runs": "Cloud, iPad app",
+                "price": "US$34.99 a month",
+                "note": "listed in dollars"
+              },
+              {
+                "name": "HisaabPOS",
+                "off": {
+                  "v": "yes",
+                  "t": "Yes, in its counter app"
+                },
+                "fbr": {
+                  "v": "yes",
+                  "t": "FBR"
+                },
+                "runs": "Browser, Android, Windows",
+                "price": "Rs 1,000 a month",
+                "note": "1 location, 3 users"
+              },
+              {
+                "name": "Hulm POS",
+                "off": {
+                  "v": "yes",
+                  "t": "Yes, with cloud sync"
+                },
+                "fbr": {
+                  "v": "yes",
+                  "t": "FBR, SRB, PRA"
+                },
+                "runs": "Browser",
+                "price": "Rs 2,500 a month",
+                "note": "for each user"
+              },
+              {
+                "name": "Mint POS",
+                "off": {
+                  "v": "yes",
+                  "t": "Yes, on your own PC"
+                },
+                "fbr": {
+                  "v": "yes",
+                  "t": "FBR. PRA and KPRA for restaurants"
+                },
+                "runs": "Windows PC, owner app on phone",
+                "price": "Rs 2,499 a month",
+                "note": "billed yearly"
+              },
+              {
+                "name": "Moneypex",
+                "off": {
+                  "v": "yes",
+                  "t": "Yes, syncs later"
+                },
+                "fbr": {
+                  "v": "yes",
+                  "t": "FBR, PRA, SRB. May cost extra"
+                },
+                "runs": "Cloud, desktop on request",
+                "price": "Rs 2,500 a month",
+                "note": "7-day trial"
+              },
+              {
+                "name": "Nosh",
+                "off": {
+                  "v": "yes",
+                  "t": "Yes, switches by itself"
+                },
+                "fbr": {
+                  "v": "yes",
+                  "t": "FBR, PRA, SRB, KPRA on the Pro plan"
+                },
+                "runs": "Cloud",
+                "price": "Rs 1,999 a month",
+                "note": "per branch, plus onboarding"
+              },
+              {
+                "name": "OneClickPOS",
+                "off": {
+                  "v": "yes",
+                  "t": "Yes, says its listing"
+                },
+                "fbr": {
+                  "v": "yes",
+                  "t": "FBR"
+                },
+                "runs": "Windows, says its listing",
+                "price": "Not published",
+                "note": ""
+              },
+              {
+                "name": "Oscar POS",
+                "off": {
+                  "v": "yes",
+                  "t": "Yes, syncs later"
+                },
+                "fbr": {
+                  "v": "yes",
+                  "t": "FBR, provincial"
+                },
+                "runs": "Cloud, mobile app",
+                "price": "Free to start",
+                "note": "paid plans not listed"
+              },
+              {
+                "name": "TransactFlow",
+                "off": {
+                  "v": "yes",
+                  "t": "Yes, fully offline"
+                },
+                "fbr": {
+                  "v": "yes",
+                  "t": "FBR"
+                },
+                "runs": "Desktop and phone",
+                "price": "Rs 1,500 a month",
+                "note": "from, on its city pages"
+              }
+            ],
+            "note": "Prices were read in December 2026 and can change. Confirm with each company before you pay."
+          },
+          "fits": {
+            "id": "best-pos-for-your-business",
+            "toc": "Best POS for your business",
+            "title": "Best POS software for each type of business",
+            "need": "You need",
+            "look": "Look at",
+            "cards": [
+              {
+                "icon": "drawer",
+                "title": "Best POS for restaurants and cafes",
+                "need": "Tables, kitchen tickets that print at the right station, and PRA or SRB tax.",
+                "look": "ZAP POS, Corn POS, Nosh, Foodnerd, Moneypex, Oscar POS",
+                "slug": "restaurant-pos"
+              },
+              {
+                "icon": "jeans",
+                "title": "Best POS for clothing and shoe stores",
+                "need": "Stock for every size and colour, and exchanges without a queue.",
+                "look": "ZAP POS, Mint POS, Candela RMS, Oscar POS",
+                "slug": "clothing-store-pos"
+              },
+              {
+                "icon": "box",
+                "title": "Best POS for pharmacies",
+                "need": "Expiry dates for each batch, strips and boxes, and FBR.",
+                "look": "ZAP POS, TransactFlow, OneClickPOS",
+                "slug": "pharmacy-pos"
+              },
+              {
+                "icon": "cart",
+                "title": "Best POS for supermarkets and grocery",
+                "need": "Fast scanning, items by weight, and many counters on one stock.",
+                "look": "ZAP POS, Mint POS, Candela RMS",
+                "slug": "supermarket-pos"
+              },
+              {
+                "icon": "tag",
+                "title": "Best POS for a small kiryana store",
+                "need": "A low price, udhaar records, and billing in load shedding.",
+                "look": "ZAP POS, HisaabPOS, TransactFlow",
+                "slug": "kiryana-store-pos"
+              },
+              {
+                "icon": "layers",
+                "title": "Best POS for two or more branches",
+                "need": "Every branch on your phone, and stock that moves with a slip.",
+                "look": "ZAP POS, Mint POS, Corn POS, Oscar POS",
+                "slug": "multi-branch-pos"
+              }
+            ]
+          },
+          "brief": {
+            "id": "each-pos-in-brief",
+            "toc": "Each POS in brief",
+            "title": "The 13 POS systems in brief",
+            "source": "Source",
+            "cards": [
+              {
+                "name": "ZAP POS",
+                "text": "Our own product. Installed on your Windows PC, so billing, stock and receipts keep going without internet. FBR is in every plan. Brand is Rs 5,199 a month per branch, with as many counters as you need.",
+                "slug": "plans",
+                "link": "See our plans",
+                "source": "zappos.pk/plans"
+              },
+              {
+                "name": "CloudPOS",
+                "text": "A cloud POS sold on yearly contracts. FBR is in its Enterprise plan and a Rs 20,000 add-on on others.",
+                "slug": "zap-pos-vs-cloudpos",
+                "link": "Compare with ZAP POS",
+                "source": "the company's own pricing page"
+              },
+              {
+                "name": "Candela RMS",
+                "text": "Retail software by LumenSoft, with a head office for several branches and stock by size. You ask for the price.",
+                "slug": "zap-pos-vs-candela-rms",
+                "link": "Compare with ZAP POS",
+                "source": "candelarms.com and listings"
+              },
+              {
+                "name": "Corn POS",
+                "text": "Built for restaurants: recipes, a rider app and ordering on a tablet at the table.",
+                "slug": "zap-pos-vs-corn-pos",
+                "link": "Compare with ZAP POS",
+                "source": "cornpos.com"
+              },
+              {
+                "name": "Foodnerd",
+                "text": "A cloud POS for restaurants, with an iPad and iPhone app and a kitchen view.",
+                "slug": "zap-pos-vs-foodnerd",
+                "link": "Compare with ZAP POS",
+                "source": "App Store and Software Advice listings"
+              },
+              {
+                "name": "HisaabPOS",
+                "text": "The lowest paid monthly price on this list. Bigger plans go from Rs 2,500 to Rs 20,000 a month.",
+                "slug": null,
+                "link": null,
+                "source": "its own website, read 6 December 2026"
+              },
+              {
+                "name": "Hulm POS",
+                "text": "A cloud POS priced per user, so the cost goes up with every cashier you add.",
+                "slug": "zap-pos-vs-hulm",
+                "link": "Compare with ZAP POS",
+                "source": "hulmsolutions.com"
+              },
+              {
+                "name": "Mint POS",
+                "text": "Runs on Windows PCs for shops and restaurants. Its plan for branches, Zanjeer, is Rs 6,999 a month per branch, billed yearly.",
+                "slug": null,
+                "link": null,
+                "source": "mintpos.pk"
+              },
+              {
+                "name": "Moneypex",
+                "text": "A cloud POS with a waiter tablet app and an offline desktop version at a price on request.",
+                "slug": "zap-pos-vs-moneypex",
+                "link": "Compare with ZAP POS",
+                "source": "moneypex.com"
+              },
+              {
+                "name": "Nosh",
+                "text": "For restaurants and cloud kitchens, with its own ordering website. Onboarding is Rs 5,000 to Rs 15,000.",
+                "slug": "zap-pos-vs-nosh",
+                "link": "Compare with ZAP POS",
+                "source": "noshpk.com"
+              },
+              {
+                "name": "OneClickPOS",
+                "text": "FBR-integrated POS for shops, restaurants and pharmacies. Ask whether you get the cloud or the offline version.",
+                "slug": "zap-pos-vs-oneclickpos",
+                "link": "Compare with ZAP POS",
+                "source": "its own pages and GoodFirms listing"
+              },
+              {
+                "name": "Oscar POS",
+                "text": "A cloud POS for shops and restaurants, with recipes, loyalty points and one dashboard for branches.",
+                "slug": "zap-pos-vs-oscar-pos",
+                "link": "Compare with ZAP POS",
+                "source": "oscar.pk"
+              },
+              {
+                "name": "TransactFlow",
+                "text": "An offline-first POS for shops and pharmacies that syncs to the cloud later.",
+                "slug": "zap-pos-vs-transactflow",
+                "link": "Compare with ZAP POS",
+                "source": "transactflow.pk and listings"
+              }
+            ],
+            "also": "What about [Loyverse](/zap-pos-vs-loyverse), [Square](/zap-pos-vs-square), [Shopify POS](/zap-pos-vs-shopify-pos) and [CISePOS](/zap-pos-vs-cisepos)? We did not find FBR on the pages we read, so they are not in the 13. Each has its own page."
+          },
+          "check": {
+            "id": "what-to-check",
+            "toc": "What to check before you buy",
+            "title": "How to choose POS software in Pakistan: 8 checks",
+            "items": [
+              [
+                "Unplug the internet",
+                "In the demo, pull out the cable and make a bill. If it stops there, it will stop in your shop during [load shedding](/billing-during-load-shedding)."
+              ],
+              [
+                "See a real FBR invoice",
+                "Ask for a printed bill with the FBR or provincial invoice number and QR code. Ask what happens to it when the net is down, and whether it costs extra."
+              ],
+              [
+                "Switch off the main PC",
+                "If you have more than one counter, ask whether the others keep billing. Check that all counters see the same stock."
+              ],
+              [
+                "Bring your own printer",
+                "Most shops use a thermal printer and a USB scanner. Take the model numbers and ask for a test receipt and a label."
+              ],
+              [
+                "Sell your hardest item",
+                "A shoe in six sizes, a strip from a box, half a kilo of sugar, a karahi with a note. Ask them to bill it in front of you."
+              ],
+              [
+                "Cancel a bill",
+                "Who can cancel, refund or give a big discount? It should need a manager and stay on record with a name."
+              ],
+              [
+                "Ask for one full year in writing",
+                "Software, setup, training, extra users, extra counters, FBR and support. See [POS software price in Pakistan](/pos-software-price-pakistan)."
+              ],
+              [
+                "Call support at 9 pm",
+                "Before you pay. Also ask how you get your data out if you leave."
+              ]
+            ]
+          },
+          "zap": {
+            "id": "where-zap-pos-fits",
+            "toc": "Where ZAP POS fits",
+            "title": "Where ZAP POS fits, and where it does not",
+            "yesTitle": "Choose ZAP POS if",
+            "noTitle": "Look at another POS if",
+            "yes": [
+              "Your internet or the main PC goes off and billing must not stop",
+              "You need FBR in the price, not as an extra",
+              "You have several counters or branches sharing stock",
+              "You sell sizes and colours, by weight, by batch, or from a kitchen",
+              "You want prices in rupees and help on WhatsApp"
+            ],
+            "no": [
+              "You want counters on an iPad, Android tablet or Mac: ZAP POS counters are Windows PCs",
+              "You want a POS that is free for ever",
+              "You want everything in a browser with nothing installed",
+              "You need an online store and POS from one company"
+            ]
+          },
+          "price": {
+            "id": "pricing",
+            "toc": "POS software price"
+          },
+          "faq": {
+            "id": "questions",
+            "toc": "Questions people ask",
+            "title": "Questions people ask about POS software in Pakistan"
+          },
+          "cities": {
+            "title": "POS software in your city",
+            "slugs": [
+              "pos-software-lahore",
+              "pos-software-karachi",
+              "pos-software-islamabad",
+              "pos-software-rawalpindi",
+              "pos-software-faisalabad",
+              "pos-software-multan",
+              "pos-software-peshawar",
+              "pos-software-sialkot",
+              "pos-software-gujranwala",
+              "pos-software-quetta"
+            ]
+          }
+        },
+        "showPricing": true
       },
       {
         "slug": "pos-software-price-pakistan",

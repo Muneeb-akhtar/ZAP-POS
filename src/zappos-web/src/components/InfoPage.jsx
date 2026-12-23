@@ -6,6 +6,7 @@ import DownloadLink from './DownloadLink.jsx'
 import TaxCalculator from './TaxCalculator.jsx'
 import Compare from './Compare.jsx'
 import PageFeatures from './PageFeatures.jsx'
+import { GuideTop, GuideEnd } from './BuyGuide.jsx'
 import FeatureList from './FeatureList.jsx'
 import DemoVideo from './DemoVideo.jsx'
 import { FinalCta } from './Sections.jsx'
@@ -103,7 +104,7 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
   const ctaShops = cta?.shops?.map((slug) => pages.items.find((p) => p.slug === slug)).filter(Boolean) ?? []
   return (
     <>
-      <PageHero page={page} links={links} tel={tel} callLabel={callLabel} />
+      {page.guide ? <GuideTop page={page} links={links} dateLabel={dateLabel} withLinks={withLinks} /> : <PageHero page={page} links={links} tel={tel} callLabel={callLabel} />}
       {page.shortAnswer && (
         <section className="ip-block ip-short-wrap">
           <div className="container">
@@ -156,7 +157,7 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
           </div>
         </section>
       )}
-      {page.urdu && (
+      {page.urdu && !page.guide && (
         <section className="ip-block ip-urdu-wrap">
           <div className="container">
             <div className="ip-urdu">
@@ -169,6 +170,7 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
       )}
       {page.showDownload && <DownloadCard page={page} links={links} release={release} />}
       {page.showPricing && <Pricing data={pricing} links={links} />}
+      {page.guide && <GuideEnd page={page} pages={pages} withLinks={withLinks} />}
 
       {page.article?.length > 0 && (
         <section className="ip-block">
@@ -259,7 +261,7 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
         </section>
       )}
 
-      {page.faq?.length > 0 && (
+      {page.faq?.length > 0 && !page.guide && (
         <section className="ip-block">
           <div className="container">
             <Head title={page.faqTitle} />

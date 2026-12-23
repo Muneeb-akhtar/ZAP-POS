@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23: "13 best POS software in Pakistan" page rebuilt as a long guide
+- Owner: guides should look like a real buying guide and use the words people search ("13 best POS in Pakistan comparison").
+- `/best-pos-software-pakistan` keeps its address. New layout `components/BuyGuide.jsx` (`page.guide`, `.bg*`): quick answer, comparison table (cards on phones), best POS for each business, each system in brief, 8 checks, where ZAP POS fits and does not, prices, questions, cities; contents and a WhatsApp card at the side on wide screens.
+- The 13 are the systems whose pages or listings mention FBR. Loyverse, Square, Shopify POS and CISePOS are named below them with links. ZAP POS is marked as our product; the others are alphabetical, not ranked.
+
 ## 2026-12-23: comparison pages, second version
 - The 14 "vs" pages: the table has core features first (`compare.rows`, same order on every page), then "Where ZAP POS does more" (`compare.extra`). Each row is `{f, d, as, bs, bv}`: feature, plain explanation, ZAP POS, the other company, yes/no. "Show the details" opens the full sentences (`compare.facts`). The box at the end says why ZAP POS is better (`compare.why`) with a WhatsApp button; the old "pick" cards are gone.
 - Every answer was looked up. "Not listed" means nothing was found, not that it can't be done. Fixes two answers that are wrong on the live site: Oscar has an API, CISePOS lists offline billing.
