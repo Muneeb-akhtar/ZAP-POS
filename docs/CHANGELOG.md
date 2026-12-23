@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23: Closing section text is easier to read
+- Owner request: the line under "Ready when the internet isn't." is bigger (19 to 23px), bolder and near-white instead of grey, on every page that ends with it. Words unchanged. `styles.css` (`.final p`).
+- So did every other section intro on the home page (shop types, jobs, video, counters, plans, questions); the hero's description keeps its size and only gets the clearer colour.
+- The intro line of "Why shops pick ZAP POS" and the text of the owner app section got the same treatment, in both themes (`.why-lead`, `.oa-lead`, `.oa-pt`; new colour token `--lead`).
+
 ## 2026-12-23: Every feature on one page (/pos-features)
 - Owner request: all of ZAP POS's features on the website, readable by Google. New page `/pos-features`: 204 features in 22 groups, each checked against ZAP POS 1.9.204 (its screens, settings and release notes). Features that need the Brand plan are marked, matching the plan table. New page block `featureGroups` (`components/FeatureList.jsx`, `.fl*` in `styles.css`): groups open and close; phones start with only the first open; the whole list is in the built HTML. **When a feature ships or a plan changes, update this list.**
 - Linked from the home page (button "See every feature" under the feature cards, `shops.featuresAllLabel/Href`), the footer and five pages.
