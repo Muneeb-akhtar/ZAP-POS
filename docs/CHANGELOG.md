@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-24: security review — remove anon write grants (least privilege)
+
+- Ran a full read-only security review of the live site and Supabase (owner asked to "break it every way"). No breach was possible: every sensitive table refuses anon reads, the `zap_cloud` schema is not exposed through the API, admin/owner/branch functions all enforce auth/key/token inside, the public JS bundle leaks no secret, and tenant isolation (`zap_cloud.my_api_org`) is correct.
+- Fixed: `admins`, `blocked_counters` and `site_content` still carried the Supabase default write grants (INSERT/UPDATE/DELETE/TRUNCATE) for `anon`. RLS already blocked every write, so nothing was exploitable, but the grants shouldn't exist. Revoked them (anon keeps SELECT on `site_content` for the public landing page). Applied live as migration `revoke_anon_writes_least_privilege` and added to `supabase/schema.sql` so re-running it keeps the fix.
+- Still open for the owner's decision (not yet changed): `licence_lookup` returns more customer PII than setup needs (name/phone/email/city); Supabase "leaked password protection" is off; `zap_cloud.backup_paths` has no pinned search_path; public landing pages have no X-Frame-Options/frame-ancestors.
+
 ## 2026-12-24: a soft curve behind the hero scene
 
 - Owner's choice from three rounds of previews (he turned down dots, lines, a panel, shop photos and a map): a wide curve in the page's second colour behind the monitor, with two thin lines following it. No glow. Not on phones and tablets (one column), where it cut behind the text and looked odd to him. With the Internet switch off it fades so the warm light shows.

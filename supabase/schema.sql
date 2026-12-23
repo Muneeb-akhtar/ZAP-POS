@@ -58,6 +58,11 @@ create policy "Admins can see their own admin row"
   on public.admins for select to authenticated
   using (user_id = auth.uid());
 
+-- Least privilege (security review, 24 Dec 2026): anon never writes these. RLS already blocked it,
+-- but the default write grant shouldn't exist either. anon keeps SELECT on site_content (the public landing page).
+revoke insert, update, delete, truncate on public.site_content from anon;
+revoke insert, update, delete, truncate, references on public.admins from anon;
+
 -- Helper used by the policies below: is the signed-in user an admin?
 create or replace function public.is_admin()
 returns boolean language sql stable security definer set search_path = public as $$
@@ -1495,6 +1500,8 @@ create table if not exists public.blocked_counters (
 alter table public.blocked_counters enable row level security;
 drop policy if exists blocked_counters_admin on public.blocked_counters;
 create policy blocked_counters_admin on public.blocked_counters for all to authenticated using (public.is_admin()) with check (public.is_admin());
+-- Least privilege (security review, 24 Dec 2026): anon never touches this table.
+revoke insert, update, delete, truncate, references on public.blocked_counters from anon;
 
 -- Plans → a Brand (or any) key → Counters: what the shop's main PC has registered, with ZAP's block on each
 create or replace function public.admin_branch_counters(p_branch_code text)
