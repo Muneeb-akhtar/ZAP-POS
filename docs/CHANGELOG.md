@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-24: chat assistant on the public pages
+
+- The Agentio chat assistant (the owner's own tool, bot "ZAP POS") is on the home page, the inner pages and the 404 page. It answers from this site's pages and offers WhatsApp when it can't. Not on `/admin`, `/account`, `/invoice` or `/unsubscribe`.
+- One script line in `src/zappos-web/index.html`; the `data-bot` key is public and works only on zappos.pk. Its look is set in `src/styles.css` ("Chat assistant"): above the WhatsApp button on computers, above the phone bar on phones.
+- Privacy page: what the assistant keeps, and that Google Gemini handles the text. File: `src/content/landing-content.json`.
+- To remove it: delete the script line and the "Chat assistant" CSS.
+
 ## 2026-12-24 (SEO, twice-weekly): Tier-1 retailer and dukan ka hisab pages
 
 - Every page with Google showings was rebuilt or retitled after 3 Dec (23 Dec layout pass), so this run took the two whose titles and answers were last tuned when they launched (4 Dec) and that have Pakistan searches at positions 2 to 11. Search Console, last 28 days, Pakistan, before the change:

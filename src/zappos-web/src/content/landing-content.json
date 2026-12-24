@@ -19550,12 +19550,14 @@
         "titleHighlight": "in plain words.",
         "description": "What we collect on this website and through the ZAP POS app, why, and how to reach us about it.",
         "published": "2026-11-23",
+        "updated": "2026-12-24",
         "article": [
           {
             "h": "On this website",
             "p": [
               "We count visits anonymously: a random browser id kept in your browser, the kind of device, the website that sent you and any campaign tag in the link. We don't record your name, your IP address or the full pages you visit in these counts.",
-              "When you book a demo, the chat happens on WhatsApp with our number; we keep only what you send us there so we can help you."
+              "When you book a demo, the chat happens on WhatsApp with our number; we keep only what you send us there so we can help you.",
+              "The chat assistant on this website answers from our own pages with the help of Google's Gemini AI. We keep your questions and its answers, with a random visitor id and the page you asked from, so we can improve the answers. Google may also use this text to improve its products, so please don't type passwords, customer details or other private information there."
             ]
           },
           {
@@ -19574,7 +19576,7 @@
           {
             "h": "Who else handles it",
             "p": [
-              "The website runs on Vercel and our database and sign-in run on Supabase. We don't sell your information or share it for advertising."
+              "The website runs on Vercel and our database and sign-in run on Supabase. The chat assistant runs on Vercel, Supabase and Google Gemini. We don't sell your information or share it for advertising."
             ]
           },
           {
