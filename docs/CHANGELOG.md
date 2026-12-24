@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-24: chat window opens with its text already in place
+
+- Owner report: the chat window stayed blank for a few seconds after a click, because it waited for the server. It now draws its name, greeting, questions and input box at once.
+- `src/zappos-web/index.html`: the chat script line has `data-name` and `data-welcome` (the greeting shown before the server answers). Keep them equal to the bot's name and welcome message in Agentio. The rest of the change is in Agentio's `widget.js` and `widget.html`.
+
 ## 2026-12-24: chat assistant restyled to match the site
 
 - Owner request. The robot on the button blinks and looks around (still when reduced motion is on). The chat window now uses the site's fonts (Inter, Bricolage Grotesque), follows the light/dark switch, has no grey text, opens with four starter questions, shows WhatsApp and "See plans" buttons under answers about plans, and fills the screen on phones. The look itself lives in Agentio's `widget.js` and `widget.html`.
