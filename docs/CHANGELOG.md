@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-24: house icon on the Home menu item
+
+- Owner request: the first top-menu item "Home" now shows a house icon in its tile instead of the ZAP bolt (the bolt still marks the brand logo beside it). Top menu and mobile menu. File: `components/Sections.jsx` (`Navbar`), icon `home` already in `Icons.jsx`.
+
 ## 2026-12-24: security review — remove anon write grants (least privilege)
 
 - Ran a full read-only security review of the live site and Supabase (owner asked to "break it every way"). No breach was possible: every sensitive table refuses anon reads, the `zap_cloud` schema is not exposed through the API, admin/owner/branch functions all enforce auth/key/token inside, the public JS bundle leaks no secret, and tenant isolation (`zap_cloud.my_api_org`) is correct.

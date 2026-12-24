@@ -78,7 +78,7 @@ export function Navbar({ brand, nav, links, home = true, homeLabel }) {
       <div className="nav-pill">
         <a href={home ? '#home' : '/'} className="brand"><Logo size={32} /><BrandName name={brand.name} /></a>
         <nav className={`nav-links ${open ? 'open' : ''}`}>
-          <a href={home ? '#home' : '/'} className={home ? 'on' : ''} onClick={() => setOpen(false)}><span className="nav-tile t0"><Icon name="zap" size={14} fill /></span>{homeLabel}</a>
+          <a href={home ? '#home' : '/'} className={home ? 'on' : ''} onClick={() => setOpen(false)}><span className="nav-tile t0"><Icon name="home" size={14} /></span>{homeLabel}</a>
           {nav.map((n, i) => <a key={n.href} href={onHome(n.href, home)} onClick={() => setOpen(false)}>{n.icon && <span className={`nav-tile t${(i + 1) % 6}`}><Icon name={n.icon} size={14} /></span>}{n.label}</a>)}
           <a href={links.portal} data-track="portal" className="nav-mobile-only" onClick={() => setOpen(false)}>Portal login</a>
         </nav>
