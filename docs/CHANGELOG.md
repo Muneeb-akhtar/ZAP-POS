@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-24: phone, city, LinkedIn and Facebook on the About page
+
+- Owner request: the About page opens with "Talk to us": the phone number (tap to call), Lahore, and links to the LinkedIn and Facebook pages. The number and links come from the published `brand` and `links.social`, so changing them in the admin changes them here too. Files: `components/BuyGuide.jsx` (section kind `contact`), `InfoPage.jsx`, `styles.css` (`.bg-contact`), `landing-content.json` (`about`).
+
 ## 2026-12-24: chat button in the site's own blue
 
 - Owner report: the chat's blue didn't match the site. It used the darker button blue; it now uses `--brand-500`, the same as the moving banner, in light (`#0b84f0`) and dark mode (`#2b95ff`). The visitor's messages use a slightly deeper shade so their white text stays readable.

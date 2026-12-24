@@ -84,6 +84,16 @@ const KINDS = {
       })}
     </div>
   ),
+  // who to call and where to find us: the number and the profiles come from `brand` and `links`, so they are never typed twice
+  contact: ({ s, brand, links }) => (
+    <div className="bg-contact">
+      <a className="bg-card" href={`tel:${brand.phone.replace(/\s/g, '')}`} data-track="call"><span className="bg-ic"><Icon name="call" size={19} /></span><p><small>{s.phone}</small><b>{brand.phone}</b></p></a>
+      <div className="bg-card"><span className="bg-ic"><Icon name="pin" size={19} /></span><p><small>{s.cityLabel}</small><b>{s.city}</b></p></div>
+      {['linkedin', 'facebook'].filter((k) => links.social[k]).map((k) => (
+        <a key={k} className="bg-card" href={links.social[k]} target="_blank" rel="noopener noreferrer"><span className="bg-ic"><Icon name={k} size={19} /></span><p><small>{s[k]}</small><b>{brand.name}</b></p></a>
+      ))}
+    </div>
+  ),
   check: ({ s, withLinks }) => (
     <ol className="bg-check">
       {s.items.map(([t, text], i) => <li key={t}><b className="bg-num">{i + 1}</b><div><h3>{t}</h3><p>{withLinks(text)}</p></div></li>)}
@@ -98,9 +108,9 @@ const KINDS = {
   ),
 }
 
-export const Sections = ({ items, withLinks }) => items.map((s) => {
+export const Sections = ({ items, withLinks, brand, links }) => items.map((s) => {
   const Kind = KINDS[s.kind]
-  return <section key={s.id} id={s.id}><h2>{s.title}</h2>{s.text && <p className="bg-intro">{withLinks(s.text)}</p>}<Kind s={s} withLinks={withLinks} /></section>
+  return <section key={s.id} id={s.id}><h2>{s.title}</h2>{s.text && <p className="bg-intro">{withLinks(s.text)}</p>}<Kind s={s} withLinks={withLinks} brand={brand} links={links} /></section>
 })
 
 export function GuideTop({ page, plansToc, links, dateLabel, withLinks }) {

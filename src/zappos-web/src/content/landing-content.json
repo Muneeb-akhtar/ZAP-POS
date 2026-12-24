@@ -19276,6 +19276,17 @@
         ],
         "sections": [
           {
+            "kind": "contact",
+            "id": "contact",
+            "toc": "Talk to us",
+            "title": "Talk to us",
+            "phone": "Call or WhatsApp",
+            "cityLabel": "City",
+            "city": "Lahore",
+            "linkedin": "LinkedIn",
+            "facebook": "Facebook"
+          },
+          {
             "kind": "cards",
             "toc": "Why we built it",
             "title": "Why we built it",
@@ -19338,7 +19349,7 @@
             ]
           }
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-24"
       },
       {
         "slug": "zap-pos-customers",

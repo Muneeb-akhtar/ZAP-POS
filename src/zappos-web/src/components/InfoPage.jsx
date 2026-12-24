@@ -176,7 +176,7 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
       {page.guide && plans && <Pricing data={pricing} links={links} />}
       {page.guide && <GuideEnd page={page} pages={pages} withLinks={withLinks} />}
 
-      {page.sections && <div className="ip-block"><div className="container bg-solo"><Sections items={page.sections} withLinks={withLinks} /></div></div>}
+      {page.sections && <div className="ip-block"><div className="container bg-solo"><Sections items={page.sections} withLinks={withLinks} brand={brand} links={links} /></div></div>}
 
       {page.article?.length > 0 && !page.features?.length && !page.sections && !page.compare && (
         <section className="ip-block">
