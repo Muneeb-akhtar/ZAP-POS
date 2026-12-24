@@ -1,8 +1,12 @@
 # Changelog
 
+## 2026-12-25: new homepage description for Google
+
+- Approved by the owner, to go with the new title: "ZAP POS runs billing, stock, barcode and branches for shops, restaurants and pharmacies. Works without internet, prints FBR receipts. Free trial." No price in it (was "... From Rs 2,299/month billed yearly, free trial."). The structured data still carries the real prices. File: `src/zappos-web/index.html` (description, og and twitter descriptions).
+
 ## 2026-12-25: new homepage title for Google
 
-- Chosen by the owner: "Best POS Software in Pakistan: Retail, Restaurant & Pharmacy" (was "POS Software in Pakistan: Offline, Rs 2,499/mo | ZAP POS", live since 22 Dec). The price leaves the title; it stays in the description and the structured data. Compare homepage clicks in Search Console from this date. File: `src/zappos-web/index.html` (title, og and twitter titles).
+- Chosen by the owner: "Best POS Software in Pakistan: Retail, Restaurant & Pharmacy" (was "POS Software in Pakistan: Offline, Rs 2,499/mo | ZAP POS", live since 22 Dec). The price leaves the title; it stays in the structured data. Compare homepage clicks in Search Console from this date. File: `src/zappos-web/index.html` (title, og and twitter titles).
 
 ## 2026-12-24: phone, city, LinkedIn and Facebook on the About page
 
