@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-25: new homepage title for Google
+
+- Chosen by the owner: "Best POS Software in Pakistan: Retail, Restaurant & Pharmacy" (was "POS Software in Pakistan: Offline, Rs 2,499/mo | ZAP POS", live since 22 Dec). The price leaves the title; it stays in the description and the structured data. Compare homepage clicks in Search Console from this date. File: `src/zappos-web/index.html` (title, og and twitter titles).
+
 ## 2026-12-24: phone, city, LinkedIn and Facebook on the About page
 
 - Owner request: the About page opens with "Talk to us": the phone number (tap to call), Lahore, and links to the LinkedIn and Facebook pages. The number and links come from the published `brand` and `links.social`, so changing them in the admin changes them here too. Files: `components/BuyGuide.jsx` (section kind `contact`), `InfoPage.jsx`, `styles.css` (`.bg-contact`), `landing-content.json` (`about`).
