@@ -1694,10 +1694,8 @@ h2 .hl { display: block; }
 .wa-float:focus-visible { outline: 3px solid var(--brand-500); outline-offset: 3px; }
 
 /* ---------- Chat assistant (Agentio script in index.html) ----------
-   Its button and window are added to <body> with inline styles, so these need !important. It sits above the WhatsApp button. */
-body > button[aria-label$=" chat"] { right: 18px !important; bottom: 94px !important; z-index: 41 !important; }
-body > button[aria-label$=" chat"]:focus-visible { outline: 3px solid var(--brand-500); outline-offset: 3px; }
-body > iframe[title="Chat"] { right: 18px !important; bottom: 164px !important; max-height: calc(100dvh - 184px) !important; z-index: 60 !important; }
+   Its button sits above the WhatsApp button; its window follows the button, and fills the screen on phones. */
+:root { --agentio-right: 18px; --agentio-bottom: 94px; --agentio-z: 41; }
 
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
@@ -1903,8 +1901,7 @@ body > iframe[title="Chat"] { right: 18px !important; bottom: 164px !important; 
   .phone-bar { position: fixed; inset: auto 0 0; z-index: 45; display: flex; gap: 10px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -10px 30px -14px rgba(8, 18, 40, .4); visibility: hidden; transform: translateY(100%); transition: transform .45s ease, visibility .45s; }
   .phone-bar.show { visibility: visible; transform: none; }
   /* chat assistant: above the phone bar, and its window uses the phone's width */
-  body > button[aria-label$=" chat"] { right: 14px !important; bottom: calc(86px + env(safe-area-inset-bottom)) !important; width: 54px !important; height: 54px !important; }
-  body > iframe[title="Chat"] { right: 10px !important; bottom: calc(150px + env(safe-area-inset-bottom)) !important; width: calc(100vw - 20px) !important; max-width: none !important; max-height: calc(100dvh - 166px) !important; }
+  :root { --agentio-right: 14px; --agentio-bottom: calc(86px + env(safe-area-inset-bottom)); }
   .phone-bar .btn { justify-content: center; min-height: 52px; padding: 0 16px; font-size: 16.5px; white-space: nowrap; } .phone-bar .btn-wa { flex: 1; }
   .hero-stage { padding: 40px 0 70px; }
   .h-rows { font-size: min(8.4vw, 46px); }

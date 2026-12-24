@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-24: chat assistant restyled to match the site
+
+- Owner request. The robot on the button blinks and looks around (still when reduced motion is on). The chat window now uses the site's fonts (Inter, Bricolage Grotesque), follows the light/dark switch, has no grey text, opens with four starter questions, shows WhatsApp and "See plans" buttons under answers about plans, and fills the screen on phones. The look itself lives in Agentio's `widget.js` and `widget.html`.
+- `src/zappos-web/index.html`: the script line has `data-font`, `data-heading-font` and `data-questions` (starter questions, separated by `|`).
+- `src/styles.css` ("Chat assistant"): the `!important` rules are gone; the place is set with `--agentio-right`, `--agentio-bottom` and `--agentio-z`.
+
 ## 2026-12-24: chat assistant on the public pages
 
 - The Agentio chat assistant (the owner's own tool, bot "ZAP POS") is on the home page, the inner pages and the 404 page. It answers from this site's pages and offers WhatsApp when it can't. Not on `/admin`, `/account`, `/invoice` or `/unsubscribe`.
