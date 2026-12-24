@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-24: chat button in the site's own blue
+
+- Owner report: the chat's blue didn't match the site. It used the darker button blue; it now uses `--brand-500`, the same as the moving banner, in light (`#0b84f0`) and dark mode (`#2b95ff`). The visitor's messages use a slightly deeper shade so their white text stays readable.
+- `src/zappos-web/index.html`: the chat script line has `data-color` and the new `data-color-dark`. Keep them equal to `--brand-500` in `styles.css`, and `data-color` equal to the bot's colour in Agentio.
+
 ## 2026-12-24: chat window opens with its text already in place
 
 - Owner report: the chat window stayed blank for a few seconds after a click, because it waited for the server. It now draws its name, greeting, questions and input box at once.
