@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-24 (SEO, twice-weekly): Tier-1 retailer and dukan ka hisab pages
+
+- Every page with Google showings was rebuilt or retitled after 3 Dec (23 Dec layout pass), so this run took the two whose titles and answers were last tuned when they launched (4 Dec) and that have Pakistan searches at positions 2 to 11. Search Console, last 28 days, Pakistan, before the change:
+  - `/tier-1-retailer-fbr`: about 14 showings, 1 click; "tier 1 retailer definition" 7 showings, position 9.9; also "tier 1", "tier 1 retailers", "teir 1", "urdu".
+  - `/dukan-ka-hisab-kaise-rakhein`: about 13 showings, 0 clicks; "dukaan ka kharcha" position 3.3, "dukan hisab app" 2, "dukan ka hisab kaise likhe" 3, "roj ka hisab kaise rakhe" 3.
+- `/tier-1-retailer-fbr`: title "Tier 1 Retailer Definition FBR: 5 Tests, Who Must Join" (the searched words first, 54 characters), new description and quick answer that opens with the definition. Fixed against the Finance Act 2026 text (Riaz Ahmad & Company's summary, read 24 Dec): the fourth test is a wholesaler-cum-retailer with turnover over Rs 200 million (it said "import and sell in bulk"); the turnover test counts the last 12 months; the Act came into force on 1 July 2026, FBR can now leave people out by Gazette notification, and sub-clauses (f) and (g) were removed. Removed the line "Circular 1 of 2026 says the turnover test applies from Tax Year 2027" (no source found). No penalty amounts added (sources disagree). The "Connect your POS" step now links to `/fbr-invoicing`. Eight pages already link back.
+- `/dukan-ka-hisab-kaise-rakhein`: title "Dukan Ka Hisab Kaise Rakhein? Roz Ka Hisab aur Kharcha", new description and quick answer, two new questions people search ("Roz ka hisab kaise likhein?", "Dukaan ka kharcha kaise likhein?"), the expense line links to `/expense-tracking-software`. Fixed: the app answer now says the owner phone app is in the Brand plan.
+- Both `updated` 2026-12-24. Sitemap count unchanged (123). File: `src/zappos-web/src/content/landing-content.json`.
+
 ## 2026-12-24: house icon on the Home menu item
 
 - Owner request: the first top-menu item "Home" now shows a house icon in its tile instead of the ZAP bolt (the bolt still marks the brand logo beside it). Top menu and mobile menu. File: `components/Sections.jsx` (`Navbar`), icon `home` already in `Icons.jsx`.

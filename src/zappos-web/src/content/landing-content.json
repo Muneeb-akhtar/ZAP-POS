@@ -3115,8 +3115,8 @@
         "slug": "tier-1-retailer-fbr",
         "menu": "Tier-1 retailers",
         "icon": "layers",
-        "seoTitle": "Tier-1 Retailer FBR: Definition and Who Must Integrate",
-        "seoDescription": "Who is a Tier-1 retailer under Pakistan's Sales Tax Act after the Finance Act 2026: chains, malls, Rs 1.2 million electricity bills, Rs 200 million turnover.",
+        "seoTitle": "Tier 1 Retailer Definition FBR: 5 Tests, Who Must Join",
+        "seoDescription": "Tier-1 retailer definition in section 2(43A) after the Finance Act 2026: chain, AC mall, Rs 1.2 million electricity, Rs 200 million turnover.",
         "kicker": "Guide · Sales Tax Act, section 2(43A)",
         "title": "Are you a Tier-1 retailer?",
         "titleHighlight": "Check the five tests.",
@@ -3132,7 +3132,7 @@
         "faq": [
           {
             "q": "What is a Tier-1 retailer in Pakistan?",
-            "a": "A retailer that meets any of the tests in section 2(43A) of the Sales Tax Act: part of a chain, in an air-conditioned mall or plaza (not a kiosk), electricity bills over Rs 1.2 million in 12 months, turnover over Rs 200 million, or prescribed by FBR."
+            "a": "A retailer that meets any test in section 2(43A) of the Sales Tax Act: part of a chain, in an air-conditioned mall or plaza (not a kiosk), electricity bills over Rs 1.2 million in the last 12 months, turnover over Rs 200 million (also a wholesaler-cum-retailer), or named by FBR."
           },
           {
             "q": "Is FBR POS integration mandatory for Tier-1 retailers?",
@@ -3165,7 +3165,7 @@
           "multi-branch-pos",
           "fbr-pos-id-registration"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "4 min read",
@@ -3176,7 +3176,7 @@
             "button": "Ask on WhatsApp"
           },
           "quickLabel": "Quick answer",
-          "quick": "You are Tier-1 if you are part of a chain, are in an air-conditioned mall or plaza (not a kiosk), had electricity bills over Rs 1.2 million in the last 12 months, or have yearly turnover over Rs 200 million. FBR can add others. Tier-1 shops must connect their POS to FBR.",
+          "quick": "A Tier-1 retailer is a shop that must connect its POS to FBR and print an FBR invoice number on every bill. You are Tier-1 if you are part of a chain, are in an air-conditioned mall or plaza (not a kiosk), had electricity bills over Rs 1.2 million in the last 12 months, or have turnover over Rs 200 million (also as a wholesaler-cum-retailer). FBR can add or leave out others.",
           "sections": [
             {
               "kind": "check",
@@ -3196,12 +3196,12 @@
                   "The total for the last 12 months in a row."
                 ],
                 [
-                  "Do you import and sell in bulk?",
-                  "A wholesaler and retailer of consumer goods with turnover over Rs 200 million."
+                  "Are you a wholesaler-cum-retailer?",
+                  "Selling both wholesale and retail, with turnover over Rs 200 million."
                 ],
                 [
                   "Is your turnover over Rs 200 million?",
-                  "From your own declaration, or from tax deducted under sections 236G or 236H."
+                  "In the last 12 months, from your own declaration or worked back from tax deducted under sections 236G or 236H."
                 ]
               ],
               "text": "One yes is enough. This is section 2(43A) of the Sales Tax Act 1990, as changed by the Finance Act 2026.",
@@ -3213,7 +3213,7 @@
               "toc": "Who else?",
               "title": "Who else?",
               "p": [
-                "FBR can add any other person or group, and can leave some out by notification. Reports on FBR's Circular 1 of 2026 say the turnover test applies from Tax Year 2027."
+                "FBR can add any other person or group. Since the Finance Act 2026 it can also leave some out by notification in the Gazette. The Act came into force on 1 July 2026 and removed two older tests (sub-clauses f and g), per the Finance Act 2026 summary by Riaz Ahmad & Company, read 24 December 2026."
               ]
             },
             {
@@ -3231,7 +3231,7 @@
                 ],
                 [
                   "Connect your POS",
-                  "Every bill is reported as it is made. See the [FBR guide](/fbr-pos-integration-guide)."
+                  "Every bill is reported as it is made. See the [FBR guide](/fbr-pos-integration-guide) or [FBR invoicing in ZAP POS](/fbr-invoicing)."
                 ],
                 [
                   "Print the number and QR code",
@@ -16504,8 +16504,8 @@
         "menu": "Dukan ka hisab",
         "icon": "receipt",
         "lang": "ur-Latn",
-        "seoTitle": "Dukan Ka Hisab Kaise Rakhein? Asaan Tareeqa | ZAP POS",
-        "seoDescription": "Dukan ka hisab kitab kaise rakhein: roz ki sale, cash milana, udhaar khata, purchase, kharcha aur stock. Pakistani dukandaron ke liye asaan Roman Urdu guide.",
+        "seoTitle": "Dukan Ka Hisab Kaise Rakhein? Roz Ka Hisab aur Kharcha",
+        "seoDescription": "Dukan ka hisab kaise rakhein: roz ki sale, raat ka cash, udhaar, kharcha aur stock likhein. Asaan Roman Urdu tareeqa, copy se ya ZAP POS software se.",
         "kicker": "Guide · Roman Urdu",
         "title": "Dukan ka hisab kaise rakhein?",
         "titleHighlight": "Chhe asaan cheezein.",
@@ -16521,7 +16521,15 @@
         "faq": [
           {
             "q": "Dukan ka hisab rakhne wala app kaun sa hai?",
-            "a": "Kai apps aur POS software hain. Dekhein ke woh bill, stock, khate aur cash aik saath rakhta ho, aur internet band hone par bhi kaam kare. ZAP POS counter ke computer par chalta hai aur owner app par phone par sale dikhata hai."
+            "a": "Kai apps aur POS software hain. Dekhein ke woh bill, stock, khate aur cash aik saath rakhta ho, aur internet band hone par bhi kaam kare. ZAP POS counter ke computer par chalta hai, aur Brand plan mein owner app phone par sale dikhata hai."
+          },
+          {
+            "q": "Roz ka hisab kaise likhein?",
+            "a": "Din ke aakhir mein likhein: subah galle mein kitna tha, cash sale, udhaar wapis aaya, supplier ko diya aur kharcha. Subah ka cash plus aamdani minus diya hua paisa = raat ko galle mein hona chahiye. Upar aik din ki misaal dekhein."
+          },
+          {
+            "q": "Dukaan ka kharcha kaise likhein?",
+            "a": "Har kharcha usi din likhein: bijli, kiraya, tankhwah, chai, transport. Mahine ke aakhir mein jama karein aur nafa nikalte waqt minus karein. ZAP POS mein kharcha alag likh sakte hain, taake sara hisab aik jagah ho."
           },
           {
             "q": "Kya copy se hisab rakhna theek hai?",
@@ -16547,7 +16555,7 @@
           "how-to-count-stock-in-a-shop",
           "kiryana-store-pos"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "guide": {
           "by": "ZAP POS team ki taraf se",
           "read": "4 minute",
@@ -16558,7 +16566,7 @@
             "button": "WhatsApp par poochein"
           },
           "quickLabel": "Mukhtasar jawab",
-          "quick": "Roz likhein: har bill ki sale, raat ka cash, udhaar, maal ki khareed aur kharcha. Mahine mein aik dafa stock ginein. Copy se ho sakta hai, magar POS software yeh har bill ke saath khud likh deta hai.",
+          "quick": "Dukan ka hisab rakhne ke liye roz paanch cheezein likhein: sale, raat ka cash, udhaar, maal ki khareed aur kharcha. Mahine mein aik dafa stock ginein. Copy se ho sakta hai, magar POS software jaise ZAP POS yeh har bill ke saath khud likh deta hai.",
           "sections": [
             {
               "kind": "check",
@@ -16583,7 +16591,7 @@
                 ],
                 [
                   "Dukan ka kharcha",
-                  "Bijli, kiraya, tankhwah, chai."
+                  "Bijli, kiraya, tankhwah, chai. Usi din likhein. [Kharcha software](/expense-tracking-software)."
                 ],
                 [
                   "Stock ki ginti",
