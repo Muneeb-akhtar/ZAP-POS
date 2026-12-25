@@ -32,12 +32,12 @@ export default function Counters({ data }) {
 
           <div className={`lan-master ${last ? 'ping' : ''}`} key={last ? `m${last.n}` : 'm'}>
             <span className="lan-ic"><Icon name="server" size={20} /></span>
-            <div><b>Master PC</b><small className="lan-tags"><span className="t-stock"><Icon name="box" size={13} />Stock</span><span className="t-price"><Icon name="tag" size={13} />Prices</span><span className="t-bill"><Icon name="receipt" size={13} />Bills</span></small></div>
+            <div><b>Main PC</b><small className="lan-tags"><span className="t-stock"><Icon name="box" size={13} />Stock</span><span className="t-price"><Icon name="tag" size={13} />Prices</span><span className="t-bill"><Icon name="receipt" size={13} />Bills</span></small></div>
             <span className="lan-stock"><small>Stock</small><b>{stock}</b></span>
           </div>
 
           <svg className="lan-wires" viewBox="0 0 900 70" preserveAspectRatio="none" aria-hidden="true">
-            {/* Always-on: dashes flow from the master to every counter, with small "data packets" riding along */}
+            {/* Always-on: dashes flow from the main PC to every counter, with small "data packets" riding along */}
             <path d="M450 0 V30 H150 V70 M450 30 V70 M450 30 H750 V70" className="wire" />
             <path d="M450 0 V30 H150 V70 M450 30 V70 M450 30 H750 V70" className="flow" />
             {last && (

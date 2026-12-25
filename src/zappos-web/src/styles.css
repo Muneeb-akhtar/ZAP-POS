@@ -1839,7 +1839,6 @@ h2 .hl { display: block; }
   .dw-status { gap: 10px; white-space: nowrap; }
   .dw-status span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
   .rplans { grid-template-columns: 1fr; max-width: 400px; gap: 56px; }
-  .rplan.featured { order: -1; }
   .stamp { right: -4px; }
   .rp-lines { min-height: 0; }
   .toggle-note { position: static; translate: none; }

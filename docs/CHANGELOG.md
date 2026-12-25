@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-25: plan cards, buttons and page endings in our own words
+
+- Approved by the owner after seeing old and new side by side. Prices and the receipt design are the same; the words change.
+- **Plan cards:** new lines for Dukaan, Brand and Enterprise, worked out line by line with the owner. The `compare` table uses the same words. The cards say "store", not "branch" (`unit: "store"` → "/store/month"). The head reads "DUKAAN PLAN" (was "PLAN · DUKAAN").
+- **Plan buttons:** WhatsApp logo before the words, because they open WhatsApp; the arrow is gone.
+- **Order:** Dukaan, Brand, Enterprise on every screen (phones and tablets showed Brand first).
+- **Above the cards:** "Price list", "How many counters do you have?", "up to 8% off if you pay yearly".
+- **WhatsApp messages (`demoWhatsApp`):** they start with "Salam!"; the plan buttons name the plan; the FAQ and corner buttons ask "Will ZAP POS work for my shop?".
+- **Counter demo:** "Main PC" (was "Master PC"), new description and points. **Closing section:** new description. Small lines above the app and WhatsApp buttons reworded.
+- **60 inner pages** (`updated` 2026-12-25): new headings, closing lines and facts, mostly on the comparison and guide pages.
+- Published content in Supabase updated first, for `pricing`, `demoWhatsApp`, `counters` and `finalCta`. JSON-LD offer name is now "Dukaan".
+- Files: `landing-content.json`, `components/Pricing.jsx`, `components/Counters.jsx`, `styles.css` (the phone rule that moved Brand to the top is gone), `index.html`.
+
 ## 2026-12-25: new homepage description for Google
 
 - Approved by the owner, to go with the new title: "ZAP POS runs billing, stock, barcode and branches for shops, restaurants and pharmacies. Works without internet, prints FBR receipts. Free trial." No price in it (was "... From Rs 2,299/month billed yearly, free trial."). The structured data still carries the real prices. File: `src/zappos-web/index.html` (description, og and twitter descriptions).

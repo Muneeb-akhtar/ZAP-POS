@@ -70,10 +70,10 @@
     "description": "Sell at every counter, track every item, see every branch. Manage billing, inventory, barcode scanning and multiple branches with ZAP POS. Keep billing offline when the internet drops, with FBR-integrated invoicing.",
     "primaryCta": "Download for Windows",
     "downloadNote": "Windows 10 or 11, 64-bit",
-    "appSmall": "Owner app for",
+    "appSmall": "Your sales on",
     "android": "Android",
     "iphone": "iPhone",
-    "whatsappSmall": "Free demo on WhatsApp",
+    "whatsappSmall": "Get a free demo",
     "secondaryCta": "Book a free demo",
     "switchLabel": "Internet",
     "switchNote": "switch it off, billing keeps going",
@@ -371,14 +371,14 @@
     "kicker": "Multi-counter, live",
     "title": "Sell on one counter.",
     "titleHighlight": "Watch the others know.",
-    "description": "Try it: press Sell on any counter. The master PC updates stock everywhere instantly over your local network, no internet needed.",
+    "description": "Try it: press Sell on any counter. The main PC tells the other counters at once, with or without internet.",
     "product": "Denim Jeans · Size 32",
     "stock": 12,
     "note": "Press Sell on any counter.",
     "points": [
-      "One master PC, unlimited counters",
-      "Works on your shop's local network",
-      "Add a new counter in minutes"
+      "One main PC, any number of counters",
+      "Uses your shop's Wi-Fi or cable",
+      "A new counter joins with a 6-digit code"
     ]
   },
   "ownerApp": {
@@ -604,11 +604,11 @@
     ]
   },
   "pricing": {
-    "kicker": "Pricing",
-    "title": "Pricing that fits",
-    "titleHighlight": "on a receipt.",
-    "description": "Prices in PKR. Free trial on every plan, no card required.",
-    "saveLabel": "save up to 8% yearly",
+    "kicker": "Price list",
+    "title": "How many counters",
+    "titleHighlight": "do you have?",
+    "description": "One counter takes the first plan. More counters or stores take Brand. Try any plan free first.",
+    "saveLabel": "up to 8% off if you pay yearly",
     "billedYearly": "billed yearly",
     "billedMonthly": "billed monthly",
     "ifMonthly": "{price} if paid monthly",
@@ -616,148 +616,164 @@
       {
         "id": "dukaan",
         "name": "Dukaan",
-        "tag": "1 shop · 1 counter",
+        "tag": "Small shop, one computer",
         "monthly": 2499,
         "annual": 27588,
-        "description": "Single location, single counter. Full offline billing, no internet needed.",
-        "cta": "Get started",
+        "description": "Single store, one computer. Billing runs offline, no internet needed.",
+        "cta": "Get a free trial",
         "lines": [
           [
             "1",
-            "PC (server mode)"
+            "Computer setup"
           ],
           [
             "✓",
-            "Full offline billing"
+            "Scan barcodes, print receipts"
           ],
           [
             "✓",
-            "Barcode & thermal printer"
+            "FBR invoicing & QR on bills"
           ],
           [
             "✓",
-            "Inventory, purchases & ledger"
+            "Works with the internet off"
           ],
           [
             "✓",
-            "Analytics & daily reports"
+            "Daily sales & profit reports"
           ],
           [
             "✓",
-            "Daily cloud backup"
+            "Stock, suppliers & ledgers"
           ],
           [
             "✓",
-            "FBR invoicing included"
+            "Store data saved in the cloud"
+          ],
+          [
+            "✓",
+            "WhatsApp support"
           ]
         ]
       },
       {
         "id": "brand",
         "name": "Brand",
-        "tag": "Most picked",
+        "tag": "Top pick",
         "monthly": 5499,
         "annual": 62388,
-        "description": "Multi-branch cloud dashboard, mobile app & web portal. Built for retail chains and growing brands.",
-        "cta": "Book a brand demo",
+        "description": "For growing brands and retail stores: a cloud dashboard, mobile app and web platform.",
+        "cta": "Start with a live demo",
         "featured": true,
         "lines": [
           [
             "∞",
-            "POS counters per branch"
+            "POS computers in each store"
           ],
           [
             "1–3",
-            "Branches, priced per branch"
+            "Stores, price per store"
           ],
           [
             "✓",
-            "Everything in Dukaan"
+            "Every feature of the Dukaan plan"
           ],
           [
             "✓",
-            "Multi-branch cloud dashboard"
+            "Main computer (server) with no limit on connected PCs"
           ],
           [
             "✓",
-            "Owner app for Android and iPhone"
+            "Staff login, limited by role"
           ],
           [
             "✓",
-            "Web portal, every branch"
+            "Manager approvals & logs"
           ],
           [
             "✓",
-            "Server + unlimited LAN PCs"
+            "Record of staff: who did what"
           ],
           [
             "✓",
-            "Cashier logins & roles"
+            "All stores connected to one cloud-based dashboard"
           ],
           [
             "✓",
-            "Every branch's stock in the owner app"
+            "Every store on a web platform"
           ],
           [
             "✓",
-            "Branch stock transfers"
+            "Sales, analytics & inventory in the Android or iPhone app"
           ],
           [
             "✓",
-            "Manager approvals & activity log"
+            "All your stores in one app"
           ],
           [
             "✓",
-            "WhatsApp support"
+            "Transfer stock to a store"
           ],
           [
             "✓",
-            "Dedicated support & onboarding"
+            "Our team supports you and solves each query"
+          ],
+          [
+            "✓",
+            "We answer on WhatsApp"
+          ],
+          [
+            "✓",
+            "Software updates with new features"
           ]
         ],
-        "unit": "branch"
+        "unit": "store"
       },
       {
         "id": "enterprise",
         "name": "Enterprise",
-        "tag": "Premium brands · 4+ branches",
+        "tag": "Signature brands: 4+ stores",
         "monthly": null,
         "annual": null,
-        "priceLabel": "Custom",
-        "description": "For clothing chains, shoe brands and premium retail groups. Priced on your actual branch count.",
-        "cta": "Get a custom quote",
+        "priceLabel": "Get in touch",
+        "description": "For owners with many stores: fast food chains, cafés, retail stores, restaurants and more.",
+        "cta": "Custom quote for your business",
         "lines": [
           [
             "4+",
-            "Branches, custom pricing"
+            "Stores in one price"
           ],
           [
             "✓",
-            "Everything in Brand"
+            "All of the Brand plan covered"
           ],
           [
             "✓",
-            "Central warehouse"
+            "Core warehouse management"
           ],
           [
             "✓",
-            "On-site setup & training"
+            "We visit on site, set up and train staff"
           ],
           [
             "✓",
-            "Custom reports"
+            "We build the reports you need"
           ],
           [
             "✓",
-            "WhatsApp support"
+            "Rapid-response support"
           ],
           [
             "✓",
-            "Priority support"
+            "One person for your account"
           ],
           [
             "✓",
-            "Dedicated account manager"
+            "We assist on WhatsApp"
+          ],
+          [
+            "✓",
+            "All stores sync every item"
           ]
         ]
       }
@@ -767,7 +783,7 @@
         "group": "Billing"
       },
       {
-        "label": "POS counters",
+        "label": "Counters",
         "values": [
           "1",
           "Unlimited",
@@ -775,15 +791,15 @@
         ]
       },
       {
-        "label": "Branches",
+        "label": "Stores",
         "values": [
           "1",
-          "1–3 (per branch)",
+          "1–3 (per store)",
           "4+ (custom)"
         ]
       },
       {
-        "label": "Offline billing",
+        "label": "Works with the internet off",
         "values": [
           true,
           true,
@@ -791,7 +807,7 @@
         ]
       },
       {
-        "label": "FBR invoicing",
+        "label": "FBR invoicing & QR on bills",
         "values": [
           true,
           true,
@@ -799,7 +815,7 @@
         ]
       },
       {
-        "label": "Barcode scanner & thermal printer",
+        "label": "Scan barcodes, print receipts",
         "values": [
           true,
           true,
@@ -807,7 +823,7 @@
         ]
       },
       {
-        "label": "Multiple PCs on shop network (LAN)",
+        "label": "No limit on connected PCs",
         "values": [
           false,
           true,
@@ -818,7 +834,7 @@
         "group": "Management"
       },
       {
-        "label": "Inventory, purchases & ledger",
+        "label": "Stock, suppliers & ledgers",
         "values": [
           true,
           true,
@@ -826,7 +842,7 @@
         ]
       },
       {
-        "label": "Analytics & daily reports",
+        "label": "Daily sales & profit reports",
         "values": [
           true,
           true,
@@ -834,15 +850,7 @@
         ]
       },
       {
-        "label": "Cashier logins & roles",
-        "values": [
-          false,
-          true,
-          true
-        ]
-      },
-      {
-        "label": "Every branch's stock in the owner app",
+        "label": "Staff login, limited by role",
         "values": [
           false,
           true,
@@ -850,7 +858,7 @@
         ]
       },
       {
-        "label": "Branch stock transfers",
+        "label": "All stores' stock in your phone app",
         "values": [
           false,
           true,
@@ -858,7 +866,7 @@
         ]
       },
       {
-        "label": "Manager approvals & activity log",
+        "label": "Transfer stock to a store",
         "values": [
           false,
           true,
@@ -866,7 +874,15 @@
         ]
       },
       {
-        "label": "Central warehouse",
+        "label": "Manager approvals & logs",
+        "values": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "label": "Core warehouse management",
         "values": [
           false,
           false,
@@ -874,7 +890,7 @@
         ]
       },
       {
-        "label": "Custom reports",
+        "label": "We build the reports you need",
         "values": [
           false,
           false,
@@ -885,7 +901,7 @@
         "group": "Cloud & support"
       },
       {
-        "label": "Daily cloud backup",
+        "label": "Store data saved in the cloud",
         "values": [
           true,
           true,
@@ -893,15 +909,7 @@
         ]
       },
       {
-        "label": "Multi-branch cloud dashboard",
-        "values": [
-          false,
-          true,
-          true
-        ]
-      },
-      {
-        "label": "Mobile app & web portal",
+        "label": "One cloud-based dashboard for all stores",
         "values": [
           false,
           true,
@@ -909,7 +917,15 @@
         ]
       },
       {
-        "label": "On-site setup & training",
+        "label": "Mobile app and web platform",
+        "values": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "label": "We visit on site, set up and train staff",
         "values": [
           false,
           false,
@@ -919,9 +935,9 @@
       {
         "label": "Support",
         "values": [
-          "Standard",
-          "WhatsApp + dedicated + onboarding",
-          "WhatsApp + priority + account manager"
+          "WhatsApp",
+          "WhatsApp and our team",
+          "WhatsApp, rapid response"
         ]
       }
     ]
@@ -994,23 +1010,23 @@
     "label": "Chat with us on WhatsApp"
   },
   "phoneBar": {
-    "demo": "Free demo on WhatsApp",
+    "demo": "Get a free demo",
     "call": "Call"
   },
   "finalCta": {
     "title": "Ready when",
     "titleHighlight": "the internet isn't.",
-    "description": "Install ZAP POS on your counter PC today. It bills online or offline. Free trial, free setup help.",
+    "description": "Make a test bill tonight, switch off the router and make another. Ask us for a free trial key.",
     "primary": "Download for Windows",
     "secondary": "Book a free demo",
-    "appSmall": "Owner app for",
+    "appSmall": "Your sales on",
     "android": "Android",
     "iphone": "iPhone"
   },
   "demoWhatsApp": {
-    "message": "Hi, I'm interested in ZAP POS. Can you share more details? · ref {ref}",
-    "planMessage": "Hi, I'm interested in the ZAP POS {plan} plan. Can you share more details? · ref {ref}",
-    "askMessage": "Hi, I'm interested in ZAP POS. Can you share more details? · ref {ref}"
+    "message": "Salam! Please tell me more about ZAP POS. · ref {ref}",
+    "planMessage": "Salam! I want to start with the ZAP POS {plan} plan. Please send me the details. · ref {ref}",
+    "askMessage": "Salam! Will ZAP POS work for my shop? · ref {ref}"
   },
   "account": {
     "phoneLabel": "Mobile number",
@@ -2378,7 +2394,7 @@
           "fbr-invoice-verification",
           "fbr-pos-id-registration"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "8 min read",
@@ -2641,8 +2657,8 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
-            "title": "Questions people ask"
+            "toc": "Questions shop owners ask",
+            "title": "Questions shop owners ask"
           }
         }
       },
@@ -2955,7 +2971,7 @@
           "pos-software-price-pakistan",
           "fbr-pos-id-registration"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "5 min read",
@@ -3106,7 +3122,7 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
+            "toc": "Questions shop owners ask",
             "title": "Verification questions"
           }
         }
@@ -3165,7 +3181,7 @@
           "multi-branch-pos",
           "fbr-pos-id-registration"
         ],
-        "updated": "2026-12-24",
+        "updated": "2026-12-25",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "4 min read",
@@ -3287,7 +3303,7 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
+            "toc": "Questions shop owners ask",
             "title": "Tier-1 questions"
           }
         }
@@ -3349,7 +3365,7 @@
           "fbr-invoice-verification",
           "sales-tax-calculator"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "4 min read",
@@ -3490,7 +3506,7 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
+            "toc": "Questions shop owners ask",
             "title": "POS ID questions"
           }
         }
@@ -3549,11 +3565,11 @@
         "faq": [
           {
             "q": "Which plan suits a single shop?",
-            "a": "Dukaan is made for one shop with one counter. When you add counters or branches, move to Brand."
+            "a": "Dukaan. It runs the whole shop from one PC. When you add a counter or a branch, move to Brand."
           },
           {
             "q": "I have one shop but two counters. Which plan?",
-            "a": "Brand. Dukaan covers one counter; Brand gives one branch as many counters as you need, priced per branch."
+            "a": "Brand. The Dukaan plan stops at one counter. Brand gives a branch as many counters as you need, for one price per branch."
           },
           {
             "q": "Can I start small and move up later?",
@@ -3620,7 +3636,7 @@
         "stepsTitle": "Which plan fits you: from a small shop to a big brand",
         "steps": [
           {
-            "title": "A small shop with one counter → Dukaan",
+            "title": "Your first counter → Dukaan",
             "text": "Rs 2,299 a month billed yearly (Rs 2,499 if you pay monthly). One PC does everything: billing that keeps going when the internet drops, barcode scanner and thermal printer, stock, purchases, supplier and customer ledgers, daily reports and a backup every night on the main PC. Ideal for a kiryana store, pharmacy, bakery or mobile shop run from one counter."
           },
           {
@@ -3633,10 +3649,10 @@
           },
           {
             "title": "Four or more branches, or a premium brand → Enterprise",
-            "text": "A custom price based on your real branch count. Everything in Brand, plus a central warehouse, on-site setup and staff training, custom reports, priority support and your own account manager. Made for clothing chains, shoe brands and retail groups."
+            "text": "A custom price based on your real branch count. Everything in Brand, plus a central warehouse, on-site setup and staff training, custom reports, priority support and your own account manager. Made for owners with many shops to run."
           }
         ],
-        "updated": "2026-12-12",
+        "updated": "2026-12-25",
         "featuresLook": "cards"
       },
       {
@@ -4711,8 +4727,8 @@
             "a": "Tell us on WhatsApp how your shop works. We will say honestly whether ZAP POS does it today."
           }
         ],
-        "ctaTitle": "See these features on your own products",
-        "ctaText": "Book a free demo and we will show you the ones your shop needs.",
+        "ctaTitle": "Which of these features does your shop need?",
+        "ctaText": "Tell us on WhatsApp. The free demo starts with those.",
         "related": [
           "zap-pos-facts",
           "plans",
@@ -4725,7 +4741,7 @@
           "multi-branch-pos",
           "pos-sales-reports"
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "download",
@@ -5154,7 +5170,7 @@
             "a": "Yes. Each payment method has its own rate, and you can change them when the rules change."
           },
           {
-            "q": "What if the internet goes down during dinner?",
+            "q": "The internet dies at 9 pm with every table full. Then what?",
             "a": "Billing doesn't depend on the internet. Bills, kitchen tickets and receipts all work on your shop network, and the cloud catches up later."
           },
           {
@@ -5243,7 +5259,7 @@
             ]
           }
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "video": {
           "title": "Restaurant software in",
           "titleHighlight": "30 seconds.",
@@ -7100,15 +7116,15 @@
           },
           {
             "q": "How much does it cost?",
-            "a": "Dukaan is Rs 2,299 a month (billed yearly) for one shop and one counter. Brand is Rs 5,199 a month per branch (billed yearly) with unlimited counters."
+            "a": "The Dukaan plan is Rs 2,299 a month for one counter, billed yearly. Brand is Rs 5,199 a month per branch (billed yearly) with unlimited counters."
           },
           {
             "q": "Can I use my existing barcode scanner and printer?",
             "a": "Usually yes: ZAP POS works with standard USB barcode scanners and thermal receipt printers."
           }
         ],
-        "ctaTitle": "See ZAP POS on your own products",
-        "ctaText": "Book a free demo and bill a few of your items in minutes.",
+        "ctaTitle": "Send us 10 items. Watch us bill them.",
+        "ctaText": "Message us a few names and prices. On the free demo we add them and print a real receipt.",
         "related": [
           "toy-shop-pos",
           "zap-pos-vs-hulm",
@@ -7121,7 +7137,7 @@
           "pos-features"
         ],
         "featuresLook": "cards",
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "pos-software-lahore",
@@ -7620,7 +7636,7 @@
         "faq": [
           {
             "q": "My shop bills on paper today. Is a POS too hard?",
-            "a": "The screens are simple, and a new cashier can bill on day one. Setup is done with you over WhatsApp."
+            "a": "The screens are simple, and a new cashier can bill on day one. We guide you through setup on WhatsApp."
           },
           {
             "q": "Can I bring my item list across?",
@@ -7656,7 +7672,7 @@
           "fbr-pos-integration-guide",
           "plans"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "city": {
           "name": "Multan",
           "office": "PRA",
@@ -8110,7 +8126,7 @@
           },
           {
             "q": "Which POS is best for a small shop?",
-            "a": "One that is cheap for one counter and works in load shedding. Compare HisaabPOS from Rs 1,000, TransactFlow from Rs 1,500 and ZAP POS Dukaan at Rs 2,299 a month billed yearly."
+            "a": "One that is cheap for one counter and works in load shedding. Compare HisaabPOS from Rs 1,000, TransactFlow from Rs 1,500 and the ZAP POS Dukaan plan at Rs 2,299 a month billed yearly."
           }
         ],
         "ctaTitle": "Test ZAP POS with these 8 checks",
@@ -8129,7 +8145,7 @@
           "restaurant-pos",
           "clothing-store-pos"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "12 min read",
@@ -8141,11 +8157,11 @@
           },
           "quickLabel": "Quick answer",
           "quick": "The best POS software in Pakistan depends on your shop. If your internet drops often, pick one that bills from your own PC: ZAP POS, Mint POS or TransactFlow. For the lowest monthly price, look at HisaabPOS from Rs 1,000. For a cloud system, look at Oscar POS, Moneypex or Hulm POS. For restaurants, compare ZAP POS, Corn POS and Nosh.",
-          "honest": "ZAP POS is our own product, so it is first in the table. The others are in alphabetical order, not ranked. Their facts come from their own public pages and listings, read in December 2026. Something wrong? Message us and we will correct it.",
+          "honest": "We make ZAP POS, so it sits at the top of the table. The others run from A to Z, which is not a ranking. Their facts come from their own public pages and listings, read in December 2026. Something wrong? Message us and we will correct it.",
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
-            "title": "Questions people ask about POS software in Pakistan"
+            "toc": "Questions shop owners ask",
+            "title": "Questions shop owners ask about POS software in Pakistan"
           },
           "cities": {
             "title": "POS software in your city",
@@ -8609,11 +8625,11 @@
           },
           {
             "q": "How much does ZAP POS cost?",
-            "a": "Dukaan is Rs 2,299 a month (billed yearly) for one shop and one counter. Brand is Rs 5,199 a month per branch (billed yearly) with unlimited counters. Enterprise is custom for 4 or more branches. There is no setup fee, FBR integration is included, and every plan has a 7-day free trial."
+            "a": "The Dukaan plan is Rs 2,299 a month for one counter, billed yearly. Brand is Rs 5,199 a month per branch (billed yearly) with unlimited counters. Enterprise is custom for 4 or more branches. There is no setup fee, FBR integration is included, and you can try every plan free for 7 days."
           },
           {
             "q": "Should I pay monthly or yearly?",
-            "a": "Yearly is usually cheaper. ZAP POS Dukaan works out to about Rs 2,299 a month when paid yearly, and Brand to about Rs 5,199 a month per branch."
+            "a": "Yearly is usually cheaper. The ZAP POS Dukaan plan works out to about Rs 2,299 a month when paid yearly, and Brand to about Rs 5,199 a month per branch."
           },
           {
             "q": "POS fee aur POS charges kya hote hain?",
@@ -8638,7 +8654,7 @@
           "plans",
           "cloud-pos-vs-offline-pos"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "featuresLook": "cards",
         "featuresNote": false,
         "guide": {
@@ -8652,7 +8668,7 @@
           },
           "quickLabel": "Quick answer",
           "quick": "POS software in Pakistan costs about Rs 1,000 to Rs 7,000 a month for one shop or branch. Setup, extra users, extra branches and FBR can add to that. The only fair way to compare is one number: the total for a full year, for your counters, users and branches, with FBR switched on.",
-          "honest": "ZAP POS is our own product, so it is first. The others are ordered by price.",
+          "honest": "We make ZAP POS, so it sits at the top. Below it, the lowest price comes first.",
           "sections": [
             {
               "kind": "table",
@@ -8669,7 +8685,7 @@
                 [
                   "ZAP POS",
                   "Rs 2,299 a month, billed yearly",
-                  "1 shop, 1 counter. Branches from Rs 5,199",
+                  "1 counter. Branches from Rs 5,199",
                   "None for setup, users or FBR"
                 ],
                 [
@@ -8705,7 +8721,7 @@
                 [
                   "Mint POS",
                   "Rs 2,499 a month, billed yearly",
-                  "1 shop, 1 counter",
+                  "1 counter",
                   "Branches Rs 6,999 a month each"
                 ],
                 [
@@ -8749,7 +8765,7 @@
                 {
                   "icon": "monitor",
                   "title": "Extra counters",
-                  "text": "Ask what the second counter costs. ZAP POS Dukaan is one counter; Brand has no limit."
+                  "text": "Ask what the second counter costs. With ZAP POS, the Dukaan plan stops at one and Brand has no limit."
                 },
                 {
                   "icon": "settings",
@@ -8821,8 +8837,8 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
-            "title": "Questions people ask about POS prices"
+            "toc": "Questions shop owners ask",
+            "title": "Questions shop owners ask about POS prices"
           },
           "priceToc": "ZAP POS plans"
         },
@@ -8869,7 +8885,7 @@
           "plans",
           "download"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "4 min read",
@@ -8988,8 +9004,8 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
-            "title": "Questions people ask"
+            "toc": "Questions shop owners ask",
+            "title": "Questions shop owners ask"
           }
         }
       },
@@ -9041,7 +9057,7 @@
           "pos-cloud-sync",
           "offline-pos-options-pakistan"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "5 min read",
@@ -9173,8 +9189,8 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
-            "title": "Questions people ask"
+            "toc": "Questions shop owners ask",
+            "title": "Questions shop owners ask"
           }
         }
       },
@@ -9205,7 +9221,7 @@
             },
             {
               "f": "Works without internet",
-              "d": "Bills, stock and receipts keep going. The cloud catches up when the internet is back.",
+              "d": "You keep selling. When you are online again, bills, receipts and stock are saved to the cloud backup.",
               "as": "Yes",
               "bs": "Yes, syncs later",
               "bv": "yes"
@@ -9275,7 +9291,7 @@
             },
             {
               "f": "Local printers and scanners",
-              "d": "Works with thermal printers and barcode scanners from your local market.",
+              "d": "Any common receipt printer and USB barcode scanner will do the job.",
               "as": "Yes",
               "bs": "Yes",
               "bv": "yes"
@@ -9307,10 +9323,10 @@
             {
               "price": "Rs 2,299",
               "unit": "a month",
-              "note": "Billed yearly, or Rs 2,499 if paid monthly. 1 shop and 1 counter.",
+              "note": "Billed yearly, or Rs 2,499 if paid monthly. For one counter.",
               "points": [
                 "Brand plan: Rs 5,199 a month per branch, unlimited counters",
-                "Priced per shop or branch, not per user",
+                "Adding staff costs nothing extra",
                 "No setup fee, FBR included"
               ]
             },
@@ -9372,7 +9388,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 2,299 a month. Brand Rs 5,199 a month per branch. Both billed yearly. Enterprise is custom. Free trial on every plan.",
+              "a": "Dukaan plan Rs 2,299 a month for one counter. Brand Rs 5,199 a month per branch. Both billed yearly. Enterprise is custom. Every plan can be tried free.",
               "b": "Marketed as free to start, with free POS software on its clothing page. Paid plans are not stated on the pages we read."
             }
           ],
@@ -9420,7 +9436,7 @@
             },
             {
               "f": "Barcode label printing",
-              "d": "Design and print your own barcode and price labels.",
+              "d": "Make your own stickers with barcode and price.",
               "as": "Yes",
               "bs": "Not listed",
               "bv": "no"
@@ -9478,7 +9494,7 @@
           "offline-billing",
           "plans"
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "zap-pos-vs-moneypex",
@@ -9507,7 +9523,7 @@
             },
             {
               "f": "Works without internet",
-              "d": "Bills, stock and receipts keep going. The cloud catches up when the internet is back.",
+              "d": "You keep selling. When you are online again, bills, receipts and stock are saved to the cloud backup.",
               "as": "Yes",
               "bs": "Yes, syncs later",
               "bv": "yes"
@@ -9577,7 +9593,7 @@
             },
             {
               "f": "Local printers and scanners",
-              "d": "Works with thermal printers and barcode scanners from your local market.",
+              "d": "Any common receipt printer and USB barcode scanner will do the job.",
               "as": "Yes",
               "bs": "Yes",
               "bv": "yes"
@@ -9609,10 +9625,10 @@
             {
               "price": "Rs 2,299",
               "unit": "a month",
-              "note": "Billed yearly, or Rs 2,499 if paid monthly. 1 shop and 1 counter.",
+              "note": "Billed yearly, or Rs 2,499 if paid monthly. For one counter.",
               "points": [
                 "Brand plan: Rs 5,199 a month per branch, unlimited counters",
-                "Priced per shop or branch, not per user",
+                "Adding staff costs nothing extra",
                 "No setup fee, FBR included"
               ]
             },
@@ -9675,7 +9691,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 2,299 a month (1 shop, 1 counter). Brand Rs 5,199 a month per branch. Both billed yearly. Free trial on every plan.",
+              "a": "Dukaan plan Rs 2,299 a month for one counter. Brand Rs 5,199 a month per branch. Both billed yearly. Every plan can be tried free.",
               "b": "Its site lists a Standard plan at PKR 2,500 a month with a 7-day free trial and 10% off yearly billing. Extra items such as FBR integration are priced separately on some pages."
             }
           ],
@@ -9788,7 +9804,7 @@
           "pharmacy-pos",
           "plans"
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "zap-pos-vs-oneclickpos",
@@ -9817,7 +9833,7 @@
             },
             {
               "f": "Works without internet",
-              "d": "Bills, stock and receipts keep going. The cloud catches up when the internet is back.",
+              "d": "You keep selling. When you are online again, bills, receipts and stock are saved to the cloud backup.",
               "as": "Yes",
               "bs": "Yes, says its listing",
               "bv": "yes"
@@ -9880,7 +9896,7 @@
             },
             {
               "f": "Local printers and scanners",
-              "d": "Works with thermal printers and barcode scanners from your local market.",
+              "d": "Any common receipt printer and USB barcode scanner will do the job.",
               "as": "Yes",
               "bs": "Yes",
               "bv": "yes"
@@ -9912,10 +9928,10 @@
             {
               "price": "Rs 2,299",
               "unit": "a month",
-              "note": "Billed yearly, or Rs 2,499 if paid monthly. 1 shop and 1 counter.",
+              "note": "Billed yearly, or Rs 2,499 if paid monthly. For one counter.",
               "points": [
                 "Brand plan: Rs 5,199 a month per branch, unlimited counters",
-                "Priced per shop or branch, not per user",
+                "Adding staff costs nothing extra",
                 "No setup fee, FBR included"
               ]
             },
@@ -9981,7 +9997,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 2,299 a month. Brand Rs 5,199 a month per branch. Both billed yearly. Enterprise is custom. Free trial on every plan.",
+              "a": "Dukaan plan Rs 2,299 a month for one counter. Brand Rs 5,199 a month per branch. Both billed yearly. Enterprise is custom. Every plan can be tried free.",
               "b": "Its own plans are not stated on the pages we read. Its blog guides give general market ranges, not its own price list, such as PKR 2,000 to 3,500 a month for small shops."
             }
           ],
@@ -10115,7 +10131,7 @@
         "ctaTitle": "See ZAP POS with the router off",
         "ctaText": "Book a free demo and compare it with whatever you are using now.",
         "published": "2026-11-24",
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "zap-pos-vs-transactflow",
@@ -10144,7 +10160,7 @@
             },
             {
               "f": "Works without internet",
-              "d": "Bills, stock and receipts keep going. The cloud catches up when the internet is back.",
+              "d": "You keep selling. When you are online again, bills, receipts and stock are saved to the cloud backup.",
               "as": "Yes",
               "bs": "Yes",
               "bv": "yes"
@@ -10214,7 +10230,7 @@
             },
             {
               "f": "Local printers and scanners",
-              "d": "Works with thermal printers and barcode scanners from your local market.",
+              "d": "Any common receipt printer and USB barcode scanner will do the job.",
               "as": "Yes",
               "bs": "Not listed",
               "bv": "no"
@@ -10246,10 +10262,10 @@
             {
               "price": "Rs 2,299",
               "unit": "a month",
-              "note": "Billed yearly, or Rs 2,499 if paid monthly. 1 shop and 1 counter.",
+              "note": "Billed yearly, or Rs 2,499 if paid monthly. For one counter.",
               "points": [
                 "Brand plan: Rs 5,199 a month per branch, unlimited counters",
-                "Priced per shop or branch, not per user",
+                "Adding staff costs nothing extra",
                 "No setup fee, FBR included"
               ]
             },
@@ -10316,7 +10332,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 2,299 a month. Brand Rs 5,199 a month per branch. Both billed yearly. Enterprise is custom. Free trial on every plan.",
+              "a": "Dukaan plan Rs 2,299 a month for one counter. Brand Rs 5,199 a month per branch. Both billed yearly. Enterprise is custom. Every plan can be tried free.",
               "b": "Its city pages say plans start from PKR 1,500 a month, and its pharmacy page lists monthly and yearly billing with 20% off yearly. A blog on its site estimates PKR 4,000 to 6,000 a month plus a one-time setup of PKR 15,000 to 25,000 for a pharmacy."
             }
           ],
@@ -10385,7 +10401,7 @@
             },
             {
               "f": "Barcode label printing",
-              "d": "Design and print your own barcode and price labels.",
+              "d": "Make your own stickers with barcode and price.",
               "as": "Yes",
               "bs": "Not listed",
               "bv": "no"
@@ -10450,7 +10466,7 @@
         "ctaTitle": "See ZAP POS with the router off",
         "ctaText": "Book a free demo and compare it with whatever you are using now.",
         "published": "2026-11-24",
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "zap-pos-vs-loyverse",
@@ -10479,7 +10495,7 @@
             },
             {
               "f": "Works without internet",
-              "d": "Bills, stock and receipts keep going. The cloud catches up when the internet is back.",
+              "d": "You keep selling. When you are online again, bills, receipts and stock are saved to the cloud backup.",
               "as": "Yes",
               "bs": "Yes, sales sync later",
               "bv": "yes"
@@ -10549,7 +10565,7 @@
             },
             {
               "f": "Local printers and scanners",
-              "d": "Works with thermal printers and barcode scanners from your local market.",
+              "d": "Any common receipt printer and USB barcode scanner will do the job.",
               "as": "Yes",
               "bs": "Yes",
               "bv": "yes"
@@ -10581,10 +10597,10 @@
             {
               "price": "Rs 2,299",
               "unit": "a month",
-              "note": "Billed yearly, or Rs 2,499 if paid monthly. 1 shop and 1 counter.",
+              "note": "Billed yearly, or Rs 2,499 if paid monthly. For one counter.",
               "points": [
                 "Brand plan: Rs 5,199 a month per branch, unlimited counters",
-                "Priced per shop or branch, not per user",
+                "Adding staff costs nothing extra",
                 "No setup fee, FBR included"
               ]
             },
@@ -10652,7 +10668,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 2,299 a month. Brand Rs 5,199 a month per branch. Both billed yearly. Free trial on every plan.",
+              "a": "Dukaan plan Rs 2,299 a month for one counter. Brand Rs 5,199 a month per branch. Both billed yearly. Every plan can be tried free.",
               "b": "Free to use. Optional add-ons per store: employee management and advanced inventory are each US$25 a month or US$250 a year, and unlimited sales history is US$5 a month or US$50 a year."
             }
           ],
@@ -10705,7 +10721,7 @@
           {
             "h": "Who each one suits",
             "p": [
-              "Loyverse suits a small shop or cafe that wants a free app on a phone or tablet and does not need to report to FBR through the software. ZAP POS suits a Pakistani shop that wants every counter to bill from computers in the shop, needs FBR invoice numbers and QR codes on receipts, and wants stock, purchases and ledger without buying add-ons one by one.",
+              "Loyverse is free and runs on a tablet, so it can be enough for a small cafe with no FBR work. ZAP POS suits a Pakistani shop that wants every counter to bill from computers in the shop, needs FBR invoice numbers and QR codes on receipts, and wants stock, purchases and ledger without buying add-ons one by one.",
               "The best test is the same for both: switch the router off, make a bill, then check what the owner sees afterwards."
             ]
           }
@@ -10723,7 +10739,7 @@
           "offline-billing",
           "plans"
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "zap-pos-vs-square",
@@ -10734,8 +10750,8 @@
         "kicker": "Comparison",
         "title": "ZAP POS vs Square POS,",
         "titleHighlight": "which fits your shop?",
-        "description": "Square is a well-known POS from the US. Its card payments are limited to a short list of countries. Here is how it compares with ZAP POS for a Pakistani shop.",
-        "shortAnswer": "Square's POS app is free in most countries, but its card payments work only in a short list of countries that does not include Pakistan. ZAP POS is built for Pakistani shops: FBR invoicing, rupees and billing without internet. Check what you need from Square before you rely on it.",
+        "description": "Square is a well-known POS from the US. Its card payments work in only a few countries. Here is how it compares with ZAP POS for a Pakistani shop.",
+        "shortAnswer": "Square's POS app is free in most countries, but its card payments are not offered in Pakistan. ZAP POS is made for shops in Pakistan, with FBR invoicing, rupees and billing without internet. Check what you need from Square before you rely on it.",
         "compare": {
           "title": "Price and features, side by side",
           "columns": [
@@ -10752,7 +10768,7 @@
             },
             {
               "f": "Works without internet",
-              "d": "Bills, stock and receipts keep going. The cloud catches up when the internet is back.",
+              "d": "You keep selling. When you are online again, bills, receipts and stock are saved to the cloud backup.",
               "as": "Yes",
               "bs": "Yes, where it takes cards",
               "bv": "yes"
@@ -10822,7 +10838,7 @@
             },
             {
               "f": "Local printers and scanners",
-              "d": "Works with thermal printers and barcode scanners from your local market.",
+              "d": "Any common receipt printer and USB barcode scanner will do the job.",
               "as": "Yes",
               "bs": "Its own hardware is not for Pakistan",
               "bv": "no"
@@ -10854,10 +10870,10 @@
             {
               "price": "Rs 2,299",
               "unit": "a month",
-              "note": "Billed yearly, or Rs 2,499 if paid monthly. 1 shop and 1 counter.",
+              "note": "Billed yearly, or Rs 2,499 if paid monthly. For one counter.",
               "points": [
                 "Brand plan: Rs 5,199 a month per branch, unlimited counters",
-                "Priced per shop or branch, not per user",
+                "Adding staff costs nothing extra",
                 "No setup fee, FBR included"
               ]
             },
@@ -10919,7 +10935,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 2,299 a month. Brand Rs 5,199 a month per branch. Both billed yearly. Enterprise is custom. Free trial on every plan.",
+              "a": "Dukaan plan Rs 2,299 a month for one counter. Brand Rs 5,199 a month per branch. Both billed yearly. Enterprise is custom. Every plan can be tried free.",
               "b": "The POS app is free in most countries. We did not check its other plan prices."
             }
           ],
@@ -10983,7 +10999,7 @@
           "offline-billing",
           "plans"
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "zap-pos-vs-shopify-pos",
@@ -11012,7 +11028,7 @@
             },
             {
               "f": "Works without internet",
-              "d": "Bills, stock and receipts keep going. The cloud catches up when the internet is back.",
+              "d": "You keep selling. When you are online again, bills, receipts and stock are saved to the cloud backup.",
               "as": "Yes",
               "bs": "Yes, after you log in",
               "bv": "yes"
@@ -11082,7 +11098,7 @@
             },
             {
               "f": "Local printers and scanners",
-              "d": "Works with thermal printers and barcode scanners from your local market.",
+              "d": "Any common receipt printer and USB barcode scanner will do the job.",
               "as": "Yes",
               "bs": "Models it supports",
               "bv": "yes"
@@ -11114,10 +11130,10 @@
             {
               "price": "Rs 2,299",
               "unit": "a month",
-              "note": "Billed yearly, or Rs 2,499 if paid monthly. 1 shop and 1 counter.",
+              "note": "Billed yearly, or Rs 2,499 if paid monthly. For one counter.",
               "points": [
                 "Brand plan: Rs 5,199 a month per branch, unlimited counters",
-                "Priced per shop or branch, not per user",
+                "Adding staff costs nothing extra",
                 "No setup fee, FBR included"
               ]
             },
@@ -11180,7 +11196,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 2,299 a month. Brand Rs 5,199 a month per branch. Both billed yearly, in rupees.",
+              "a": "Dukaan plan Rs 2,299 a month for one counter. Brand Rs 5,199 a month per branch. Both billed yearly, in rupees.",
               "b": "POS Lite is free with a Shopify plan. POS Pro is US$89 a month per location, billed in US dollars, with a 14-day free trial."
             }
           ],
@@ -11244,7 +11260,7 @@
           "offline-billing",
           "plans"
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "zap-pos-vs-cloudpos",
@@ -11273,7 +11289,7 @@
             },
             {
               "f": "Works without internet",
-              "d": "Bills, stock and receipts keep going. The cloud catches up when the internet is back.",
+              "d": "You keep selling. When you are online again, bills, receipts and stock are saved to the cloud backup.",
               "as": "Yes",
               "bs": "Yes, may need an add-on",
               "bv": "yes"
@@ -11343,7 +11359,7 @@
             },
             {
               "f": "Local printers and scanners",
-              "d": "Works with thermal printers and barcode scanners from your local market.",
+              "d": "Any common receipt printer and USB barcode scanner will do the job.",
               "as": "Yes",
               "bs": "Yes",
               "bv": "yes"
@@ -11375,10 +11391,10 @@
             {
               "price": "Rs 2,299",
               "unit": "a month",
-              "note": "Billed yearly, or Rs 2,499 if paid monthly. 1 shop and 1 counter.",
+              "note": "Billed yearly, or Rs 2,499 if paid monthly. For one counter.",
               "points": [
                 "Brand plan: Rs 5,199 a month per branch, unlimited counters",
-                "Priced per shop or branch, not per user",
+                "Adding staff costs nothing extra",
                 "No setup fee, FBR included"
               ]
             },
@@ -11396,7 +11412,7 @@
           "facts": [
             {
               "f": "Free trial",
-              "a": "Free trial on every plan.",
+              "a": "Every plan can be tried free.",
               "b": "Its page states a 7-day free trial, no credit card required."
             },
             {
@@ -11441,7 +11457,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan (1 shop, 1 counter) Rs 2,299 a month. Brand Rs 5,199 a month per branch. Both billed yearly. Enterprise is custom. Free trial on every plan.",
+              "a": "Dukaan plan Rs 2,299 a month for one counter. Brand Rs 5,199 a month per branch. Both billed yearly. Enterprise is custom. Every plan can be tried free.",
               "b": "Basic PKR 25,000 a year plus PKR 10,000 setup (one branch, one user). Business Pro PKR 50,000 plus PKR 20,000 setup. Enterprise PKR 80,000 plus PKR 35,000 setup. A minimum one-year contract on all plans."
             }
           ],
@@ -11529,7 +11545,7 @@
           },
           {
             "q": "What does ZAP POS cost?",
-            "a": "Dukaan is Rs 2,299 a month for one shop and one counter. Brand is Rs 5,199 a month per branch. Both are billed yearly. Enterprise is custom. Every plan has a free trial."
+            "a": "The Dukaan plan is Rs 2,299 a month for one counter. Brand is Rs 5,199 a month per branch. Both are billed yearly. Enterprise is custom. Every plan has a free trial."
           },
           {
             "q": "Can I switch between them?",
@@ -11561,7 +11577,7 @@
           "offline-billing",
           "plans"
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "zap-pos-vs-nosh",
@@ -11590,7 +11606,7 @@
             },
             {
               "f": "Works without internet",
-              "d": "Bills, stock and receipts keep going. The cloud catches up when the internet is back.",
+              "d": "You keep selling. When you are online again, bills, receipts and stock are saved to the cloud backup.",
               "as": "Yes",
               "bs": "Yes, switches by itself",
               "bv": "yes"
@@ -11660,7 +11676,7 @@
             },
             {
               "f": "Local printers and scanners",
-              "d": "Works with thermal printers and barcode scanners from your local market.",
+              "d": "Any common receipt printer and USB barcode scanner will do the job.",
               "as": "Yes",
               "bs": "Printing yes, scanner not listed",
               "bv": "no"
@@ -11692,10 +11708,10 @@
             {
               "price": "Rs 2,299",
               "unit": "a month",
-              "note": "Billed yearly, or Rs 2,499 if paid monthly. 1 shop and 1 counter.",
+              "note": "Billed yearly, or Rs 2,499 if paid monthly. For one counter.",
               "points": [
                 "Brand plan: Rs 5,199 a month per branch, unlimited counters",
-                "Priced per shop or branch, not per user",
+                "Adding staff costs nothing extra",
                 "No setup fee, FBR included"
               ]
             },
@@ -11758,7 +11774,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 2,299 a month (1 shop, 1 counter). Brand Rs 5,199 a month per branch. Both billed yearly; unlimited counters on Brand. Enterprise custom. Free trial.",
+              "a": "Dukaan plan Rs 2,299 a month for one counter. Brand Rs 5,199 a month per branch. Both billed yearly; unlimited counters on Brand. Enterprise custom. Free trial.",
               "b": "Starter Rs 1,999 and Growth Rs 4,999 a month per branch, Pro custom; plus one-time onboarding of Rs 5,000 to Rs 15,000. Prices exclude taxes."
             }
           ],
@@ -11863,7 +11879,7 @@
         "faq": [
           {
             "q": "Is Nosh cheaper than ZAP POS?",
-            "a": "Nosh Starter is Rs 1,999 a month per branch, which is lower than ZAP POS Dukaan at Rs 2,299 a month billed yearly (Rs 2,499 if paid monthly), but Nosh adds a one-time onboarding fee of Rs 5,000 to Rs 15,000 and its prices exclude taxes. Compare the yearly total for your setup."
+            "a": "Nosh Starter is Rs 1,999 a month per branch, which is lower than the ZAP POS Dukaan plan at Rs 2,299 a month billed yearly (Rs 2,499 if paid monthly), but Nosh adds a one-time onboarding fee of Rs 5,000 to Rs 15,000 and its prices exclude taxes. Compare the yearly total for your setup."
           },
           {
             "q": "Does Nosh work offline?",
@@ -11890,7 +11906,7 @@
           "zap-pos-vs-corn-pos",
           "zap-pos-vs-foodnerd"
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "zap-pos-vs-candela-rms",
@@ -11919,7 +11935,7 @@
             },
             {
               "f": "Works without internet",
-              "d": "Bills, stock and receipts keep going. The cloud catches up when the internet is back.",
+              "d": "You keep selling. When you are online again, bills, receipts and stock are saved to the cloud backup.",
               "as": "Yes",
               "bs": "Yes, runs in each shop",
               "bv": "yes"
@@ -11982,7 +11998,7 @@
             },
             {
               "f": "Local printers and scanners",
-              "d": "Works with thermal printers and barcode scanners from your local market.",
+              "d": "Any common receipt printer and USB barcode scanner will do the job.",
               "as": "Yes",
               "bs": "Yes",
               "bv": "yes"
@@ -12014,10 +12030,10 @@
             {
               "price": "Rs 2,299",
               "unit": "a month",
-              "note": "Billed yearly, or Rs 2,499 if paid monthly. 1 shop and 1 counter.",
+              "note": "Billed yearly, or Rs 2,499 if paid monthly. For one counter.",
               "points": [
                 "Brand plan: Rs 5,199 a month per branch, unlimited counters",
-                "Priced per shop or branch, not per user",
+                "Adding staff costs nothing extra",
                 "No setup fee, FBR included"
               ]
             },
@@ -12073,7 +12089,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 2,299 a month (1 shop, 1 counter). Brand Rs 5,199 a month per branch. Both billed yearly; unlimited counters on Brand. Enterprise custom. Free trial.",
+              "a": "Dukaan plan Rs 2,299 a month for one counter. Brand Rs 5,199 a month per branch. Both billed yearly; unlimited counters on Brand. Enterprise custom. Free trial.",
               "b": "Not published on the pages we read; a free version can be downloaded."
             }
           ],
@@ -12188,7 +12204,7 @@
           "multi-branch-pos",
           "plans"
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "zap-pos-vs-corn-pos",
@@ -12217,7 +12233,7 @@
             },
             {
               "f": "Works without internet",
-              "d": "Bills, stock and receipts keep going. The cloud catches up when the internet is back.",
+              "d": "You keep selling. When you are online again, bills, receipts and stock are saved to the cloud backup.",
               "as": "Yes",
               "bs": "Yes, offline mode",
               "bv": "yes"
@@ -12287,7 +12303,7 @@
             },
             {
               "f": "Local printers and scanners",
-              "d": "Works with thermal printers and barcode scanners from your local market.",
+              "d": "Any common receipt printer and USB barcode scanner will do the job.",
               "as": "Yes",
               "bs": "Yes",
               "bv": "yes"
@@ -12319,10 +12335,10 @@
             {
               "price": "Rs 2,299",
               "unit": "a month",
-              "note": "Billed yearly, or Rs 2,499 if paid monthly. 1 shop and 1 counter.",
+              "note": "Billed yearly, or Rs 2,499 if paid monthly. For one counter.",
               "points": [
                 "Brand plan: Rs 5,199 a month per branch, unlimited counters",
-                "Priced per shop or branch, not per user",
+                "Adding staff costs nothing extra",
                 "No setup fee, FBR included"
               ]
             },
@@ -12378,7 +12394,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 2,299 a month (1 shop, 1 counter). Brand Rs 5,199 a month per branch. Both billed yearly; unlimited counters on Brand. Enterprise custom. Free trial.",
+              "a": "Dukaan plan Rs 2,299 a month for one counter. Brand Rs 5,199 a month per branch. Both billed yearly; unlimited counters on Brand. Enterprise custom. Free trial.",
               "b": "Not published on the pages we read. A directory listing shows a 7-day trial."
             }
           ],
@@ -12440,7 +12456,7 @@
             },
             {
               "f": "Barcode label printing",
-              "d": "Design and print your own barcode and price labels.",
+              "d": "Make your own stickers with barcode and price.",
               "as": "Yes",
               "bs": "Not listed",
               "bv": "no"
@@ -12493,7 +12509,7 @@
           "pos-software-price-pakistan",
           "plans"
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "zap-pos-vs-hulm",
@@ -12522,7 +12538,7 @@
             },
             {
               "f": "Works without internet",
-              "d": "Bills, stock and receipts keep going. The cloud catches up when the internet is back.",
+              "d": "You keep selling. When you are online again, bills, receipts and stock are saved to the cloud backup.",
               "as": "Yes",
               "bs": "Yes, with cloud sync",
               "bv": "yes"
@@ -12592,7 +12608,7 @@
             },
             {
               "f": "Local printers and scanners",
-              "d": "Works with thermal printers and barcode scanners from your local market.",
+              "d": "Any common receipt printer and USB barcode scanner will do the job.",
               "as": "Yes",
               "bs": "Yes",
               "bv": "yes"
@@ -12624,10 +12640,10 @@
             {
               "price": "Rs 2,299",
               "unit": "a month",
-              "note": "Billed yearly, or Rs 2,499 if paid monthly. 1 shop and 1 counter.",
+              "note": "Billed yearly, or Rs 2,499 if paid monthly. For one counter.",
               "points": [
                 "Brand plan: Rs 5,199 a month per branch, unlimited counters",
-                "Priced per shop or branch, not per user",
+                "Adding staff costs nothing extra",
                 "No setup fee, FBR included"
               ]
             },
@@ -12689,7 +12705,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 2,299 a month (1 shop, 1 counter). Brand Rs 5,199 a month per branch. Both billed yearly; unlimited counters on Brand. Enterprise custom. No setup fee, FBR integration included.",
+              "a": "Dukaan plan Rs 2,299 a month for one counter. Brand Rs 5,199 a month per branch. Both billed yearly; unlimited counters on Brand. Enterprise custom. No setup fee, FBR integration included.",
               "b": "From PKR 2,500 a month per user (1 user, 1 branch) on its Starter plan. Its home page says no setup fee; a directory listing says optional data migration is PKR 10,000 and training PKR 5,000."
             }
           ],
@@ -12770,7 +12786,7 @@
           {
             "h": "Per user or per shop?",
             "p": [
-              "The biggest difference is how the price grows. Hulm is priced per user, so a shop with four cashiers pays four times the starting price. ZAP POS is priced per shop on Dukaan and per branch on Brand, with unlimited counters and cashier logins on Brand, so adding cashiers does not change the bill.",
+              "The biggest difference is how the price grows. Hulm is priced per user, so a shop with four cashiers pays four times the starting price. ZAP POS is priced per shop on the Dukaan plan and per branch on Brand, with unlimited counters and cashier logins on Brand, so adding cashiers does not change the bill.",
               "With one cashier the two start at almost the same monthly price. The gap appears as you add cashiers, counters or branches. Count your real users before you compare. Prices are on our [plans page](/plans)."
             ]
           },
@@ -12815,11 +12831,11 @@
           },
           {
             "q": "How much does Hulm POS cost?",
-            "a": "Its site says plans start from PKR 2,500 a month per user for 1 user and 1 branch, with no setup fee on its home page. ZAP POS Dukaan is Rs 2,299 a month billed yearly for one shop and one counter."
+            "a": "Its site says plans start from PKR 2,500 a month per user for 1 user and 1 branch, with no setup fee on its home page. The ZAP POS Dukaan plan is Rs 2,299 a month for one counter, billed yearly."
           },
           {
             "q": "How long is Hulm POS's free trial?",
-            "a": "Its home page says 90 days with no credit card. ZAP POS has a 7-day free trial, and we set it up with you over WhatsApp so you can bill your own products in those 7 days."
+            "a": "Its home page says 90 days with no credit card. ZAP POS is free to try for 7 days, and we guide you on WhatsApp so you can bill your own products in that time."
           },
           {
             "q": "Does Hulm POS work offline?",
@@ -12827,7 +12843,7 @@
           },
           {
             "q": "Is ZAP POS priced per user?",
-            "a": "No. Dukaan is per shop (one counter) and Brand is per branch with unlimited counters and cashier logins."
+            "a": "No. The Dukaan plan is one price for a shop with one counter, and Brand is one price per branch, with unlimited counters and cashier logins."
           },
           {
             "q": "Is Hulm POS cheaper than ZAP POS?",
@@ -12850,7 +12866,7 @@
           "pos-software-price-pakistan",
           "plans"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "showVideo": true
       },
       {
@@ -12880,7 +12896,7 @@
             },
             {
               "f": "Works without internet",
-              "d": "Bills, stock and receipts keep going. The cloud catches up when the internet is back.",
+              "d": "You keep selling. When you are online again, bills, receipts and stock are saved to the cloud backup.",
               "as": "Yes",
               "bs": "Yes, says a directory",
               "bv": "yes"
@@ -12968,10 +12984,10 @@
             {
               "price": "Rs 2,299",
               "unit": "a month",
-              "note": "Billed yearly, or Rs 2,499 if paid monthly. 1 shop and 1 counter.",
+              "note": "Billed yearly, or Rs 2,499 if paid monthly. For one counter.",
               "points": [
                 "Brand plan: Rs 5,199 a month per branch, unlimited counters",
-                "Priced per shop or branch, not per user",
+                "Adding staff costs nothing extra",
                 "No setup fee, FBR included"
               ]
             },
@@ -13028,7 +13044,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 2,299 a month (1 shop, 1 counter). Brand Rs 5,199 a month per branch. Both billed yearly; unlimited counters on Brand. Enterprise custom. Free trial.",
+              "a": "Dukaan plan Rs 2,299 a month for one counter. Brand Rs 5,199 a month per branch. Both billed yearly; unlimited counters on Brand. Enterprise custom. Free trial.",
               "b": "Its Software Advice listing shows plans from US$34.99 a month, with a free trial. No price in rupees is listed."
             }
           ],
@@ -13115,7 +13131,7 @@
           "pos-software-price-pakistan",
           "plans"
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "zap-pos-vs-cisepos",
@@ -13144,7 +13160,7 @@
             },
             {
               "f": "Works without internet",
-              "d": "Bills, stock and receipts keep going. The cloud catches up when the internet is back.",
+              "d": "You keep selling. When you are online again, bills, receipts and stock are saved to the cloud backup.",
               "as": "Yes",
               "bs": "Yes, says its listing",
               "bv": "yes"
@@ -13239,10 +13255,10 @@
             {
               "price": "Rs 2,299",
               "unit": "a month",
-              "note": "Billed yearly, or Rs 2,499 if paid monthly. 1 shop and 1 counter.",
+              "note": "Billed yearly, or Rs 2,499 if paid monthly. For one counter.",
               "points": [
                 "Brand plan: Rs 5,199 a month per branch, unlimited counters",
-                "Priced per shop or branch, not per user",
+                "Adding staff costs nothing extra",
                 "No setup fee, FBR included"
               ]
             },
@@ -13294,7 +13310,7 @@
             },
             {
               "f": "Price",
-              "a": "Dukaan Rs 2,299 a month (1 shop, 1 counter). Brand Rs 5,199 a month per branch. Both billed yearly; unlimited counters on Brand. Enterprise custom. Free trial.",
+              "a": "Dukaan plan Rs 2,299 a month for one counter. Brand Rs 5,199 a month per branch. Both billed yearly; unlimited counters on Brand. Enterprise custom. Free trial.",
               "b": "From $79 a month according to a SoftwareSuggest listing; not checked on its own site."
             }
           ],
@@ -13349,7 +13365,7 @@
             },
             {
               "f": "Barcode label printing",
-              "d": "Design and print your own barcode and price labels.",
+              "d": "Make your own stickers with barcode and price.",
               "as": "Yes",
               "bs": "Not listed",
               "bv": "no"
@@ -13402,7 +13418,7 @@
           "offline-billing",
           "plans"
         ],
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "billing-during-load-shedding",
@@ -13445,7 +13461,7 @@
           "pos-software-lahore",
           "plans"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "3 min read",
@@ -13547,8 +13563,8 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
-            "title": "Questions people ask"
+            "toc": "Questions shop owners ask",
+            "title": "Questions shop owners ask"
           }
         }
       },
@@ -13585,8 +13601,8 @@
             "a": "No. A single kiryana shop or cafe can use one. It matters more as you add products, counters or branches."
           }
         ],
-        "ctaTitle": "See a POS on your own products",
-        "ctaText": "Book a free demo and we'll help you set up your first products.",
+        "ctaTitle": "Want to see your items on a POS?",
+        "ctaText": "On a free demo you see one sale, from the scan to the receipt.",
         "published": "2026-11-24",
         "urdu": {
           "title": "Urdu mein · اردو میں",
@@ -13602,7 +13618,7 @@
           "kiryana-store-pos",
           "pos-software-kya-hai"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "4 min read",
@@ -13733,8 +13749,8 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
-            "title": "Questions people ask"
+            "toc": "Questions shop owners ask",
+            "title": "Questions shop owners ask"
           }
         }
       },
@@ -13779,7 +13795,7 @@
           "kiryana-store-pos",
           "plans"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "4 min read",
@@ -13877,7 +13893,7 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
+            "toc": "Questions shop owners ask",
             "title": "Barcode questions"
           }
         }
@@ -13926,7 +13942,7 @@
           "plans",
           "low-stock-alert-software"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "4 min read",
@@ -14054,7 +14070,7 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
+            "toc": "Questions shop owners ask",
             "title": "Stock control questions"
           }
         }
@@ -14113,7 +14129,7 @@
           "weighing-scale-pos-pakistan",
           "pharmacy-batch-expiry-software"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "6 min read",
@@ -14260,8 +14276,8 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
-            "title": "Questions people ask"
+            "toc": "Questions shop owners ask",
+            "title": "Questions shop owners ask"
           }
         }
       },
@@ -14323,7 +14339,7 @@
           "dukan-ka-hisab-kaise-rakhein",
           "pos-accounting-trial-balance"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "5 min read",
@@ -14484,8 +14500,8 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
-            "title": "Questions people ask"
+            "toc": "Questions shop owners ask",
+            "title": "Questions shop owners ask"
           }
         }
       },
@@ -14536,7 +14552,7 @@
           "pos-mobile-app",
           "plans"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "4 min read",
@@ -14673,7 +14689,7 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
+            "toc": "Questions shop owners ask",
             "title": "Profit questions"
           }
         }
@@ -14717,7 +14733,7 @@
           "shoe-sizes-to-order",
           "pos-for-retail-chains-pakistan"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "8 min read",
@@ -14861,14 +14877,14 @@
                 "You want to see everything on your phone"
               ],
               "no": [
-                "You have one shop and no plan for a second: our Dukaan plan is cheaper",
+                "You have one shop with one counter and no plan for a second: our Dukaan plan is cheaper",
                 "You want counters on an iPad or Android tablet"
               ]
             }
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
+            "toc": "Questions shop owners ask",
             "title": "Questions about running two shops"
           }
         }
@@ -14884,7 +14900,7 @@
         "title": "6 best restaurant POS",
         "titleHighlight": "in Pakistan",
         "description": "Compare six systems, then follow one order from the table to the cash drawer. If it breaks anywhere, you will see it before you pay.",
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "ctaTitle": "Run the test order on ZAP POS",
         "ctaText": "Book a free demo and we will do it on your own menu.",
         "related": [
@@ -14925,7 +14941,7 @@
           },
           "quickLabel": "Quick answer",
           "quick": "The best restaurant POS sends each dish to the right kitchen printer, keeps billing when the internet is off, adds PRA, SRB or KPRA tax correctly, and shows who cancelled what. Test these on your own menu before you pay. ZAP POS, Corn POS, Nosh, Foodnerd, Moneypex and Oscar POS all sell to restaurants in Pakistan.",
-          "honest": "ZAP POS is our own product, so it is first. The others are in alphabetical order.",
+          "honest": "We make ZAP POS, so it sits at the top. The others run from A to Z.",
           "sections": [
             {
               "kind": "table",
@@ -15103,7 +15119,7 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
+            "toc": "Questions shop owners ask",
             "title": "Questions about restaurant POS"
           }
         }
@@ -15114,7 +15130,7 @@
         "icon": "chart",
         "kicker": "Guide",
         "published": "2026-12-23",
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "seoTitle": "Restaurant Recipe Costing in Pakistan: Cost of Every Dish",
         "seoDescription": "What does one chicken karahi really cost you? Recipe costing worked out in rupees, how to set your menu price, and POS software that does it on every sale.",
         "title": "Restaurant recipe costing:",
@@ -15169,7 +15185,7 @@
           "quick": "Write down every ingredient in one dish, how much goes in, and what you pay for it. Add it up. In our example a chicken karahi costs Rs 937 to make and sells for Rs 1,850, so it earns Rs 913 before rent, gas and salaries.",
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
+            "toc": "Questions shop owners ask",
             "title": "Recipe costing questions"
           },
           "sections": [
@@ -15361,7 +15377,7 @@
               "kind": "check",
               "id": "in-zap-pos",
               "toc": "In ZAP POS",
-              "title": "How it works in ZAP POS",
+              "title": "How ZAP POS does it",
               "items": [
                 [
                   "Add what your kitchen buys",
@@ -15437,7 +15453,7 @@
                   "Free to start"
                 ]
               ],
-              "note": "ZAP POS is our own product, so it is first. The others are in alphabetical order, from their own pages in December 2026. Ask each one which plan has recipes."
+              "note": "We make ZAP POS, so it sits at the top. The others run from A to Z, read on their own pages in December 2026. Ask each one which plan has recipes."
             }
           ]
         }
@@ -15453,7 +15469,7 @@
         "title": "Shoe store stock:",
         "titleHighlight": "which sizes to buy",
         "description": "Size 9 is finished, size 6 is still on the shelf, and the pair you need is in the other shop. Here is how to fix all three.",
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "ctaTitle": "See your stock by size",
         "ctaText": "Book a free demo. Send us one shoe design and we will set up its sizes and box tags.",
         "related": [
@@ -15610,7 +15626,7 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
+            "toc": "Questions shop owners ask",
             "title": "Questions about shoe stock"
           }
         }
@@ -15626,7 +15642,7 @@
         "title": "6 best kiryana store software",
         "titleHighlight": "in Pakistan",
         "description": "Queue at the counter, udhaar in three notebooks, and no idea what you earned today. See what software can fix, and what it costs.",
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "ctaTitle": "Try it with your own items",
         "ctaText": "Book a free demo. We will bill your own items, by packet and by weight.",
         "related": [
@@ -15652,7 +15668,7 @@
           },
           {
             "q": "Dukan ka software kitne ka hai?",
-            "a": "Taqreeban Rs 1,000 mahina se shuru. ZAP POS Dukaan Rs 2,299 mahina hai jab saal ka bill dein, aur 7 din free try kar sakte hain."
+            "a": "Taqreeban Rs 1,000 mahina se shuru. ZAP POS ka Dukaan plan Rs 2,299 mahina hai jab saal ka bill dein, aur 7 din free try kar sakte hain."
           }
         ],
         "guide": {
@@ -15666,7 +15682,7 @@
           },
           "quickLabel": "Quick answer",
           "quick": "A kiryana store needs billing that is quick, works in load shedding, sells sugar and daal by weight, and keeps udhaar with a limit. Prices start at about Rs 1,000 a month. Compare HisaabPOS from Rs 1,000, TransactFlow from Rs 1,500 and ZAP POS at Rs 2,299 a month billed yearly.",
-          "honest": "ZAP POS is our own product, so it is first. The others are in alphabetical order.",
+          "honest": "We make ZAP POS, so it sits at the top. The others run from A to Z.",
           "sections": [
             {
               "kind": "cards",
@@ -15839,7 +15855,7 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
+            "toc": "Questions shop owners ask",
             "title": "Questions about kiryana software"
           }
         }
@@ -15883,7 +15899,7 @@
           "how-to-manage-multiple-shop-branches",
           "best-pos-software-pakistan"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "8 min read",
@@ -15895,7 +15911,7 @@
           },
           "quickLabel": "Quick answer",
           "quick": "The best POS for a clothing store counts every size and colour on its own, prints a tag for each one, and does an exchange in one step. ZAP POS, Mint POS, Candela RMS, Oscar POS, Moneypex, Hulm POS and Corn POS all list sizes or variants. Ask each to show you a Medium Navy sold, and its stock go down.",
-          "honest": "ZAP POS is our own product, so it is first. The others are in alphabetical order.",
+          "honest": "We make ZAP POS, so it sits at the top. The others run from A to Z.",
           "sections": [
             {
               "kind": "text",
@@ -16031,7 +16047,7 @@
               "yesTitle": "Yes, when",
               "noTitle": "No, when",
               "yes": [
-                "You sell sizes and colours and want each one counted",
+                "Your stock comes in sizes and colours, and you need a count for each",
                 "You print your own tags",
                 "You do many exchanges",
                 "You have more than one shop"
@@ -16044,7 +16060,7 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
+            "toc": "Questions shop owners ask",
             "title": "Questions about clothing store POS"
           }
         }
@@ -16092,7 +16108,7 @@
           "best-pos-software-pakistan",
           "pos-software-price-pakistan"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "7 min read",
@@ -16224,7 +16240,7 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
+            "toc": "Questions shop owners ask",
             "title": "Questions about pharmacy software"
           }
         }
@@ -17024,7 +17040,7 @@
           }
         ],
         "ctaTitle": "See it running in your shop",
-        "ctaText": "Book a free demo and we'll show it on your own products.",
+        "ctaText": "On a free demo you see a main PC, a counter and the phone app working together.",
         "urdu": {
           "title": "Urdu mein · اردو میں",
           "roman": "ZAP POS dukaan ke main PC par data rakhta hai. Counter apne network par us se bill banate hain aur data cloud mein sync hota hai.",
@@ -17048,7 +17064,7 @@
           "height": 442
         },
         "featuresLook": "map",
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "offline-billing",
@@ -17091,7 +17107,7 @@
           {
             "icon": "wifi",
             "title": "No internet needed",
-            "text": "Billing, printing, stock and reports all run on your shop network. The cloud catches up later.",
+            "text": "Bills, printing, stock and reports stay inside your shop, so a dead line stops none of them.",
             "pic": "R:Billing=Works+|Printing=Works+|Reports=Works+"
           },
           {
@@ -17167,7 +17183,7 @@
           "width": 840,
           "height": 442
         },
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "featuresLook": "path",
         "story": {
           "title": "7 PM, and the internet goes",
@@ -17453,7 +17469,7 @@
           }
         ],
         "ctaTitle": "Add a second counter with confidence",
-        "ctaText": "Book a free demo and we'll show it on your own products.",
+        "ctaText": "On a free demo we sell at one counter and you watch the other one change.",
         "urdu": {
           "title": "Urdu mein · اردو میں",
           "roman": "Apne plan ke mutabiq jitne chahein counter jorein. Sab ek hi product, qeemat aur stock share karte hain.",
@@ -17499,7 +17515,7 @@
           "end": "Nobody sells what is not there."
         },
         "inPlan": "brand",
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "multi-branch-pos",
@@ -17617,7 +17633,7 @@
             "a": "Yes, from ZAP POS 1.9.149 a manager can send stock to any other branch of the same owner. See the stock transfer page for how it works."
           }
         ],
-        "ctaTitle": "Running more than one branch?",
+        "ctaTitle": "Got more than one store to run?",
         "ctaText": "Book a free demo and we'll plan your branches with you.",
         "urdu": {
           "title": "Urdu mein · اردو میں",
@@ -17663,7 +17679,7 @@
           "end": "One change, three shops, no phone calls."
         },
         "inPlan": "brand",
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "branch-stock-transfer",
@@ -17757,7 +17773,7 @@
             "a": "Yes. A branch on an older version keeps billing normally; it just cannot send or receive transfers until its main PC is updated to 1.9.149 or newer."
           }
         ],
-        "ctaTitle": "Running more than one branch?",
+        "ctaTitle": "Got more than one store to run?",
         "ctaText": "Book a free demo and we'll show you a transfer between two branches.",
         "urdu": {
           "title": "Urdu mein · اردو میں",
@@ -17799,7 +17815,7 @@
           "end": "A missing jacket is found the same day, not at the yearly count."
         },
         "inPlan": "brand",
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "kitchen-order-ticket-kot",
@@ -18564,7 +18580,7 @@
         "problemsTitle": "What owners can't answer without reports",
         "problems": [
           "Sales were good this month, but was there any profit after rent and salaries?",
-          "Which 10 products bring most of the money, and which just sit on the shelf?",
+          "Which 10 products bring the most cash, and which sell the least in the store?",
           "How much came by card, JazzCash and EasyPaisa, and how much in cash?",
           "Why was the drawer short on Tuesday evening?"
         ],
@@ -18689,7 +18705,7 @@
           "pos-api-for-other-software",
           "pos-features"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "featuresLook": "cards",
         "story": {
           "title": "What did we earn in November?",
@@ -19746,7 +19762,7 @@
           {
             "h": "Plans, prices and setup",
             "p": [
-              "Dukaan is for one shop with one counter: Rs 2,499 a month, or Rs 2,299 a month billed yearly.",
+              "Dukaan is for a shop that bills from one PC: Rs 2,499 a month, or Rs 2,299 a month billed yearly.",
               "Brand is for several counters and up to 3 branches: Rs 5,499 a month per branch, or Rs 5,199 a month per branch billed yearly. It includes the owner app.",
               "Enterprise is for 4 or more branches, with a custom price.",
               "Every plan has a free trial, no card required, and includes offline billing, FBR invoicing and daily cloud backup. Setup needs a licence key from ZAP POS, and help is given over WhatsApp. See [all plans](/plans)."
@@ -19761,7 +19777,7 @@
           },
           {
             "q": "How much does ZAP POS cost?",
-            "a": "ZAP POS starts at Rs 2,499 a month for one shop and one counter (Dukaan), or Rs 2,299 a month billed yearly. Brand is Rs 5,499 a month per branch, or Rs 5,199 billed yearly. Enterprise, for 4 or more branches, has a custom price. Every plan has a free trial."
+            "a": "ZAP POS starts at Rs 2,499 a month on the Dukaan plan (one counter), or Rs 2,299 a month billed yearly. Brand is Rs 5,499 a month per branch, or Rs 5,199 billed yearly. Enterprise, for 4 or more branches, has a custom price. Every plan has a free trial."
           },
           {
             "q": "Does ZAP POS work offline?",
@@ -19816,7 +19832,7 @@
           "pos-card-machine-payment",
           "clothing-shoe-exchange-pos"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "sections": [
           {
             "kind": "table",
@@ -22480,7 +22496,7 @@
         "titleHighlight": "what to compare before you pay.",
         "description": "Many POS systems say they work offline. Here are the questions to ask every vendor, and what ZAP POS answers, so you can compare like for like.",
         "published": "2026-12-16",
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "faqTitle": "Offline POS questions",
         "faq": [
           {
@@ -22505,7 +22521,7 @@
           },
           {
             "q": "How much does ZAP POS cost?",
-            "a": "Dukaan Rs 2,299 a month (1 shop, 1 counter) and Brand Rs 5,199 a month per branch, both billed yearly, with unlimited counters on Brand. Enterprise is custom."
+            "a": "The Dukaan plan is Rs 2,299 a month for one counter and Brand is Rs 5,199 a month per branch, both billed yearly, with unlimited counters on Brand. Enterprise is custom."
           }
         ],
         "ctaTitle": "See ZAP POS with the router off",
@@ -22556,7 +22572,7 @@
                 ],
                 [
                   "Do you charge per counter or per user?",
-                  "No. Dukaan is one counter. Brand has no limit on counters."
+                  "No. The Dukaan plan stops at one counter. Brand has no limit on counters."
                 ],
                 [
                   "Is FBR extra?",
@@ -22628,7 +22644,7 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
+            "toc": "Questions shop owners ask",
             "title": "Offline POS questions"
           }
         }
@@ -22964,7 +22980,7 @@
         "kicker": "Retail chains · 4 or more branches",
         "title": "Built for chains.",
         "titleHighlight": "Each branch keeps billing.",
-        "description": "For clothing chains, shoe brands and retail groups, ZAP POS gives every branch its own main PC that keeps billing without internet, moves stock between branches, and shows all branches to the owner in one app. From 4 branches the Enterprise plan is priced on your branch count.",
+        "description": "If you run four shops or more, ZAP POS gives every branch its own main PC that keeps billing without internet, moves stock between branches, and shows all branches to the owner in one app. From 4 branches you move to Enterprise, where one price covers all of them.",
         "stats": [
           {
             "value": "4+",
@@ -23104,7 +23120,7 @@
           "shoe-store-pos",
           "pos-setup-onboarding-support"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "featuresLook": "cards",
         "story": {
           "title": "Your fifth branch opens on Friday",
@@ -23307,7 +23323,7 @@
         "faq": [
           {
             "q": "My shop bills on paper today. Is a POS too hard?",
-            "a": "The screens are simple, and a new cashier can bill on day one. Setup is done with you over WhatsApp."
+            "a": "The screens are simple, and a new cashier can bill on day one. We guide you through setup on WhatsApp."
           },
           {
             "q": "Can I bring my item list across?",
@@ -23343,7 +23359,7 @@
           "fbr-pos-integration-guide",
           "plans"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "city": {
           "name": "Hyderabad",
           "office": "SRB",
@@ -23399,7 +23415,7 @@
         "faq": [
           {
             "q": "My shop bills on paper today. Is a POS too hard?",
-            "a": "The screens are simple, and a new cashier can bill on day one. Setup is done with you over WhatsApp."
+            "a": "The screens are simple, and a new cashier can bill on day one. We guide you through setup on WhatsApp."
           },
           {
             "q": "Can I bring my item list across?",
@@ -23435,7 +23451,7 @@
           "fbr-pos-integration-guide",
           "plans"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "city": {
           "name": "Bahawalpur",
           "office": "PRA",
@@ -23489,7 +23505,7 @@
         "faq": [
           {
             "q": "My shop bills on paper today. Is a POS too hard?",
-            "a": "The screens are simple, and a new cashier can bill on day one. Setup is done with you over WhatsApp."
+            "a": "The screens are simple, and a new cashier can bill on day one. We guide you through setup on WhatsApp."
           },
           {
             "q": "Can I bring my item list across?",
@@ -23525,7 +23541,7 @@
           "fbr-pos-integration-guide",
           "plans"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "city": {
           "name": "Sargodha",
           "office": "PRA",
@@ -23579,7 +23595,7 @@
         "faq": [
           {
             "q": "My shop bills on paper today. Is a POS too hard?",
-            "a": "The screens are simple, and a new cashier can bill on day one. Setup is done with you over WhatsApp."
+            "a": "The screens are simple, and a new cashier can bill on day one. We guide you through setup on WhatsApp."
           },
           {
             "q": "Can I bring my item list across?",
@@ -23615,7 +23631,7 @@
           "fbr-pos-integration-guide",
           "plans"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "city": {
           "name": "Sukkur",
           "office": "SRB",
@@ -23976,7 +23992,7 @@
         "faq": [
           {
             "q": "My shop bills on paper today. Is a POS too hard?",
-            "a": "The screens are simple, and a new cashier can bill on day one. Setup is done with you over WhatsApp."
+            "a": "The screens are simple, and a new cashier can bill on day one. We guide you through setup on WhatsApp."
           },
           {
             "q": "Can I bring my item list across?",
@@ -24012,7 +24028,7 @@
           "fbr-pos-integration-guide",
           "plans"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "city": {
           "name": "Sahiwal",
           "office": "PRA",
@@ -24066,7 +24082,7 @@
         "faq": [
           {
             "q": "My shop bills on paper today. Is a POS too hard?",
-            "a": "The screens are simple, and a new cashier can bill on day one. Setup is done with you over WhatsApp."
+            "a": "The screens are simple, and a new cashier can bill on day one. We guide you through setup on WhatsApp."
           },
           {
             "q": "Can I bring my item list across?",
@@ -24102,7 +24118,7 @@
           "fbr-pos-integration-guide",
           "plans"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "city": {
           "name": "Rahim Yar Khan",
           "office": "PRA",
@@ -24156,7 +24172,7 @@
         "faq": [
           {
             "q": "My shop bills on paper today. Is a POS too hard?",
-            "a": "The screens are simple, and a new cashier can bill on day one. Setup is done with you over WhatsApp."
+            "a": "The screens are simple, and a new cashier can bill on day one. We guide you through setup on WhatsApp."
           },
           {
             "q": "Can I bring my item list across?",
@@ -24192,7 +24208,7 @@
           "fbr-pos-integration-guide",
           "plans"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "city": {
           "name": "Gujrat",
           "office": "PRA",
@@ -24246,7 +24262,7 @@
         "faq": [
           {
             "q": "My shop bills on paper today. Is a POS too hard?",
-            "a": "The screens are simple, and a new cashier can bill on day one. Setup is done with you over WhatsApp."
+            "a": "The screens are simple, and a new cashier can bill on day one. We guide you through setup on WhatsApp."
           },
           {
             "q": "Can I bring my item list across?",
@@ -24282,7 +24298,7 @@
           "fbr-pos-integration-guide",
           "plans"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "city": {
           "name": "Sheikhupura",
           "office": "PRA",
@@ -24512,11 +24528,11 @@
         "titleHighlight": "what free really costs.",
         "description": "Free POS apps exist, and for a stall or a tiny shop they can be enough. Here is what free plans usually leave out, and when paying a small monthly fee saves you money.",
         "published": "2026-12-16",
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "faq": [
           {
             "q": "Is ZAP POS free?",
-            "a": "No, but every plan starts with a free trial and no card is required. After that, Dukaan is Rs 2,299 a month (billed yearly) for one shop and one counter."
+            "a": "No, but you can try any plan free, without a card. After that, the Dukaan plan is Rs 2,299 a month, billed yearly."
           },
           {
             "q": "Is a free POS enough for my shop?",
@@ -24524,7 +24540,7 @@
           },
           {
             "q": "Can I try ZAP POS before I pay?",
-            "a": "Yes. Download it, use the free trial, and we help you set it up over WhatsApp."
+            "a": "Yes. Download it, use the free trial, and we guide you through setup on WhatsApp."
           },
           {
             "q": "What happens to my data if I stop paying?",
@@ -24532,7 +24548,7 @@
           }
         ],
         "ctaTitle": "Try ZAP POS free first",
-        "ctaText": "Start the free trial, no card needed. We help you set it up over WhatsApp.",
+        "ctaText": "Ask for a trial key. We guide you through setup on WhatsApp.",
         "related": [
           "pos-software-price-pakistan",
           "best-pos-software-pakistan",
@@ -24670,8 +24686,8 @@
           ],
           "faq": {
             "id": "questions",
-            "toc": "Questions people ask",
-            "title": "Questions people ask"
+            "toc": "Questions shop owners ask",
+            "title": "Questions shop owners ask"
           }
         }
       },
@@ -24930,7 +24946,7 @@
           {
             "h": "Who needs stock by size and colour",
             "p": [
-              "Clothing, shoes, school uniforms, bags, kids' wear and many gift items come in sizes, colours or both. Counted as one product, the stock looks fine until a customer asks for size 9 and it is finished. Counted by size, you know exactly what to reorder and what is sitting on the shelf. This page explains how that works in ZAP POS. For the full shop picture see [clothing stores](/clothing-store-pos) and [shoe stores](/shoe-store-pos)."
+              "Clothing, shoes, school uniforms, bags, kids' wear and many gift items come in sizes, colours or both. Counted as one product, the stock looks fine until a customer asks for size 9 and it is finished. Counted by size, you see which pairs to order and which are not moving. This page explains how that works in ZAP POS. For the full shop picture see [clothing stores](/clothing-store-pos) and [shoe stores](/shoe-store-pos)."
             ]
           },
           {
@@ -25001,7 +25017,7 @@
           "clothing-store-pos-guide",
           "pos-features"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "featuresLook": "cards",
         "story": {
           "title": "A new kurta arrives",
@@ -25059,7 +25075,7 @@
         {
           "icon": "tag",
           "title": "Rs 2,299 a month",
-          "text": "One shop, one counter, billed yearly."
+          "text": "For one counter, billed yearly."
         },
         {
           "icon": "wifiOff",
@@ -25097,7 +25113,7 @@
         },
         {
           "title": "See it with your items",
-          "text": "We show it on your own products, with the internet switched off."
+          "text": "We make bills with the internet switched off, so you see it yourself."
         },
         {
           "title": "Install it together",

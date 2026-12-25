@@ -27,7 +27,7 @@ function ReceiptPlan({ p, annual, links, labels }) {
         <div className="rp-head">
           <span className="rp-logo"><Icon name="zap" size={14} fill /></span>
           <b>ZAP POS</b>
-          <small>PLAN · {p.name.toUpperCase()}</small>
+          <small>{p.name.toUpperCase()} PLAN</small>
           {!p.featured && <small className="rp-tag">{p.tag}</small>}
         </div>
         <div className="r-rule" />
@@ -47,7 +47,7 @@ function ReceiptPlan({ p, annual, links, labels }) {
         <div className="scan"><Barcode seed={p.name} /><span className="laser" aria-hidden="true" /></div>
         <small className="rp-thanks">*** THANK YOU, COME AGAIN ***</small>
       </div>
-      <a href={links.demo} data-track="demo" data-plan={p.name} className={`btn ${p.featured ? 'btn-primary' : 'btn-outline'} btn-block rp-cta`}>{p.cta} <Icon name="arrow" size={15} /></a>
+      <a href={links.demo} data-track="demo" data-plan={p.name} className={`btn ${p.featured ? 'btn-primary' : 'btn-outline'} btn-block rp-cta`}><Icon name="whatsappLogo" size={19} fill /> {p.cta}</a>
     </div>
   )
 }
