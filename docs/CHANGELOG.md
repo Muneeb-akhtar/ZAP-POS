@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-25: second round of our own words, on 27 inner pages
+
+- Approved by the owner line by line. Sentences on 27 pages that describe the plans and offline billing are reworded to match the new plan cards.
+- The setup and support page now says every plan gets help on WhatsApp, as the Dukaan card does (it said Brand and Enterprise only). The retail page says cashier logins come with the Brand plan.
+- File: `landing-content.json` (`pages`, `updated` 2026-12-25).
+
 ## 2026-12-25: plan cards, buttons and page endings in our own words
 
 - Approved by the owner after seeing old and new side by side. Prices and the receipt design are the same; the words change.

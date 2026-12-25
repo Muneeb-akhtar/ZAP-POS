@@ -3520,7 +3520,7 @@
         "kicker": "Plans",
         "title": "One shop or many branches.",
         "titleHighlight": "Pay for what you run.",
-        "description": "Every plan includes full offline billing, barcode and thermal printer support, inventory and daily reports. Pick the plan that matches your counters and branches, and move up as you grow.",
+        "description": "Every plan bills with the internet off, scans barcodes, prints receipts, counts your stock and shows the day's sales. Choose by how many counters and branches you have, and change plan when you grow.",
         "showPricing": true,
         "featuresTitle": "In every plan",
         "features": [
@@ -3545,7 +3545,7 @@
           {
             "icon": "box",
             "title": "Stock and purchases",
-            "text": "Inventory, purchases, expenses and supplier ledgers in one place.",
+            "text": "Stock, supplier bills, expenses and ledgers in one place.",
             "pic": "R:Stock in=+120+|Supplier owed=Rs 8,000!|Expenses=Rs 4,500"
           },
           {
@@ -3648,8 +3648,8 @@
             "text": "Every branch bills on its own and has its own invoice numbers, and you see all of them together on one dashboard and in the owner app. Stock moves between branches with numbered transfer slips, and you can open or close shifts from your phone."
           },
           {
-            "title": "Four or more branches, or a premium brand → Enterprise",
-            "text": "A custom price based on your real branch count. Everything in Brand, plus a central warehouse, on-site setup and staff training, custom reports, priority support and your own account manager. Made for owners with many shops to run."
+            "title": "Four or more branches → Enterprise",
+            "text": "One price for all your stores. You get all of the Brand plan, a main warehouse, the reports you need, a team that visits to set up and train your staff, rapid replies and one person for your account."
           }
         ],
         "updated": "2026-12-25",
@@ -4712,7 +4712,7 @@
         "faq": [
           {
             "q": "Which features are in the Dukaan plan?",
-            "a": "Everything on this page that is not marked Brand plan: offline billing, stock, purchases, udhaar, offers, FBR invoices, reports, labels and nightly backups, for one shop with one counter. See [plans](/plans)."
+            "a": "Everything on this page that is not marked Brand plan: offline billing, stock, purchases, udhaar, offers, FBR invoices, reports, labels and nightly backups, for one counter. See [plans](/plans)."
           },
           {
             "q": "Which features need the Brand plan?",
@@ -5254,7 +5254,7 @@
           {
             "h": "When the internet drops on a busy night",
             "p": [
-              "Billing, kitchen tickets and receipts run on your shop network, not on the internet. If the router goes off during dinner, counters keep billing and the bills are sent to FBR and to the cloud when the connection returns. If the whole PC loses power, nothing can bill, so keep the main PC on a UPS.",
+              "Billing, kitchen tickets and receipts run on your shop network, not on the internet. If the router goes off during dinner, counters keep billing. FBR and the cloud get those bills once you are online again. If the whole PC loses power, nothing can bill, so keep the main PC on a UPS.",
               "A restaurant that stays open past midnight also gets one simple rule: sales after 12 AM count for the next calendar day, so the late night does not land in the previous day's report."
             ]
           }
@@ -5836,7 +5836,7 @@
           {
             "icon": "server",
             "title": "Branches in one place",
-            "text": "Each branch bills on its own, even without internet. The owner sees every branch's sales today from the owner's page on the website."
+            "text": "No branch waits for another one, or for the internet, to make a bill. The owner sees every branch's sales today from the owner's page on the website."
           },
           {
             "icon": "check",
@@ -5920,7 +5920,7 @@
           "plans",
           "pos-features"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "image": {
           "src": "/media/shops/clothing-store-pos.jpg",
           "alt": "ZAP POS billing screen for a clothing store (example data)",
@@ -6118,7 +6118,7 @@
         "kicker": "For cosmetics & beauty shops",
         "title": "POS software for cosmetics shop.",
         "titleHighlight": "Every shade, counted and priced right.",
-        "description": "Add an expiry date to a product and ZAP POS refuses it once the date has passed. Keep each size or shade as its own item with its own barcode and stock, print price tags, and bill in seconds even when the internet is down.",
+        "description": "Add an expiry date to a product and ZAP POS refuses it once the date has passed. Give every size or shade a separate barcode and stock count, print price tags, and bill in seconds with the internet off.",
         "stats": [
           {
             "value": "Expiry",
@@ -6176,7 +6176,7 @@
           {
             "icon": "server",
             "title": "Works without internet",
-            "text": "The counter keeps billing when the internet drops and syncs afterwards. A power cut still turns the PC off, so keep it on a UPS."
+            "text": "No internet? Keep making bills. They reach the cloud later. A power cut still turns the PC off, so keep it on a UPS."
           },
           {
             "icon": "tag",
@@ -6258,7 +6258,7 @@
         },
         "featuresLook": "photo",
         "featuresPhoto": "/media/shops/cosmetics.webp",
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "mobile-accessories-shop-pos",
@@ -6307,7 +6307,7 @@
           {
             "icon": "layers",
             "title": "Colours and sizes",
-            "text": "Keep each colour or size as its own item with its own barcode, stock and price. Sizes with nothing left are crossed out at the counter."
+            "text": "Give every colour or size a separate barcode, stock count and price. Sizes with nothing left are crossed out at the counter."
           },
           {
             "icon": "tag",
@@ -6388,7 +6388,7 @@
           "plans",
           "pos-features"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "featuresLook": "photo",
         "featuresPhoto": "/media/shops/mobile.webp"
       },
@@ -7008,7 +7008,7 @@
           }
         ],
         "shortLabel": "Short answer",
-        "shortAnswer": "A retail POS in Pakistan should bill from barcodes, track stock and purchases, handle returns, give each cashier a login, print FBR receipts if you need them, and keep billing when the internet drops. ZAP POS does all of this on your own Windows PC, from Rs 2,299 a month (billed yearly) for one shop and one counter.",
+        "shortAnswer": "A retail POS in Pakistan should bill from barcodes, track stock and purchases, handle returns, give each cashier a login, print FBR receipts if you need them, and keep billing when the internet drops. ZAP POS does this on your own Windows PC, from Rs 2,299 a month (billed yearly) for one counter. A login for each cashier comes with the Brand plan.",
         "urdu": {
           "title": "Urdu mein · اردو میں",
           "roman": "ZAP POS retail dukaan ke liye hai: barcode se bill, har sale aur khareed ke saath stock theek, har cashier ka apna login, FBR receipt, aur internet band ho tab bhi bill.",
@@ -7266,7 +7266,7 @@
           },
           {
             "q": "Can ZAP POS keep up with a Saddar-style rush?",
-            "a": "Billing runs on your own PC, so scanning and billing do not wait on the network. Test it with your busiest-hour items."
+            "a": "Bills are made on a PC in your shop, so scanning does not wait for the network. Test it with the items you sell in your busiest hour."
           },
           {
             "q": "Does ZAP POS have an SRB integration?",
@@ -7292,7 +7292,7 @@
           "pos-software-lahore",
           "plans"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "city": {
           "name": "Karachi",
           "office": "SRB",
@@ -8866,7 +8866,7 @@
           },
           {
             "q": "What if the power or internet goes?",
-            "a": "A POS needs power like any PC, so keep it on a UPS. ZAP POS doesn't need the internet to bill."
+            "a": "A POS needs power like any PC, so keep it on a UPS. ZAP POS makes a bill with the internet on or off."
           }
         ],
         "ctaTitle": "Ready to put the register away?",
@@ -9027,7 +9027,7 @@
           },
           {
             "q": "Is an offline-first POS cut off from the cloud?",
-            "a": "No. An offline-first POS bills on your own computer and syncs to the cloud when the internet is available, so you can still see branches and reports."
+            "a": "No. An offline-first POS makes the bill on your own computer. A copy goes online later, so you can still see branches and reports."
           },
           {
             "q": "Which is better for several branches?",
@@ -10323,7 +10323,7 @@
             {
               "f": "Where it runs",
               "a": "Installed on your own Windows PCs. One main PC per branch holds the data; counters bill through it over your shop network.",
-              "b": "Its listings say it is available on desktop and mobile, works offline and syncs to the cloud when the internet is back."
+              "b": "Its listings say it runs on desktop and mobile, and that bills made offline go to the cloud later."
             },
             {
               "f": "Setup and support",
@@ -10643,18 +10643,18 @@
             },
             {
               "f": "Staff logins and roles",
-              "a": "Cashier logins and roles on Brand and Enterprise; manager approval for discounts and cancelled bills.",
+              "a": "Staff login, limited by role, on Brand and Enterprise; manager approval for discounts and cancelled bills.",
               "b": "Employee management (staff accounts, time cards, access rights) is a paid add-on."
             },
             {
               "f": "Stock and suppliers",
-              "a": "Inventory, purchases and ledger included on every plan; real-time stock across branches on Brand and Enterprise.",
+              "a": "Stock, suppliers and ledgers on every plan; the stock of all branches on Brand and Enterprise.",
               "b": "Essential inventory is free. Suppliers, transfers, counts and production need the advanced inventory add-on."
             },
             {
               "f": "Printers and scanners",
               "a": "Standard thermal receipt printers, USB barcode scanners, cash drawers, label printers.",
-              "b": "Receipt printers, barcode scanners and cash drawers are supported, according to its listings."
+              "b": "Its listings say it works with a cash drawer, a barcode scanner and a receipt printer."
             },
             {
               "f": "Where it runs",
@@ -11891,7 +11891,7 @@
           },
           {
             "q": "Can ZAP POS take foodpanda or online orders?",
-            "a": "No. ZAP POS handles dine-in, takeaway and delivery bills at the counter. If online ordering and riders are central to your business, look at a restaurant system that has them."
+            "a": "No. ZAP POS makes bills at the counter for tables, takeaway and delivery. If online ordering and riders are central to your business, look at a restaurant system that has them."
           }
         ],
         "ctaTitle": "See ZAP POS with the router off",
@@ -12157,7 +12157,7 @@
               "bv": "no"
             },
             {
-              "f": "Daily cloud backup",
+              "f": "Store data saved in the cloud",
               "d": "A copy every night, so a broken PC does not lose your records.",
               "as": "Yes",
               "bs": "Not listed",
@@ -12521,7 +12521,7 @@
         "title": "ZAP POS vs Hulm POS,",
         "titleHighlight": "which fits your shop?",
         "description": "Hulm POS is a cloud POS from Pakistan with retail, pharmacy and restaurant editions, priced per user. ZAP POS runs on your own PCs with plans priced per shop or per branch. Here is the side-by-side.",
-        "shortAnswer": "Hulm POS is cloud-based POS software from Pakistan with editions for retail, pharmacies and restaurants, FBR-integrated invoices, multi-branch and offline billing with cloud sync, from PKR 2,500 a month per user with a 90-day free trial on its home page. ZAP POS runs on your own Windows PCs and is priced per shop or branch, not per user: Rs 2,299 a month (billed yearly) for one shop and one counter, or Rs 5,199 a month per branch (billed yearly) with unlimited counters.",
+        "shortAnswer": "Hulm POS is cloud-based POS software from Pakistan with editions for retail, pharmacies and restaurants, FBR-integrated invoices, multi-branch and offline billing with cloud sync, from PKR 2,500 a month per user with a 90-day free trial on its home page. ZAP POS runs on your own Windows PCs. You pay for the shop, not for each person who uses it: Rs 2,299 a month (billed yearly) for one counter, or Rs 5,199 a month per branch (billed yearly) with unlimited counters.",
         "compare": {
           "title": "Price and features, side by side",
           "columns": [
@@ -12660,7 +12660,7 @@
           "facts": [
             {
               "f": "Free trial",
-              "a": "7 days on every plan, no card.",
+              "a": "Free for 7 days on any plan, without a card.",
               "b": "90 days with no credit card, according to its home page."
             },
             {
@@ -14860,7 +14860,7 @@
               "title": "What it costs for two shops",
               "p": [
                 "ZAP POS Brand is Rs 5,199 a month for each branch, billed yearly, so two shops are Rs 10,398 a month. If you pay monthly it is Rs 5,499 each. You can use as many counters as you need in each shop.",
-                "It covers 1 to 3 branches. For 4 or more, ask us for a price. FBR is included, there is no setup fee, and you can try it free for 7 days without a card. See [all plans](/plans)."
+                "It covers 1 to 3 branches. For 4 or more, ask us for a price. FBR is included, setup costs nothing, and the first 7 days are free without a card. See [all plans](/plans)."
               ]
             },
             {
@@ -14877,7 +14877,7 @@
                 "You want to see everything on your phone"
               ],
               "no": [
-                "You have one shop with one counter and no plan for a second: our Dukaan plan is cheaper",
+                "You run a single counter and will not open a second shop: our Dukaan plan is cheaper",
                 "You want counters on an iPad or Android tablet"
               ]
             }
@@ -15504,7 +15504,7 @@
             "button": "Ask on WhatsApp"
           },
           "quickLabel": "Quick answer",
-          "quick": "Count every size and colour as its own item, put a tag on every box, and order new pairs in the same proportion as the sizes you sold. If size 9 was 30% of your sales, 18 of the next 60 pairs should be size 9. Before you order, check whether another branch already has the pair.",
+          "quick": "Count each size and colour separately, put a tag on every box, and order new pairs in the same proportion as the sizes you sold. If size 9 was 30% of your sales, 18 of the next 60 pairs should be size 9. Before you order, check whether another branch already has the pair.",
           "sections": [
             {
               "kind": "table",
@@ -17525,8 +17525,8 @@
         "seoDescription": "POS for Pakistani chains with several branches: each branch bills on its own even when the internet is down, with its own numbers and tax.",
         "kicker": "For chains & brands",
         "title": "Multi-branch POS software.",
-        "titleHighlight": "Every branch keeps billing on its own.",
-        "description": "Each branch runs ZAP POS on its own main PC, so a problem in one branch, or a dead internet line, never stops the others. Every branch has its own counters, invoice numbers and tax settings, under one owner account and one plan priced per branch.",
+        "titleHighlight": "No branch waits for another.",
+        "description": "Put one main PC in each branch. A problem in one branch, or a dead internet line, then never stops the others. Every branch has its own counters, invoice numbers and tax settings, under one owner account and one plan priced per branch.",
         "stats": [
           {
             "value": "Independent",
@@ -18095,7 +18095,7 @@
           {
             "icon": "wifiOff",
             "title": "Internet down",
-            "text": "Tables, bills and kitchen tickets run on your shop network, so the table map keeps working when the internet drops. The cloud catches up later.",
+            "text": "Tables, bills and kitchen tickets run on your shop network, so the table map works with the internet off. Cloud reports update once you are online.",
             "pic": "R:•Internet off!|Tables=Working+|Kitchen tickets=Printing+"
           },
           {
@@ -18200,7 +18200,7 @@
           ],
           "end": "One table, one bill, whoever takes the order."
         },
-        "updated": "2026-12-23"
+        "updated": "2026-12-25"
       },
       {
         "slug": "purchase-management-software",
@@ -18912,7 +18912,7 @@
         "menu": "Owner app",
         "icon": "phone",
         "seoTitle": "POS Mobile App for Shop Owners in Pakistan | ZAP POS",
-        "seoDescription": "ZAP POS owner app for Android and iPhone: every branch's sales, stock, customers, suppliers and purchases on your phone, and open or close shifts from anywhere.",
+        "seoDescription": "The ZAP POS phone app for shop owners: every branch's sales, stock, customers, suppliers and purchases on Android or iPhone. Open or close shifts from anywhere.",
         "kicker": "Owner app · Android & iPhone",
         "title": "Your shop on your phone.",
         "titleHighlight": "Every branch, live.",
@@ -18936,7 +18936,7 @@
           }
         ],
         "shortLabel": "Short answer",
-        "shortAnswer": "Yes, ZAP POS has an owner app for Android and iPhone. You install it from zappos.pk/account (it is not in the Play Store or App Store yet) and sign in with your ZAP POS login. It shows each branch's sales, bills, cash, stock and customers, and you can see products, suppliers and purchases and open or close shifts from it. You can also add products, change prices, correct stock and bill a sale from the phone. Purchases are entered on the shop's PC.",
+        "shortAnswer": "Yes. ZAP POS has a phone app for shop owners, on Android or iPhone. You install it from zappos.pk/account (it is not in the Play Store or App Store yet) and sign in with your ZAP POS login. It shows each branch's sales, bills, cash, stock and customers, and you can see products, suppliers and purchases and open or close shifts from it. You can also add products, change prices, correct stock and bill a sale from the phone. Purchases are entered on the shop's PC.",
         "urdu": {
           "title": "Mukhtasar jawab",
           "roman": "Haan, ZAP POS ki owner app Android aur iPhone dono par chalti hai. Phone par zappos.pk/account kholein, login karein aur app install kar lein. Har branch ki aaj ki sale, stock, customers aur cash aap ke phone par.",
@@ -19079,7 +19079,7 @@
           "pos-api-for-other-software",
           "owner-web-portal"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "featuresLook": "cards",
         "story": {
           "title": "10 PM, at home with tea",
@@ -19765,7 +19765,7 @@
               "Dukaan is for a shop that bills from one PC: Rs 2,499 a month, or Rs 2,299 a month billed yearly.",
               "Brand is for several counters and up to 3 branches: Rs 5,499 a month per branch, or Rs 5,199 a month per branch billed yearly. It includes the owner app.",
               "Enterprise is for 4 or more branches, with a custom price.",
-              "Every plan has a free trial, no card required, and includes offline billing, FBR invoicing and daily cloud backup. Setup needs a licence key from ZAP POS, and help is given over WhatsApp. See [all plans](/plans)."
+              "You can try every plan free, without a card. Each one has offline billing, FBR invoicing and your store data saved in the cloud. Setup needs a licence key from ZAP POS, and help is given over WhatsApp. See [all plans](/plans)."
             ]
           }
         ],
@@ -21170,7 +21170,7 @@
           },
           {
             "q": "Does it work offline?",
-            "a": "Yes. Billing carries on without internet and syncs later."
+            "a": "Yes. You can make bills with the internet off. They go to the cloud once you are online."
           },
           {
             "q": "What if the same IMEI is entered twice?",
@@ -21214,7 +21214,7 @@
             ]
           }
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "featuresLook": "photo",
         "featuresPhoto": "/media/shops/mobile.webp",
         "story": {
@@ -22494,7 +22494,7 @@
         "kicker": "Buyer's guide",
         "title": "Offline POS options in Pakistan,",
         "titleHighlight": "what to compare before you pay.",
-        "description": "Many POS systems say they work offline. Here are the questions to ask every vendor, and what ZAP POS answers, so you can compare like for like.",
+        "description": "Many POS systems say they work offline. Here are the questions to ask every vendor, with the ZAP POS answers, so you can judge each one the same way.",
         "published": "2026-12-16",
         "updated": "2026-12-25",
         "faqTitle": "Offline POS questions",
@@ -22653,7 +22653,7 @@
         "slug": "owner-web-portal",
         "menu": "Owner web portal",
         "icon": "monitor",
-        "seoTitle": "Owner Web Portal: Every Branch on a Computer | ZAP POS",
+        "seoTitle": "Owner Web Portal: See All Branches on a Computer | ZAP POS",
         "seoDescription": "Open zappos.pk/account in any browser to see every branch's sales today, each branch, your plan, invoices and payments. Same login as ZAP POS, no extra software.",
         "kicker": "Owner web portal · any browser",
         "title": "Every branch on your computer.",
@@ -22783,7 +22783,7 @@
           "how-it-works",
           "pos-for-retail-chains-pakistan"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "featuresLook": "cards",
         "story": {
           "title": "You left your phone at home",
@@ -23000,7 +23000,7 @@
           }
         ],
         "shortLabel": "Short answer",
-        "shortAnswer": "ZAP POS runs a chain as separate shops: each branch has its own main PC and counters and keeps billing when its internet drops. The owner sees all branches in one app and on the web, and stock moves between branches with a record on both sides. Up to 3 branches use the Brand plan, priced per branch. From 4 branches the Enterprise plan is a custom price that adds a central warehouse, custom reports, on-site setup and training, priority support and a dedicated account manager.",
+        "shortAnswer": "ZAP POS runs a chain as separate shops: each branch has its own main PC and counters and keeps billing when its internet drops. The owner sees all branches in one app and on the web, and stock moves between branches with a record on both sides. Up to 3 branches use the Brand plan, priced per branch. With 4 or more you move to Enterprise: one price for all of them, a main warehouse, the reports you need, a visit to set up and train your staff, rapid replies and one person for your account.",
         "urdu": {
           "title": "Mukhtasar jawab",
           "roman": "ZAP POS chain ko alag alag dukanon ki tarah chalata hai: har branch ka apna main PC hota hai aur internet band hone par bhi bill banta hai. Owner ek app mein saari branches dekhta hai. 3 branches tak Brand plan hai, 4 ya zyada par Enterprise ki custom qeemat hai.",
@@ -23042,14 +23042,14 @@
           },
           {
             "icon": "layers",
-            "title": "Central warehouse and custom reports",
-            "text": "On the Enterprise plan, a central warehouse and custom reports are built for your chain. They are set up for you, not a standard screen in the app.",
+            "title": "Main warehouse and your own reports",
+            "text": "On the Enterprise plan we build a main warehouse and the reports your chain needs. They are made for you, not a standard screen in the app.",
             "pic": "R:Warehouse=Built for you|Reports=Built for you|Plan=Enterprise"
           },
           {
             "icon": "call",
             "title": "People who set it up with you",
-            "text": "Enterprise includes on-site setup and training, priority support and a dedicated account manager.",
+            "text": "On Enterprise we visit, set up and train your staff. You also get rapid replies and one person for your account.",
             "pic": "R:On-site setup=Included+|Training=Included+|Plan=Enterprise"
           },
           {
@@ -23073,7 +23073,7 @@
           },
           {
             "title": "Get a quote",
-            "text": "From 4 branches the price is custom, based on your actual branch count. Up to 3 branches use the Brand plan, priced per branch."
+            "text": "With 4 or more branches you get one price for all of them. With 1 to 3 you take the Brand plan and pay for each branch."
           },
           {
             "title": "Start with one branch",
@@ -23095,8 +23095,8 @@
             "a": "Yes, in the owner app and the web portal at zappos.pk/account."
           },
           {
-            "q": "Is there a central warehouse?",
-            "a": "On Enterprise, a central warehouse is built for your chain. It is set up for you, not a standard screen in the app."
+            "q": "Can a chain have a main warehouse?",
+            "a": "Yes, on Enterprise. We build it for your chain, so it is not a standard screen in the app."
           },
           {
             "q": "Can stock move between branches?",
@@ -23108,7 +23108,7 @@
           }
         ],
         "ctaTitle": "Running 4 or more branches?",
-        "ctaText": "Message us on WhatsApp for a custom quote and a demo.",
+        "ctaText": "Message us on WhatsApp for your price and a demo.",
         "related": [
           "how-to-manage-multiple-shop-branches",
           "multi-branch-pos",
@@ -23155,7 +23155,7 @@
         "kicker": "Setup · onboarding · support",
         "title": "Set up in an afternoon.",
         "titleHighlight": "Help when you need it.",
-        "description": "ZAP POS installs on the shop's main PC, you add your products, pair your counters and start billing. Help comes by WhatsApp and from inside the app, and the Brand and Enterprise plans add dedicated onboarding and support.",
+        "description": "ZAP POS installs on the shop's main PC, you add your products, pair your counters and start billing. Help comes on WhatsApp and from inside the app. On Brand our team works with you directly, and on Enterprise we also visit your shops.",
         "stats": [
           {
             "value": "4 steps",
@@ -23175,11 +23175,11 @@
           }
         ],
         "shortLabel": "Short answer",
-        "shortAnswer": "You install ZAP POS on the main PC, add your products (you can import a list saved from Excel as CSV), pair your counters and start billing. If something goes wrong, the app has a Support screen with a Send diagnostics button, and Brand and Enterprise customers get WhatsApp support. Brand adds dedicated support and onboarding, and Enterprise adds on-site setup and training, priority support and an account manager.",
+        "shortAnswer": "You install ZAP POS on the main PC, add your products (you can import a list saved from Excel as CSV), pair your counters and start billing. If something goes wrong, the app has a Support screen with a Send diagnostics button, and every plan gets help on WhatsApp. On Brand, our team solves each query with you. On Enterprise, we also visit, set up, train your staff and give you one person for your account.",
         "urdu": {
           "title": "Mukhtasar jawab",
-          "roman": "ZAP POS main PC par install hota hai, phir products add karte hain (Excel se CSV bana kar import bhi ho sakta hai), counters pair karte hain aur billing shuru. Masla ho to app mein Support screen aur Send diagnostics ka button hai. Brand aur Enterprise ko WhatsApp support milta hai.",
-          "ur": "زیپ پوس مین پی سی پر انسٹال ہوتا ہے، پھر پروڈکٹس شامل کرتے ہیں (ایکسل سے سی ایس وی بنا کر امپورٹ بھی ہو سکتا ہے)، کاؤنٹرز پئیر کرتے ہیں اور بلنگ شروع۔ مسئلہ ہو تو ایپ میں سپورٹ اسکرین اور سینڈ ڈائگنوسٹکس کا بٹن ہے۔ برانڈ اور انٹرپرائز کو واٹس ایپ سپورٹ ملتی ہے۔"
+          "roman": "ZAP POS main PC par install hota hai, phir products add karte hain (Excel se CSV bana kar import bhi ho sakta hai), counters pair karte hain aur billing shuru. Masla ho to app mein Support screen aur Send diagnostics ka button hai. Har plan mein WhatsApp par madad milti hai.",
+          "ur": "زیپ پوس مین پی سی پر انسٹال ہوتا ہے، پھر پروڈکٹس شامل کرتے ہیں (ایکسل سے سی ایس وی بنا کر امپورٹ بھی ہو سکتا ہے)، کاؤنٹرز پئیر کرتے ہیں اور بلنگ شروع۔ مسئلہ ہو تو ایپ میں سپورٹ اسکرین اور سینڈ ڈائگنوسٹکس کا بٹن ہے۔ ہر پلان میں واٹس ایپ پر مدد ملتی ہے۔"
         },
         "problemsTitle": "What owners worry about",
         "problems": [
@@ -23212,8 +23212,8 @@
           {
             "icon": "whatsapp",
             "title": "WhatsApp support",
-            "text": "Brand and Enterprise customers get WhatsApp support. You can also message us from the website.",
-            "pic": "R:Brand=WhatsApp support+|Enterprise=WhatsApp support+"
+            "text": "Every plan gets help on WhatsApp. You can also message us from the website.",
+            "pic": "R:Dukaan=WhatsApp+|Brand=WhatsApp+|Enterprise=WhatsApp+"
           },
           {
             "icon": "settings",
@@ -23223,9 +23223,9 @@
           },
           {
             "icon": "users",
-            "title": "Dedicated onboarding",
-            "text": "Brand includes dedicated support and onboarding. Enterprise includes on-site setup and training, priority support and a dedicated account manager.",
-            "pic": "R:Brand=Onboarding+|Enterprise=On-site setup+"
+            "title": "People who help you start",
+            "text": "On Brand, our team supports you and solves each query. On Enterprise, we visit, set up, train your staff and give you one person for your account.",
+            "pic": "R:Brand=Our team helps+|Enterprise=We visit you+"
           }
         ],
         "stepsTitle": "From install to first bill",
@@ -23259,11 +23259,11 @@
           },
           {
             "q": "Which plans include WhatsApp support?",
-            "a": "The Brand and Enterprise plans. See the [plans](/plans) page for what each includes."
+            "a": "All of them: Dukaan, Brand and Enterprise. See the [plans](/plans) page for what each includes."
           },
           {
             "q": "Is there on-site training?",
-            "a": "On the Enterprise plan, yes: on-site setup and training is part of it. The Brand plan includes dedicated support and onboarding. See the [plans](/plans) page for what each plan lists."
+            "a": "Yes, on the Enterprise plan: we visit, set up and train your staff. On Dukaan and Brand we guide you on WhatsApp. See the [plans](/plans) page for what each plan lists."
           },
           {
             "q": "Can I try it first?",
@@ -23284,7 +23284,7 @@
           "shop-type-setup-pos",
           "pos-for-retail-chains-pakistan"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "featuresLook": "cards",
         "story": {
           "title": "From WhatsApp to the first bill",
@@ -24813,7 +24813,7 @@
           {
             "h": "More counters, branches and offline billing",
             "p": [
-              "On a busy day you can open a second counter: every counter bills from the same stock list on the shop's main PC, over your shop network. The internet is never needed to make a bill, so billing continues when the internet drops; keep the main PC on a UPS for load shedding. With several shops, the Brand plan shows each branch's sales on the owner app. Prices are on the [plans page](/plans), and every plan has a 7-day free trial."
+              "On a busy day you can open a second counter: every counter bills from the same stock list on the shop's main PC, over your shop network. The internet is never needed to make a bill, so billing continues when the internet drops; keep the main PC on a UPS for load shedding. With several shops, the Brand plan shows each branch's sales on the owner app. Prices are on the [plans page](/plans). The first 7 days are free on any plan."
             ]
           }
         ],
@@ -24837,7 +24837,7 @@
           },
           {
             "q": "Does it work without internet?",
-            "a": "Yes. The internet is never needed to make a bill. Bills, stock and reports keep working, and the owner app catches up when the internet is back."
+            "a": "Yes. The internet is never needed to make a bill. Bills, stock and reports keep working. The owner app shows the new sales once you are online again."
           }
         ],
         "ctaTitle": "Put your toy shop on ZAP POS before the next rush",
@@ -24856,7 +24856,7 @@
           "plans",
           "pos-features"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "featuresLook": "cards"
       },
       {
