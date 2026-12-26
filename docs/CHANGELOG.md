@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27: Money sections on the kiryana page
+- `/kiryana-store-pos` says in plain words what the owner gets: udhaar, suppliers, loose items, profit, cash, stock.
+- Files: `src/content/landing-content.json`.
+
 ## 2026-12-27: Money sections on the pharmacy page
 - `/pharmacy-pos` says what the owner gets: expiry losses, distributor dues, udhaar, profit, cash and staff.
 - Files: `src/content/landing-content.json`.

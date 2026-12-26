@@ -5810,6 +5810,79 @@
         "featuresPhoto": "/media/shops/supermarket.webp"
       },
       {
+        "topics": [
+          {
+            "title": "Where does your money go?",
+            "highlight": "See it for yourself.",
+            "note": "* Only in the Brand or Enterprise plan.",
+            "items": [
+              {
+                "title": "Udhaar",
+                "lead": "Who still has to pay you?",
+                "points": [
+                  "An account for each customer",
+                  "Set a limit for udhaar",
+                  "See total to take",
+                  "Take payment in cash, bank or wallet",
+                  "Part cash, part udhaar on one bill"
+                ]
+              },
+              {
+                "title": "Your suppliers",
+                "lead": "See how much you still have to pay.",
+                "points": [
+                  "Enter the bill, stock is added",
+                  "Add the discount and tax",
+                  "Pay now or pay later",
+                  "A separate account for each supplier",
+                  "See any advance you have paid"
+                ]
+              },
+              {
+                "title": "Loose items",
+                "lead": "Sugar, atta, daal by weight.",
+                "points": [
+                  "Type the weight in kilos or grams",
+                  "Or read it from a weighing scale",
+                  "Sell something not in your list",
+                  "Scan packed items by barcode"
+                ]
+              },
+              {
+                "title": "Profit and expenses",
+                "lead": "What did you really earn?",
+                "points": [
+                  "See your profit, before and after expenses",
+                  "Add rent, bijli and other costs",
+                  "Add salaries",
+                  "Keep a photo of the bill",
+                  "Check today, this month or any dates"
+                ]
+              },
+              {
+                "title": "Cash and helpers",
+                "lead": "Keep a simple record.",
+                "points": [
+                  "Count the drawer when a shift ends",
+                  "See if cash is short or extra",
+                  "See each worker's advance",
+                  "Hide cost and profit from helpers",
+                  "Know who made each bill*"
+                ]
+              },
+              {
+                "title": "Stock",
+                "lead": "Don't run out, don't overbuy.",
+                "points": [
+                  "Get told when stock is low",
+                  "Make your buying list",
+                  "Count your stock any time",
+                  "See your top selling items"
+                ]
+              }
+            ]
+          }
+        ],
         "slug": "kiryana-store-pos",
         "menu": "Kiryana stores",
         "icon": "tag",
@@ -5818,7 +5891,7 @@
         "kicker": "For kiryana & general stores",
         "title": "POS software for kiryana store.",
         "titleHighlight": "Your register, on one screen.",
-        "description": "Bill in seconds by scanning, searching or tapping a product. Sell loose items with a quick sale, see what is running low, and keep track of what you owe your suppliers. No internet needed at the counter.",
+        "description": "See who has to pay you, what you have to pay your suppliers, and what you really earned. Bill fast by scan, tap or weight, even when the internet is off.",
         "stats": [
           {
             "value": "Seconds",
