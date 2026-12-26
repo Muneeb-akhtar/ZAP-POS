@@ -6207,6 +6207,81 @@
         "featuresPhoto": "/media/shops/bakery.webp"
       },
       {
+        "topics": [
+          {
+            "title": "Where does your money go?",
+            "highlight": "See it for yourself.",
+            "note": "* Only in the Brand or Enterprise plan.",
+            "items": [
+              {
+                "title": "Stock on the rack",
+                "lead": "Money stuck in the wrong sizes.",
+                "points": [
+                  "Stock for each size and colour",
+                  "See what is left before you bill",
+                  "Get told when a size is low",
+                  "Count your stock any time",
+                  "Put a sale price and print new tags"
+                ]
+              },
+              {
+                "title": "Your suppliers",
+                "lead": "See how much you still have to pay.",
+                "points": [
+                  "Enter the bill, stock is added",
+                  "Add the discount and tax",
+                  "Pay now or pay later",
+                  "A separate account for each supplier",
+                  "See any advance you have paid"
+                ]
+              },
+              {
+                "title": "Returns and udhaar",
+                "lead": "Know what came back and who owes you.",
+                "points": [
+                  "Return against the old bill",
+                  "Stock goes back on the shelf",
+                  "Manager must allow a return*",
+                  "An account for each customer",
+                  "Set a limit for udhaar"
+                ]
+              },
+              {
+                "title": "Profit and expenses",
+                "lead": "What did you really earn?",
+                "points": [
+                  "See your profit, before and after expenses",
+                  "Add rent, bijli and other costs",
+                  "Add salaries",
+                  "Keep a photo of the bill",
+                  "Check today, this month or any dates"
+                ]
+              },
+              {
+                "title": "Cash and staff",
+                "lead": "Keep a simple record.",
+                "points": [
+                  "Count the drawer when a shift ends",
+                  "See if cash is short or extra",
+                  "See each worker's advance",
+                  "Hide cost and profit from staff",
+                  "Know who made each bill*"
+                ]
+              },
+              {
+                "title": "Discounts and offers",
+                "lead": "Don't give away your profit.",
+                "points": [
+                  "Set the lowest price for an item",
+                  "Selling below it needs the manager's PIN",
+                  "Sale prices and percent off",
+                  "Buy some, get some free",
+                  "Coupon codes with start and end dates"
+                ]
+              }
+            ]
+          }
+        ],
         "slug": "clothing-store-pos",
         "menu": "Clothing stores",
         "icon": "jeans",
@@ -6215,7 +6290,7 @@
         "kicker": "For boutiques & garment shops",
         "title": "POS software for clothing store.",
         "titleHighlight": "Every size, in every colour.",
-        "description": "ZAP POS keeps stock for each size and colour, prints a barcode tag for each one, and shows the cashier exactly what is left before the bill is made. Run one shop or several branches, and keep billing when the internet drops.",
+        "description": "See which size and colour is left, what you have to pay your suppliers, and what you really earned. Print a tag for each size, and keep billing when the internet is off.",
         "stats": [
           {
             "value": "Size × colour",
