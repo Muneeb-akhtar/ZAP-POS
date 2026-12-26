@@ -5250,6 +5250,81 @@
         "featuresPhoto": "/media/shops/pharmacy.webp"
       },
       {
+        "topics": [
+          {
+            "title": "Your money questions.",
+            "highlight": "Answered one by one.",
+            "note": "* Needs the Brand or Enterprise plan.",
+            "items": [
+              {
+                "title": "What each dish earns",
+                "lead": "A busy table can still lose money.",
+                "points": [
+                  "Write what goes into each dish",
+                  "See what the dish costs you",
+                  "See what you earn on it",
+                  "Cost updates when you buy at a new price",
+                  "Every sale takes ingredients off stock",
+                  "See how many more plates you can make"
+                ]
+              },
+              {
+                "title": "Cash in the drawer",
+                "lead": "Count it at the end of every shift.",
+                "points": [
+                  "The cashier counts the cash",
+                  "The difference from the bills is recorded",
+                  "Cash, card, wallet and udhaar kept apart",
+                  "Each person's PIN on every bill*",
+                  "Manager approval for refunds and big discounts*"
+                ]
+              },
+              {
+                "title": "Cancelled orders and waste",
+                "lead": "Food that was cooked and not paid for.",
+                "points": [
+                  "Every cancelled order stays on record",
+                  "Who cancelled it, and why",
+                  "Food cancelled after cooking is counted as waste",
+                  "Spoiled or broken stock recorded as waste"
+                ]
+              },
+              {
+                "title": "Suppliers and udhaar",
+                "lead": "Meat, vegetables, gas and regulars.",
+                "points": [
+                  "Each supplier's own account",
+                  "Pay now or later",
+                  "Advance paid is shown",
+                  "Udhaar account for regular customers",
+                  "Total to collect and total to pay"
+                ]
+              },
+              {
+                "title": "Profit, rent and salaries",
+                "lead": "What the month really gave you.",
+                "points": [
+                  "Gross profit and net profit",
+                  "Rent, gas, electricity and more",
+                  "Salaries kept as their own type",
+                  "Advance shown on the worker's account",
+                  "Profit split between partners",
+                  "Today, 30 days, 12 months or your own dates"
+                ]
+              },
+              {
+                "title": "Delivery riders",
+                "lead": "Your cash is out on a bike.",
+                "points": [
+                  "Send each order out with a rider",
+                  "Marked delivered or not delivered",
+                  "See cash each rider is carrying",
+                  "Record cash handed in"
+                ]
+              }
+            ]
+          }
+        ],
         "slug": "restaurant-pos",
         "menu": "Restaurants & cafes",
         "icon": "receipt",
@@ -5258,7 +5333,7 @@
         "kicker": "For restaurants & cafes",
         "title": "POS software for restaurant & cafe.",
         "titleHighlight": "Orders to the kitchen, bills at the counter.",
-        "description": "Take table, takeaway and delivery orders, send each item to the right kitchen printer, and charge the right tax for cash or card. Late-night sales count for the next day, and counters keep billing when the internet or the main PC is down.",
+        "description": "See what each dish earns, count the cash every shift, and keep cancelled orders, waste, suppliers, salaries and rider cash on record. Orders go to the right kitchen printer, and counters keep billing when the internet is down.",
         "stats": [
           {
             "value": "Tables",
