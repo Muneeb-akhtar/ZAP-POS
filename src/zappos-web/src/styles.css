@@ -224,6 +224,7 @@ h2 .hl { display: block; }
 @media (prefers-reduced-motion: reduce) { .dl-spin { animation: none; } }
 .dl-note { margin: 12px 0 0; font-size: 14.5px; font-weight: 500; color: var(--lead); }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 34px; }
+.hero-actions .btn-lg { padding-inline: 18px; }
 .trust { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 26px; }
 .trust li { display: inline-flex; align-items: center; gap: 7px; font-size: 16px; font-weight: 600; color: var(--ink); }
 .trust svg { width: 18px; height: 18px; stroke-width: 3; color: #16a34a; }
