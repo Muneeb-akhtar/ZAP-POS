@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27: Money sections on the pharmacy page
+- `/pharmacy-pos` says what the owner gets: expiry losses, distributor dues, udhaar, profit, cash and staff.
+- Files: `src/content/landing-content.json`.
+
 ## 2026-12-27: Money sections on the restaurant page
 - `/restaurant-pos` now says what the owner gets: dish cost, drawer count, cancelled orders and waste, suppliers, profit, riders.
 - Files: `src/content/landing-content.json`.

@@ -5099,6 +5099,82 @@
         "updated": "2026-12-23"
       },
       {
+        "topics": [
+          {
+            "title": "Your money questions.",
+            "highlight": "Answered one by one.",
+            "note": "* Needs the Brand or Enterprise plan.",
+            "items": [
+              {
+                "title": "Expiry money",
+                "lead": "Every expired strip is money thrown away.",
+                "points": [
+                  "Expired medicine is refused at the counter",
+                  "List of what expires within 30 days",
+                  "Receive stock with batch number and expiry",
+                  "Know which batch expires first",
+                  "Record expired or broken stock as waste"
+                ]
+              },
+              {
+                "title": "Distributor bills",
+                "lead": "Know what you still owe each one.",
+                "points": [
+                  "Enter the bill and stock goes up",
+                  "Discount and tax on the bill",
+                  "Pay now or later",
+                  "Each distributor's own account",
+                  "Advance paid is shown",
+                  "Cancel a wrong purchase, with a reason"
+                ]
+              },
+              {
+                "title": "Udhaar",
+                "lead": "Regular patients, monthly accounts.",
+                "points": [
+                  "An account for every customer",
+                  "Set the most a customer may owe",
+                  "Total to collect and total to pay",
+                  "Receive by cash, bank or wallet"
+                ]
+              },
+              {
+                "title": "Profit and expenses",
+                "lead": "What the month really gave you.",
+                "points": [
+                  "Gross profit and net profit",
+                  "Rent, electricity, transport and more",
+                  "Salaries kept as their own type",
+                  "Photo of the bill on an expense",
+                  "Today, 30 days, 12 months or your own dates"
+                ]
+              },
+              {
+                "title": "Cash and staff",
+                "lead": "Trust is good. A record is better.",
+                "points": [
+                  "The cashier counts the drawer each shift",
+                  "The difference from the bills is recorded",
+                  "Advance shown on the worker's account",
+                  "Hide cost and profit from staff",
+                  "Each person's PIN on every bill*",
+                  "Manager approval for refunds and big discounts*"
+                ]
+              },
+              {
+                "title": "Discounts and stock",
+                "lead": "Small leaks add up.",
+                "points": [
+                  "A lowest price for each medicine",
+                  "Going below it needs a manager's PIN",
+                  "Sell by strip or box from one stock",
+                  "Low stock warning and buying list",
+                  "Stock count"
+                ]
+              }
+            ]
+          }
+        ],
         "slug": "pharmacy-pos",
         "menu": "Pharmacies",
         "icon": "box",
@@ -5107,7 +5183,7 @@
         "kicker": "For pharmacies & medical stores",
         "title": "POS software for pharmacy and medical store.",
         "titleHighlight": "Never sell an expired strip again.",
-        "description": "ZAP POS checks the expiry date before a medicine reaches the bill, sells by strip or by box from the same stock, and keeps supplier purchases and dues in one place. If the internet drops, the counter keeps billing.",
+        "description": "Stop expired medicine at the counter, know what you owe each distributor and who owes you, and see your profit after expenses. Sell by strip or box from one stock, and keep billing when the internet drops.",
         "stats": [
           {
             "value": "Blocked",
