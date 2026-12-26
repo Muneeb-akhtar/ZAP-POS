@@ -5649,6 +5649,80 @@
         "featuresPhoto": "/media/shops/restaurant.webp"
       },
       {
+        "topics": [
+          {
+            "title": "Where does your money go?",
+            "highlight": "See it for yourself.",
+            "note": "* Only in the Brand or Enterprise plan.",
+            "items": [
+              {
+                "title": "Stock on the shelves",
+                "lead": "So much stock, so much money.",
+                "points": [
+                  "All counters see the same stock",
+                  "Out of stock items can't be billed",
+                  "Get told when stock is low",
+                  "Count your stock any time",
+                  "Stock comes off in pieces, packs or cartons"
+                ]
+              },
+              {
+                "title": "Your suppliers",
+                "lead": "See how much you still have to pay.",
+                "points": [
+                  "Enter the bill, stock is added",
+                  "Add the discount and tax",
+                  "Pay now or pay later",
+                  "A separate account for each supplier",
+                  "See any advance you have paid"
+                ]
+              },
+              {
+                "title": "Counters and cashiers",
+                "lead": "Many hands, one cash record.",
+                "points": [
+                  "Count each drawer when a shift ends",
+                  "See if cash is short or extra",
+                  "Hide cost and profit from staff",
+                  "Know who made each bill*",
+                  "Manager must allow refunds and big discounts*"
+                ]
+              },
+              {
+                "title": "Profit and expenses",
+                "lead": "What did you really earn?",
+                "points": [
+                  "See your profit, before and after expenses",
+                  "Add rent, bijli and other costs",
+                  "Add salaries",
+                  "Keep a photo of the bill",
+                  "Check today, this month or any dates"
+                ]
+              },
+              {
+                "title": "Prices and offers",
+                "lead": "Small discounts, big loss.",
+                "points": [
+                  "Set a lower price for buying more",
+                  "Switch a bill to wholesale price",
+                  "Set the lowest price for an item",
+                  "Buy some, get some free",
+                  "Coupon codes with start and end dates"
+                ]
+              },
+              {
+                "title": "Udhaar",
+                "lead": "Who still has to pay you?",
+                "points": [
+                  "An account for each customer",
+                  "Set a limit for udhaar",
+                  "See total to take",
+                  "Take payment in cash, bank or wallet"
+                ]
+              }
+            ]
+          }
+        ],
         "slug": "supermarket-pos",
         "menu": "Supermarkets",
         "icon": "cart",
@@ -5657,7 +5731,7 @@
         "kicker": "For supermarkets, departmental & general stores",
         "title": "POS software for supermarket and departmental store.",
         "titleHighlight": "Five counters, one stock count.",
-        "description": "Every counter scans fast and sees the same stock within seconds. Sell by piece, dozen or carton, give bulk prices, weigh loose items and print your own barcode labels. If the main PC goes off, counters keep billing and share their sales with each other.",
+        "description": "All counters see the same stock. See what you have to pay your suppliers, check each cashier's drawer, and see what you really earned. Counters keep billing even if the main PC is off.",
         "stats": [
           {
             "value": "Many",

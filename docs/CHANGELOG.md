@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27: Money sections on the supermarket page
+- `/supermarket-pos` says in plain words what the owner gets: stock, suppliers, cash drawers, profit, prices, udhaar.
+- Files: `src/content/landing-content.json`.
+
 ## 2026-12-27: Money sections on the shoe page
 - `/shoe-store-pos` says in plain words what the owner gets: stock by size, suppliers, returns and udhaar, profit, cash, discounts.
 - Files: `src/content/landing-content.json`.
