@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27: Money sections on the bakery page
+- `/bakery-pos` says in plain words what the owner gets: waste, item cost, suppliers, cash, profit, udhaar.
+- Files: `src/content/landing-content.json`.
+
 ## 2026-12-27: Money sections on the supermarket page
 - `/supermarket-pos` says in plain words what the owner gets: stock, suppliers, cash drawers, profit, prices, udhaar.
 - Files: `src/content/landing-content.json`.

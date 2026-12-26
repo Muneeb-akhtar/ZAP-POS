@@ -6118,6 +6118,80 @@
         "featuresPhoto": "/media/shops/kiryana.webp"
       },
       {
+        "topics": [
+          {
+            "title": "Where does your money go?",
+            "highlight": "See it for yourself.",
+            "note": "* Only in the Brand or Enterprise plan.",
+            "items": [
+              {
+                "title": "Old and wasted items",
+                "lead": "Unsold food is lost money.",
+                "points": [
+                  "Expired items can't be billed",
+                  "Note down spoiled or broken items",
+                  "See what sells every day",
+                  "Bake what people buy"
+                ]
+              },
+              {
+                "title": "What each item earns",
+                "lead": "Flour and ghee get costly.",
+                "points": [
+                  "Write what goes into each item",
+                  "See what it costs you",
+                  "See what you earn on it",
+                  "Cost updates when you buy at a new price",
+                  "Ingredients come off stock with each sale"
+                ]
+              },
+              {
+                "title": "Your suppliers",
+                "lead": "See how much you still have to pay.",
+                "points": [
+                  "Enter the bill, stock is added",
+                  "Add the discount and tax",
+                  "Pay now or pay later",
+                  "A separate account for each supplier",
+                  "See any advance you have paid"
+                ]
+              },
+              {
+                "title": "Cash and staff",
+                "lead": "Keep a simple record.",
+                "points": [
+                  "Count the drawer when a shift ends",
+                  "See if cash is short or extra",
+                  "See each worker's advance",
+                  "Hide cost and profit from staff",
+                  "Know who made each bill*",
+                  "Manager must allow refunds and big discounts*"
+                ]
+              },
+              {
+                "title": "Profit and expenses",
+                "lead": "What did you really earn?",
+                "points": [
+                  "See your profit, before and after expenses",
+                  "Add rent, gas, bijli and other costs",
+                  "Add salaries",
+                  "Keep a photo of the bill",
+                  "Check today, this month or any dates"
+                ]
+              },
+              {
+                "title": "Udhaar",
+                "lead": "Who still has to pay you?",
+                "points": [
+                  "An account for each customer",
+                  "Set a limit for udhaar",
+                  "See total to take",
+                  "Take payment in cash, bank or wallet"
+                ]
+              }
+            ]
+          }
+        ],
         "slug": "bakery-pos",
         "menu": "Bakeries",
         "icon": "zap",
@@ -6126,7 +6200,7 @@
         "kicker": "For bakeries & sweet shops",
         "title": "POS software for bakery.",
         "titleHighlight": "By the kg, by the dozen.",
-        "description": "Sell mithai by weight, rusks by the packet and cakes by the piece. Put expiry dates on fresh items so they aren't sold past their day, and print labels for weighed boxes. Counters keep billing when the internet drops.",
+        "description": "See what each item earns, what got wasted, what you have to pay your suppliers and what you really earned. Sell by kg, dozen or piece, even when the internet is off.",
         "stats": [
           {
             "value": "kg / piece",
