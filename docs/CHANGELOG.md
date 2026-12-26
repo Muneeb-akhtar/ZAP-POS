@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27: Home page mobile shop spots talk about money
+- The "Mobile & accessory shop" tile now reads "Old phones, udhaar and IMEI" and opens `/mobile-shop-imei-pos`; the "Mobile shop POS" card shows what one used phone cost, sold for and earned.
+- Files: `src/content/landing-content.json`.
+
 ## 2026-12-27: Mobile shop page is about the shop's money
 - The owner found /mobile-shop-imei-pos too thin: only IMEI and warranty. The headline is now about money, followed by six topics (old phones, new stock, udhaar, profit and expenses, staff and partners, stuck stock), then IMEI, warranty and internet off. Four money questions added to the FAQ. The problem list, feature photo block, story and article are gone from this page.
 - New page block `topics` (`InfoPage.jsx`, `.ip-topic*`). Files: `landing-content.json`, `InfoPage.jsx`, `styles.css`, `admin/sections.js`.

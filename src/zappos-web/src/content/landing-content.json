@@ -232,8 +232,8 @@
       {
         "id": "mobile",
         "label": "Mobile & accessory shop",
-        "line": "IMEI recorded on the bill",
-        "href": "/mobile-accessories-shop-pos",
+        "line": "Old phones, udhaar and IMEI",
+        "href": "/mobile-shop-imei-pos",
         "image": "/media/shops/mobile.webp"
       },
       {
@@ -407,15 +407,18 @@
       {
         "id": "phone",
         "title": "Mobile shop POS",
-        "line": "The full story of every phone.",
+        "line": "Old phones, udhaar and profit.",
         "href": "/mobile-shop-imei-pos",
         "screen": {
-          "bar": "Phone record",
-          "tag": "Found by IMEI",
-          "search": "IMEI …4821",
+          "bar": "Used phone",
+          "tag": "IMEI …4821",
+          "stats": [
+            "Paid|!35,000",
+            "Sold|42,000",
+            "Profit|+7,000"
+          ],
           "rows": [
-            "Model|128 GB, Black",
-            "Bought from|Supplier, 2 Dec",
+            "Bought from|Customer, 2 Dec",
             "Sold to|Customer, 20 Dec",
             "Warranty till|20 Dec 2027"
           ],
@@ -427,7 +430,7 @@
             "Used phone",
             "Receipt"
           ],
-          "active": 1
+          "active": 2
         }
       },
       {
