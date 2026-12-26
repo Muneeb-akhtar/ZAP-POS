@@ -1287,6 +1287,17 @@ h2 .hl { display: block; }
 .ip-block { padding: 56px 0; }
 .ip-short-wrap { padding-top: 20px; }
 
+/* Topic cards with ticked points (InfoPage.jsx, `topics`): 3 across, 1 on tablets and phones */
+.ip-topics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.ip-topic { padding: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; }
+.ip-topic h3 { font-size: 22px; }
+.ip-topic > p { margin: 6px 0 0; font-weight: 600; }
+.ip-topic ul { list-style: none; margin: 14px 0 0; padding: 0; }
+.ip-topic li { display: flex; gap: 8px; padding: 9px 0; border-top: 1px solid var(--line); font-size: 15px; }
+.ip-topic li svg { flex: none; margin-top: 3px; color: #16a34a; }
+.ip-topics-note { margin-top: 14px; font-size: 14px; text-align: center; }
+@media (max-width: 900px) { .ip-topics { grid-template-columns: 1fr; } }
+
 /* Every feature on one page (/pos-features): groups that open and close */
 .fl { display: grid; gap: 16px; }
 .fl-jump { display: flex; flex-wrap: wrap; gap: 8px; }

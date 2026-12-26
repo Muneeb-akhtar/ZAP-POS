@@ -21278,87 +21278,29 @@
         "menu": "Mobile shop POS (IMEI)",
         "icon": "phone",
         "seoTitle": "Best POS Software for Mobile Phone Shops in Pakistan",
-        "seoDescription": "Software for mobile phone shops in Pakistan: IMEI recorded for every phone, accessories by barcode, supplier dues, profit and offline billing.",
+        "seoDescription": "Mobile shop POS software in Pakistan: used phone buying, IMEI, dealer accounts, udhaar and installments, expenses, salaries and profit.",
         "kicker": "Mobile shop POS software",
-        "title": "POS software for mobile phone shop.",
-        "titleHighlight": "Every IMEI on the bill.",
-        "description": "ZAP POS records the IMEI numbers of phones you receive. When the cashier sells a phone, the counter asks for the IMEI, so the sale shows which handset it was.",
-        "stats": [
-          {
-            "value": "IMEI",
-            "label": "stored for each phone you receive"
-          },
-          {
-            "value": "At the sale",
-            "label": "the counter asks for each IMEI"
-          },
-          {
-            "value": "Per handset",
-            "label": "the bill shows which phone left"
-          },
-          {
-            "value": "Offline",
-            "label": "billing continues without internet"
-          }
-        ],
-        "problemsTitle": "Why mobile shops need IMEI on the bill",
-        "problems": [
-          "A customer comes back with a warranty claim and nobody knows which phone it was.",
-          "Two phones of the same model look alike in the stock list.",
-          "IMEI numbers are written in a notebook and lost.",
-          "A returned phone cannot be matched to its sale."
-        ],
-        "solvedLine": "ZAP POS stores the IMEI when you receive the phone and asks for it again when you sell it.",
-        "featuresTitle": "IMEI tracking in ZAP POS",
-        "features": [
-          {
-            "icon": "phone",
-            "title": "Add phone numbers",
-            "text": "In Inventory, Add phone numbers records the IMEI of each phone you receive."
-          },
-          {
-            "icon": "scan",
-            "title": "Asked at the sale",
-            "text": "After a phone is added to the bill, the counter asks for each IMEI."
-          },
-          {
-            "icon": "receipt",
-            "title": "On the bill",
-            "text": "The sale records which handset was sold."
-          },
-          {
-            "icon": "swap",
-            "title": "Returns",
-            "text": "A returned phone can be matched to the sale it came from."
-          },
-          {
-            "icon": "box",
-            "title": "Accessories too",
-            "text": "Cases, chargers and screen guards sell with barcodes in the same bill."
-          },
-          {
-            "icon": "wifi",
-            "title": "Works offline",
-            "text": "Billing continues when the internet is down."
-          },
-          {
-            "icon": "calendar",
-            "title": "Installments",
-            "text": "Down payment now, the rest in monthly payments, with a list of what is still to collect."
-          },
-          {
-            "icon": "refresh",
-            "title": "Trade-in",
-            "text": "Take the customer's old phone at the counter and take its price off the new bill."
-          },
-          {
-            "icon": "check",
-            "title": "Warranty",
-            "text": "Set the months once. Search an IMEI to see if the phone is still in warranty."
-          }
-        ],
+        "title": "Know where your mobile",
+        "titleHighlight": "shop's money is.",
+        "description": "Old phones bought from customers, new stock from dealers, udhaar, staff money and daily costs: record each one once, and see what you earned, what you owe and who owes you.",
         "faqTitle": "Questions shop owners ask",
         "faq": [
+          {
+            "q": "Can I record buying an old phone from a customer?",
+            "a": "Yes. Record the IMEI, condition, what you paid and the customer's name and number. The phone goes into stock as used and the cash is recorded as taken from the drawer."
+          },
+          {
+            "q": "Can I see what I still owe a dealer?",
+            "a": "Yes. Each supplier has an account with every purchase, payment and the balance."
+          },
+          {
+            "q": "Can I record staff salaries and advances?",
+            "a": "Yes. Salaries are kept as their own expense type, and an advance shows on the worker's account. It is not cut from the next salary by itself. If you pay the advance from the drawer, also enter Pay out."
+          },
+          {
+            "q": "Can I see my profit?",
+            "a": "Yes. Reports show sales, gross profit, expenses and net profit for the dates you choose."
+          },
           {
             "q": "What is the best software for a mobile shop in Pakistan?",
             "a": "One that records each phone's IMEI, sells accessories by barcode on the same bill, keeps supplier dues and keeps billing without internet. ZAP POS does all four; book a free demo and test it with your own phones."
@@ -21392,10 +21334,10 @@
             "a": "Yes. Set the warranty months on the phone and it counts from the day of sale. Search the IMEI to see if a phone is still in warranty."
           }
         ],
-        "ctaTitle": "Want IMEI tracking in your mobile shop?",
-        "ctaText": "Book a free demo. We will add a phone and show the IMEI prompt at the counter.",
+        "ctaTitle": "See your mobile shop's money in one system.",
+        "ctaText": "Book a free demo. We will buy in a used phone, sell it and show you the profit.",
         "published": "2026-12-15",
-        "shortAnswer": "ZAP POS records the IMEI of each phone received (Inventory, Add phone numbers) and asks for the IMEI at the counter when a phone is sold, so every sale shows which handset it was. Accessories sell with barcodes in the same bill, and billing works offline.",
+        "shortAnswer": "ZAP POS is POS software for mobile shops in Pakistan. It records used phones bought from customers, new stock from dealers, udhaar and installments, expenses, salaries and profit, and keeps the IMEI and warranty of each phone. Billing works with the internet off.",
         "urdu": {
           "title": "Urdu mein · اردو میں",
           "roman": "Har phone ka IMEI mobile aate hi record ho jata hai. Phone bechte waqt counter IMEI poochhta hai, to bill par saaf hota hai ke kaun sa phone gaya.",
@@ -21409,48 +21351,107 @@
           "pos-hardware",
           "pos-software-price-pakistan"
         ],
-        "article": [
+        "updated": "2026-12-27",
+        "topics": [
           {
-            "h": "The bill should name the phone",
-            "p": [
-              "Phones are the one item in a shop where two products of the same model are not the same. The IMEI says which handset it is, and it is what a warranty claim or a return depends on.",
-              "ZAP POS records the IMEI when the phone is received, and the counter asks for it again at the sale."
+            "title": "Your money questions.",
+            "highlight": "Answered one by one.",
+            "note": "* Needs the Brand or Enterprise plan.",
+            "items": [
+              {
+                "title": "Buying and selling old phones",
+                "lead": "Your biggest money in and out.",
+                "points": [
+                  "IMEI for every handset, and IMEI search",
+                  "Condition: new, used or refurbished",
+                  "A short note on each phone",
+                  "What each one cost you",
+                  "Selling price for a trade-in phone",
+                  "Trade-in against a new phone",
+                  "Who you bought it from, with phone number"
+                ]
+              },
+              {
+                "title": "Buying new stock",
+                "lead": "Know what you still owe each dealer.",
+                "points": [
+                  "Enter the supplier's bill and stock goes up",
+                  "Discount and tax on the bill",
+                  "Pay now or later",
+                  "Each dealer's own account",
+                  "Advance paid to a dealer is shown",
+                  "Cancel a wrong purchase, with a reason"
+                ]
+              },
+              {
+                "title": "Udhaar and installments",
+                "lead": "Money that is yours but not in your hand.",
+                "points": [
+                  "An account for every customer",
+                  "Set the most a customer may owe",
+                  "Down payment and monthly installments",
+                  "What is still to collect",
+                  "Total to collect and total to pay",
+                  "Receive by cash, bank or wallet"
+                ]
+              },
+              {
+                "title": "Profit and expenses",
+                "lead": "What the month really gave you.",
+                "points": [
+                  "Gross profit and net profit",
+                  "Rent, electricity, transport and more",
+                  "Rent saved once, recorded each month",
+                  "Photo of the bill on an expense",
+                  "Where each Rs 100 of sales went",
+                  "Today, 30 days, 12 months or your own dates"
+                ]
+              },
+              {
+                "title": "Staff and partners",
+                "lead": "Trust is good. A record is better.",
+                "points": [
+                  "Salaries kept as their own type",
+                  "Advance shown on the worker's account",
+                  "Hide cost and profit from staff",
+                  "Each person's PIN on every bill*",
+                  "Manager approval for refunds and big discounts*",
+                  "Profit split between partners"
+                ]
+              },
+              {
+                "title": "Stock that is stuck",
+                "lead": "Cash sleeping on the shelf.",
+                "points": [
+                  "Phones in stock for 60 days or more",
+                  "Value of all phones at what you paid",
+                  "Accessories by barcode",
+                  "Low stock warning",
+                  "Stock count",
+                  "Price cut labels"
+                ]
+              }
             ]
           },
           {
-            "h": "The rest of a mobile shop, in the same system",
-            "p": [
-              "Phones and accessories sell on one bill. When you set up ZAP POS you choose Mobile as your business type. Purchases from your suppliers go in by scanning what arrived, and each supplier keeps its own ledger, so you know what you owe the wholesaler.",
-              "Each IMEI can be in ZAP POS only once: entering a number that is already there is refused and shows where it is, and a phone already sold cannot be sold again. Reports show sales, cost and profit by product, and with more than one shop you see every branch's sales on your phone. Billing keeps going when the internet drops, as long as the PC has power."
+            "title": "And the phone itself.",
+            "highlight": "Never a guess.",
+            "items": [
+              {
+                "title": "IMEI on the bill",
+                "lead": "The sale shows which handset left the shop. Add the customer's name and it shows who took it."
+              },
+              {
+                "title": "Warranty",
+                "lead": "Set the months once. It starts from the day of sale. Search the IMEI to see if it is still covered."
+              },
+              {
+                "title": "Internet off",
+                "lead": "Billing continues at the counter. Bills go to the cloud backup when you are online again."
+              }
             ]
           }
-        ],
-        "updated": "2026-12-25",
-        "featuresLook": "photo",
-        "featuresPhoto": "/media/shops/mobile.webp",
-        "story": {
-          "title": "A customer comes back with a dead phone",
-          "lead": "He says he bought it here four months ago.",
-          "steps": [
-            {
-              "t": "Search the IMEI",
-              "x": "You see the bill it was sold on."
-            },
-            {
-              "t": "Check the warranty",
-              "x": "It had 12 months, so it is still covered."
-            },
-            {
-              "t": "He wants a new phone instead",
-              "x": "Take the old one in and take its price off the new bill."
-            },
-            {
-              "t": "He pays part now",
-              "x": "The rest goes into monthly installments, with a list of what is still to come."
-            }
-          ],
-          "end": "You know which phone you sold, to whom, and what he still owes."
-        }
+        ]
       },
       {
         "slug": "weighing-scale-pos-pakistan",

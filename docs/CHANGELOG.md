@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-27: Mobile shop page is about the shop's money
+- The owner found /mobile-shop-imei-pos too thin: only IMEI and warranty. The headline is now about money, followed by six topics (old phones, new stock, udhaar, profit and expenses, staff and partners, stuck stock), then IMEI, warranty and internet off. Four money questions added to the FAQ. The problem list, feature photo block, story and article are gone from this page.
+- New page block `topics` (`InfoPage.jsx`, `.ip-topic*`). Files: `landing-content.json`, `InfoPage.jsx`, `styles.css`, `admin/sections.js`.
+- Known software limit, said on the page: cash paid from a party's account does not reduce the drawer count; "Pay out" is also needed.
+
 ## 2026-12-27: "See it working" section on the home page
 - Eight cards named after what people search for (billing, inventory, restaurant, pharmacy, mobile shop, sale purchase, dukan hisab, FBR), each with a sample screen and a link to its page. It sits between the shop types and the day timeline. Three cards a row on computers, two on tablets and phones.
 - The screens are drawn from text in the new `inside` content key (file only until published from the admin). Figures are examples and the section says so.

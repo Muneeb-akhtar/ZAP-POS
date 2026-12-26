@@ -127,6 +127,23 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
           </div>
         </section>
       )}
+      {page.topics?.map((g) => (
+        <section key={g.title} className="ip-block">
+          <div className="container">
+            <div className="ip-head"><h2>{g.title} <span className="hl">{g.highlight}</span></h2></div>
+            <div className="ip-topics">
+              {g.items.map((it) => (
+                <div key={it.title} className="ip-topic">
+                  <h3>{it.title}</h3>
+                  <p>{it.lead}</p>
+                  {it.points && <ul>{it.points.map((pt) => <li key={pt}><Icon name="check" size={16} />{pt}</li>)}</ul>}
+                </div>
+              ))}
+            </div>
+            {g.note && <p className="ip-topics-note">{g.note}</p>}
+          </div>
+        </section>
+      ))}
       {page.featureGroups && <FeatureList data={page.featureGroups} brandLabel={pages.brandPlanLabel} />}
       {page.shops?.length > 0 && (
         <section className="ip-block">
