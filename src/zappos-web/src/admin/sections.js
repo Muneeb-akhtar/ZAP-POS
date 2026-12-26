@@ -17,7 +17,7 @@ export const SECTIONS = [
   { id: 'why', label: 'Why ZAP POS', icon: 'check', keys: ['why'], hint: 'The "Why shops pick ZAP POS" section above the plans: a list of reasons on the left and six feature badges around the billing screen on the right. Keep every point true.' },
   { id: 'pricing', label: 'Pricing', icon: 'card', keys: ['pricing'], hint: 'Plans printed as receipts, prices and the comparison table. Prices are in PKR.' },
   { id: 'reviews', label: 'Reviews', icon: 'star', keys: ['reviewsSection', 'reviews'], hint: 'Only use real customer reviews. Remove all reviews to hide the section.' },
-  { id: 'faq', label: 'FAQ', icon: 'whatsapp', keys: ['faq'], hint: 'Questions shown in the WhatsApp-style chat.' },
+  { id: 'faq', label: 'FAQ', icon: 'whatsapp', keys: ['faq'], hint: 'Questions shown in the WhatsApp-style chat, and the guide links under the WhatsApp button.' },
   { id: 'finalCta', label: 'Final section', icon: 'moon', keys: ['finalCta'], hint: 'The dark "Ready when the internet isn\'t" section at the bottom.' },
   { id: 'demoWhatsApp', label: 'Demo on WhatsApp', icon: 'mail', keys: ['demoWhatsApp'], hint: 'Every "Book a free demo" button (and the one on the sign-in page) opens WhatsApp to Brand → phone with "message". The corner WhatsApp button and the FAQ button use "askMessage". {plan} is replaced by the plan the visitor clicked on and {ref} by a short random code (like ZP-7K3QX) so you can tell which chat came from the website.' },
   { id: 'account', label: 'Customer account', icon: 'lock', keys: ['account'], hint: 'The /account/ page where shops sign up and log in (same login as the POS app). {email}, {name} and {date} are filled in automatically.' },

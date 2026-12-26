@@ -979,6 +979,13 @@
     "title": "Questions shopkeepers",
     "titleHighlight": "ask us on WhatsApp.",
     "description": "Tap a question. Still stuck? Message us, a real person replies.",
+    "guidesTitle": "Still looking around? Read these",
+    "guides": [
+      { "label": "What POS software costs in Pakistan", "href": "/pos-software-price-pakistan" },
+      { "label": "13 POS systems, side by side", "href": "/best-pos-software-pakistan" },
+      { "label": "Connecting your shop to FBR", "href": "/fbr-pos-integration-guide" },
+      { "label": "POS for a retail shop", "href": "/retail-pos-software-pakistan" }
+    ],
     "items": [
       {
         "q": "Does ZAP POS work without internet?",

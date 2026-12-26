@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27: Guide links on the home page
+- The FAQ section has four links under the WhatsApp button (price, comparison, FBR guide, retail page). Before, the home page linked to these only from the footer.
+- New fields `faq.guidesTitle` and `faq.guides`. Files: `landing-content.json`, `Faq.jsx`, `styles.css`, `admin/sections.js`.
+
 ## 2026-12-26: dark mode is charcoal grey
 
 - Owner picked charcoal grey instead of navy after seeing the whole site in it. Changed the dark theme tokens for backgrounds, cards, lines, bezels and night sections; light mode is unchanged. The tokens are shared, so dark mode in the admin, account and invoice pages is charcoal too.

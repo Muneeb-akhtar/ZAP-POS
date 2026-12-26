@@ -38,6 +38,12 @@ export default function Faq({ data, brand, links }) {
             <div><small>Message us on WhatsApp</small><b>{brand.phone}</b></div>
             <Icon name="arrow" size={16} />
           </a>
+          <div className="faq-guides">
+            <b>{data.guidesTitle}</b>
+            {data.guides.map((g) => (
+              <a key={g.href} href={g.href}>{g.label}<Icon name="arrow" size={14} /></a>
+            ))}
+          </div>
         </div>
 
         <div className="chat">
