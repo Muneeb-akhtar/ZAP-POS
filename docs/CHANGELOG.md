@@ -2,7 +2,7 @@
 
 ## 2026-12-26: new words on the two main hero buttons
 
-- Owner's wording: "Download for Windows" is now "Download ZAP POS on Windows", and the green "Book a free demo" is now "Start your free trial" (it still opens WhatsApp). Hero only.
+- Owner's wording: "Download for Windows" is now "Download ZAP POS on Windows", and the green "Book a free demo" is now "Start your free trial" (it still opens WhatsApp). Changed in the hero and in the closing section of the home page.
 - Hero buttons have 18px side padding so the longer labels stay side by side on a computer.
 - Files: `landing-content.json`, `styles.css`.
 
