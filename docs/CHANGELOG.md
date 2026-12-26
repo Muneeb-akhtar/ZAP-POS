@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-26: dark mode is charcoal grey
+
+- Owner picked charcoal grey instead of navy after seeing the whole site in it. Changed the dark theme tokens for backgrounds, cards, lines, bezels and night sections; light mode is unchanged. The tokens are shared, so dark mode in the admin, account and invoice pages is charcoal too.
+- Files: `styles.css`, `CLAUDE.md` (rules 2b and 3).
+
 ## 2026-12-26: new words on the two main hero buttons
 
 - Owner's wording: "Download for Windows" is now "Download ZAP POS on Windows", and the green "Book a free demo" is now "Start your free trial" (it still opens WhatsApp). Changed in the hero and in the closing section of the home page.

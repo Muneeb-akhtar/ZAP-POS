@@ -56,16 +56,16 @@
   --lead: #fff;
   --muted: #fff;
   --hint: #9fd0ff;
-  --line: #1d2a44;
-  --bg: #070b16;
-  --bg-soft: #0d1527;
+  --line: #3a3a40;
+  --bg: #18181b;
+  --bg-soft: #222226;
   --tint: #0a1222;
   --paper: #ffffff; /* receipts and slips stay white in dark mode too (owner request, 16 Dec 2026) */
-  --surface: #0f1829;
-  --solid: #02050c;
+  --surface: #222226;
+  --solid: #0b0b0d;
   --sticker-shadow: var(--brand-500);
-  --night: #03060d;
-  --night-2: #0a1222;
+  --night: #111113;
+  --night-2: #1b1b1f;
 
   --brand-50: #0c1f3b;
   --brand-100: #11305a;
@@ -2347,7 +2347,7 @@ h2 .hl { display: block; }
 
 /* ---------- Two background colours (owner's choice, 24 Dec 2026) ----------
    White (--bg) and light stone (--bg-soft) take turns down every page, with a thin line where they meet.
-   Dark mode: the same turns in two navies. The band reaches both screen edges even inside a container (shadow + clip). */
+   Dark mode: the same turns in two charcoal greys. The band reaches both screen edges even inside a container (shadow + clip). */
 .shops, .jobs, .counters-sec, .why, .reviews-sec,
 .inner-page > :nth-child(odd of .ip-block:not(.ip-short-wrap, .ip-shot-wrap, .ip-urdu-wrap), .video-sec, .pricing-sec),
 .ct > :nth-child(odd of .ct-sec, .pricing-sec) { background: var(--bg-soft); box-shadow: 0 0 0 100vmax var(--bg-soft), 0 0 0 calc(100vmax + 1px) var(--line); clip-path: inset(0 -100vmax); border-block: 1px solid var(--line); }
