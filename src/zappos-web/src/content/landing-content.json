@@ -233,7 +233,7 @@
         "id": "mobile",
         "label": "Mobile & accessory shop",
         "line": "Old phones, udhaar and IMEI",
-        "href": "/mobile-shop-imei-pos",
+        "href": "/mobile-accessories-shop-pos",
         "image": "/media/shops/mobile.webp"
       },
       {
@@ -6475,15 +6475,94 @@
         "updated": "2026-12-25"
       },
       {
+        "topics": [
+          {
+            "title": "Your money questions.",
+            "highlight": "Answered one by one.",
+            "note": "* Needs the Brand or Enterprise plan.",
+            "items": [
+              {
+                "title": "Buying and selling old phones",
+                "lead": "Your biggest money in and out.",
+                "points": [
+                  "IMEI for every handset, and IMEI search",
+                  "Condition: new, used or refurbished",
+                  "What each one cost you",
+                  "Who you bought it from, with phone number",
+                  "Selling price for a trade-in phone",
+                  "Trade-in against a new phone"
+                ]
+              },
+              {
+                "title": "Buying new stock",
+                "lead": "Know what you still owe each dealer.",
+                "points": [
+                  "Enter the supplier's bill and stock goes up",
+                  "Discount and tax on the bill",
+                  "Pay now or later",
+                  "Each dealer's own account",
+                  "Advance paid to a dealer is shown",
+                  "Cancel a wrong purchase, with a reason"
+                ]
+              },
+              {
+                "title": "Udhaar and dues",
+                "lead": "Money that is yours but not in your hand.",
+                "points": [
+                  "An account for every customer",
+                  "Set the most a customer may owe",
+                  "Vendors who take goods get their own account",
+                  "Total to collect and total to pay",
+                  "Receive by cash, bank or wallet"
+                ]
+              },
+              {
+                "title": "Profit and expenses",
+                "lead": "What the month really gave you.",
+                "points": [
+                  "Gross profit and net profit",
+                  "Rent, electricity, transport and more",
+                  "Rent saved once, recorded each month",
+                  "Photo of the bill on an expense",
+                  "Where each Rs 100 of sales went",
+                  "Today, 30 days, 12 months or your own dates"
+                ]
+              },
+              {
+                "title": "Staff and partners",
+                "lead": "Trust is good. A record is better.",
+                "points": [
+                  "Salaries kept as their own type",
+                  "Advance shown on the worker's account",
+                  "Hide cost and profit from staff",
+                  "Each person's PIN on every bill*",
+                  "Manager approval for refunds and big discounts*",
+                  "Profit split between partners"
+                ]
+              },
+              {
+                "title": "Stock on the shelf",
+                "lead": "Small items add up to big money.",
+                "points": [
+                  "Barcode, price and count for every item",
+                  "Low stock warning",
+                  "Stock count",
+                  "Buying list",
+                  "Price cut labels"
+                ]
+              }
+            ]
+          }
+        ],
         "slug": "mobile-accessories-shop-pos",
         "menu": "Mobile accessories",
         "icon": "phone",
         "seoTitle": "Best POS Software for Mobile Accessories Shops",
         "seoDescription": "POS for mobile accessories shops in Pakistan: fast barcode billing, colours and models with own stock, price tags, returns, offline billing.",
-        "kicker": "For mobile accessories shops",
-        "title": "POS software for mobile accessories shop.",
+        "kicker": "For mobile and accessory shops",
+        "title": "POS software for your mobile and accessory shop.",
         "titleHighlight": "One clear stock list.",
-        "description": "Cases, chargers, cables and earphones come in many colours and models. ZAP POS gives each its own barcode and stock, bills by scan in seconds, and keeps working when the internet drops.",
+        "description": "Old phones, new stock, udhaar, staff money and daily costs: record each once and see your profit. Phones are kept by IMEI, accessories by barcode, and billing works when the internet drops.",
         "stats": [
           {
             "value": "Barcode",
@@ -6584,7 +6663,7 @@
             "a": "Yes. ZAP POS works with USB barcode scanners and thermal receipt printers; the printers and scanners page lists what is supported."
           }
         ],
-        "ctaTitle": "Put your accessories shop on ZAP POS",
+        "ctaTitle": "Put your mobile and accessory shop on ZAP POS",
         "ctaText": "Book a free demo and we'll help you add your products.",
         "urdu": {
           "title": "Urdu mein · اردو میں",
@@ -6602,7 +6681,7 @@
           "plans",
           "pos-features"
         ],
-        "updated": "2026-12-25",
+        "updated": "2026-12-27",
         "featuresLook": "photo",
         "featuresPhoto": "/media/shops/mobile.webp"
       },

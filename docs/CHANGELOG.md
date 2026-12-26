@@ -1,7 +1,11 @@
 # Changelog
 
+## 2026-12-27: Money sections on the mobile accessories page
+- `/mobile-accessories-shop-pos` now answers the money questions too (dealers, udhaar, profit, staff, stock, used phones).
+- Files: `src/content/landing-content.json`.
+
 ## 2026-12-27: Home page mobile shop spots talk about money
-- The "Mobile & accessory shop" tile now reads "Old phones, udhaar and IMEI" and opens `/mobile-shop-imei-pos`; the "Mobile shop POS" card shows what one used phone cost, sold for and earned.
+- The "Mobile & accessory shop" tile now reads "Old phones, udhaar and IMEI" (still opens the accessories page); the "Mobile shop POS" card shows what one used phone cost, sold for and earned.
 - Files: `src/content/landing-content.json`.
 
 ## 2026-12-27: Mobile shop page is about the shop's money
