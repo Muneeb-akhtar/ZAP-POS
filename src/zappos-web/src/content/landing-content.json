@@ -312,7 +312,7 @@
         "screen": {
           "bar": "New bill",
           "tag": "2 bills on hold",
-          "search": "▮▮▯▮ Scan a barcode or type a name",
+          "search": "▮▮▯▮ Scan or type a name",
           "head": "Item|Qty|Rs",
           "rows": [
             "Sugar 1 kg|1|180",
@@ -325,8 +325,7 @@
             "Cash",
             "Card",
             "JazzCash",
-            "Udhaar",
-            "Hold"
+            "Udhaar"
           ],
           "active": 1
         }
