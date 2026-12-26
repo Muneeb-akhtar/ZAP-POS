@@ -5,6 +5,7 @@ import Hero from './components/Hero.jsx'
 import Day from './components/Day.jsx'
 import Jobs from './components/Jobs.jsx'
 import Shops from './components/Shops.jsx'
+import Inside from './components/Inside.jsx'
 import Why from './components/Why.jsx'
 import DemoVideo from './components/DemoVideo.jsx'
 import Counters from './components/Counters.jsx'
@@ -91,6 +92,7 @@ export default function App({ initialContent, path = '/' }) {
         <Hero hero={c.hero} brand={c.brand} links={links} release={release} />
         <Ticker items={c.ticker} />
         <Shops data={c.shops} />
+        <Inside data={c.inside} />
         <Day data={c.day} />
         <Jobs data={c.jobs} />
         <DemoVideo data={c.video} links={links} />

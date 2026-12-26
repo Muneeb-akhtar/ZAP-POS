@@ -631,6 +631,79 @@ h2 .hl { display: block; }
 @media (prefers-reduced-motion: reduce) { .dw-wires path.on, .dw-pane.on .dw-chart .line, .dw-pane.on .dw-chart .area, .dw-pane.on tbody tr, .dw-flip, .dw-cursor, .dw-status i, .dw-router .net, .dw-phone.on .dw-pbody li { animation: none; } }
 @media (prefers-reduced-motion: reduce) { .dw-prog.run { animation: none; } .dw-body, .dw-body > div, .dw-list li.on .dw-body > div, .dw-pane, .dw-pane.on, .dw-now, .dw-phone, .dw-prop { transition: none; } .dw-list li.on { animation: none; } }
 
+/* ---------- See it working (components/Inside.jsx) ----------
+   Eight cards with sample screens: 2 across everywhere, 1 across on tablets. White in the page's two background colours. */
+.inside { padding-block: 90px 80px; border-bottom: 1px solid var(--line); }
+.in-head { text-align: center; margin-bottom: 40px; }
+.in-head small { font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--brand-600); }
+.in-head h2 { margin-top: 12px; }
+.in-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.in-grid li { display: flex; min-width: 0; }
+.in-card { flex: 1; min-width: 0; display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 14px 14px 22px; box-shadow: var(--shadow); color: var(--text); }
+.in-card h3 { font-size: 25px; margin-top: 18px; padding: 0 8px; }
+.in-card > p { font-size: 16px; margin: 4px 0 10px; padding: 0 8px; }
+.in-more { display: inline-flex; align-items: center; gap: 6px; margin-top: auto; padding: 0 8px; font-weight: 700; color: var(--brand-600); }
+.in-note { margin-top: 18px; font-size: 14px; text-align: center; }
+.in-screen { height: 410px; display: flex; flex-direction: column; overflow: hidden; padding: 0 16px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg-soft); font-size: 14px; }
+.in-bar { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin: 0 -16px 10px; padding: 11px 16px; background: var(--brand-600); color: #fff; }
+.in-bar em { font-style: normal; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 99px; background: var(--yellow); color: var(--on-paper); }
+.in-search { margin-bottom: 6px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); font-family: var(--font-mono); }
+.in-row { display: grid; grid-template-columns: 1fr 70px 70px; gap: 6px; padding: 8px 2px; border-bottom: 1px solid var(--line); }
+.in-row span + span { text-align: right; }
+.in-row.n2 { grid-template-columns: 1fr auto; }
+.in-row.n4 { grid-template-columns: 1fr 52px 72px 46px; }
+.in-row.head { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; }
+.in-row.total { font-size: 18px; font-weight: 800; border-bottom: 0; }
+.in-red, .in-green { font-weight: 700; color: #dc2626; }
+.in-green { color: #16a34a; }
+.in-buttons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 10px; }
+.in-buttons i { font-style: normal; font-weight: 700; padding: 8px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); }
+.in-buttons i.on { background: var(--brand-600); border-color: var(--brand-600); color: #fff; }
+.in-done { margin-top: 10px; font-weight: 700; color: #16a34a; }
+.in-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 6px; }
+.in-stats > div { padding: 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.in-stats small { display: block; font-size: 12px; }
+.in-stats span { font-size: 21px; font-weight: 700; }
+.in-map { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.in-table { display: grid; place-content: center; height: 74px; text-align: center; border: 2px solid var(--line); border-radius: 12px; background: var(--surface); }
+.in-table b { font-size: 18px; }
+.in-table small { font-size: 12px; }
+.in-table.busy { border-color: var(--brand-600); }
+.in-table.cook { background: var(--yellow); border-color: var(--yellow); color: var(--on-paper); }
+.in-table.ready { background: #16a34a; border-color: #16a34a; color: #fff; }
+.in-ticket, .in-receipt { background: var(--paper); color: var(--on-paper); font-family: var(--font-mono); box-shadow: 0 10px 22px -12px rgba(0, 0, 0, .45); }
+.in-ticket { display: grid; gap: 4px; width: 230px; margin: 18px auto 0; padding: 12px 18px; transform: rotate(-2deg); }
+.in-ticket u { justify-self: start; text-decoration: none; padding: 1px 7px; background: var(--yellow); }
+.in-receipt { width: 250px; margin: 0 auto; padding: 12px 16px; text-align: center; }
+.in-receipt .in-row { text-align: left; border-color: #cbd5e1; padding-block: 5px; }
+.in-receipt .in-row.total { font-size: 15px; }
+.in-receipt svg { display: block; width: 70px; height: 70px; margin: 10px auto 6px; }
+.in-receipt small { font-size: 11px; }
+.in-progress { display: grid; gap: 8px; margin-top: 12px; }
+.in-progress span { display: flex; gap: 6px; }
+.in-progress i { flex: 1; height: 12px; border-radius: 4px; background: var(--line); }
+.in-progress i.done { background: #16a34a; }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .in-card { transition: transform .25s, border-color .25s; }
+  .in-card:hover { transform: translateY(-4px); border-color: var(--brand-200); }
+}
+@media (max-width: 1000px) { .in-grid { grid-template-columns: 1fr; } }
+/* phones: two cards a row (owner request); the sample screen is drawn at full size and shrunk as a whole */
+@media (max-width: 700px) {
+  .inside { padding-block: 56px 48px; }
+  .inside .container { padding-inline: 12px; }
+  .in-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .in-card { padding: 5px 5px 12px; border-radius: 15px; }
+  .in-card h3 { font-size: 16px; line-height: 1.2; margin-top: 10px; padding: 0 5px; }
+  .in-card > p { font-size: 13px; line-height: 1.35; margin: 5px 0 8px; padding: 0 5px; }
+  .in-more { font-size: 13px; padding: 0 5px; }
+  .in-screen { height: 455px; zoom: .48; }
+  .in-buttons { gap: 5px; }
+  .in-buttons i { padding: 7px 8px; }
+  .in-bill .in-buttons i:nth-child(5) { display: none; }
+}
+@media (max-width: 380px) { .in-screen { zoom: .43; } }
+
 /* ---------- One app, four jobs (components/Jobs.jsx) ----------
    Centred heading, then four cards: icon + tag, title, ticked points. 4 across, 2 on a tablet, 1 on a phone. */
 .jobs-head { max-width: 780px; margin: 0 auto 56px; text-align: center; }

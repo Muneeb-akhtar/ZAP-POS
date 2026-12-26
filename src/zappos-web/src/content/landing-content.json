@@ -297,6 +297,211 @@
     "featuresAllLabel": "See every feature",
     "featuresAllHref": "/pos-features"
   },
+  "inside": {
+    "kicker": "Inside ZAP POS",
+    "title": "What are you looking for?",
+    "titleHighlight": "See it working.",
+    "moreLabel": "See more",
+    "note": "Sample screens and figures, shown for illustration.",
+    "cards": [
+      {
+        "id": "bill",
+        "title": "Billing software",
+        "line": "Scan, take the money, print.",
+        "href": "/billing-software-pakistan",
+        "screen": {
+          "bar": "New bill",
+          "tag": "2 bills on hold",
+          "search": "▮▮▯▮ Scan a barcode or type a name",
+          "head": "Item|Qty|Rs",
+          "rows": [
+            "Sugar 1 kg|1|180",
+            "Tea 475 g|1|920",
+            "Soap|3|360",
+            "Discount||-60"
+          ],
+          "total": "To pay||1,400",
+          "buttons": [
+            "Cash",
+            "Card",
+            "JazzCash",
+            "Udhaar",
+            "Hold"
+          ],
+          "active": 1
+        }
+      },
+      {
+        "id": "stock",
+        "title": "Inventory software",
+        "line": "Know what to order before it runs out.",
+        "href": "/inventory-software-pakistan",
+        "screen": {
+          "bar": "Stock",
+          "tag": "1 item low",
+          "head": "Item|Left|Expiry|",
+          "rows": [
+            "Cooking oil 1 L|48|03/2028|+OK",
+            "Rice 5 kg|21|11/2027|+OK",
+            "Milk 1 L|3|02/2027|!Low",
+            "Biscuits|64|07/2027|+OK",
+            "Shirt, M, Blue|7|—|+OK"
+          ],
+          "buttons": [
+            "Add stock",
+            "Stock count",
+            "Print labels",
+            "Buying list"
+          ],
+          "active": 1
+        }
+      },
+      {
+        "id": "tables",
+        "title": "Restaurant POS software",
+        "line": "Tables, orders and the kitchen together.",
+        "href": "/restaurant-pos",
+        "screen": {
+          "bar": "Tables",
+          "tag": "Dine-in · Takeaway · Delivery",
+          "tables": [
+            "T1|Free",
+            "T2|Rs 2,450|busy",
+            "T3|Free",
+            "T4|Cooking|cook",
+            "T5|Rs 980|busy",
+            "T6|Free",
+            "T7|Ready|ready",
+            "T8|Free"
+          ],
+          "ticketTitle": "KITCHEN · T4",
+          "ticket": [
+            "2 x Chicken karahi",
+            "6 x Naan"
+          ],
+          "ticketNote": "Less spicy"
+        }
+      },
+      {
+        "id": "medicines",
+        "title": "Pharmacy POS software",
+        "line": "Find by salt, sell by tablet, strip or box.",
+        "href": "/pharmacy-pos",
+        "screen": {
+          "bar": "Medicines",
+          "tag": "Search by salt",
+          "search": "paracetamol",
+          "head": "Medicine|Batch|Expiry|Strip",
+          "rows": [
+            "Brand A 500|B-214|08/2028|35",
+            "Brand B 500|K-09|01/2028|32",
+            "Brand C 650|M-77|!02/2027|48"
+          ],
+          "buttons": [
+            "1 tablet",
+            "1 strip",
+            "1 box"
+          ],
+          "active": 2
+        }
+      },
+      {
+        "id": "phone",
+        "title": "Mobile shop POS",
+        "line": "The full story of every phone.",
+        "href": "/mobile-shop-imei-pos",
+        "screen": {
+          "bar": "Phone record",
+          "tag": "Found by IMEI",
+          "search": "IMEI …4821",
+          "rows": [
+            "Model|128 GB, Black",
+            "Bought from|Supplier, 2 Dec",
+            "Sold to|Customer, 20 Dec",
+            "Warranty till|20 Dec 2027"
+          ],
+          "progressLabel": "Installments 2 of 6 paid",
+          "progressDone": 2,
+          "progressAll": 6,
+          "buttons": [
+            "Trade-in",
+            "Used phone",
+            "Receipt"
+          ],
+          "active": 1
+        }
+      },
+      {
+        "id": "purchase",
+        "title": "Sale purchase software",
+        "line": "Enter a supplier bill once.",
+        "href": "/purchase-management-software",
+        "screen": {
+          "bar": "Purchase entry",
+          "tag": "Supplier: City Traders",
+          "head": "Item|Qty|Cost",
+          "rows": [
+            "Cooking oil (carton)|12|5,400",
+            "Rice 5 kg (bag)|6|1,450",
+            "Cold drink (crate)|4|1,100",
+            "Discount||-800"
+          ],
+          "total": "Bill total||77,100",
+          "buttons": [
+            "Paid now",
+            "Pay later"
+          ],
+          "active": 2,
+          "done": "✓ Stock and supplier account updated"
+        }
+      },
+      {
+        "id": "khata",
+        "title": "Dukan hisab software",
+        "line": "Who owes you, and what you earned.",
+        "href": "/dukan-ka-hisab-kaise-rakhein",
+        "screen": {
+          "bar": "Khata",
+          "tag": "This month",
+          "stats": [
+            "To collect|!18,450",
+            "To pay|77,100",
+            "Profit|+64,200"
+          ],
+          "rows": [
+            "Ali bhai|Udhaar|!1,350",
+            "Sana Store|Udhaar|!4,100",
+            "City Traders|We owe|77,100",
+            "Electricity|Expense|8,200"
+          ],
+          "buttons": [
+            "Receive money",
+            "Add expense",
+            "Send day summary"
+          ],
+          "active": 1
+        }
+      },
+      {
+        "id": "fbr",
+        "title": "FBR POS integration",
+        "line": "The invoice goes to FBR from your counter.",
+        "href": "/fbr-pos-integration-guide",
+        "screen": {
+          "bar": "Receipt",
+          "tag": "FBR on",
+          "receiptTitle": "SALES INVOICE",
+          "receipt": [
+            "Value|1,000",
+            "Sales tax 18%|180"
+          ],
+          "receiptTotal": "Total|1,180",
+          "receiptNote": "FBR invoice no. and QR print here",
+          "done": "Internet off? The bill waits and goes to FBR later."
+        }
+      }
+    ]
+  },
   "jobs": {
     "kicker": "One app, four jobs",
     "title": "Bill, stock, staff and reports.",

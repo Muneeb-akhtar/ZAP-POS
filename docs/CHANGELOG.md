@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-27: "See it working" section on the home page
+- Eight cards named after what people search for (billing, inventory, restaurant, pharmacy, mobile shop, sale purchase, dukan hisab, FBR), each with a sample screen and a link to its page. It sits between the shop types and the day timeline. Two cards a row on computers and phones, one on tablets.
+- The screens are drawn from text in the new `inside` content key (file only until published from the admin). Figures are examples and the section says so.
+- Files: `Inside.jsx`, `App.jsx`, `landing-content.json`, `styles.css`, `admin/sections.js`, `admin/Analytics.jsx`, `ARCHITECTURE.md`.
+
 ## 2026-12-27: Guide links on the home page
 - The FAQ section has four links under the WhatsApp button (price, comparison, FBR guide, retail page). Before, the home page linked to these only from the footer.
 - New fields `faq.guidesTitle` and `faq.guides`. Files: `landing-content.json`, `Faq.jsx`, `styles.css`, `admin/sections.js`.
