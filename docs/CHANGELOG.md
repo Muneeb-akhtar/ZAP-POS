@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27: Home page demo buttons now say "Start your free trial"
+
+- The button under the video, the bar at the bottom on phones and the WhatsApp badge under the hero now say "Start your free trial", like the hero and closing buttons. The same words are now on the button on every other page, the footer link, the city pages and the sign-in page link. The Brand plan card keeps "Start with a live demo" (owner). They still open WhatsApp. `landing-content.json`, `InfoPage.jsx`, `admin/sections.js`.
+
 ## 2026-12-27: Simpler words on the mobile and restaurant pages
 - The money cards on the two mobile pages and the restaurant page now use everyday words.
 - Files: `src/content/landing-content.json`.

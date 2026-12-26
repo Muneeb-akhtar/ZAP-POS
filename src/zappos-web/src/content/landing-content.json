@@ -73,7 +73,7 @@
     "appSmall": "Your sales on",
     "android": "Android",
     "iphone": "iPhone",
-    "whatsappSmall": "Get a free demo",
+    "whatsappSmall": "Start your free trial",
     "secondaryCta": "Start your free trial",
     "switchLabel": "Internet",
     "switchNote": "switch it off, billing keeps going",
@@ -571,7 +571,7 @@
       "Keeps billing when the internet drops",
       "Every branch and every sale on your phone"
     ],
-    "cta": "Book a free demo",
+    "cta": "Start your free trial",
     "posterAlt": "ZAP POS restaurant billing screen: a Table 4 bill with dishes sent to the kitchen and a total of Rs 3,380 (example data)"
   },
   "counters": {
@@ -1224,7 +1224,7 @@
     "label": "Chat with us on WhatsApp"
   },
   "phoneBar": {
-    "demo": "Get a free demo",
+    "demo": "Start your free trial",
     "call": "Call"
   },
   "finalCta": {
@@ -1768,7 +1768,7 @@
     "welcomeText": "Every branch, in your pocket",
     "welcomeLogin": "Log in",
     "welcomeRegister": "Register",
-    "demoLink": "Book a free demo on WhatsApp",
+    "demoLink": "Start your free trial on WhatsApp",
     "googleLogin": true,
     "googleButton": "Continue with Google",
     "orText": "or",
@@ -2242,7 +2242,7 @@
         "title": "Help",
         "links": [
           {
-            "label": "Book a free demo",
+            "label": "Start your free trial",
             "href": "#demo"
           },
           {
@@ -26319,7 +26319,7 @@
     "city": {
       "plansTitle": "Plans and prices",
       "plansHighlight": "for {city} shops.",
-      "demo": "Book a free demo",
+      "demo": "Start your free trial",
       "ask": "Ask on WhatsApp",
       "heroAlt": "Shop counter with ZAP POS on the screen",
       "billLabel": "Example bill",
