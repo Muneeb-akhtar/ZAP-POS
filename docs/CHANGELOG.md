@@ -1,5 +1,25 @@
 # Changelog
 
+## 2026-12-27: Money sections on the toys page
+- `/toy-shop-pos` says in plain words what the owner gets.
+- Files: `src/content/landing-content.json`.
+
+## 2026-12-27: Money sections on the fast food page
+- `/fast-food-pos` says in plain words what the owner gets.
+- Files: `src/content/landing-content.json`.
+
+## 2026-12-27: Money sections on the stationery page
+- `/stationery-bookshop-pos` says in plain words what the owner gets.
+- Files: `src/content/landing-content.json`.
+
+## 2026-12-27: Money sections on the auto parts page
+- `/auto-parts-shop-pos` says in plain words what the owner gets.
+- Files: `src/content/landing-content.json`.
+
+## 2026-12-27: Money sections on the hardware page
+- `/hardware-store-pos` says in plain words what the owner gets.
+- Files: `src/content/landing-content.json`.
+
 ## 2026-12-27: Money sections on the cosmetics page
 - `/cosmetics-store-pos` says in plain words what the owner gets: expiry, shades, suppliers, discounts, cash, profit.
 - Files: `src/content/landing-content.json`.

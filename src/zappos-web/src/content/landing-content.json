@@ -5166,7 +5166,7 @@
                 "lead": "Small losses add up.",
                 "points": [
                   "Set the lowest price for a medicine",
-                  "Selling below it needs the manager's PIN",
+                  "Selling below it needs the manager's PIN*",
                   "Sell one strip or a full box",
                   "Get told when stock is low",
                   "Count your stock any time"
@@ -6421,7 +6421,7 @@
                 "lead": "Don't give away your profit.",
                 "points": [
                   "Set the lowest price for an item",
-                  "Selling below it needs the manager's PIN",
+                  "Selling below it needs the manager's PIN*",
                   "Sale prices and percent off",
                   "Buy some, get some free",
                   "Coupon codes with start and end dates"
@@ -6678,7 +6678,7 @@
                 "lead": "Don't give away your profit.",
                 "points": [
                   "Set the lowest price for a pair",
-                  "Selling below it needs the manager's PIN",
+                  "Selling below it needs the manager's PIN*",
                   "Sale prices and percent off",
                   "Buy some, get some free",
                   "Coupon codes with start and end dates"
@@ -6888,7 +6888,7 @@
                 "lead": "Don't give away your profit.",
                 "points": [
                   "Set the lowest price for an item",
-                  "Selling below it needs the manager's PIN",
+                  "Selling below it needs the manager's PIN*",
                   "Return against the old bill",
                   "Manager must allow a return*",
                   "Sale prices and coupon codes"
@@ -7281,6 +7281,79 @@
         "featuresPhoto": "/media/shops/mobile.webp"
       },
       {
+        "topics": [
+          {
+            "title": "Where does your money go?",
+            "highlight": "See it for yourself.",
+            "note": "* Only in the Brand or Enterprise plan.",
+            "items": [
+              {
+                "title": "Thousands of small items",
+                "lead": "Small things, big money.",
+                "points": [
+                  "Sell single pieces or a full box",
+                  "Stock for every item",
+                  "Get told when stock is low",
+                  "Count your stock any time",
+                  "Make your buying list"
+                ]
+              },
+              {
+                "title": "Your suppliers",
+                "lead": "See how much you still have to pay.",
+                "points": [
+                  "Enter the bill, stock is added",
+                  "Add the discount and tax",
+                  "Pay now or pay later",
+                  "A separate account for each supplier",
+                  "See any advance you have paid"
+                ]
+              },
+              {
+                "title": "Udhaar",
+                "lead": "Who still has to pay you?",
+                "points": [
+                  "An account for each customer",
+                  "Set a limit for udhaar",
+                  "See total to take",
+                  "Take payment in cash, bank or wallet"
+                ]
+              },
+              {
+                "title": "Prices and discounts",
+                "lead": "Don't sell below your cost.",
+                "points": [
+                  "Switch a bill to wholesale price",
+                  "Set the lowest price for an item",
+                  "Selling below it needs the manager's PIN*",
+                  "Sell something not in your list"
+                ]
+              },
+              {
+                "title": "Cash and staff",
+                "lead": "Keep a simple record.",
+                "points": [
+                  "Count the drawer when a shift ends",
+                  "See if cash is short or extra",
+                  "See each worker's advance",
+                  "Hide cost and profit from staff",
+                  "Know who made each bill*"
+                ]
+              },
+              {
+                "title": "Profit and expenses",
+                "lead": "What did you really earn?",
+                "points": [
+                  "See your profit, before and after expenses",
+                  "Add rent, bijli and other costs",
+                  "Add salaries",
+                  "Keep a photo of the bill",
+                  "Check today, this month or any dates"
+                ]
+              }
+            ]
+          }
+        ],
         "slug": "hardware-store-pos",
         "menu": "Hardware stores",
         "icon": "box",
@@ -7289,7 +7362,7 @@
         "kicker": "For hardware & building material shops",
         "title": "POS software for hardware store.",
         "titleHighlight": "A thousand items, none lost track of.",
-        "description": "Nuts, pipes, paint and tools: sell items singly or by the box, each with its own barcode and price, record what you buy from suppliers, and bill in seconds even when the internet is down.",
+        "description": "See what you have to pay your suppliers, who has to pay you, and what you really earned. Sell single pieces or full boxes, even when the internet is off.",
         "stats": [
           {
             "value": "Packs",
@@ -24562,6 +24635,79 @@
         "kicker": "POS in Sukkur"
       },
       {
+        "topics": [
+          {
+            "title": "Where does your money go?",
+            "highlight": "See it for yourself.",
+            "note": "* Only in the Brand or Enterprise plan.",
+            "items": [
+              {
+                "title": "Parts on the shelf",
+                "lead": "Money stuck in slow parts.",
+                "points": [
+                  "Find a part by name or barcode",
+                  "Stock for every part",
+                  "Get told when stock is low",
+                  "Count your stock any time",
+                  "Make your buying list"
+                ]
+              },
+              {
+                "title": "Your suppliers",
+                "lead": "See how much you still have to pay.",
+                "points": [
+                  "Enter the bill, stock is added",
+                  "Add the discount and tax",
+                  "Pay now or pay later",
+                  "A separate account for each supplier",
+                  "See any advance you have paid"
+                ]
+              },
+              {
+                "title": "Udhaar",
+                "lead": "Who still has to pay you?",
+                "points": [
+                  "An account for each customer",
+                  "Set a limit for udhaar",
+                  "See total to take",
+                  "Take payment in cash, bank or wallet"
+                ]
+              },
+              {
+                "title": "Prices and discounts",
+                "lead": "Don't sell below your cost.",
+                "points": [
+                  "Switch a bill to wholesale price",
+                  "Set the lowest price for a part",
+                  "Selling below it needs the manager's PIN*",
+                  "Sell something not in your list"
+                ]
+              },
+              {
+                "title": "Cash and staff",
+                "lead": "Keep a simple record.",
+                "points": [
+                  "Count the drawer when a shift ends",
+                  "See if cash is short or extra",
+                  "See each worker's advance",
+                  "Hide cost and profit from staff",
+                  "Know who made each bill*"
+                ]
+              },
+              {
+                "title": "Profit and expenses",
+                "lead": "What did you really earn?",
+                "points": [
+                  "See your profit, before and after expenses",
+                  "Add rent, bijli and other costs",
+                  "Add salaries",
+                  "Keep a photo of the bill",
+                  "Check today, this month or any dates"
+                ]
+              }
+            ]
+          }
+        ],
         "slug": "auto-parts-shop-pos",
         "menu": "Auto parts shops",
         "icon": "tag",
@@ -24570,7 +24716,7 @@
         "kicker": "For auto parts shops",
         "title": "POS software for auto parts shop.",
         "titleHighlight": "Thousands of parts, found in seconds.",
-        "description": "Search by name, scan a barcode or tap a tile. Keep each supplier's ledger, set a lowest price and let only a manager approve a bigger discount. No internet needed at the counter.",
+        "description": "Find a part fast, see what you have to pay your suppliers and who has to pay you, and see what you really earned. No internet needed at the counter.",
         "stats": [
           {
             "value": "Search",
@@ -24715,6 +24861,79 @@
         "featuresPhoto": "/media/shops/auto-parts.webp"
       },
       {
+        "topics": [
+          {
+            "title": "Where does your money go?",
+            "highlight": "See it for yourself.",
+            "note": "* Only in the Brand or Enterprise plan.",
+            "items": [
+              {
+                "title": "School season stock",
+                "lead": "Don't run out, don't overbuy.",
+                "points": [
+                  "Get told when stock is low",
+                  "Make your buying list",
+                  "Count your stock any time",
+                  "See your top selling items",
+                  "Print labels for items with no barcode"
+                ]
+              },
+              {
+                "title": "Your suppliers",
+                "lead": "See how much you still have to pay.",
+                "points": [
+                  "Enter the bill, stock is added",
+                  "Add the discount and tax",
+                  "Pay now or pay later",
+                  "A separate account for each supplier",
+                  "See any advance you have paid"
+                ]
+              },
+              {
+                "title": "Udhaar",
+                "lead": "Who still has to pay you?",
+                "points": [
+                  "An account for each customer",
+                  "Set a limit for udhaar",
+                  "See total to take",
+                  "Take payment in cash, bank or wallet"
+                ]
+              },
+              {
+                "title": "Cash and staff",
+                "lead": "Keep a simple record.",
+                "points": [
+                  "Count the drawer when a shift ends",
+                  "See if cash is short or extra",
+                  "See each worker's advance",
+                  "Hide cost and profit from staff",
+                  "Know who made each bill*"
+                ]
+              },
+              {
+                "title": "Profit and expenses",
+                "lead": "What did you really earn?",
+                "points": [
+                  "See your profit, before and after expenses",
+                  "Add rent, bijli and other costs",
+                  "Add salaries",
+                  "Keep a photo of the bill",
+                  "Check today, this month or any dates"
+                ]
+              },
+              {
+                "title": "Prices and offers",
+                "lead": "Small discounts, big loss.",
+                "points": [
+                  "Switch a bill to wholesale price",
+                  "Sale prices and percent off",
+                  "Buy some, get some free",
+                  "Coupon codes with start and end dates"
+                ]
+              }
+            ]
+          }
+        ],
         "slug": "stationery-bookshop-pos",
         "menu": "Stationery & book shops",
         "icon": "tag",
@@ -24723,7 +24942,7 @@
         "kicker": "For stationery & book shops",
         "title": "POS software for stationery & book shop.",
         "titleHighlight": "Hundreds of small items, one quick bill.",
-        "description": "Scan, search or tap to bill pens, copies, books and gifts in seconds. See what is running low before the school rush, and keep track of what you owe your suppliers. No internet needed at the counter.",
+        "description": "See what is running low before school opens, what you have to pay your suppliers, and what you really earned. No internet needed at the counter.",
         "stats": [
           {
             "value": "Seconds",
@@ -25229,6 +25448,77 @@
         "kicker": "POS in Sheikhupura"
       },
       {
+        "topics": [
+          {
+            "title": "Where does your money go?",
+            "highlight": "See it for yourself.",
+            "note": "* Only in the Brand or Enterprise plan.",
+            "items": [
+              {
+                "title": "What each item earns",
+                "lead": "A busy counter can still lose money.",
+                "points": [
+                  "Write what goes into each item",
+                  "See what it costs you",
+                  "See what you earn on it",
+                  "Cost updates when you buy at a new price",
+                  "Ingredients come off stock with each sale"
+                ]
+              },
+              {
+                "title": "Cash in the drawer",
+                "lead": "Count it at the end of every shift.",
+                "points": [
+                  "The cashier counts the cash",
+                  "See if cash is short or extra",
+                  "Cash, card and wallet kept apart",
+                  "Know who made each bill*",
+                  "Manager must allow refunds and big discounts*"
+                ]
+              },
+              {
+                "title": "Cancelled orders and waste",
+                "lead": "Food made but not paid for.",
+                "points": [
+                  "Every cancelled order is kept",
+                  "Who cancelled it, and why",
+                  "Note down spoiled or broken items"
+                ]
+              },
+              {
+                "title": "Delivery riders",
+                "lead": "Your cash is out on a bike.",
+                "points": [
+                  "Send each order with a rider",
+                  "Mark it delivered or not",
+                  "See cash each rider still has",
+                  "Note the cash they hand in"
+                ]
+              },
+              {
+                "title": "Your suppliers",
+                "lead": "See how much you still have to pay.",
+                "points": [
+                  "Enter the bill, stock is added",
+                  "Pay now or pay later",
+                  "A separate account for each supplier",
+                  "See any advance you have paid"
+                ]
+              },
+              {
+                "title": "Profit and expenses",
+                "lead": "What did you really earn?",
+                "points": [
+                  "See your profit, before and after expenses",
+                  "Add rent, gas, bijli and other costs",
+                  "Add salaries",
+                  "Keep a photo of the bill",
+                  "Check today, this month or any dates"
+                ]
+              }
+            ]
+          }
+        ],
         "slug": "fast-food-pos",
         "menu": "Fast food & takeaway",
         "icon": "receipt",
@@ -25237,7 +25527,7 @@
         "kicker": "For fast food & takeaway",
         "title": "POS software for fast food & takeaway.",
         "titleHighlight": "Order, kitchen, paid in under a minute.",
-        "description": "Take counter, takeaway and delivery orders fast, send each item to the right kitchen printer with its add-ons, hand deliveries to riders, and charge the right tax for cash or card. Counters keep billing when the internet drops.",
+        "description": "See what each item earns, count the cash every shift, and know what each rider still has to give you. Counters keep billing when the internet is off.",
         "stats": [
           {
             "value": "Takeaway",
@@ -25581,6 +25871,80 @@
         }
       },
       {
+        "topics": [
+          {
+            "title": "Where does your money go?",
+            "highlight": "See it for yourself.",
+            "note": "* Only in the Brand or Enterprise plan.",
+            "items": [
+              {
+                "title": "Toys on the shelf",
+                "lead": "Order before the holidays, not after.",
+                "points": [
+                  "Get told when stock is low",
+                  "Buying list grouped by seller",
+                  "Count your stock any time",
+                  "See your top selling toys",
+                  "Print a price tag for each toy"
+                ]
+              },
+              {
+                "title": "Your suppliers",
+                "lead": "See how much you still have to pay.",
+                "points": [
+                  "Enter the bill, stock is added",
+                  "Add the discount and tax",
+                  "Pay now or pay later",
+                  "A separate account for each supplier",
+                  "See any advance you have paid"
+                ]
+              },
+              {
+                "title": "Returns and discounts",
+                "lead": "Don't give away your profit.",
+                "points": [
+                  "Return against the old bill",
+                  "Manager must allow a return*",
+                  "Set the biggest discount staff can give",
+                  "A bigger one needs the manager's PIN*",
+                  "Sale prices and coupon codes"
+                ]
+              },
+              {
+                "title": "Cash and staff",
+                "lead": "Keep a simple record.",
+                "points": [
+                  "Count the drawer when a shift ends",
+                  "See if cash is short or extra",
+                  "See each worker's advance",
+                  "Hide cost and profit from staff",
+                  "Know who made each bill*"
+                ]
+              },
+              {
+                "title": "Profit and expenses",
+                "lead": "What did you really earn?",
+                "points": [
+                  "See your profit, before and after expenses",
+                  "Add rent, bijli and other costs",
+                  "Add salaries",
+                  "Keep a photo of the bill",
+                  "Check today, this month or any dates"
+                ]
+              },
+              {
+                "title": "Udhaar",
+                "lead": "Who still has to pay you?",
+                "points": [
+                  "An account for each customer",
+                  "Set a limit for udhaar",
+                  "See total to take",
+                  "Take payment in cash, bank or wallet"
+                ]
+              }
+            ]
+          }
+        ],
         "slug": "toy-shop-pos",
         "menu": "Toy shops",
         "icon": "star",
@@ -25589,7 +25953,7 @@
         "kicker": "For toy & gift shops",
         "title": "POS software for toy & gift shop.",
         "titleHighlight": "Busy before Eid, calm at the counter.",
-        "description": "Bill toys, games and gifts in seconds by barcode or name, print your own price tags, see which toys are running out before the holiday rush, and keep billing when the internet drops.",
+        "description": "See which toys are running out, what you have to pay your suppliers, and what you really earned. Keep billing when the internet is off.",
         "stats": [
           {
             "value": "Seconds",
