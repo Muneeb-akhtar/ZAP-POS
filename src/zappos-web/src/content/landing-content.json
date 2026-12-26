@@ -6846,6 +6846,79 @@
         "featuresPhoto": "/media/shops/shoe.webp"
       },
       {
+        "topics": [
+          {
+            "title": "Where does your money go?",
+            "highlight": "See it for yourself.",
+            "note": "* Only in the Brand or Enterprise plan.",
+            "items": [
+              {
+                "title": "Expired items",
+                "lead": "Old cream means lost money.",
+                "points": [
+                  "Expired items can't be billed",
+                  "See what will expire in 30 days",
+                  "Note down broken or expired stock"
+                ]
+              },
+              {
+                "title": "Shades and sizes",
+                "lead": "Money stuck in slow shades.",
+                "points": [
+                  "Stock for each shade and size",
+                  "See what is left before you bill",
+                  "Get told when stock is low",
+                  "Count your stock any time",
+                  "Print a price tag for each one"
+                ]
+              },
+              {
+                "title": "Your suppliers",
+                "lead": "See how much you still have to pay.",
+                "points": [
+                  "Enter the bill, stock is added",
+                  "Add the discount and tax",
+                  "Pay now or pay later",
+                  "A separate account for each supplier",
+                  "See any advance you have paid"
+                ]
+              },
+              {
+                "title": "Discounts and returns",
+                "lead": "Don't give away your profit.",
+                "points": [
+                  "Set the lowest price for an item",
+                  "Selling below it needs the manager's PIN",
+                  "Return against the old bill",
+                  "Manager must allow a return*",
+                  "Sale prices and coupon codes"
+                ]
+              },
+              {
+                "title": "Cash and staff",
+                "lead": "Keep a simple record.",
+                "points": [
+                  "Count the drawer when a shift ends",
+                  "See if cash is short or extra",
+                  "See each worker's advance",
+                  "Hide cost and profit from staff",
+                  "Know who made each bill*"
+                ]
+              },
+              {
+                "title": "Profit and udhaar",
+                "lead": "What did you really earn?",
+                "points": [
+                  "See your profit, before and after expenses",
+                  "Add rent, bijli and salaries",
+                  "Check today, this month or any dates",
+                  "An account for each udhaar customer",
+                  "Set a limit for udhaar"
+                ]
+              }
+            ]
+          }
+        ],
         "slug": "cosmetics-store-pos",
         "menu": "Cosmetics shops",
         "icon": "tag",
@@ -6854,7 +6927,7 @@
         "kicker": "For cosmetics & beauty shops",
         "title": "POS software for cosmetics shop.",
         "titleHighlight": "Every shade, counted and priced right.",
-        "description": "Add an expiry date to a product and ZAP POS refuses it once the date has passed. Give every size or shade a separate barcode and stock count, print price tags, and bill in seconds with the internet off.",
+        "description": "Expired items can't be billed. See which shade is left, what you have to pay your suppliers, and what you really earned. Keep billing when the internet is off.",
         "stats": [
           {
             "value": "Expiry",
