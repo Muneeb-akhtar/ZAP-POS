@@ -5101,75 +5101,75 @@
       {
         "topics": [
           {
-            "title": "Your money questions.",
-            "highlight": "Answered one by one.",
-            "note": "* Needs the Brand or Enterprise plan.",
+            "title": "Where does your money go?",
+            "highlight": "See it for yourself.",
+            "note": "* Only in the Brand or Enterprise plan.",
             "items": [
               {
                 "title": "Expired medicine",
-                "lead": "Every expired strip is money thrown away.",
+                "lead": "Old medicine means lost money.",
                 "points": [
-                  "Expired medicine is refused at the counter",
-                  "List of what expires within 30 days",
-                  "Receive stock with batch number and expiry",
-                  "Know which batch expires first",
-                  "Record expired or broken stock as waste"
+                  "Expired medicine can't be billed",
+                  "See what will expire in 30 days",
+                  "Write the batch and expiry when stock comes",
+                  "Know which batch will expire first",
+                  "Note down broken or expired stock"
                 ]
               },
               {
-                "title": "Distributor bills",
-                "lead": "Know what you still owe each one.",
+                "title": "Your distributors",
+                "lead": "See how much you still have to pay.",
                 "points": [
-                  "Enter the bill and stock goes up",
-                  "Discount and tax on the bill",
-                  "Pay now or later",
-                  "Each distributor's own account",
-                  "Advance paid is shown",
-                  "Cancel a wrong purchase, with a reason"
+                  "Enter the bill, stock is added",
+                  "Add the discount and tax",
+                  "Pay now or pay later",
+                  "A separate account for each distributor",
+                  "See any advance you have paid",
+                  "Wrong bill? Cancel it and write why"
                 ]
               },
               {
                 "title": "Udhaar",
-                "lead": "Regular patients, monthly accounts.",
+                "lead": "Who still has to pay you?",
                 "points": [
-                  "An account for every customer",
-                  "Set the most a customer may owe",
-                  "Total to collect and total to pay",
-                  "Receive by cash, bank or wallet"
+                  "An account for each customer",
+                  "Set a limit for udhaar",
+                  "See total to take and total to give",
+                  "Take payment in cash, bank or wallet"
                 ]
               },
               {
                 "title": "Profit and expenses",
-                "lead": "What the month really gave you.",
+                "lead": "What did you really earn?",
                 "points": [
-                  "Gross profit and net profit",
-                  "Rent, electricity, transport and more",
-                  "Salaries kept as their own type",
-                  "Photo of the bill on an expense",
-                  "Today, 30 days, 12 months or your own dates"
+                  "See your profit, before and after expenses",
+                  "Add rent, bijli and other costs",
+                  "Add salaries",
+                  "Keep a photo of the bill",
+                  "Check today, this month or any dates"
                 ]
               },
               {
                 "title": "Cash and staff",
-                "lead": "Trust is good. A record is better.",
+                "lead": "Keep a simple record.",
                 "points": [
-                  "The cashier counts the drawer each shift",
-                  "The difference from the bills is recorded",
-                  "Advance shown on the worker's account",
+                  "Count the drawer when a shift ends",
+                  "See if cash is short or extra",
+                  "See each worker's advance",
                   "Hide cost and profit from staff",
-                  "Each person's PIN on every bill*",
-                  "Manager approval for refunds and big discounts*"
+                  "Know who made each bill*",
+                  "Manager must allow refunds and big discounts*"
                 ]
               },
               {
                 "title": "Discounts and stock",
-                "lead": "Small leaks add up.",
+                "lead": "Small losses add up.",
                 "points": [
-                  "A lowest price for each medicine",
-                  "Going below it needs a manager's PIN",
-                  "Sell by strip or box from one stock",
-                  "Low stock warning and buying list",
-                  "Stock count"
+                  "Set the lowest price for a medicine",
+                  "Selling below it needs the manager's PIN",
+                  "Sell one strip or a full box",
+                  "Get told when stock is low",
+                  "Count your stock any time"
                 ]
               }
             ]
@@ -5183,7 +5183,7 @@
         "kicker": "For pharmacies & medical stores",
         "title": "POS software for pharmacy and medical store.",
         "titleHighlight": "Never sell an expired strip again.",
-        "description": "Stop expired medicine at the counter, know what you owe each distributor and who owes you, and see your profit after expenses. Sell by strip or box from one stock, and keep billing when the internet drops.",
+        "description": "Expired medicine can't be billed. See what you have to pay your distributors, who has to pay you, and what you really earned. Sell one strip or a full box, even when the internet is off.",
         "stats": [
           {
             "value": "Blocked",
