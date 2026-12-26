@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27: Simpler words on the mobile and restaurant pages
+- The money cards on the two mobile pages and the restaurant page now use everyday words.
+- Files: `src/content/landing-content.json`.
+
 ## 2026-12-27: Money sections on the toys page
 - `/toy-shop-pos` says in plain words what the owner gets.
 - Files: `src/content/landing-content.json`.

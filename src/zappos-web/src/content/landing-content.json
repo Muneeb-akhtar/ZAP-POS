@@ -5328,19 +5328,19 @@
       {
         "topics": [
           {
-            "title": "Your money questions.",
-            "highlight": "Answered one by one.",
-            "note": "* Needs the Brand or Enterprise plan.",
+            "title": "Where does your money go?",
+            "highlight": "See it for yourself.",
+            "note": "* Only in the Brand or Enterprise plan.",
             "items": [
               {
                 "title": "What each dish earns",
-                "lead": "A busy table can still lose money.",
+                "lead": "A full house can still lose money.",
                 "points": [
                   "Write what goes into each dish",
                   "See what the dish costs you",
                   "See what you earn on it",
-                  "Cost updates when you buy at a new price",
-                  "Every sale takes ingredients off stock",
+                  "Cost changes when you buy at a new price",
+                  "Ingredients come off stock with each sale",
                   "See how many more plates you can make"
                 ]
               },
@@ -5349,53 +5349,53 @@
                 "lead": "Count it at the end of every shift.",
                 "points": [
                   "The cashier counts the cash",
-                  "The difference from the bills is recorded",
+                  "See if cash is short or extra",
                   "Cash, card, wallet and udhaar kept apart",
-                  "Each person's PIN on every bill*",
-                  "Manager approval for refunds and big discounts*"
+                  "Know who made each bill*",
+                  "Manager must allow refunds and big discounts*"
                 ]
               },
               {
                 "title": "Cancelled orders and waste",
-                "lead": "Food that was cooked and not paid for.",
+                "lead": "Food cooked but not paid for.",
                 "points": [
-                  "Every cancelled order stays on record",
+                  "Every cancelled order is kept",
                   "Who cancelled it, and why",
-                  "Food cancelled after cooking is counted as waste",
-                  "Spoiled or broken stock recorded as waste"
+                  "Cancelled after cooking is counted as waste",
+                  "Note down spoiled or broken items"
                 ]
               },
               {
                 "title": "Suppliers and udhaar",
-                "lead": "Meat, vegetables, gas and regulars.",
+                "lead": "Meat, sabzi, gas and regular customers.",
                 "points": [
-                  "Each supplier's own account",
-                  "Pay now or later",
-                  "Advance paid is shown",
-                  "Udhaar account for regular customers",
-                  "Total to collect and total to pay"
+                  "A separate account for each supplier",
+                  "Pay now or pay later",
+                  "See any advance you have paid",
+                  "An udhaar account for regulars",
+                  "See total to take and total to give"
                 ]
               },
               {
                 "title": "Profit, rent and salaries",
-                "lead": "What the month really gave you.",
+                "lead": "What did you really earn?",
                 "points": [
-                  "Gross profit and net profit",
-                  "Rent, gas, electricity and more",
-                  "Salaries kept as their own type",
-                  "Advance shown on the worker's account",
-                  "Profit split between partners",
-                  "Today, 30 days, 12 months or your own dates"
+                  "See your profit, before and after expenses",
+                  "Add rent, gas, bijli and other costs",
+                  "Add salaries",
+                  "See each worker's advance",
+                  "Split profit between partners",
+                  "Check today, this month or any dates"
                 ]
               },
               {
                 "title": "Delivery riders",
                 "lead": "Your cash is out on a bike.",
                 "points": [
-                  "Send each order out with a rider",
-                  "Marked delivered or not delivered",
-                  "See cash each rider is carrying",
-                  "Record cash handed in"
+                  "Send each order with a rider",
+                  "Mark it delivered or not",
+                  "See cash each rider still has",
+                  "Note the cash they hand in"
                 ]
               }
             ]
@@ -5409,7 +5409,7 @@
         "kicker": "For restaurants & cafes",
         "title": "POS software for restaurant & cafe.",
         "titleHighlight": "Orders to the kitchen, bills at the counter.",
-        "description": "See what each dish earns, count the cash every shift, and keep cancelled orders, waste, suppliers, salaries and rider cash on record. Orders go to the right kitchen printer, and counters keep billing when the internet is down.",
+        "description": "See what each dish earns and count the cash every shift. Keep a record of cancelled orders, waste, suppliers, salaries and rider cash. Orders go to the right kitchen printer, even when the internet is off.",
         "stats": [
           {
             "value": "Tables",
@@ -7072,78 +7072,79 @@
       {
         "topics": [
           {
-            "title": "Your money questions.",
-            "highlight": "Answered one by one.",
-            "note": "* Needs the Brand or Enterprise plan.",
+            "title": "Where does your money go?",
+            "highlight": "See it for yourself.",
+            "note": "* Only in the Brand or Enterprise plan.",
             "items": [
               {
-                "title": "Buying and selling old phones",
-                "lead": "Your biggest money in and out.",
+                "title": "Old phones",
+                "lead": "Most of your money goes in and out here.",
                 "points": [
-                  "IMEI for every handset, and IMEI search",
-                  "Condition: new, used or refurbished",
-                  "What each one cost you",
-                  "Who you bought it from, with phone number",
-                  "Selling price for a trade-in phone",
-                  "Trade-in against a new phone"
+                  "Save the IMEI of every phone",
+                  "Mark it new, used or refurbished",
+                  "See what each phone cost you",
+                  "Save who you bought it from, with number",
+                  "Set its selling price",
+                  "Take an old phone against a new one"
                 ]
               },
               {
-                "title": "Buying new stock",
-                "lead": "Know what you still owe each dealer.",
+                "title": "New stock",
+                "lead": "See how much you still have to pay.",
                 "points": [
-                  "Enter the supplier's bill and stock goes up",
-                  "Discount and tax on the bill",
-                  "Pay now or later",
-                  "Each dealer's own account",
-                  "Advance paid to a dealer is shown",
-                  "Cancel a wrong purchase, with a reason"
+                  "Enter the bill, stock is added",
+                  "Add the discount and tax",
+                  "Pay now or pay later",
+                  "A separate account for each dealer",
+                  "See any advance you have paid",
+                  "Wrong bill? Cancel it and write why"
                 ]
               },
               {
-                "title": "Udhaar and dues",
-                "lead": "Money that is yours but not in your hand.",
+                "title": "Udhaar",
+                "lead": "Who still has to pay you?",
                 "points": [
-                  "An account for every customer",
-                  "Set the most a customer may owe",
-                  "Vendors who take goods get their own account",
-                  "Total to collect and total to pay",
-                  "Receive by cash, bank or wallet"
+                  "An account for each customer",
+                  "Set a limit for udhaar",
+                  "Shops that take goods from you get an account",
+                  "See total to take and total to give",
+                  "Take payment in cash, bank or wallet"
                 ]
               },
               {
                 "title": "Profit and expenses",
-                "lead": "What the month really gave you.",
+                "lead": "What did you really earn?",
                 "points": [
-                  "Gross profit and net profit",
-                  "Rent, electricity, transport and more",
-                  "Rent saved once, recorded each month",
-                  "Photo of the bill on an expense",
-                  "Where each Rs 100 of sales went",
-                  "Today, 30 days, 12 months or your own dates"
+                  "See your profit, before and after expenses",
+                  "Add rent, bijli and other costs",
+                  "Add salaries",
+                  "Keep a photo of the bill",
+                  "See where each Rs 100 went",
+                  "Check today, this month or any dates"
                 ]
               },
               {
                 "title": "Staff and partners",
-                "lead": "Trust is good. A record is better.",
+                "lead": "Keep a simple record.",
                 "points": [
-                  "Salaries kept as their own type",
-                  "Advance shown on the worker's account",
+                  "Count the drawer when a shift ends",
+                  "See if cash is short or extra",
+                  "See each worker's advance",
                   "Hide cost and profit from staff",
-                  "Each person's PIN on every bill*",
-                  "Manager approval for refunds and big discounts*",
-                  "Profit split between partners"
+                  "Know who made each bill*",
+                  "Manager must allow refunds and big discounts*",
+                  "Split profit between partners"
                 ]
               },
               {
-                "title": "Stock on the shelf",
-                "lead": "Small items add up to big money.",
+                "title": "Small items",
+                "lead": "Small things, big money.",
                 "points": [
                   "Barcode, price and count for every item",
-                  "Low stock warning",
-                  "Stock count",
-                  "Buying list",
-                  "Price cut labels"
+                  "Get told when stock is low",
+                  "Make your buying list",
+                  "Count your stock any time",
+                  "Put a sale price and print new tags"
                 ]
               }
             ]
@@ -7157,7 +7158,7 @@
         "kicker": "For mobile and accessory shops",
         "title": "POS software for your mobile and accessory shop.",
         "titleHighlight": "One clear stock list.",
-        "description": "Old phones, new stock, udhaar, staff money and daily costs: record each once and see your profit. Phones are kept by IMEI, accessories by barcode, and billing works when the internet drops.",
+        "description": "Old phones, new stock, udhaar, staff money and daily costs. Write each one once and see your profit. Phones are saved by IMEI, small items by barcode, and you can bill with the internet off.",
         "stats": [
           {
             "value": "Barcode",
@@ -22032,7 +22033,7 @@
         "kicker": "Mobile shop POS software",
         "title": "Know where your mobile",
         "titleHighlight": "shop's money is.",
-        "description": "Old phones bought from customers, new stock from dealers, udhaar, staff money and daily costs: record each one once, and see what you earned, what you owe and who owes you.",
+        "description": "Buy old phones, bring new stock, give udhaar, pay your staff. Write each one once, and see what you earned, what you have to pay and who has to pay you.",
         "faqTitle": "Questions shop owners ask",
         "faq": [
           {
@@ -22104,100 +22105,100 @@
         "updated": "2026-12-27",
         "topics": [
           {
-            "title": "Your money questions.",
-            "highlight": "Answered one by one.",
-            "note": "* Needs the Brand or Enterprise plan.",
+            "title": "Where does your money go?",
+            "highlight": "See it for yourself.",
+            "note": "* Only in the Brand or Enterprise plan.",
             "items": [
               {
-                "title": "Buying and selling old phones",
-                "lead": "Your biggest money in and out.",
+                "title": "Old phones",
+                "lead": "Most of your money goes in and out here.",
                 "points": [
-                  "IMEI for every handset, and IMEI search",
-                  "Condition: new, used or refurbished",
-                  "A short note on each phone",
-                  "What each one cost you",
-                  "Selling price for a trade-in phone",
-                  "Trade-in against a new phone",
-                  "Who you bought it from, with phone number"
+                  "Save the IMEI of every phone",
+                  "Mark it new, used or refurbished",
+                  "See what each phone cost you",
+                  "Save who you bought it from, with number",
+                  "Set its selling price",
+                  "Take an old phone against a new one"
                 ]
               },
               {
-                "title": "Buying new stock",
-                "lead": "Know what you still owe each dealer.",
+                "title": "New stock",
+                "lead": "See how much you still have to pay.",
                 "points": [
-                  "Enter the supplier's bill and stock goes up",
-                  "Discount and tax on the bill",
-                  "Pay now or later",
-                  "Each dealer's own account",
-                  "Advance paid to a dealer is shown",
-                  "Cancel a wrong purchase, with a reason"
+                  "Enter the bill, stock is added",
+                  "Add the discount and tax",
+                  "Pay now or pay later",
+                  "A separate account for each dealer",
+                  "See any advance you have paid",
+                  "Wrong bill? Cancel it and write why"
                 ]
               },
               {
                 "title": "Udhaar and installments",
-                "lead": "Money that is yours but not in your hand.",
+                "lead": "Who still has to pay you?",
                 "points": [
-                  "An account for every customer",
-                  "Set the most a customer may owe",
+                  "An account for each customer",
+                  "Set a limit for udhaar",
                   "Down payment and monthly installments",
-                  "What is still to collect",
-                  "Total to collect and total to pay",
-                  "Receive by cash, bank or wallet"
+                  "See what is still to come",
+                  "See total to take and total to give",
+                  "Take payment in cash, bank or wallet"
                 ]
               },
               {
                 "title": "Profit and expenses",
-                "lead": "What the month really gave you.",
+                "lead": "What did you really earn?",
                 "points": [
-                  "Gross profit and net profit",
-                  "Rent, electricity, transport and more",
-                  "Rent saved once, recorded each month",
-                  "Photo of the bill on an expense",
-                  "Where each Rs 100 of sales went",
-                  "Today, 30 days, 12 months or your own dates"
+                  "See your profit, before and after expenses",
+                  "Add rent, bijli and other costs",
+                  "Add salaries",
+                  "Keep a photo of the bill",
+                  "See where each Rs 100 went",
+                  "Check today, this month or any dates"
                 ]
               },
               {
                 "title": "Staff and partners",
-                "lead": "Trust is good. A record is better.",
+                "lead": "Keep a simple record.",
                 "points": [
-                  "Salaries kept as their own type",
-                  "Advance shown on the worker's account",
+                  "Count the drawer when a shift ends",
+                  "See if cash is short or extra",
+                  "See each worker's advance",
                   "Hide cost and profit from staff",
-                  "Each person's PIN on every bill*",
-                  "Manager approval for refunds and big discounts*",
-                  "Profit split between partners"
+                  "Know who made each bill*",
+                  "Manager must allow refunds and big discounts*",
+                  "Split profit between partners"
                 ]
               },
               {
-                "title": "Stock that is stuck",
-                "lead": "Cash sleeping on the shelf.",
+                "title": "Slow phones",
+                "lead": "Money sitting on the shelf.",
                 "points": [
-                  "Phones in stock for 60 days or more",
-                  "Value of all phones at what you paid",
-                  "Accessories by barcode",
-                  "Low stock warning",
-                  "Stock count",
-                  "Price cut labels"
+                  "See phones not sold for 60 days",
+                  "See how much money is in your phones",
+                  "Scan accessories by barcode",
+                  "Get told when stock is low",
+                  "Count your stock any time",
+                  "Put a sale price and print new tags"
                 ]
               }
             ]
           },
           {
             "title": "And the phone itself.",
-            "highlight": "Never a guess.",
+            "highlight": "No guessing.",
             "items": [
               {
                 "title": "IMEI on the bill",
-                "lead": "The sale shows which handset left the shop. Add the customer's name and it shows who took it."
+                "lead": "The bill shows which phone was sold. Add the customer's name and you know who took it."
               },
               {
                 "title": "Warranty",
-                "lead": "Set the months once. It starts from the day of sale. Search the IMEI to see if it is still covered."
+                "lead": "Set the months once. It starts from the day of sale. Search the IMEI to see if warranty is left."
               },
               {
                 "title": "Internet off",
-                "lead": "Billing continues at the counter. Bills go to the cloud backup when you are online again."
+                "lead": "You can still make bills. They go to the cloud when the internet is back."
               }
             ]
           }
