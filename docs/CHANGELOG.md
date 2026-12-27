@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27: WhatsApp codes can be looked up
+
+- The `ZP-XXXXX` code at the end of a WhatsApp message was random and saved nowhere. The click is now saved with the code and the button's place, and Admin → Analytics has "Find a WhatsApp code". Privacy page says so. New columns `events.ref`, `events.spot` (run `schema.sql`). `whatsapp.js`, `track.js`, `App.jsx`, `AccountApp.jsx`, `Analytics.jsx`, `admin.css`, `landing-content.json`.
+
 ## 2026-12-27: Home page demo buttons now say "Start your free trial"
 
 - The button under the video, the bar at the bottom on phones and the WhatsApp badge under the hero now say "Start your free trial", like the hero and closing buttons. The same words are now on the button on every other page, the footer link, the city pages and the sign-in page link. The Brand plan card keeps "Start with a live demo" (owner). They still open WhatsApp. `landing-content.json`, `InfoPage.jsx`, `admin/sections.js`.

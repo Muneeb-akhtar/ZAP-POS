@@ -18,7 +18,7 @@ import PhoneBar from './components/PhoneBar.jsx'
 import InfoPage from './components/InfoPage.jsx'
 import { trackClick, trackView, trackVisit } from './lib/track.js'
 import { installerLink, useLatestRelease } from './lib/release.js'
-import { whatsappUrl } from './lib/whatsapp.js'
+import { refCode, spotOf, whatsappUrl } from './lib/whatsapp.js'
 
 
 // Where content comes from:
@@ -57,14 +57,21 @@ export default function App({ initialContent, path = '/' }) {
     trackVisit()
     const click = (e) => {
       const tracked = e.target.closest?.('[data-track]')
-      if (tracked) trackClick(tracked.dataset.track)
-      // a plan's button also counts which plan was picked (plan-Dukaan, plan-Brand, plan-Enterprise) next to the demo click
-      if (tracked?.dataset.plan) trackClick(`plan-${tracked.dataset.plan}`)
       const demo = e.target.closest?.('a[href="#demo"]')
-      if (demo) { e.preventDefault(); window.open(demoRef.current({ plan: demo.dataset.plan ?? null }), '_blank', 'noopener') }
       // the WhatsApp buttons (corner button, FAQ) open the same chat with the "more details" message already typed; without script they keep their plain link
       const ask = e.target.closest?.('a[data-track="whatsapp"]')
-      if (ask) { e.preventDefault(); window.open(demoRef.current({ kind: 'ask' }), '_blank', 'noopener') }
+      // a click that opens WhatsApp gets a code: typed into the message and saved with the click, so the chat can be looked up
+      let code
+      if (demo || ask) {
+        e.preventDefault()
+        const ref = refCode()
+        code = { ref, spot: spotOf(demo ?? ask) }
+        window.open(demoRef.current(demo ? { plan: demo.dataset.plan ?? null, ref } : { kind: 'ask', ref }), '_blank', 'noopener')
+      }
+      if (tracked) trackClick(tracked.dataset.track, code)
+      else if (demo) trackClick('demo', code)
+      // a plan's button also counts which plan was picked (plan-Dukaan, plan-Brand, plan-Enterprise) next to the demo click
+      if (tracked?.dataset.plan) trackClick(`plan-${tracked.dataset.plan}`)
     }
     document.addEventListener('click', click)
     const pricing = document.getElementById('pricing')

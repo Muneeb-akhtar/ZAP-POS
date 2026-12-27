@@ -212,6 +212,7 @@ code { font-family: var(--font-mono); font-size: .88em; padding: 1px 6px; border
 .adm-tabs { justify-self: start; }
 .adm-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .adm-search { position: relative; flex: 1 1 260px; max-width: 420px; }
+.adm-findcode { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .adm-search svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--muted); }
 .adm .adm-search input { padding-left: 36px; background: var(--surface); }
 .adm .adm-select { width: auto; background: var(--surface); }

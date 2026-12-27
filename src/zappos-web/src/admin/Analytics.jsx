@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react'
-import { pct, statusLabel, toDay, useBiz, useStats } from './biz.js'
+import { pct, statusLabel, supabase, toDay, useBiz, useStats } from './biz.js'
 import { BarList, Bars, Funnel, Stat } from './Charts.jsx'
 import { Card, PageBar } from './ui.jsx'
+import Icon from '../components/Icons.jsx'
 
 const CLICK_LABELS = {
   demo: 'Book a demo', whatsapp: 'WhatsApp', call: 'Tapped to call', download: 'Download for Windows', portal: 'Portal login',
@@ -20,6 +21,36 @@ export const dailySeries = (stats, key) => (stats?.daily ?? []).map((d) => ({
 // Why stats might be missing, in plain words.
 export function StatsError({ error }) {
   return <p className="adm-intro warn">Couldn't load visitor stats ({error}). Run the latest <code>supabase/schema.sql</code> in Supabase → SQL Editor.</p>
+}
+
+// A visitor's WhatsApp message ends with a code; this finds the tap that made it.
+function FindCode() {
+  const [q, setQ] = useState('')
+  const [result, setResult] = useState(null)
+
+  const find = async (e) => {
+    e.preventDefault()
+    const tail = q.toUpperCase().replace(/[^A-Z0-9]/g, '').replace(/^ZP(?=.{5}$)/, '')
+    if (!tail) return
+    const ref = `ZP-${tail}`
+    const { data, error } = await supabase.from('events').select('created_at, name, page, spot, device').eq('ref', ref).order('created_at').limit(1)
+    setResult({ ref, row: data?.[0], error: error?.message })
+  }
+
+  const r = result?.row
+  return (
+    <Card title="Find a WhatsApp code" className="span2">
+      <form className="adm-findcode" onSubmit={find}>
+        <div className="adm-search"><Icon name="search" size={16} /><input type="search" placeholder="Code from the message, e.g. ZP-N84G5" value={q} onChange={(e) => setQ(e.target.value)} /></div>
+        <button className="btn btn-primary">Find</button>
+      </form>
+      {result && (r ? (
+        <p><b>{result.ref}</b>: tapped on {new Date(r.created_at).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit', hour12: true })} · {r.page === '/' ? 'Home page' : r.page} · {r.spot ?? CLICK_LABELS[r.name]} · {DEVICE_LABELS[r.device]}</p>
+      ) : (
+        <p>{result.error ? `Couldn't search (${result.error}).` : `${result.ref} isn't saved. Codes are saved from 27 Dec 2026, and not for visitors with "Do Not Track" on or for your own browser.`}</p>
+      ))}
+    </Card>
+  )
 }
 
 const countBy = (rows, key, fallback = 'Not given') => {
@@ -59,6 +90,7 @@ export default function Analytics() {
         </div>
 
         <div className="adm-two">
+          <FindCode />
           <Card title="Visitors per day" className="span2">
             {stats ? <Bars data={dailySeries(stats, 'visitors')} name="visitors" /> : <div className="adm-skel" />}
           </Card>

@@ -223,11 +223,15 @@ create table if not exists public.events (
 );
 -- Page path ("/pharmacy-pos", no query string), added 2026-12-22 so Analytics can show which pages lead to contact.
 alter table public.events add column if not exists page text check (char_length(page) <= 80);
+-- The code typed into a WhatsApp message (ZP-XXXXX) and where the tapped button was, added 2026-12-27.
+alter table public.events add column if not exists ref text check (char_length(ref) <= 12);
+alter table public.events add column if not exists spot text check (char_length(spot) <= 40);
 create index if not exists events_created_at on public.events (created_at desc);
+create index if not exists events_ref on public.events (ref) where ref is not null;
 
 alter table public.events enable row level security;
 revoke all on public.events from anon;
-grant insert (type, name, visitor, device, referrer, campaign, page) on public.events to anon;
+grant insert (type, name, visitor, device, referrer, campaign, page, ref, spot) on public.events to anon;
 
 drop policy if exists "Visitors can send events" on public.events;
 create policy "Visitors can send events" on public.events for insert to anon with check (true);

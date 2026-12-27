@@ -60,7 +60,7 @@ function send(type, name = null, extra = {}) {
 }
 
 export const trackVisit = () => send('visit', null, { referrer: referrer(), campaign: campaign() })
-export const trackClick = (name) => send('click', String(name).slice(0, 40))
+export const trackClick = (name, extra) => send('click', String(name).slice(0, 40), extra)
 
 const viewed = new Set()
 export const trackView = (name) => { if (!viewed.has(name)) { viewed.add(name); send('view', name) } }

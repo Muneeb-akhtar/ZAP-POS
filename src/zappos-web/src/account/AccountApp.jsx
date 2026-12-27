@@ -3,7 +3,8 @@ import Icon, { Logo } from '../components/Icons.jsx'
 import { ThemeToggle } from '../components/Sections.jsx'
 import { defaultContent } from '../lib/defaults.js'
 import { CONTENT_ID, mergeContent } from '../lib/content.js'
-import { whatsappUrl } from '../lib/whatsapp.js'
+import { refCode, whatsappUrl } from '../lib/whatsapp.js'
+import { trackClick } from '../lib/track.js'
 import { installerLink, useLatestRelease } from '../lib/release.js'
 import DownloadLink from '../components/DownloadLink.jsx'
 import { BILLING, METHODS, dateFmt, rs, supabase } from '../admin/biz.js'
@@ -212,7 +213,7 @@ export default function AccountApp() {
   else if (!session) {
     const want = wantInstall && (wantInstall === 'iphone' ? 'iphone' : 'android')
     const phone = isPhone()
-    return <SignInFlow t={t} links={links} demoUrl={() => whatsappUrl(content)} start={location.hash === '#signup' ? 'signup' : 'login'}
+    return <SignInFlow t={t} links={links} demoUrl={() => { const ref = refCode(); trackClick('demo', { ref, spot: 'Sign-in page' }); return whatsappUrl(content, { ref }) }} start={location.hash === '#signup' ? 'signup' : 'login'}
       install={want && phone && <InstallHint o={t.owner} want={want} />} getApp={want && !phone ? want : null} />
   } else return <MyAccount key={session.user.id} t={t} ti={content.invoice} links={links} session={session} brand={content.brand} />
   return <Shell brand={content.brand} o={t.owner}>{body}</Shell>
