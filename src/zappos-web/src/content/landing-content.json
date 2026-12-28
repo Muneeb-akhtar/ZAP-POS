@@ -18182,6 +18182,45 @@
       },
       {
         "slug": "pos-cloud-sync",
+        "cloudHelp": {
+          "kicker": "Cloud · see every shop",
+          "title": "How the cloud helps",
+          "titleHighlight": "your business",
+          "lead": "You bill on your own PC, so the internet never stops a sale. The cloud is what lets you watch the business when you are not at the counter.",
+          "cards": [
+            {
+              "title": "See today's sales from anywhere",
+              "text": "Open the web portal or the phone app and see today's sales for every branch. No need to call the shop."
+            },
+            {
+              "title": "All your branches in one place",
+              "text": "Every branch shows on one screen, and each branch has its own page too."
+            },
+            {
+              "title": "A safe copy of your records",
+              "text": "Sales, stock and shift records are also saved in the ZAP cloud, not only on the shop PC."
+            },
+            {
+              "title": "Numbers you can trust",
+              "text": "Every bill reaches the cloud once, however many times it is sent. Totals are never counted twice."
+            },
+            {
+              "title": "Manage from your phone",
+              "text": "Change products, customers, suppliers and categories from the phone app, and open or close cash drawers."
+            },
+            {
+              "title": "Your data stays yours",
+              "text": "Each shop sees only its own data. Other shops can never see yours."
+            }
+          ],
+          "plansTitle": "Plans that include the cloud dashboard",
+          "plansText": "The web portal and the phone app come with Brand and Enterprise.",
+          "planIds": [
+            "brand",
+            "enterprise"
+          ],
+          "note": "Billing always happens on the shop's counters, with or without internet."
+        },
         "menu": "Cloud sync",
         "icon": "cloud",
         "seoTitle": "POS Software with Cloud Sync in Pakistan | ZAP POS",
@@ -23622,6 +23661,45 @@
       },
       {
         "slug": "owner-web-portal",
+        "cloudHelp": {
+          "kicker": "Cloud · see every shop",
+          "title": "How the cloud helps",
+          "titleHighlight": "your business",
+          "lead": "You bill on your own PC, so the internet never stops a sale. The cloud is what lets you watch the business when you are not at the counter.",
+          "cards": [
+            {
+              "title": "See today's sales from anywhere",
+              "text": "Open the web portal or the phone app and see today's sales for every branch. No need to call the shop."
+            },
+            {
+              "title": "All your branches in one place",
+              "text": "Every branch shows on one screen, and each branch has its own page too."
+            },
+            {
+              "title": "A safe copy of your records",
+              "text": "Sales, stock and shift records are also saved in the ZAP cloud, not only on the shop PC."
+            },
+            {
+              "title": "Numbers you can trust",
+              "text": "Every bill reaches the cloud once, however many times it is sent. Totals are never counted twice."
+            },
+            {
+              "title": "Manage from your phone",
+              "text": "Change products, customers, suppliers and categories from the phone app, and open or close cash drawers."
+            },
+            {
+              "title": "Your data stays yours",
+              "text": "Each shop sees only its own data. Other shops can never see yours."
+            }
+          ],
+          "plansTitle": "Plans that include the cloud dashboard",
+          "plansText": "The web portal and the phone app come with Brand and Enterprise.",
+          "planIds": [
+            "brand",
+            "enterprise"
+          ],
+          "note": "Billing always happens on the shop's counters, with or without internet."
+        },
         "menu": "Owner web portal",
         "icon": "monitor",
         "seoTitle": "Owner Web Portal: See All Branches on a Computer | ZAP POS",

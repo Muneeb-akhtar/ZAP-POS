@@ -18,7 +18,7 @@ const bestSaving = (plans) => Math.max(0, ...plans
   .filter((p) => p.monthly && p.annual)
   .map((p) => Math.round((1 - p.annual / (p.monthly * 12)) * 100)))
 
-function ReceiptPlan({ p, annual, links, labels }) {
+export function ReceiptPlan({ p, annual, links, labels }) {
   const amount = perMonth(p, annual)
   return (
     <div className={`rplan ${p.featured ? 'featured' : ''}`}>

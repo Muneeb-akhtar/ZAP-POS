@@ -12,6 +12,7 @@ import { Story, More } from './Explain.jsx'
 import FeatureList from './FeatureList.jsx'
 import DemoVideo from './DemoVideo.jsx'
 import { FinalCta } from './Sections.jsx'
+import CloudHelp from './CloudHelp.jsx'
 import { telHref } from '../lib/phone.js'
 import { sizeLabel } from '../lib/release.js'
 
@@ -186,6 +187,7 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
           </div>
         </section>
       )}
+      {page.cloudHelp && <CloudHelp data={page.cloudHelp} pricing={pricing} links={links} />}
       {page.showDownload && <DownloadCard page={page} links={links} release={release} />}
       {page.showPricing && <Pricing data={pricing} links={links} />}
       {page.guide && demo}

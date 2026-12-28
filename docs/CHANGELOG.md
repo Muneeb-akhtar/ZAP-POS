@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-28: "How the cloud helps your business" on the cloud pages
+- New section on `/pos-cloud-sync` and `/owner-web-portal`: six cards that open on tap (what the cloud gives a shop owner), then the real Brand and Enterprise plan receipts (the plans that include the cloud dashboard). Text is the page's `cloudHelp` key in `landing-content.json`; the plan lines come from `pricing`.
+- Files: `components/CloudHelp.jsx` (new), `components/InfoPage.jsx`, `components/Pricing.jsx` (`ReceiptPlan` is now exported), `styles.css` ("Cloud help section" block), `content/landing-content.json`.
+- Pushed on the owner's yes.
+
 ## 2026-12-28 (SEO, twice-weekly): FBR POS ID and POS kya hai pages
 
 - Almost every page with Google showings was changed in the last 3 weeks (23 and 25 Dec passes), so this run took the two with Pakistan searches at positions 3 to 7, no clicks, and whose quick answers had not been tuned in an SEO run. They also split one search: "pos number kya hota hai" showed both pages (2.8 and 4.8). Search Console, last 28 days, Pakistan, before the change:
