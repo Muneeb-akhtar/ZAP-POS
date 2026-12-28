@@ -3526,8 +3526,8 @@
         "slug": "fbr-pos-id-registration",
         "menu": "Get an FBR POS ID",
         "icon": "receipt",
-        "seoTitle": "POS Number Kya Hota Hai? FBR POS ID and How to Get One",
-        "seoDescription": "POS number means your FBR POS ID. Get one: register on Iris, add each counter under POS Client Registration on e.fbr.gov.pk, then enter it in your POS.",
+        "seoTitle": "FBR POS Registration: POS Number Kya Hai? How to Get It",
+        "seoDescription": "POS number is the POS ID FBR gives each counter. To get one, register for sales tax, then add each counter under POS Client Registration on e.fbr.gov.pk.",
         "kicker": "Guide · FBR POS registration",
         "title": "How to get an FBR POS ID",
         "titleHighlight": "for every counter.",
@@ -3548,6 +3548,10 @@
           {
             "q": "What is the difference between a POS ID and an FBR invoice number?",
             "a": "The POS ID identifies one counter and is issued once, when you register it. The FBR invoice number is issued for every bill that counter reports, and is printed on the receipt with the QR code."
+          },
+          {
+            "q": "What is a POS ID in FBR?",
+            "a": "It is the number FBR gives one point of sale (one counter) when you register it under POS Client Registration. It is also called the POS number or POS registration number. A shop with three counters has three POS IDs."
           },
           {
             "q": "How do I check my FBR POS ID?",
@@ -3579,7 +3583,7 @@
           "fbr-invoice-verification",
           "sales-tax-calculator"
         ],
-        "updated": "2026-12-25",
+        "updated": "2026-12-28",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "4 min read",
@@ -3590,7 +3594,7 @@
             "button": "Ask on WhatsApp"
           },
           "quickLabel": "Quick answer",
-          "quick": "Register for sales tax on Iris and get your STRN. Then log in at e.fbr.gov.pk, open Registration, then POS Client Registration, and enter each counter. FBR gives a number for each one. Type it into your POS software.",
+          "quick": "A POS number (POS ID) is the registration number FBR gives each counter of a sales tax registered shop. To get one, register for sales tax on Iris (STRN), then log in at e.fbr.gov.pk, open Registration, then POS Client Registration, and add each counter. Type the number FBR gives into your POS software.",
           "sections": [
             {
               "kind": "check",
@@ -17211,8 +17215,8 @@
         "slug": "pos-software-kya-hai",
         "menu": "POS software kya hai?",
         "icon": "monitor",
-        "seoTitle": "POS Kya Hota Hai? Matlab aur Dukan Ke Faide",
-        "seoDescription": "POS ka matlab Point of Sale, yani jahan customer paisay deta hai. POS software, POS machine aur POS number mein farq, aur dukan ko kya faida: Roman Urdu mein.",
+        "seoTitle": "POS Kya Hota Hai? POS Ka Matlab, Machine aur Software",
+        "seoDescription": "POS ka matlab point of sale, yani jahan customer paisay deta hai. POS machine card leti hai, POS software bill aur stock sambhalta hai. Roman Urdu mein asaan guide.",
         "kicker": "Guide",
         "title": "POS software kya hai?",
         "titleHighlight": "Dukandaron ke liye asaan guide.",
@@ -17224,12 +17228,16 @@
             "a": "POS ka matlab point of sale hai, yani woh jagah jahan customer paisay deta hai. Dukan mein POS software counter ke computer par chalta hai, bill banata hai, paisay darj karta hai aur stock update karta hai."
           },
           {
-            "q": "POS machine aur POS software mein kya farq hai?",
+            "q": "POS machine kya hoti hai, aur POS software se kya farq hai?",
             "a": "POS machine bank ki card machine hai jo sirf payment leti hai. POS software bill banata hai, stock aur sale ka record rakhta hai. Aik dukan mein dono ho sakte hain."
           },
           {
+            "q": "POS payment ya POS sale ka kya matlab hai?",
+            "a": "Bank statement par \"POS sale\" ya \"POS purchase\" ka matlab hai ke aap ne kisi dukan ki card machine par card (jaise Visa ya Mastercard) se payment ki. Yeh ATM se nikale gaye paisay nahi, dukan par kharidari hai."
+          },
+          {
             "q": "POS number kya hota hai?",
-            "a": "Aksar iska matlab FBR ka POS number hota hai, jo FBR har counter ko deta hai taake us counter ke bills FBR tak pohanch sakein. Yeh aapke NTN se alag number hai."
+            "a": "Aksar iska matlab FBR ka POS number (POS ID) hota hai, jo FBR har counter ko deta hai. Yeh aapke NTN ya STRN se alag hai. Poori tafseel aur number lene ka tareeqa: [FBR POS ID guide](/fbr-pos-id-registration)."
           },
           {
             "q": "Kya barcode scanner zaroori hai?",
@@ -17267,7 +17275,7 @@
           "retail-pos-software-pakistan",
           "fbr-pos-integration-guide"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-28",
         "guide": {
           "by": "ZAP POS team ki taraf se",
           "read": "6 minute",
@@ -17278,7 +17286,7 @@
             "button": "WhatsApp par poochein"
           },
           "quickLabel": "Mukhtasar jawab",
-          "quick": "POS ka matlab hai point of sale, yani jahan customer paisay deta hai. POS software counter ke computer par bill banata hai, paisay likhta hai aur stock khud kam karta hai. Is ke liye Windows computer chahiye. Acha POS internet band hone par bhi chalta hai.",
+          "quick": "POS ka matlab hai point of sale, yani woh jagah jahan customer paisay deta hai. Dukan par POS do cheezein hoti hain: bank ki POS machine jo card se payment leti hai, aur POS software jo counter ke computer par bill banata hai aur stock khud kam karta hai. ZAP POS aik Windows POS software hai jo internet band hone par bhi bill banata rehta hai.",
           "sections": [
             {
               "kind": "cards",

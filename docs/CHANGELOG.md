@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-28 (SEO, twice-weekly): FBR POS ID and POS kya hai pages
+
+- Almost every page with Google showings was changed in the last 3 weeks (23 and 25 Dec passes), so this run took the two with Pakistan searches at positions 3 to 7, no clicks, and whose quick answers had not been tuned in an SEO run. They also split one search: "pos number kya hota hai" showed both pages (2.8 and 4.8). Search Console, last 28 days, Pakistan, before the change:
+  - `/fbr-pos-id-registration`: 24 showings, 0 clicks, position about 4.9; "pos registration" 7 at 5.9, "pos number kya hota hai" 5 at 2.8, "pos id" 4 at 4.2, "what is pos id" 3 at 4.3.
+  - `/pos-software-kya-hai`: 27 showings, 0 clicks, position about 7.0; "pos kya hota hai" 5 at 5.2, "pos number kya hota hai" 5 at 4.8, "pos kise kahate hain", "pos kya hai", "pos machine kya hoti hai", "pos payment kya hota hai", "pos sale visa meaning in urdu".
+- `/fbr-pos-id-registration` is now the answer for "pos number" and "pos registration": title "FBR POS Registration: POS Number Kya Hai? How to Get It" (55 characters), new description, quick answer opens with what a POS number is, then the steps. New question "What is a POS ID in FBR?".
+- `/pos-software-kya-hai`: title "POS Kya Hota Hai? POS Ka Matlab, Machine aur Software" (53), new description, quick answer names the card machine and the software in the first two sentences. The "POS number" answer is shorter and links to `/fbr-pos-id-registration` (one page per search). New question "POS payment ya POS sale ka kya matlab hai?"; the machine question now reads "POS machine kya hoti hai…".
+- Facts checked 28 Dec: FBR's POS booklet (download1.fbr.gov.pk, rules 150R, 150XC, 150XE) and Splendid Accounts' FBR integration page (e.fbr.gov.pk → Registration → POS Client Registration, POS registration numbers). The "Have these ready" field list was not re-confirmed (FBR's S.R.O. pages are scans); left as it was.
+- Both `updated` 2026-12-28. Sitemap count unchanged (123). File: `src/zappos-web/src/content/landing-content.json`.
+
 ## 2026-12-27: WhatsApp codes can be looked up
 
 - The `ZP-XXXXX` code at the end of a WhatsApp message was random and saved nowhere. The click is now saved with the code and the button's place, and Admin → Analytics has "Find a WhatsApp code". Privacy page says so. New columns `events.ref`, `events.spot` (run `schema.sql`). `whatsapp.js`, `track.js`, `App.jsx`, `AccountApp.jsx`, `Analytics.jsx`, `admin.css`, `landing-content.json`.
