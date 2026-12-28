@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-28: Cloud switch per shop (Admin → Plans → Cloud) — not live yet
+- Owner request: switch one client's cloud off so Supabase refuses that shop, delete what it uploaded, keep the client, their login and kind of business.
+- `supabase/schema.sql` §33: `leads.business_type` (13 kinds, required before switching off), `leads.cloud_off`, `leads.cloud_off_at`; trigger `zap_cloud.refuse_when_cloud_off()` on `records`, `backups`, `commands`, `transfers` (insert/update) and `branches` (insert) refuses with errcode 42501; `admin_cloud_switch(lead, off)` and `admin_cloud_purge(lead)` (admin only). Licence checks and billing are untouched. Tested in a rolled-back transaction on the live project (block, purge counts, org/branch/lead kept, switch back on, anon refused).
+- New edge function `supabase/functions/cloud-switch/` (checks admin, switches, deletes the backup files from `branch-backups`, then purges rows; if file deletion fails nothing is purged and it can be run again).
+- `admin/PlanCodes.jsx`: "Cloud" button per key and a `CloudSheet` (kind of business, switch off/on with a sure-step); `ConfirmButton` accepts `disabled`.
+- Not applied to the live database, not deployed, not pushed: waiting for the owner's yes.
+
 ## 2026-12-28: "How the cloud helps your business" on the cloud pages
 - New section on `/pos-cloud-sync` and `/owner-web-portal`: six cards that open on tap (what the cloud gives a shop owner), then the real Brand and Enterprise plan receipts (the plans that include the cloud dashboard). Text is the page's `cloudHelp` key in `landing-content.json`; the plan lines come from `pricing`.
 - Files: `components/CloudHelp.jsx` (new), `components/InfoPage.jsx`, `components/Pricing.jsx` (`ReceiptPlan` is now exported), `styles.css` ("Cloud help section" block), `content/landing-content.json`.

@@ -37,11 +37,11 @@ export function Card({ title, action, children, className = '' }) {
 }
 
 // Two-step delete: first click arms it, second click within 3 s does it.
-export function ConfirmButton({ onConfirm, children = 'Delete', confirmText = 'Sure? Delete', className = '' }) {
+export function ConfirmButton({ onConfirm, children = 'Delete', confirmText = 'Sure? Delete', className = '', disabled = false }) {
   const [armed, setArmed] = useState(false)
   useEffect(() => { if (!armed) return; const t = setTimeout(() => setArmed(false), 3000); return () => clearTimeout(t) }, [armed])
   return (
-    <button type="button" className={`btn btn-sm ${armed ? 'adm-danger' : 'btn-quiet'} ${className}`} onClick={() => (armed ? onConfirm() : setArmed(true))}>
+    <button type="button" disabled={disabled} className={`btn btn-sm ${armed ? 'adm-danger' : 'btn-quiet'} ${className}`} onClick={() => (armed ? onConfirm() : setArmed(true))}>
       {armed ? confirmText : children}
     </button>
   )

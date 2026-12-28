@@ -36,7 +36,8 @@ export const countersText = (k) => (k.plan_kind === 'brand' ? 'No limit' : k.pla
 
 export default function Plans({ onNewKey, onNewDemo }) {
   const [countersOf, setCountersOf] = useState(null)
-  const { leads } = useBiz()
+  const [cloudOf, setCloudOf] = useState(null)   // the key row whose cloud switch is open
+  const { leads, reload } = useBiz()
   const notify = useNotify()
   const [keys, setKeys] = useState(null)
   const [show, setShow] = useState('current')
@@ -103,6 +104,7 @@ export default function Plans({ onNewKey, onNewDemo }) {
                         {(s.id === 'expiring' || s.id === 'expired' || s.id === 'active') && <button className="btn btn-outline btn-sm" onClick={() => onNewKey(k.lead_id, k.demo ? 'dukan' : k.plan_kind ?? null)}>{k.demo ? 'Make full key' : 'Renew'}</button>}
                         {k.plan_kind === 'dukan' && (s.id === 'active' || s.id === 'expiring') && <button className="btn btn-outline btn-sm" onClick={() => onNewKey(k.lead_id, 'brand', true)}>Upgrade to Brand</button>}
                         {k.plan_kind === 'brand' && s.id !== 'replaced' && <button className="btn btn-quiet btn-sm" onClick={() => setCountersOf(k)}>Counters</button>}
+                        {s.id !== 'replaced' && s.id !== 'revoked' && !k.demo && <button className={`btn btn-sm ${lead?.cloud_off ? 'btn-outline' : 'btn-quiet'}`} onClick={() => setCloudOf(k)}>{lead?.cloud_off ? 'Cloud: off' : 'Cloud'}</button>}
                         {(s.id === 'active' || s.id === 'expiring') && <ConfirmButton onConfirm={() => revoke(k)} confirmText="Sure? Revoke">Revoke</ConfirmButton>}
                         {s.id === 'revoked' && <button className="btn btn-quiet btn-sm" onClick={() => restore(k)}>Restore</button>}
                       </td>
@@ -116,7 +118,62 @@ export default function Plans({ onNewKey, onNewDemo }) {
         )}
       </Card>
       {countersOf && <CountersSheet keyRow={countersOf} shop={byLead[countersOf.lead_id]} onClose={() => setCountersOf(null)} />}
+      {cloudOf && <CloudSheet keyRow={cloudOf} shop={byLead[cloudOf.lead_id]} reload={reload} onClose={() => setCloudOf(null)} />}
     </>
+  )
+}
+
+// The kinds of business ZAP POS knows (the same list as the app's setup). It is saved on the client, so it stays even when the
+// shop's cloud copy is deleted.
+const BUSINESS = [['kiryana', 'Kiryana / general store'], ['supermarket', 'Supermarket'], ['pharmacy', 'Pharmacy'], ['restaurant', 'Restaurant'], ['cafe', 'Cafe'],
+  ['bakery', 'Bakery'], ['cosmetics', 'Cosmetics'], ['hardware', 'Hardware'], ['mobile', 'Mobile shop'], ['books', 'Books and stationery'],
+  ['clothing', 'Clothing'], ['shoes', 'Shoes'], ['other', 'Other']]
+
+// Cloud switch for one client (owner request 28 Dec 2026, schema §33). Off: the shop's PC can no longer send sales or backups, and
+// everything it uploaded (records and backup files) is deleted for good. Kept: the client, their login, keys, payments and kind of
+// business. Billing is not affected. On: only lifts the block; deleted data does not come back.
+function CloudSheet({ keyRow, shop, reload, onClose }) {
+  const notify = useNotify()
+  const [kind, setKind] = useState(shop?.business_type ?? '')
+  const [busy, setBusy] = useState(false)
+  const off = !!shop?.cloud_off
+  const name = shop?.shop || shop?.name || keyRow.branch_code
+  const saveKind = async (v) => {
+    setKind(v)
+    const { error } = await supabase.from('leads').update({ business_type: v || null }).eq('id', keyRow.lead_id)
+    if (error) notify(error.message, 'error'); else { notify('Kind of business saved on the client.'); reload() }
+  }
+  const run = async (turnOff) => {
+    setBusy(true)
+    const { data, error } = await supabase.functions.invoke('cloud-switch', { body: { lead_id: keyRow.lead_id, off: turnOff } })
+    setBusy(false)
+    const problem = error ? (await error.context?.json?.().catch(() => null))?.error ?? error.message : data?.error
+    if (problem) { notify(problem, 'error'); reload(); return }
+    notify(turnOff ? `Cloud switched off for ${name}. ${data.records ?? 0} records and ${data.files ?? 0} backup files deleted.` : `Cloud switched on for ${name}. Its PC starts sending again at its next try.`)
+    reload()
+  }
+  return (
+    <Sheet title={`Cloud · ${name}`} onClose={onClose}>
+      <p className="adm-hint">Shop <b>{keyRow.branch_code}</b>. Cloud is <b>{off ? `off since ${dateFmt(shop.cloud_off_at)}` : 'on'}</b>. Billing and the licence are never affected.</p>
+      <Field label="Kind of business (kept on the client, even after the cloud data is deleted)">
+        <select value={kind} onChange={(e) => saveKind(e.target.value)}>
+          <option value="">Choose…</option>
+          {BUSINESS.map(([id, t]) => <option key={id} value={id}>{t}</option>)}
+        </select>
+      </Field>
+      {off ? (
+        <>
+          <p className="adm-hint">The shop's PC is refused by ZAP's cloud: no sales sync, no backups, no phone app or web portal data. Its uploaded data was deleted when you switched it off. Switching on only lets it send again from now.</p>
+          <button className="btn btn-outline" disabled={busy} onClick={() => run(false)}>{busy ? 'Working…' : 'Switch cloud on'}</button>
+        </>
+      ) : (
+        <>
+          <p className="adm-hint"><b>What happens:</b> the shop's PC is refused by ZAP's cloud (no sales sync, no nightly backup, no phone app or web portal). Everything it uploaded, records and backup files, is <b>deleted for good</b>. The client, their login, keys, payments and kind of business stay. Billing keeps working on their PC.</p>
+          {!kind && <p className="adm-hint">Choose the kind of business first.</p>}
+          <ConfirmButton onConfirm={() => run(true)} confirmText="Sure? Delete cloud data and switch off" disabled={busy || !kind}>{busy ? 'Working…' : 'Switch cloud off and delete its cloud data'}</ConfirmButton>
+        </>
+      )}
+    </Sheet>
   )
 }
 

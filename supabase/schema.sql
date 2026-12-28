@@ -1757,3 +1757,88 @@ begin
 end $$;
 revoke all on function public.api_v1(text, text, jsonb) from public, anon, authenticated;
 grant execute on function public.api_v1(text, text, jsonb) to service_role;
+
+-- ---------------------------------------------------------------------------------------------------------------------
+-- 33) Cloud switch per shop (owner request 28 Dec 2026). A shop on a one-time plan (or any shop ZAP chooses) can have its cloud
+--     copy switched off from Admin → Plans. Switching off does three things, all checked here in the database:
+--       1. leads.cloud_off = true. Triggers on the cloud tables then refuse every write from that shop (sales sync, nightly
+--          backups, phone-app commands, transfers, a new branch), so an old or changed install cannot get around it.
+--       2. everything the shop uploaded is deleted: records, transfers, commands, backup rows, and the backup files (the
+--          edge function cloud-switch removes the files first, then calls admin_cloud_purge).
+--       3. it keeps the client: lead, login (auth user), plan keys, payments, the cloud org and branch rows (so ZAP still
+--          knows which shop it was), and the kind of business (leads.business_type, set by the admin before switching off).
+--     Billing is never touched: licence_status() and the licence checks work as before. Support messages stay (they are
+--     talk with ZAP, not shop data). Switching back on only lifts the block; deleted data is not restored.
+--     Run this section after the desktop repo's cloud/*.sql files.
+-- ---------------------------------------------------------------------------------------------------------------------
+alter table public.leads add column if not exists business_type text;
+alter table public.leads drop constraint if exists leads_business_type_check;
+alter table public.leads add constraint leads_business_type_check check (business_type is null or business_type in
+  ('restaurant','cafe','bakery','pharmacy','supermarket','kiryana','cosmetics','hardware','mobile','books','clothing','shoes','other'));
+alter table public.leads add column if not exists cloud_off boolean not null default false;
+alter table public.leads add column if not exists cloud_off_at timestamptz;
+-- visitors may only insert the columns they were granted (column grants), so these new columns are the admin's alone
+
+create or replace function zap_cloud.refuse_when_cloud_off() returns trigger
+language plpgsql security definer set search_path = zap_cloud, public, pg_temp as $$
+begin
+  if exists (select 1 from zap_cloud.orgs o join public.leads l on l.id = o.lead_id where o.id = new.org_id and l.cloud_off) then
+    raise exception 'ZAP cloud: cloud backup is switched off for this shop. Billing is not affected. Ask ZAP if you want it back.' using errcode = '42501';
+  end if;
+  return new;
+end $$;
+revoke all on function zap_cloud.refuse_when_cloud_off() from public, anon, authenticated;
+
+drop trigger if exists cloud_off_records on zap_cloud.records;
+create trigger cloud_off_records before insert or update on zap_cloud.records for each row execute function zap_cloud.refuse_when_cloud_off();
+drop trigger if exists cloud_off_backups on zap_cloud.backups;
+create trigger cloud_off_backups before insert or update on zap_cloud.backups for each row execute function zap_cloud.refuse_when_cloud_off();
+drop trigger if exists cloud_off_commands on zap_cloud.commands;
+create trigger cloud_off_commands before insert or update on zap_cloud.commands for each row execute function zap_cloud.refuse_when_cloud_off();
+drop trigger if exists cloud_off_transfers on zap_cloud.transfers;
+create trigger cloud_off_transfers before insert or update on zap_cloud.transfers for each row execute function zap_cloud.refuse_when_cloud_off();
+drop trigger if exists cloud_off_branches on zap_cloud.branches;
+create trigger cloud_off_branches before insert on zap_cloud.branches for each row execute function zap_cloud.refuse_when_cloud_off();
+
+-- step 1 (admin only): set or lift the block. Switching off needs the kind of business saved first, and returns the backup file
+-- paths so the edge function can delete them from storage before the rows go.
+create or replace function public.admin_cloud_switch(p_lead uuid, p_off boolean) returns jsonb
+language plpgsql security definer set search_path = public, zap_cloud, pg_temp as $$
+declare v_lead public.leads; v_paths text[] := '{}';
+begin
+  if not public.is_admin() then raise exception 'Only ZAP admins can do this.' using errcode = '42501'; end if;
+  select * into v_lead from public.leads where id = p_lead for update;
+  if not found then raise exception 'No such client.' using errcode = 'P0002'; end if;
+  if p_off and v_lead.business_type is null then
+    raise exception 'Choose this shop''s kind of business first, so it is kept on the client record.' using errcode = '22023';
+  end if;
+  update public.leads set cloud_off = p_off, cloud_off_at = case when p_off then now() else null end where id = p_lead;
+  if p_off then
+    select coalesce(array_agg(p), '{}') into v_paths
+      from zap_cloud.orgs o join zap_cloud.backups b on b.org_id = o.id, lateral unnest(zap_cloud.backup_paths(b.org_id, b.branch_id, b.id, b.parts)) p
+     where o.lead_id = p_lead;
+  end if;
+  return jsonb_build_object('off', p_off, 'paths', to_jsonb(v_paths));
+end $$;
+revoke all on function public.admin_cloud_switch(uuid, boolean) from public, anon;
+grant execute on function public.admin_cloud_switch(uuid, boolean) to authenticated;
+
+-- step 2 (admin only, only while the block is on): delete what the shop uploaded. Returns how much went.
+create or replace function public.admin_cloud_purge(p_lead uuid) returns jsonb
+language plpgsql security definer set search_path = public, zap_cloud, pg_temp as $$
+declare v_org uuid; r bigint := 0; b bigint := 0; c bigint := 0; t bigint := 0;
+begin
+  if not public.is_admin() then raise exception 'Only ZAP admins can do this.' using errcode = '42501'; end if;
+  if not exists (select 1 from public.leads where id = p_lead and cloud_off) then
+    raise exception 'Switch the cloud off first.' using errcode = '22023';
+  end if;
+  select id into v_org from zap_cloud.orgs where lead_id = p_lead;
+  if v_org is null then return jsonb_build_object('records', 0, 'backups', 0, 'commands', 0, 'transfers', 0); end if;
+  delete from zap_cloud.records where org_id = v_org;       get diagnostics r = row_count;
+  delete from zap_cloud.backups where org_id = v_org;       get diagnostics b = row_count;
+  delete from zap_cloud.commands where org_id = v_org;      get diagnostics c = row_count;
+  delete from zap_cloud.transfers where org_id = v_org;     get diagnostics t = row_count;
+  return jsonb_build_object('records', r, 'backups', b, 'commands', c, 'transfers', t);
+end $$;
+revoke all on function public.admin_cloud_purge(uuid) from public, anon;
+grant execute on function public.admin_cloud_purge(uuid) to authenticated;
