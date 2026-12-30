@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-30: Warehouse / Godam as a main feature (not live yet)
+- Owner request: show the new Warehouse section of ZAP POS (1.9.224, every plan) early on the home page, on every business page and on the plans. Go live only after 1.9.224 is released.
+- New page `/warehouse-godam-software` (`pages.items`), in the sitemap, footer, `/pos-features` (Stock), and first in "related" on every business page and five stock pages. Share image `public/og/warehouse-godam-software.jpg`.
+- New `components/Godam.jsx`: one wide card that opens the page. Home: first thing under the hero (`shops.godam`). 18 business pages: that shop's own example (`pages.items[].godam`). Shared words in `pages.godam`. Clicks are tracked as `warehouse`.
+- Home: Warehouse / Godam is also first in "Every shop gets" (`shops.features`, seven now) and in the first row of "See it working" (`inside.cards`, nine now).
+- Plans: a Warehouse / Godam line on all three cards and in the compare table; "Core warehouse management" (Enterprise only) became "One main warehouse for all stores". `/plans` and `/pos-for-retail-chains-pakistan` text follows. The live site reads plans from Supabase, so `pricing.plans` and `pricing.compare` must be published too.
+- Files: `Godam.jsx`, `Shops.jsx`, `FeatureCards.jsx`, `PageFeatures.jsx` (`Pic` exported), `InfoPage.jsx`, `Icons.jsx` (`warehouse`), `App.jsx`, `Analytics.jsx`, `admin/sections.js`, `styles.css`, `landing-content.json`.
+
 ## 2026-12-28: Cloud switch per shop (Admin → Plans → Cloud) — not live yet
 - Owner request: switch one client's cloud off so Supabase refuses that shop, delete what it uploaded, keep the client, their login and kind of business.
 - `supabase/schema.sql` §33: `leads.business_type` (13 kinds, required before switching off), `leads.cloud_off`, `leads.cloud_off_at`; trigger `zap_cloud.refuse_when_cloud_off()` on `records`, `backups`, `commands`, `transfers` (insert/update) and `branches` (insert) refuses with errcode 42501; `admin_cloud_switch(lead, off)` and `admin_cloud_purge(lead)` (admin only). Licence checks and billing are untouched. Tested in a rolled-back transaction on the live project (block, purge counts, org/branch/lead kept, switch back on, anon refused).

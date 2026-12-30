@@ -6,7 +6,7 @@ import Icon from '../components/Icons.jsx'
 
 const CLICK_LABELS = {
   demo: 'Book a demo', whatsapp: 'WhatsApp', call: 'Tapped to call', download: 'Download for Windows', portal: 'Portal login',
-  android: 'Google Play', ios: 'App Store', email: 'Email', 'demo-video-play': 'Played the demo video', 'shop-types-more': 'Opened more shop types', 'shop-types-all': 'Opened all businesses from the home page', 'features-all': 'Opened all features from the home page', 'inside-card': 'Opened a page from "See it working"', 'download-page': 'Opened the Download page', 'owner-app': 'Opened the owner app', 'reviews-google': 'Opened reviews on Google',
+  android: 'Google Play', ios: 'App Store', email: 'Email', 'demo-video-play': 'Played the demo video', 'shop-types-more': 'Opened more shop types', 'shop-types-all': 'Opened all businesses from the home page', 'features-all': 'Opened all features from the home page', warehouse: 'Opened the Warehouse / Godam page', 'inside-card': 'Opened a page from "See it working"', 'download-page': 'Opened the Download page', 'owner-app': 'Opened the owner app', 'reviews-google': 'Opened reviews on Google',
   'plan-Dukaan': 'Picked the Dukaan plan', 'plan-Brand': 'Picked the Brand plan', 'plan-Enterprise': 'Picked the Enterprise plan',
 }
 const DEVICE_LABELS = { mobile: 'Mobile', desktop: 'Desktop', tablet: 'Tablet' }

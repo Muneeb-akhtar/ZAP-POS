@@ -264,6 +264,11 @@
     "featuresNote": "Sample figures, shown for illustration.",
     "features": [
       {
+        "icon": "warehouse",
+        "title": "Warehouse / Godam",
+        "text": "The godam and the shop counted apart, with a name on every trip and every missing piece shown."
+      },
+      {
         "icon": "wifiOff",
         "title": "Works offline",
         "text": "Counters keep billing when the internet drops. Every sale syncs by itself when it is back."
@@ -295,7 +300,12 @@
       }
     ],
     "featuresAllLabel": "See every feature",
-    "featuresAllHref": "/pos-features"
+    "featuresAllHref": "/pos-features",
+    "godam": {
+      "title": "Your warehouse / godam, counted too",
+      "text": "See what is in the godam and what is in the shop. Ask a worker for goods, count them when they arrive, and any short piece is saved with his name.",
+      "pic": "R:Asked Ahmed for=20|Came to the shop=18+|Missing, with Ahmed's name=2−"
+    }
   },
   "inside": {
     "kicker": "Inside ZAP POS",
@@ -353,6 +363,34 @@
             "Buying list"
           ],
           "active": 1
+        }
+      },
+      {
+        "id": "warehouse",
+        "title": "Warehouse / Godam",
+        "line": "What is there, who took it, what is missing.",
+        "href": "/warehouse-godam-software",
+        "screen": {
+          "bar": "Warehouse / Godam",
+          "tag": "In every plan",
+          "stats": [
+            "In godam|425",
+            "On the way|30",
+            "Missing|!5"
+          ],
+          "head": "Item|Godam|Shop",
+          "rows": [
+            "Sugar 50 kg bag|40|6",
+            "Cooking oil carton|65|4",
+            "Kids shoes|84|12"
+          ],
+          "buttons": [
+            "Add goods",
+            "Count godam",
+            "Bring to shop"
+          ],
+          "active": 3,
+          "done": "✓ Ahmed is bringing 30 pieces"
         }
       },
       {
@@ -855,6 +893,10 @@
           ],
           [
             "✓",
+            "Warehouse / Godam stock"
+          ],
+          [
+            "✓",
             "Store data saved in the cloud"
           ],
           [
@@ -923,6 +965,10 @@
           ],
           [
             "✓",
+            "Warehouse / Godam in each store"
+          ],
+          [
+            "✓",
             "Our team supports you and solves each query"
           ],
           [
@@ -956,7 +1002,7 @@
           ],
           [
             "✓",
-            "Core warehouse management"
+            "Warehouse / Godam in each store, and a main one for all"
           ],
           [
             "✓",
@@ -1049,6 +1095,14 @@
         ]
       },
       {
+        "label": "Warehouse / Godam",
+        "values": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
         "label": "Daily sales & profit reports",
         "values": [
           true,
@@ -1089,7 +1143,7 @@
         ]
       },
       {
-        "label": "Core warehouse management",
+        "label": "One main warehouse for all stores",
         "values": [
           false,
           false,
@@ -1188,10 +1242,22 @@
     "description": "Tap a question. Still stuck? Message us, a real person replies.",
     "guidesTitle": "Still looking around? Read these",
     "guides": [
-      { "label": "What POS software costs in Pakistan", "href": "/pos-software-price-pakistan" },
-      { "label": "13 POS systems, side by side", "href": "/best-pos-software-pakistan" },
-      { "label": "Connecting your shop to FBR", "href": "/fbr-pos-integration-guide" },
-      { "label": "POS for a retail shop", "href": "/retail-pos-software-pakistan" }
+      {
+        "label": "What POS software costs in Pakistan",
+        "href": "/pos-software-price-pakistan"
+      },
+      {
+        "label": "13 POS systems, side by side",
+        "href": "/best-pos-software-pakistan"
+      },
+      {
+        "label": "Connecting your shop to FBR",
+        "href": "/fbr-pos-integration-guide"
+      },
+      {
+        "label": "POS for a retail shop",
+        "href": "/retail-pos-software-pakistan"
+      }
     ],
     "items": [
       {
@@ -1890,6 +1956,10 @@
           {
             "label": "Refunds & returns",
             "href": "/pos-refund-return-credit-note"
+          },
+          {
+            "label": "Warehouse / Godam",
+            "href": "/warehouse-godam-software"
           },
           {
             "label": "Purchases & suppliers",
@@ -3763,8 +3833,8 @@
           {
             "icon": "box",
             "title": "Stock and purchases",
-            "text": "Stock, supplier bills, expenses and ledgers in one place.",
-            "pic": "R:Stock in=+120+|Supplier owed=Rs 8,000!|Expenses=Rs 4,500"
+            "text": "Stock, supplier bills, expenses and ledgers in one place, and your warehouse / godam counted apart. See [Warehouse / Godam](/warehouse-godam-software).",
+            "pic": "R:In the shop=120|In the godam=425|Supplier owed=Rs 8,000!"
           },
           {
             "icon": "chart",
@@ -3788,6 +3858,10 @@
           {
             "q": "I have one shop but two counters. Which plan?",
             "a": "Brand. The Dukaan plan stops at one counter. Brand gives a branch as many counters as you need, for one price per branch."
+          },
+          {
+            "q": "Which plan has the warehouse / godam?",
+            "a": "All of them, Dukaan too. Each store counts its own godam. If you have 4 or more stores and want one main warehouse for all of them, we build that for you on Enterprise. See [Warehouse / Godam](/warehouse-godam-software)."
           },
           {
             "q": "Can I start small and move up later?",
@@ -3840,6 +3914,7 @@
           "ur": "ہر پلان میں آف لائن بلنگ، بارکوڈ، تھرمل پرنٹر، انوینٹری اور روزانہ رپورٹس شامل ہیں۔ قیمت روپوں میں صاف لکھی ہے۔"
         },
         "related": [
+          "warehouse-godam-software",
           "pos-features",
           "download",
           "offline-billing",
@@ -3870,7 +3945,7 @@
             "text": "One price for all your stores. You get all of the Brand plan, a main warehouse, the reports you need, a team that visits to set up and train your staff, rapid replies and one person for your account."
           }
         ],
-        "updated": "2026-12-25",
+        "updated": "2026-12-30",
         "featuresLook": "cards"
       },
       {
@@ -4208,6 +4283,11 @@
               "h": "Stock",
               "icon": "box",
               "items": [
+                {
+                  "t": "Warehouse / Godam",
+                  "d": "Count the godam apart from the shop, write who brings goods and see what is missing.",
+                  "link": "/warehouse-godam-software"
+                },
                 {
                   "t": "Live stock on every counter",
                   "d": "A sale on one counter shows on the others within seconds."
@@ -4959,7 +5039,7 @@
           "multi-branch-pos",
           "pos-sales-reports"
         ],
-        "updated": "2026-12-25"
+        "updated": "2026-12-30"
       },
       {
         "slug": "download",
@@ -5286,6 +5366,7 @@
           "ur": "زیپ پوس بل سے پہلے دوا کی ایکسپائری چیک کرتا ہے اور اسٹرپ یا ڈبے، دونوں طرح ایک ہی اسٹاک سے بیچنے دیتا ہے۔"
         },
         "related": [
+          "warehouse-godam-software",
           "pharmacy-pos-software-guide",
           "offline-billing",
           "fbr-invoicing",
@@ -5299,7 +5380,7 @@
           "plans",
           "pos-features"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-30",
         "image": {
           "src": "/media/shops/pharmacy-pos.jpg",
           "alt": "ZAP POS billing screen for a pharmacy (example data)",
@@ -5327,7 +5408,12 @@
           "duration": "PT33S"
         },
         "featuresLook": "photo",
-        "featuresPhoto": "/media/shops/pharmacy.webp"
+        "featuresPhoto": "/media/shops/pharmacy.webp",
+        "godam": {
+          "title": "Medicine boxes in the back store?",
+          "text": "Keep full cartons in the godam and strips on the counter. Ask your helper for 10 boxes, count them when he comes, and see if any box is short.",
+          "pic": "R:Asked for=10 boxes|Came=9+|Missing=1 box−"
+        }
       },
       {
         "topics": [
@@ -5563,6 +5649,7 @@
           "ur": "ٹیبل، ٹیک اوے اور ڈیلیوری آرڈرز لیں، ہر آئٹم صحیح کچن پرنٹر پر بھیجیں، اور صحیح ٹیکس لگائیں۔"
         },
         "related": [
+          "warehouse-godam-software",
           "fast-food-pos",
           "restaurant-recipe-costing",
           "restaurant-table-management",
@@ -5628,7 +5715,7 @@
             ]
           }
         ],
-        "updated": "2026-12-25",
+        "updated": "2026-12-30",
         "video": {
           "title": "Restaurant software in",
           "titleHighlight": "30 seconds.",
@@ -5650,7 +5737,12 @@
           "duration": "PT33S"
         },
         "featuresLook": "photo",
-        "featuresPhoto": "/media/shops/restaurant.webp"
+        "featuresPhoto": "/media/shops/restaurant.webp",
+        "godam": {
+          "title": "Flour, oil and cold drinks in the store room?",
+          "text": "Count the store room apart from the kitchen. When the kitchen needs two bags of flour, write who brings them and count them when they arrive.",
+          "pic": "R:Flour in store=12 bags|Asked for=2 bags|Came to kitchen=2+"
+        }
       },
       {
         "topics": [
@@ -5844,6 +5936,7 @@
           "ur": "ہر کاؤنٹر تیز اسکین کرتا ہے اور سب کو ایک ہی اسٹاک نظر آتا ہے۔ پیس، درجن یا کارٹن میں بیچیں اور تھوک قیمت دیں۔"
         },
         "related": [
+          "warehouse-godam-software",
           "multi-counter-pos",
           "kiryana-store-pos",
           "barcode-system-for-your-shop",
@@ -5863,7 +5956,7 @@
           "width": 1366,
           "height": 768
         },
-        "updated": "2026-12-23",
+        "updated": "2026-12-30",
         "video": {
           "title": "Supermarket software in",
           "titleHighlight": "30 seconds.",
@@ -5885,7 +5978,12 @@
           "duration": "PT33S"
         },
         "featuresLook": "photo",
-        "featuresPhoto": "/media/shops/supermarket.webp"
+        "featuresPhoto": "/media/shops/supermarket.webp",
+        "godam": {
+          "title": "Cartons in the godam, pieces on the shelf.",
+          "text": "See both numbers side by side before you order more. Send a worker for 15 cartons, count them at the door, and the shelf stock goes up by what really came.",
+          "pic": "R:Oil in godam=65 cartons|On the shelf=4!|Asked Bilal for=15"
+        }
       },
       {
         "topics": [
@@ -6077,6 +6175,7 @@
           "ur": "اسکین، سرچ یا ٹیپ کر کے چند سیکنڈ میں بل بنائیں۔ کھلا سامان کوئیک سیل سے بیچیں اور دیکھیں کہ کیا ختم ہو رہا ہے۔"
         },
         "related": [
+          "warehouse-godam-software",
           "inventory-software-pakistan",
           "supermarket-pos",
           "pharmacy-pos",
@@ -6097,7 +6196,7 @@
           "width": 1366,
           "height": 768
         },
-        "updated": "2026-12-23",
+        "updated": "2026-12-30",
         "video": {
           "title": "Kiryana store software in",
           "titleHighlight": "30 seconds.",
@@ -6119,7 +6218,12 @@
           "duration": "PT33S"
         },
         "featuresLook": "photo",
-        "featuresPhoto": "/media/shops/kiryana.webp"
+        "featuresPhoto": "/media/shops/kiryana.webp",
+        "godam": {
+          "title": "Bags of sugar and rice in the godam?",
+          "text": "Know how many bags are left without going there. Ask the helper to bring 5 bags, count them, and the shop stock is right again.",
+          "pic": "R:Sugar in godam=40 bags|Helper brings=5|Left in godam=35"
+        }
       },
       {
         "topics": [
@@ -6318,6 +6422,7 @@
           "ur": "مٹھائی وزن سے، رسک پیکٹ سے اور کیک پیس سے بیچیں۔ تازہ چیزوں پر ایکسپائری ڈیٹ لگائیں۔"
         },
         "related": [
+          "warehouse-godam-software",
           "restaurant-pos",
           "kiryana-store-pos",
           "pos-hardware",
@@ -6334,7 +6439,7 @@
           "width": 1366,
           "height": 768
         },
-        "updated": "2026-12-23",
+        "updated": "2026-12-30",
         "video": {
           "title": "Bakery & sweets software in",
           "titleHighlight": "30 seconds.",
@@ -6356,7 +6461,12 @@
           "duration": "PT33S"
         },
         "featuresLook": "photo",
-        "featuresPhoto": "/media/shops/bakery.webp"
+        "featuresPhoto": "/media/shops/bakery.webp",
+        "godam": {
+          "title": "Flour, ghee and sugar in the store?",
+          "text": "Count your raw items in the store and write who takes them to the bakery. At the end of the week, count the store and see what is short.",
+          "pic": "R:Ghee, should be=18 tins|You counted=16|Missing=2−"
+        }
       },
       {
         "topics": [
@@ -6570,6 +6680,7 @@
           "ur": "زیپ پوس ہر سائز اور رنگ کا الگ اسٹاک رکھتا ہے اور ہر ایک کا بارکوڈ ٹیگ چھاپتا ہے، تاکہ کیشیئر کو صحیح چیز نظر آئے۔"
         },
         "related": [
+          "warehouse-godam-software",
           "size-colour-inventory-software",
           "clothing-store-pos-guide",
           "shoe-store-pos",
@@ -6585,7 +6696,7 @@
           "plans",
           "pos-features"
         ],
-        "updated": "2026-12-25",
+        "updated": "2026-12-30",
         "image": {
           "src": "/media/shops/clothing-store-pos.jpg",
           "alt": "ZAP POS billing screen for a clothing store (example data)",
@@ -6613,7 +6724,12 @@
           "duration": "PT33S"
         },
         "featuresLook": "photo",
-        "featuresPhoto": "/media/shops/clothing.webp"
+        "featuresPhoto": "/media/shops/clothing.webp",
+        "godam": {
+          "title": "New season stock still in the godam?",
+          "text": "Every size and colour has two numbers: in the godam and on the rack. Ask for 10 Large, and only the pieces that arrive are added to the shop.",
+          "pic": "R:Lawn suit, Large=60 in godam|On the rack=4!|Asked for=10"
+        }
       },
       {
         "topics": [
@@ -6808,6 +6924,7 @@
           "ur": "کیشیئر کو بتاتا ہے کہ ہر سائز اور رنگ کے کتنے جوڑے بچے ہیں، تاکہ اسٹور روم تک جانا نہ پڑے۔"
         },
         "related": [
+          "warehouse-godam-software",
           "clothing-store-pos-guide",
           "clothing-store-pos",
           "barcode-system-for-your-shop",
@@ -6819,7 +6936,7 @@
           "plans",
           "pos-features"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-30",
         "image": {
           "src": "/media/shops/shoe-store-pos.jpg",
           "alt": "ZAP POS billing screen for a shoe store (example data)",
@@ -6847,7 +6964,12 @@
           "duration": "PT33S"
         },
         "featuresLook": "photo",
-        "featuresPhoto": "/media/shops/shoe.webp"
+        "featuresPhoto": "/media/shops/shoe.webp",
+        "godam": {
+          "title": "Shoe boxes stacked in the godam?",
+          "text": "See which sizes are in the godam before you tell a customer no. Send a salesman for the pair and count the boxes that come back.",
+          "pic": "P:39|40|*41|42|43||R:Size 41 in godam=8 pairs+"
+        }
       },
       {
         "topics": [
@@ -7035,6 +7157,7 @@
           "ur": "پروڈکٹ پر ایکسپائری ڈیٹ لگائیں، اور تاریخ گزرنے کے بعد زیپ پوس اسے بیچنے سے منع کر دیتا ہے۔"
         },
         "related": [
+          "warehouse-godam-software",
           "clothing-store-pos",
           "pharmacy-pos",
           "barcode-system-for-your-shop",
@@ -7071,7 +7194,12 @@
         },
         "featuresLook": "photo",
         "featuresPhoto": "/media/shops/cosmetics.webp",
-        "updated": "2026-12-25"
+        "updated": "2026-12-30",
+        "godam": {
+          "title": "Extra cartons in the store room?",
+          "text": "Small items get lost easily. Write who brings each carton to the shop, count the pieces, and see any short piece with its cost.",
+          "pic": "R:Asked Sana for=24|Came=23+|Missing=1, Rs 450−"
+        }
       },
       {
         "topics": [
@@ -7271,6 +7399,7 @@
           "ur": "کور، چارجر، کیبل اور ایئر فونز ہر رنگ اور ماڈل میں آتے ہیں۔ زیپ پوس ہر ایک کو الگ بارکوڈ اور قیمت دیتا ہے۔"
         },
         "related": [
+          "warehouse-godam-software",
           "mobile-shop-imei-pos",
           "hardware-store-pos",
           "barcode-system-for-your-shop",
@@ -7281,9 +7410,14 @@
           "plans",
           "pos-features"
         ],
-        "updated": "2026-12-27",
+        "updated": "2026-12-30",
         "featuresLook": "photo",
-        "featuresPhoto": "/media/shops/mobile.webp"
+        "featuresPhoto": "/media/shops/mobile.webp",
+        "godam": {
+          "title": "Covers and chargers in the back room?",
+          "text": "Keep the bulk packs in the godam and a few on the wall. Count what your boy brings, and see what is short the same day.",
+          "pic": "R:Chargers in godam=120|Asked for=20|Came=20+"
+        }
       },
       {
         "topics": [
@@ -7471,6 +7605,7 @@
           "ur": "نٹ، پائپ، پینٹ اور اوزار ایک ایک یا ڈبے میں بیچیں، ہر ایک کا اپنا بارکوڈ اور قیمت ہو۔"
         },
         "related": [
+          "warehouse-godam-software",
           "mobile-accessories-shop-pos",
           "kiryana-store-pos",
           "how-to-count-stock-in-a-shop",
@@ -7508,7 +7643,12 @@
         },
         "featuresLook": "photo",
         "featuresPhoto": "/media/shops/hardware.webp",
-        "updated": "2026-12-23"
+        "updated": "2026-12-30",
+        "godam": {
+          "title": "Cement, pipes and paint in the godam?",
+          "text": "Heavy goods stay in the godam and the counter shows only what is in the shop. Send a worker for 10 paint tins and count them when he returns.",
+          "pic": "R:Paint in godam=48 tins|Asked for=10|Came=10+"
+        }
       },
       {
         "slug": "industries",
@@ -7699,6 +7839,7 @@
         "ctaText": "Book a free demo and we will set it up with your own items.",
         "published": "2026-12-13",
         "related": [
+          "warehouse-godam-software",
           "pos-features",
           "pos-guides",
           "best-pos-software-pakistan",
@@ -7708,7 +7849,7 @@
           "offline-billing",
           "shop-type-setup-pos"
         ],
-        "updated": "2026-12-23",
+        "updated": "2026-12-30",
         "shopsShown": 10,
         "shopsMore": "View more shop types",
         "sections": [
@@ -7744,7 +7885,12 @@
             ],
             "id": "what-every-shop-gets"
           }
-        ]
+        ],
+        "godam": {
+          "title": "Every business has a store room.",
+          "text": "Medicine, flour, clothes or cement: count the godam apart from the shop, write who brings goods, and see what is missing. It is in every plan.",
+          "pic": "R:Asked Ahmed for=20|Came to the shop=18+|Missing, with his name=2−"
+        }
       },
       {
         "slug": "billing-software-pakistan",
@@ -7899,6 +8045,7 @@
         "ctaTitle": "See ZAP POS billing on your products",
         "ctaText": "Book a free demo and bill your own items in minutes.",
         "related": [
+          "warehouse-godam-software",
           "supermarket-pos",
           "kiryana-store-pos",
           "multi-counter-pos",
@@ -7942,8 +8089,13 @@
             ]
           }
         ],
-        "updated": "2026-12-23",
-        "featuresLook": "cards"
+        "updated": "2026-12-30",
+        "featuresLook": "cards",
+        "godam": {
+          "title": "Bill from the shop, count the godam too.",
+          "text": "The counter sells only what is in the shop. Goods in the godam are counted apart until somebody brings them and you count them in.",
+          "pic": "R:In the shop=16|In the godam=120|Can be billed=16+"
+        }
       },
       {
         "slug": "retail-pos-software-pakistan",
@@ -8092,6 +8244,7 @@
         "ctaTitle": "Send us 10 items. Watch us bill them.",
         "ctaText": "Message us a few names and prices. On the free demo we add them and print a real receipt.",
         "related": [
+          "warehouse-godam-software",
           "toy-shop-pos",
           "zap-pos-vs-hulm",
           "clothing-store-pos",
@@ -8103,7 +8256,12 @@
           "pos-features"
         ],
         "featuresLook": "cards",
-        "updated": "2026-12-25"
+        "updated": "2026-12-30",
+        "godam": {
+          "title": "Do you keep goods in a warehouse / godam?",
+          "text": "Most shops do. ZAP POS counts the godam and the shop apart, so you always know what is there, who brought goods and what is missing.",
+          "pic": "R:Asked Ahmed for=20|Came to the shop=18+|Missing, with his name=2−"
+        }
       },
       {
         "slug": "pos-software-lahore",
@@ -14898,6 +15056,7 @@
           "ur": "اکثر دکانیں وہ اسٹاک کھو دیتی ہیں جو نظر نہیں آتا۔ یہ گائیڈ دکان میں اسٹاک گننے کا سادہ طریقہ بتاتی ہے۔"
         },
         "related": [
+          "warehouse-godam-software",
           "purchase-management-software",
           "inventory-software-pakistan",
           "barcode-system-for-your-shop",
@@ -15083,6 +15242,7 @@
           "ur": "اچھا انوینٹری سافٹ ویئر ہر بل پر اسٹاک کم کرے، سپلائر کا بل درج کرنے پر اسٹاک بڑھائے، کم اسٹاک پر خبر دے، اور انٹرنیٹ بند ہو تو بھی چلتا رہے۔"
         },
         "related": [
+          "warehouse-godam-software",
           "purchase-management-software",
           "how-to-count-stock-in-a-shop",
           "barcode-system-for-your-shop",
@@ -18790,6 +18950,7 @@
           "ur": "مینیجر دوسری برانچ اور پروڈکٹس چنتا ہے، اور زیپ پوس اسٹاک فوراً کم کر کے ٹرانسفر سلپ چھاپتا ہے۔"
         },
         "related": [
+          "warehouse-godam-software",
           "how-to-manage-multiple-shop-branches",
           "multi-branch-pos",
           "how-to-count-stock-in-a-shop",
@@ -19212,6 +19373,192 @@
         "updated": "2026-12-25"
       },
       {
+        "slug": "warehouse-godam-software",
+        "menu": "Warehouse / Godam",
+        "icon": "warehouse",
+        "seoTitle": "Warehouse / Godam Software in Pakistan | ZAP POS",
+        "seoDescription": "Count your warehouse (godam) apart from your shop. See what is there, who brought goods to the shop and what is missing. In every ZAP POS plan, without internet.",
+        "kicker": "Warehouse / Godam",
+        "title": "Know what is in your godam,",
+        "titleHighlight": "who took it and what is missing.",
+        "description": "Goods in the warehouse are easy to lose track of. ZAP POS counts the godam apart from the shop, saves the name of whoever brings goods, and shows every short piece with what it cost you.",
+        "stats": [
+          {
+            "value": "2 counts",
+            "label": "godam and shop, side by side"
+          },
+          {
+            "value": "By name",
+            "label": "who was asked to bring goods"
+          },
+          {
+            "value": "Missing",
+            "label": "pieces and their cost, this month"
+          },
+          {
+            "value": "All plans",
+            "label": "Dukaan, Brand and Enterprise"
+          }
+        ],
+        "shortAnswer": "ZAP POS has a Warehouse / Godam section in every plan. Add goods from a supplier's bill, by hand or from your shop. Ask a worker to bring some, count them when they arrive, and only what came is added to the shop's stock. Short pieces are saved as missing with that worker's name. You can count the whole godam any day and see what is short and what it cost.",
+        "problemsTitle": "What goes wrong in a godam",
+        "problems": [
+          "You order more of something the godam already has.",
+          "A worker is sent for 20 pieces and 18 come. Nobody writes it down.",
+          "You only find out what is short once a year.",
+          "The shop register and the godam register never match."
+        ],
+        "solvedLine": "Write what goes in, who brings it out and what arrived. ZAP POS does the counting.",
+        "featuresTitle": "What you can do with it",
+        "featuresLook": "cards",
+        "features": [
+          {
+            "icon": "warehouse",
+            "title": "Two counts for every item",
+            "text": "See how many are in the godam, how many are in the shop, and what the godam stock is worth.",
+            "pic": "T:In the godam=120=T-shirt, L|In the shop=16=T-shirt, L"
+          },
+          {
+            "icon": "plus",
+            "title": "Add goods your way",
+            "text": "From a supplier's bill, by hand, or from the shop's own shelf. New items can be added on the spot.",
+            "pic": "P:*Supplier's bill|By hand|From my shop||R:Kids shoes=+40+"
+          },
+          {
+            "icon": "users",
+            "title": "Bring to shop, with a name",
+            "text": "Choose the goods, how many, and who is bringing them. Print a slip for him to carry if you like.",
+            "pic": "S:*BRING FROM WAREHOUSE|Who: Ahmed|T-shirt, L       20|Kids shoes       10"
+          },
+          {
+            "icon": "check",
+            "title": "Count what arrived",
+            "text": "Type what really came. That number is added to the shop's stock, and the rest is saved as missing.",
+            "pic": "R:Asked for=20|Came=18+|Missing=2, Rs 300−"
+          },
+          {
+            "icon": "scan",
+            "title": "Count the godam",
+            "text": "Go in, count, and type what you see. ZAP POS shows what should be there and what is short.",
+            "pic": "R:Shawl, should be=40|You counted=37|Missing=3, Rs 4,500−"
+          },
+          {
+            "icon": "chart",
+            "title": "Missing this month",
+            "text": "One number for what was lost, in pieces and rupees, with the item, the day and the name.",
+            "pic": "R:•This month−|Pieces missing=5−|Worth=Rs 4,800−"
+          }
+        ],
+        "stepsTitle": "From the supplier to your shelf",
+        "steps": [
+          {
+            "title": "Goods come in",
+            "text": "Enter the supplier's bill in [Purchases](/purchase-management-software) and choose Warehouse, or add the goods by hand."
+          },
+          {
+            "title": "Ask for goods",
+            "text": "Pick what the shop needs and who will bring it. The goods leave the godam count at once."
+          },
+          {
+            "title": "Count at the shop",
+            "text": "Type what came. Only that is added to the shop, and the counter can sell it."
+          },
+          {
+            "title": "Count the godam",
+            "text": "Any day you want. See what is short and what it cost you."
+          }
+        ],
+        "story": {
+          "title": "Ahmed goes to the godam",
+          "lead": "The shop has 4 T-shirts left. The godam has 120.",
+          "steps": [
+            {
+              "t": "You ask for 20",
+              "x": "Pick the T-shirt, type 20, tap Ahmed."
+            },
+            {
+              "t": "Ahmed goes with the slip",
+              "x": "The godam count drops to 100."
+            },
+            {
+              "t": "18 arrive",
+              "x": "You count them and type 18. The shop now has 22."
+            },
+            {
+              "t": "2 are missing",
+              "x": "They are saved with Ahmed's name and what they cost."
+            }
+          ],
+          "end": "You ask Ahmed the same day, not at the end of the year."
+        },
+        "article": [
+          {
+            "h": "Why count the godam apart from the shop?",
+            "p": [
+              "When both are one number, the counter thinks it can sell a piece that is still across the road, and nobody notices a short carton. In ZAP POS the counter sells only what is in the shop. Goods in the godam wait there until somebody brings them and you count them in.",
+              "Items with sizes and colours have a count for each one, and a carton with its own barcode adds all its pieces with one scan."
+            ]
+          },
+          {
+            "h": "What it can and cannot tell you",
+            "p": [
+              "It tells you how many pieces are short, when, what they cost, and who was carrying them. It cannot prove who took them, and it is only as right as what you write: every piece going in or out has to be entered.",
+              "A record is never deleted. If the worker left some goods behind, you mark them as still in the godam and they are not counted as missing."
+            ]
+          }
+        ],
+        "inPlan": "all",
+        "faqTitle": "Warehouse / Godam questions",
+        "faq": [
+          {
+            "q": "Is the warehouse section in the Dukaan plan?",
+            "a": "Yes. It is in every plan: Dukaan, Brand and Enterprise. See [plans](/plans)."
+          },
+          {
+            "q": "Does it need internet?",
+            "a": "No. It runs on your shop's own PC, so it works with the internet off."
+          },
+          {
+            "q": "Can the counter sell goods that are in the godam?",
+            "a": "No. The counter sells only what is in the shop. Bring the goods, count them in, and they can be billed."
+          },
+          {
+            "q": "Can a cashier change the godam count?",
+            "a": "No. Only the owner and managers can open Warehouse."
+          },
+          {
+            "q": "I have more than one godam. Can I add them all?",
+            "a": "Each shop has one warehouse in ZAP POS today. If you have several branches, each branch has its own. For 4 or more stores with one main warehouse for all, ask us about Enterprise."
+          },
+          {
+            "q": "Will it stop theft?",
+            "a": "No software can promise that. It shows you what is short, when, and who was carrying the goods, so you can ask the same day instead of finding out months later."
+          },
+          {
+            "q": "My shop has no godam. Will it be in my way?",
+            "a": "No. You can hide the section in Settings."
+          }
+        ],
+        "urdu": {
+          "title": "Urdu mein · اردو میں",
+          "roman": "Godam aur dukaan ka stock alag alag dekhein. Kis ne maal laya, kitna aaya aur kitna kam hai, sab naam ke saath likha jata hai. Har plan mein shamil hai aur internet ke baghair chalta hai.",
+          "ur": "گودام اور دکان کا اسٹاک الگ الگ دیکھیں۔ کس نے مال لایا، کتنا آیا اور کتنا کم ہے، سب نام کے ساتھ لکھا جاتا ہے۔ ہر پلان میں شامل ہے اور انٹرنیٹ کے بغیر چلتا ہے۔"
+        },
+        "ctaTitle": "Show us what is in your godam.",
+        "ctaText": "Message us on WhatsApp. On the free demo we add a few of your items, bring some to the shop and count them with you.",
+        "related": [
+          "inventory-software-pakistan",
+          "purchase-management-software",
+          "how-to-count-stock-in-a-shop",
+          "industries",
+          "branch-stock-transfer",
+          "plans",
+          "pos-features"
+        ],
+        "published": "2026-12-30",
+        "updated": "2026-12-30"
+      },
+      {
         "slug": "purchase-management-software",
         "menu": "Purchases & suppliers",
         "icon": "cart",
@@ -19350,6 +19697,7 @@
           "ur": "سپلائر کا بل ایک دفعہ زیپ پی او ایس میں درج کریں: اسٹاک بڑھ جاتا ہے، کاسٹ پرائس اپڈیٹ ہوتی ہے، اور سپلائر کے کھاتے میں لکھا جاتا ہے کہ آپ نے کتنا دینا ہے۔"
         },
         "related": [
+          "warehouse-godam-software",
           "inventory-software-pakistan",
           "expense-tracking-software",
           "pos-sales-reports",
@@ -21528,6 +21876,7 @@
           "ur": "ہر چیز کے لیے کم اسٹاک کی حد لکھیں۔ زیپ پی او ایس دکھاتا ہے کہ کون سی چیز کم یا ختم ہے، اور مالک اپنے فون پر ہر برانچ کا کم اسٹاک دیکھ سکتا ہے۔"
         },
         "related": [
+          "warehouse-godam-software",
           "size-colour-inventory-software",
           "inventory-software-pakistan",
           "how-to-count-stock-in-a-shop",
@@ -22142,6 +22491,7 @@
           "ur": "ہر فون کا آئی ایم ای آئی موبائل آتے ہی ریکارڈ ہو جاتا ہے۔ فون بیچتے وقت کاؤنٹر آئی ایم ای آئی پوچھتا ہے، تو بل پر صاف ہوتا ہے کہ کون سا فون گیا۔"
         },
         "related": [
+          "warehouse-godam-software",
           "mobile-accessories-shop-pos",
           "pos-refund-return-credit-note",
           "barcode-system-for-your-shop",
@@ -22149,7 +22499,7 @@
           "pos-hardware",
           "pos-software-price-pakistan"
         ],
-        "updated": "2026-12-27",
+        "updated": "2026-12-30",
         "topics": [
           {
             "title": "Where does your money go?",
@@ -22249,7 +22599,12 @@
               }
             ]
           }
-        ]
+        ],
+        "godam": {
+          "title": "Boxes of accessories in the back room?",
+          "text": "Keep chargers, covers and power banks in the godam and count them apart from the shop. Write who brings them and count what arrives.",
+          "pic": "R:Power banks in godam=25|Asked for=6|Came=5, 1 missing−"
+        }
       },
       {
         "slug": "weighing-scale-pos-pakistan",
@@ -24092,8 +24447,8 @@
           {
             "icon": "layers",
             "title": "Main warehouse and your own reports",
-            "text": "On the Enterprise plan we build a main warehouse and the reports your chain needs. They are made for you, not a standard screen in the app.",
-            "pic": "R:Warehouse=Built for you|Reports=Built for you|Plan=Enterprise"
+            "text": "Every branch can count its own [warehouse / godam](/warehouse-godam-software) in ZAP POS. On the Enterprise plan we also build one main warehouse for all branches and the reports your chain needs.",
+            "pic": "R:Each branch's godam=Included+|One for all=Built for you|Plan=Enterprise"
           },
           {
             "icon": "call",
@@ -24145,7 +24500,7 @@
           },
           {
             "q": "Can a chain have a main warehouse?",
-            "a": "Yes, on Enterprise. We build it for your chain, so it is not a standard screen in the app."
+            "a": "Yes, on Enterprise. We build it for your chain, so it is not a standard screen in the app. Each branch's own warehouse / godam is a standard section and is in every plan."
           },
           {
             "q": "Can stock move between branches?",
@@ -24169,7 +24524,7 @@
           "shoe-store-pos",
           "pos-setup-onboarding-support"
         ],
-        "updated": "2026-12-25",
+        "updated": "2026-12-30",
         "featuresLook": "cards",
         "story": {
           "title": "Your fifth branch opens on Friday",
@@ -24906,6 +25261,7 @@
           "ur": "سرچ یا اسکین کر کے پرزہ ڈھونڈیں، ہر سپلائر کا حساب رکھیں، اور بڑا ڈسکاؤنٹ صرف مینیجر کے پن سے۔"
         },
         "related": [
+          "warehouse-godam-software",
           "hardware-store-pos",
           "inventory-software-pakistan",
           "barcode-system-for-your-shop",
@@ -24923,7 +25279,7 @@
           "width": 1366,
           "height": 768
         },
-        "updated": "2026-12-23",
+        "updated": "2026-12-30",
         "video": {
           "title": "Auto parts shop software in",
           "titleHighlight": "30 seconds.",
@@ -24945,7 +25301,12 @@
           "duration": "PT33S"
         },
         "featuresLook": "photo",
-        "featuresPhoto": "/media/shops/auto-parts.webp"
+        "featuresPhoto": "/media/shops/auto-parts.webp",
+        "godam": {
+          "title": "Filters and brake pads in the godam?",
+          "text": "Check the godam count from your counter PC before you order again. Ask for the part, count it when it comes, and sell it.",
+          "pic": "R:Oil filter in shop=0!|In the godam=36+|Asked for=12"
+        }
       },
       {
         "topics": [
@@ -25132,6 +25493,7 @@
           "ur": "قلم، کاپی، کتاب اور گفٹ چند سیکنڈ میں بل کریں۔ اسٹاک ختم ہونے سے پہلے دیکھیں اور سپلائر کا حساب رکھیں۔"
         },
         "related": [
+          "warehouse-godam-software",
           "toy-shop-pos",
           "kiryana-store-pos",
           "barcode-system-for-your-shop",
@@ -25150,7 +25512,7 @@
           "width": 1366,
           "height": 768
         },
-        "updated": "2026-12-23",
+        "updated": "2026-12-30",
         "video": {
           "title": "Book & stationery shop software in",
           "titleHighlight": "30 seconds.",
@@ -25172,7 +25534,12 @@
           "duration": "PT33S"
         },
         "featuresLook": "photo",
-        "featuresPhoto": "/media/shops/stationery.webp"
+        "featuresPhoto": "/media/shops/stationery.webp",
+        "godam": {
+          "title": "School season cartons in the godam?",
+          "text": "Copies and registers come in bulk. Keep the cartons in the godam, bring what the shop needs today, and count every trip.",
+          "pic": "R:Copies in godam=900|Asked for=120|Came=120+"
+        }
       },
       {
         "slug": "pos-software-sahiwal",
@@ -25742,6 +26109,7 @@
           "ur": "برگر، پیزا اور ٹیک اوے کے لیے تیز آرڈر، کچن ٹکٹ پر ایڈ آنز، رائیڈر کے کیش کا حساب، اور انٹرنیٹ بند ہو تب بھی بلنگ۔"
         },
         "related": [
+          "warehouse-godam-software",
           "restaurant-pos",
           "kitchen-order-ticket-kot",
           "delivery-rider-management-pos",
@@ -25759,7 +26127,7 @@
           "width": 1366,
           "height": 768
         },
-        "updated": "2026-12-23",
+        "updated": "2026-12-30",
         "video": {
           "title": "Fast food & cafe software in",
           "titleHighlight": "30 seconds.",
@@ -25781,7 +26149,12 @@
           "duration": "PT33S"
         },
         "featuresLook": "photo",
-        "featuresPhoto": "/media/shops/fast-food.webp"
+        "featuresPhoto": "/media/shops/fast-food.webp",
+        "godam": {
+          "title": "Buns, patties and cold drinks in the store?",
+          "text": "Count the store apart from the kitchen. Each time somebody brings a crate, his name and the count are saved.",
+          "pic": "R:Drinks in store=30 crates|Asked Ali for=4|Came=4+"
+        }
       },
       {
         "slug": "free-pos-software-pakistan",
@@ -26188,6 +26561,7 @@
           "ur": "کھلونے، گیمز اور گفٹ چند سیکنڈ میں بارکوڈ سے بل کریں، اپنے پرائس ٹیگ پرنٹ کریں، اور عید سے پہلے دیکھیں کہ کون سے کھلونے ختم ہو رہے ہیں۔"
         },
         "related": [
+          "warehouse-godam-software",
           "stationery-bookshop-pos",
           "retail-pos-software-pakistan",
           "barcode-system-for-your-shop",
@@ -26196,8 +26570,13 @@
           "plans",
           "pos-features"
         ],
-        "updated": "2026-12-25",
-        "featuresLook": "cards"
+        "updated": "2026-12-30",
+        "featuresLook": "cards",
+        "godam": {
+          "title": "Eid stock waiting in the godam?",
+          "text": "Keep big boxes in the godam and one of each on the shelf. When one sells, ask for the next and count it in.",
+          "pic": "R:Toy cars in godam=72|On the shelf=1!|Asked for=6"
+        }
       },
       {
         "slug": "size-colour-inventory-software",
@@ -26525,6 +26904,11 @@
       "toc": "ZAP POS plans",
       "all": "This feature is in every plan.",
       "brand": "This feature needs the Brand plan."
+    },
+    "godam": {
+      "kicker": "Warehouse / Godam · in every plan",
+      "button": "See how it works",
+      "href": "/warehouse-godam-software"
     }
   }
 }

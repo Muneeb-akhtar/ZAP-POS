@@ -99,6 +99,7 @@ const LABELS = {
   soon: 'Mark as "Coming soon" (not built yet)',
   sampleNote: 'Line under the software pictures (they show sample figures)',
   moreLabel: '"Show all" button on phones ({n} = how many)',
+  godam: 'Warehouse / Godam card',
   featuresLook: 'Look of the features: cards, path, photo or map',
   featuresNote: 'Show the "sample figures" line under the features (off = the figures are real)',
   featuresPhoto: 'Photo beside the features (look = photo)',

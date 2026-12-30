@@ -57,7 +57,7 @@ const DRAW = {
     return <div className="fp-rows fx-two fx-chips"><div>{chips.split('|').map((c) => <span key={c} className={c[0] === '*' ? 'on' : ''}>{c.replace('*', '')}</span>)}</div>{row && <Row text={row.slice(2)} />}</div>
   },
 }
-const Pic = ({ code }) => (code && DRAW[code[0]] ? <div className="fp" aria-hidden="true">{DRAW[code[0]](code.slice(2))}</div> : null)
+export const Pic = ({ code }) => (code && DRAW[code[0]] ? <div className="fp" aria-hidden="true">{DRAW[code[0]](code.slice(2))}</div> : null)
 
 const MAP = {
   cloud: (

@@ -2452,6 +2452,36 @@ h2 .hl { display: block; }
 @media (max-width: 600px) { .ip-shops { grid-template-columns: 1fr; } .sh-all .btn { width: 100%; min-width: 0; } }
 :root[data-theme="dark"] .ip-shop img { filter: brightness(.82) saturate(.95); }
 
+/* ---------- Warehouse / Godam card (Godam.jsx): one wide black card on the home page and every business page ---------- */
+.gd { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) minmax(0, 380px); gap: 22px 26px; align-items: center; overflow: hidden; padding: 28px 30px; border: 1px solid var(--black-line); border-radius: 22px; color: #fff; background: var(--black-card); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .1), var(--shadow); }
+.shops .gd { margin-bottom: 64px; }
+.gd-ic { align-self: start; display: grid; place-items: center; width: 60px; height: 60px; border-radius: 17px; color: #fff; background: linear-gradient(145deg, #a78bfa, #5b3fd6); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3); }
+.gd-say { display: grid; gap: 8px; justify-items: start; }
+.gd-say small { font-size: 14px; font-weight: 700; color: #c4b5fd; }
+.gd-say b { font: 700 28px/1.15 var(--font-head); letter-spacing: -.02em; text-wrap: balance; }
+.gd-say > span { max-width: 56ch; font-size: 17px; line-height: 1.5; text-wrap: pretty; }
+.gd-go { display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; padding: 11px 18px; border-radius: 12px; font-style: normal; font-weight: 700; color: #0b1220; background: #fff; }
+.gd .fp { grid-column: auto; align-self: center; display: block; width: 100%; height: auto; min-height: 138px; margin: 0; padding-bottom: 6px; border-bottom: 1px solid var(--black-line); border-radius: 14px; }
+/* "Every shop gets" with seven cards: the first (Warehouse / Godam) takes the whole row, its sample beside the words */
+.sh-feat.f6 { --c1: #22c55e; --c2: #15803d; }
+.sh-feat.i-warehouse { --c1: #a78bfa; --c2: #5b3fd6; }
+.sh-feat:first-child:nth-last-child(7) { grid-column: 1 / -1; }
+@media (min-width: 961px) {
+  .sh-feat:first-child:nth-last-child(7) { grid-template-columns: 48px minmax(0, 1fr) minmax(0, 420px); padding-bottom: 20px; }
+  .sh-feat:first-child:nth-last-child(7) .fp { grid-column: 3; grid-row: 1 / span 3; align-self: center; margin: 0; border-bottom: 1px solid var(--black-line); border-radius: 14px; }
+  .sh-feat:first-child:nth-last-child(7) .sh-feat-x { min-height: 0; max-width: 46ch; }
+}
+@media (max-width: 960px) {
+  .gd { grid-template-columns: auto minmax(0, 1fr); padding: 20px 18px; gap: 16px; border-radius: 18px; }
+  .gd .fp { grid-column: 1 / -1; min-height: 0; }
+}
+@media (max-width: 700px) {
+  .shops .gd { margin-bottom: 44px; }
+  .gd-ic { width: 46px; height: 46px; border-radius: 13px; }
+  .gd-say b { font-size: 21px; } .gd-say > span { font-size: 15.5px; } .gd-say small { font-size: 13px; }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) { .gd { transition: transform .2s ease; } .gd:hover { transform: translateY(-3px); } }
+
 /* ---------- Two background colours (owner's choice, 24 Dec 2026) ----------
    White (--bg) and light stone (--bg-soft) take turns down every page, with a thin line where they meet.
    Dark mode: the same turns in two charcoal greys. The band reaches both screen edges even inside a container (shadow + clip). */

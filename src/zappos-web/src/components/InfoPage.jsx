@@ -13,6 +13,7 @@ import FeatureList from './FeatureList.jsx'
 import DemoVideo from './DemoVideo.jsx'
 import { FinalCta } from './Sections.jsx'
 import CloudHelp from './CloudHelp.jsx'
+import Godam from './Godam.jsx'
 import { telHref } from '../lib/phone.js'
 import { sizeLabel } from '../lib/release.js'
 
@@ -145,6 +146,7 @@ export default function InfoPage({ page, pages, pricing, video, finalCta, brand,
           </div>
         </section>
       ))}
+      {page.godam && <section className="ip-block"><div className="container"><Godam data={page.godam} labels={pages.godam} /></div></section>}
       {page.featureGroups && <FeatureList data={page.featureGroups} brandLabel={pages.brandPlanLabel} />}
       {page.shops?.length > 0 && (
         <section className="ip-block">

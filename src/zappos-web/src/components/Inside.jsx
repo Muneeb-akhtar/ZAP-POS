@@ -1,6 +1,6 @@
 import Icon from './Icons.jsx'
 
-// "See it working": eight things people search for, each with a small sample screen that opens its page.
+// "See it working": nine things people search for, each with a small sample screen that opens its page.
 // The screens are drawings made from the text in the content file, so no pictures to keep up to date.
 // A cell starting with "!" prints red and "+" prints green.
 
