@@ -5045,13 +5045,14 @@
         "slug": "download",
         "menu": "Get ZAP POS",
         "icon": "windows",
-        "seoTitle": "POS Software Download for PC (Windows) | ZAP POS",
-        "seoDescription": "Download ZAP POS for Windows 10 and 11 PCs and start with a free trial. One program for the main PC and every counter, offline billing and automatic updates.",
+        "seoTitle": "ZAP POS Download for Windows PC: Free Trial Setup",
+        "seoDescription": "Download ZAP POS for Windows 10 and 11 (64-bit) with a free trial. One installer for the main PC and every counter; bills even when the internet drops.",
         "kicker": "Download",
         "title": "Get ZAP POS",
         "titleHighlight": "on your counter.",
         "description": "One installer for the main PC and every counter. Set it up in a few minutes, then bill with or without the internet.",
         "showDownload": true,
+        "shortAnswer": "Press the Download button on this page to get ZAP-POS-Setup.exe, then run it on the PC that will be your main PC (Windows 10 or 11, 64-bit). Setup asks you to create an owner account and add a licence key; no key yet? Message us on WhatsApp and we'll send one so you can try ZAP POS free.",
         "downloadTitle": "ZAP POS for Windows",
         "downloadNote": "Windows 10 or 11, 64-bit",
         "featuresTitle": "What you get",
@@ -5180,7 +5181,15 @@
           "ur": "ایک ہی انسٹالر مین پی سی اور ہر کاؤنٹر کے لیے ہے۔ چند منٹ میں سیٹ اپ کریں اور انٹرنیٹ کے ساتھ یا بغیر بلنگ کریں۔"
         },
         "featuresLook": "cards",
-        "updated": "2026-12-23"
+        "updated": "2026-12-31",
+        "related": [
+          "plans",
+          "how-it-works",
+          "pos-hardware",
+          "pos-setup-onboarding-support",
+          "offline-billing",
+          "pos-features"
+        ]
       },
       {
         "topics": [
@@ -17195,13 +17204,21 @@
         "slug": "pharmacy-pos-software-guide",
         "menu": "Best pharmacy software in Pakistan",
         "icon": "box",
-        "seoTitle": "Best Pharmacy Software in Pakistan: 8 Tests Before You Buy",
-        "seoDescription": "What pharmacy and medical store billing software must do in Pakistan: batch expiry, salt search, strips and boxes, suppliers, FBR, offline billing and price.",
+        "seoTitle": "Free Pharmacy Software in Pakistan vs Paid: 8 Tests",
+        "seoDescription": "Free pharmacy software or a pharmacy management system in Pakistan? Test batch expiry, salt search, strips, suppliers and offline billing first.",
         "kicker": "Guide",
         "title": "Best pharmacy software",
         "titleHighlight": "in Pakistan",
         "description": "A medical store is not a normal shop. One expired strip on the shelf can harm a customer and your name.",
         "faq": [
+          {
+            "q": "Is there free pharmacy software in Pakistan?",
+            "a": "Yes, some POS apps have a free plan. Before you use one in a medical store, check that it keeps an expiry date for each batch, refuses expired medicine, searches by salt and sells strips and boxes from one stock. ZAP POS is not free: you can try it free, then the Dukaan plan is Rs 2,299 a month, billed yearly."
+          },
+          {
+            "q": "What is a pharmacy management system?",
+            "a": "Software that runs a medical store's counter and stock together: bills, batches with expiry dates, salt search, strips and boxes, distributor purchases and what you owe them, and reports. In ZAP POS all of this is in one program on the shop's own PC."
+          },
           {
             "q": "Can a POS stop the sale of expired medicine?",
             "a": "ZAP POS refuses an item once its expiry date has passed, whether it is scanned or searched, and lists items expiring within 30 days so they can be returned in time."
@@ -17232,9 +17249,11 @@
           "purchase-management-software",
           "low-stock-alert-software",
           "best-pos-software-pakistan",
-          "pos-software-price-pakistan"
+          "pos-software-price-pakistan",
+          "free-pos-software-pakistan",
+          "plans"
         ],
-        "updated": "2026-12-25",
+        "updated": "2026-12-31",
         "guide": {
           "by": "By the ZAP POS team",
           "read": "7 min read",
@@ -17245,7 +17264,7 @@
             "button": "Ask on WhatsApp"
           },
           "quickLabel": "Quick answer",
-          "quick": "Good pharmacy billing software keeps an expiry date for each batch, refuses to sell expired medicine, finds a medicine by its salt, sells a strip or a box from the same stock, and bills when the internet is off. ZAP POS, TransactFlow and OneClickPOS all sell to pharmacies in Pakistan.",
+          "quick": "Free pharmacy software exists in Pakistan, but a free plan may leave out expiry by batch, salt search or selling strips and boxes from one stock, so put it through the 8 tests below before you trust it with medicines. Good pharmacy management software keeps an expiry date for each batch, refuses expired medicine, finds a medicine by its salt, sells a strip or a box from the same stock and bills when the internet drops. ZAP POS does all of these; it is not free, but you can try it free first.",
           "sections": [
             {
               "kind": "table",
@@ -26192,6 +26211,7 @@
           "pos-software-price-pakistan",
           "best-pos-software-pakistan",
           "offline-pos-options-pakistan",
+          "pharmacy-pos-software-guide",
           "pos-vs-register-excel",
           "billing-software-pakistan",
           "plans",

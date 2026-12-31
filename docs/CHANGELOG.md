@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-31 (SEO, twice-weekly): Download and pharmacy software guide pages
+
+- Pages with the most Pakistan showings (price, verification, Nosh, sales tax, FBR POS ID, Tier-1, POS kya hai, dukan ka hisab) were all tuned in SEO runs from 16 to 28 Dec, so this run took the next two with Pakistan searches, few or no clicks, and no SEO pass yet. Search Console, last 28 days, Pakistan, before the change:
+  - `/download`: 27 showings, 0 clicks, position about 4.3, all for "zap pos" (the home page takes the clicks for that search; the old title started "POS Software Download…", so the brand was not first).
+  - `/pharmacy-pos-software-guide`: 15 showings, 0 clicks, position about 13.1; "free pharmacy software in pakistan" 5 at 7.4, "pharmacy pos" 4 at 23.2, "pharmacy management system pakistan" 3 at 5.3, "free pharmacy software pakistan" 2 at 7.0.
+- `/download`: title "ZAP POS Download for Windows PC: Free Trial Setup" (49 characters), new description, a quick answer (new `shortAnswer`: the file, the PC, account and licence key, trial key on WhatsApp), and its own `related` list (plans, how it works, hardware, setup and support, offline billing, features) instead of the default next pages.
+- `/pharmacy-pos-software-guide`: title "Free Pharmacy Software in Pakistan vs Paid: 8 Tests" (51), new description, quick answer opens with the free question, two new questions people search ("Is there free pharmacy software in Pakistan?", "What is a pharmacy management system?"), `related` now has `/free-pos-software-pakistan` and `/plans`; `/free-pos-software-pakistan` links back. Price stated as on the plans (Dukaan Rs 2,299 a month, billed yearly). Pharmacy features checked against the desktop repo (batches, salt search 0051, expired item refused ZP017). No free product named (none checked).
+- Not changed: the trial length. The site says a 7-day free trial in places, but the desktop app's message says "The 14-day free trial has ended" (`Zap.Counter.Core/Licence.cs`); the two new texts say "free trial" without a length. Owner to decide which is right.
+- Both `updated` 2026-12-31. Sitemap count unchanged (124). File: `src/zappos-web/src/content/landing-content.json`.
+
 ## 2026-12-30: Warehouse / Godam as a main feature (not live yet)
 - Owner request: show the new Warehouse section of ZAP POS (1.9.224, every plan) early on the home page, on every business page and on the plans. Go live only after 1.9.224 is released.
 - New page `/warehouse-godam-software` (`pages.items`), in the sitemap, footer, `/pos-features` (Stock), and first in "related" on every business page and five stock pages. Share image `public/og/warehouse-godam-software.jpg`.
