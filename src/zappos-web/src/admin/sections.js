@@ -83,6 +83,7 @@ const LABELS = {
   menu: 'Page name (breadcrumb, links)',
   seoTitle: 'Google title (about 60 letters)',
   seoDescription: 'Google description (about 155 letters)',
+  descriptionBlue: 'Blue words (copy them exactly from the description)',
   showPricing: 'Show the plans (Pricing section)',
   showDownload: 'Show the download box',
   showVideo: 'Show the one-minute demo video (from Demo video)',

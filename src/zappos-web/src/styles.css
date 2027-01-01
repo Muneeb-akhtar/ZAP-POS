@@ -2306,6 +2306,7 @@ h2 .hl { display: block; }
 /* the home page's section intros: clear, never grey */
 .shops-head > p, .jobs-head > p, .video-head > p, .counters-head > p, .pricing-head > p, .faq-copy > p { font-size: clamp(18px, 1.5vw, 20px); font-weight: 500; line-height: 1.6; color: var(--lead); }
 .hero-copy .lead { color: var(--lead); }
+.hero-copy .lead .hl { color: var(--brand-600); font-weight: 700; }
 .oa-copy .oa-lead { font-size: clamp(18px, 1.5vw, 20px); font-weight: 500; line-height: 1.6; color: var(--lead); }
 .oa-copy .oa-pt { font-size: 16.5px; line-height: 1.5; color: var(--lead); }
 .oa-copy .oa-pt b { font-size: 19px; }

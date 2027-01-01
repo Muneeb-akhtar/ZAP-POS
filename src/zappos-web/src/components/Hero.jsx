@@ -60,6 +60,8 @@ const HeroCurve = () => (
 )
 
 export default function Hero({ hero, brand, links, release }) {
+  // the words of the description that are blue (hero.descriptionBlue); not found in it: nothing is blue
+  const [before, after] = hero.descriptionBlue ? hero.description.split(hero.descriptionBlue) : [hero.description]
   const [phase, setPhase] = useState('online')
   const [bills, setBills] = useState(0)
   // phones: the stage is drawn 620px wide like on a laptop and scaled to the phone's width (CSS reads --ss); the space this frees is taken back
@@ -194,7 +196,7 @@ export default function Hero({ hero, brand, links, release }) {
             ))}
           </h1>
 
-          <p className="lead">{hero.description}</p>
+          <p className="lead">{before}{after !== undefined && <strong className="hl">{hero.descriptionBlue.replace(/(\d)-(?=day)/, '$1\u2011')}</strong>}{after}</p>
 
           <div className="hero-actions">
             <DownloadLink href={links.windowsInstaller} className="btn btn-primary btn-lg"><Icon name="windows" size={16} fill /> {hero.primaryCta}</DownloadLink>
