@@ -1,5 +1,10 @@
 # Changelog
 
+## 2027-01-02: The wide Warehouse / Godam card is off the home page
+
+- Owner: "remove this from website" (the card "Your warehouse / godam, counted too" under the hero). Removed from `Shops.jsx`, `App.jsx` and `shops.godam` in `landing-content.json`.
+- Kept: the card with each shop's own example on the business pages, the "Warehouse / Godam" card under "Every shop gets", the menu and footer links and the page `/warehouse-godam-software`, so the page keeps its links from the home page.
+
 ## 2026-12-31 (SEO, twice-weekly): Download and pharmacy software guide pages
 
 - Pages with the most Pakistan showings (price, verification, Nosh, sales tax, FBR POS ID, Tier-1, POS kya hai, dukan ka hisab) were all tuned in SEO runs from 16 to 28 Dec, so this run took the next two with Pakistan searches, few or no clicks, and no SEO pass yet. Search Console, last 28 days, Pakistan, before the change:

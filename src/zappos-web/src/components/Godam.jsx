@@ -1,8 +1,7 @@
 import Icon from './Icons.jsx'
 import { Pic } from './PageFeatures.jsx'
 
-// The Warehouse / Godam card: one wide black card that opens the warehouse page. On the home page it sits under "Every shop gets"
-// (shops.godam) and on every business page it carries that shop's own example (pages.items[].godam). The small line, the button
+// The Warehouse / Godam card: one wide black card that opens the warehouse page. On every business page it carries that shop's own example (pages.items[].godam). The small line, the button
 // and the address are shared (pages.godam).
 export default function Godam({ data, labels }) {
   if (!data || !labels) return null

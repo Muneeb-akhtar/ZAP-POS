@@ -275,7 +275,7 @@ Gotchas:
 - Phone console (2026-12-15): the Sell sheet in `PhoneConsole.jsx` sends the `quick_sale` command ({counter, method, discount, lines:[{item, qty}]}) through `my_command`; the command id is the order id on the main PC, so a repeat sells once.
 
 ### Warehouse / Godam card (`components/Godam.jsx`)
-One wide black card that links to `/warehouse-godam-software` (`data-track="warehouse"`). Data `{title, text, pic}` (`pic` as in `PageFeatures`): `shops.godam` on the home page (first in `Shops`), `pages.items[].godam` on business pages (after the topics). `pages.godam` holds the shared `kicker`, `button`, `href`. CSS block `.gd`. "Every shop gets" gives its first card a full row when there are seven.
+One wide black card that links to `/warehouse-godam-software` (`data-track="warehouse"`). Data `{title, text, pic}` (`pic` as in `PageFeatures`): `pages.items[].godam` on business pages (after the topics). `pages.godam` holds the shared `kicker`, `button`, `href`. CSS block `.gd`. "Every shop gets" gives its first card a full row when there are seven.
 
 ### Cloud help section (`page.cloudHelp`)
 An inner page can carry a `cloudHelp` object (kicker, title, titleHighlight, lead, cards[{title,text}], plansTitle, plansText, planIds, note). `InfoPage.jsx` draws it with `components/CloudHelp.jsx` before the page's own plans: tap-to-open cards (answers stay in the HTML for search engines) and the plans named in `planIds` as `ReceiptPlan` receipts. Used on `pos-cloud-sync` and `owner-web-portal`.

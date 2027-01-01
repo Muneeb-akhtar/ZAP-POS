@@ -300,12 +300,7 @@
       }
     ],
     "featuresAllLabel": "See every feature",
-    "featuresAllHref": "/pos-features",
-    "godam": {
-      "title": "Your warehouse / godam, counted too",
-      "text": "See what is in the godam and what is in the shop. Ask a worker for goods, count them when they arrive, and any short piece is saved with his name.",
-      "pic": "R:Asked Ahmed for=20|Came to the shop=18+|Missing, with Ahmed's name=2−"
-    }
+    "featuresAllHref": "/pos-features"
   },
   "inside": {
     "kicker": "Inside ZAP POS",
