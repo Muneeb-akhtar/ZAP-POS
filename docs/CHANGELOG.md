@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027-01-02: Cloud, the starting price and the trial in the hero text
+
+- Owner's own words, spelling corrected: `hero.description` now ends "with FBR-integrated invoicing and cloud-connected stores. Starting from Rs 2,299/month, with a free 7-day trial." Rs 2,299 is the Dukaan price billed yearly; change the two together. Changed in the published content (Supabase) and in `landing-content.json`.
+
 ## 2027-01-02: The wide Warehouse / Godam card is off the home page
 
 - Owner: "remove this from website" (the card "Your warehouse / godam, counted too" under the hero). Removed from `Shops.jsx`, `App.jsx` and `shops.godam` in `landing-content.json`.
