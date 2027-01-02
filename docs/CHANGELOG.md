@@ -1,5 +1,10 @@
 # Changelog
 
+## 2027-01-03: Log in is a blue button on phones too
+
+- Owner: "Make login button Blue" (with a phone screenshot). On phones (720px and below) the top bar's Log in was a white outline button, so the green demo button led (2026-12-23). It is now the same solid brand-blue button with white text and icon as on computers, in light and dark mode. Only the phone override was removed; text, links and tracking are unchanged.
+- Files: `styles.css`.
+
 ## 2027-01-02: The big hero monitor with ten real software screens
 
 - Owner: "use real screen here of zappos and make monitor big", "ultra sharp", "real image product". The drawn monitor and its drawn POS screen are gone (`Mockups.jsx`, `public/media/products/`, the old `.hero-stage`, `.fcard` and `.monitor*` styles). In their place `HeroScreens.jsx` shows a large curved monitor with the real program in it, one screen per business: Retail, General Store, Clothing, Pharmacy, Restaurant, Mobile, Wholesalers, Branches (the owner console), Hardware, Auto Parts.
