@@ -138,52 +138,212 @@
       {
         "img": "retail",
         "label": "Retail Shops",
-        "alt": "ZAP POS software screen for retail shops: denim, shoes, handbags and watches, with a bill of Rs 16,240"
+        "alt": "ZAP POS software screen for retail shops: denim, shoes, handbags and watches, with a bill of Rs 16,240",
+        "shop": "Style Point",
+        "bill": [
+          [
+            "Formal Shirt ×2",
+            "4,900"
+          ],
+          [
+            "Leather Shoes",
+            "6,490"
+          ],
+          [
+            "Running Shoes",
+            "4,850"
+          ]
+        ],
+        "total": "16,240"
       },
       {
         "img": "general",
         "label": "General Store",
-        "alt": "ZAP POS software screen for general store: Tapal Danedar, Shan masala, Rooh Afza and National ketchup, with a bill of Rs 1,560"
+        "alt": "ZAP POS software screen for general store: Tapal Danedar, Shan masala, Rooh Afza and National ketchup, with a bill of Rs 1,560",
+        "shop": "City General Store",
+        "bill": [
+          [
+            "Ahmed Mixed Pickle 1 kg",
+            "650"
+          ],
+          [
+            "Shan Chicken Masala ×2",
+            "320"
+          ],
+          [
+            "Young's Mayonnaise",
+            "590"
+          ]
+        ],
+        "total": "1,560"
       },
       {
         "img": "clothing",
         "label": "Clothing Store",
-        "alt": "ZAP POS software screen for clothing store: shalwar kameez, lawn suits, khussa and waistcoats, with a bill of Rs 26,750"
+        "alt": "ZAP POS software screen for clothing store: shalwar kameez, lawn suits, khussa and waistcoats, with a bill of Rs 26,750",
+        "shop": "Zari Collection",
+        "bill": [
+          [
+            "Embroidered Suit ×2",
+            "17,800"
+          ],
+          [
+            "Kurta with Shawl",
+            "6,500"
+          ],
+          [
+            "Khussa",
+            "2,450"
+          ]
+        ],
+        "total": "26,750"
       },
       {
         "img": "pharmacy",
         "label": "Pharmacy",
-        "alt": "ZAP POS software screen for pharmacy: medicines and devices, with a bill of Rs 7,660"
+        "alt": "ZAP POS software screen for pharmacy: medicines and devices, with a bill of Rs 7,660",
+        "shop": "Shifa Pharmacy",
+        "bill": [
+          [
+            "Hand Sanitizer 50 ml ×2",
+            "360"
+          ],
+          [
+            "Thermometer",
+            "450"
+          ],
+          [
+            "BP Monitor",
+            "6,850"
+          ]
+        ],
+        "total": "7,660"
       },
       {
         "img": "restaurant",
         "label": "Restaurant",
-        "alt": "ZAP POS software screen for restaurant: biryani, karahi and burgers, with a bill of Rs 1,770"
+        "alt": "ZAP POS software screen for restaurant: biryani, karahi and burgers, with a bill of Rs 1,770",
+        "shop": "Lahore Dine-In",
+        "bill": [
+          [
+            "Chicken Biryani ×2",
+            "900"
+          ],
+          [
+            "Doodh Patti",
+            "150"
+          ],
+          [
+            "Seekh Kabab (4)",
+            "720"
+          ]
+        ],
+        "total": "1,770"
       },
       {
         "img": "mobile",
         "label": "Mobile Shops",
-        "alt": "ZAP POS software screen for mobile shops: phones, headphones and watches, with trade-in and installments"
+        "alt": "ZAP POS software screen for mobile shops: phones, headphones and watches, with trade-in and installments",
+        "shop": "Galaxy Mobile Zone",
+        "bill": [
+          [
+            "Galaxy S24 Ultra",
+            "265,000"
+          ],
+          [
+            "Headphones",
+            "8,900"
+          ],
+          [
+            "Wireless Earbuds ×2",
+            "10,900"
+          ]
+        ],
+        "total": "284,800"
       },
       {
         "img": "wholesale",
         "label": "Wholesalers",
-        "alt": "ZAP POS software screen for wholesalers: rice, oil and cola at wholesale rates, with a bill of Rs 22,180"
+        "alt": "ZAP POS software screen for wholesalers: rice, oil and cola at wholesale rates, with a bill of Rs 22,180",
+        "shop": "Madina Wholesale",
+        "bill": [
+          [
+            "Basmati Rice 25 kg ×2",
+            "16,920"
+          ],
+          [
+            "Cooking Oil 5 L",
+            "2,750"
+          ],
+          [
+            "Coca-Cola Case (24)",
+            "2,510"
+          ]
+        ],
+        "total": "22,180"
       },
       {
         "img": "branches",
         "label": "Multiple Shops & Branches",
-        "alt": "ZAP POS software screen for multiple shops & branches: today's sales of five branches on one page"
+        "alt": "ZAP POS software screen for multiple shops & branches: today's sales of five branches on one page",
+        "shop": "Style Point, Gulberg",
+        "bill": [
+          [
+            "Formal Shirt ×2",
+            "4,900"
+          ],
+          [
+            "Leather Shoes",
+            "6,490"
+          ],
+          [
+            "Running Shoes",
+            "4,850"
+          ]
+        ],
+        "total": "16,240"
       },
       {
         "img": "hardware",
         "label": "Hardware Store",
-        "alt": "ZAP POS software screen for hardware store: tools, bulbs and paint, with a bill of Rs 30,630"
+        "alt": "ZAP POS software screen for hardware store: tools, bulbs and paint, with a bill of Rs 30,630",
+        "shop": "Ittefaq Hardware",
+        "bill": [
+          [
+            "Cordless Drill 18V ×2",
+            "29,000"
+          ],
+          [
+            "Claw Hammer",
+            "950"
+          ],
+          [
+            "Nose Pliers",
+            "680"
+          ]
+        ],
+        "total": "30,630"
       },
       {
         "img": "auto",
         "label": "Auto Parts Shops",
-        "alt": "ZAP POS software screen for auto parts shops: engine oil, rims and filters, with a bill of Rs 23,700"
+        "alt": "ZAP POS software screen for auto parts shops: engine oil, rims and filters, with a bill of Rs 23,700",
+        "shop": "Al-Madina Autos",
+        "bill": [
+          [
+            "Engine Oil 10W-40",
+            "3,450"
+          ],
+          [
+            "Shock Absorber ×2",
+            "18,400"
+          ],
+          [
+            "Air Filter",
+            "1,850"
+          ]
+        ],
+        "total": "23,700"
       }
     ]
   },

@@ -20,7 +20,31 @@ const Boxes = ({ cards, from, className }) => (
   </div>
 )
 
-export default function HeroScreens({ screens, label, cards = [], children }) {
+// The ZAP receipt under the monitor prints the bill that is on the screen; its stamp follows the Internet switch.
+function Receipt({ screen, phase, bills }) {
+  return (
+    <div className="hero-receipt" aria-hidden="true">
+      <div className="paper zz">
+        <div className="r-head">
+          <b>ZAP POS</b>
+          <small>{screen.shop}</small>
+          <small>Counter 01 · 3:04 PM</small>
+        </div>
+        <div className="r-rule" />
+        <div className="r-lines" key={screen.img}>
+          {screen.bill.map(([n, p], i) => <div className="r-line" key={n} style={{ animationDelay: `${0.5 + i * 0.3}s` }}><span>{n}</span><span>{p}</span></div>)}
+        </div>
+        <div className="r-rule" />
+        <div className="r-total"><span>TOTAL</span><span>Rs {screen.total}</span></div>
+        <div className={`r-status ${phase}`}>
+          {phase === 'offline' ? `SAVED OFFLINE · #${1042 + bills}` : phase === 'syncing' ? 'SYNCING…' : `SYNCED · #${1042 + bills}`}
+        </div>
+      </div>
+    </div>
+  )
+}
+
+export default function HeroScreens({ screens, label, cards = [], phase, bills, children }) {
   const [[at, was], setBoth] = useState([0, -1])   // the one on show, and the one before it
   const show = (n) => setBoth(([a, w]) => (n === a ? [a, w] : [n, a]))
   const [all, setAll] = useState(false)            // the other screens load after the page is ready, so the first one is fast
@@ -49,6 +73,7 @@ export default function HeroScreens({ screens, label, cards = [], children }) {
         {screens.map((s, i) => (i === 0 || all) && (
           <img key={s.img} className={`hs-screen${i === at ? ' on' : i === was ? ' was' : ''}`} {...set(s.img)} alt={i === at ? s.alt : ''} fetchpriority={i === 0 ? 'high' : 'low'} decoding="async" />
         ))}
+        <Receipt screen={screens[at]} phase={phase} bills={bills} />
         {children}
       </div>
       <Boxes cards={cards.slice(5)} from={5} className="low" />

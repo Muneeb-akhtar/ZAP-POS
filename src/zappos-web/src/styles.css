@@ -2123,7 +2123,6 @@ h2 .hl { display: block; }
   /* Hero: monitor tilts toward the cursor; layers move at different depths */
   .hero-monitor { transition: transform .5s cubic-bezier(.2,.8,.2,1); transform: perspective(1400px) rotateY(calc(var(--px) * 8deg)) rotateX(calc(var(--py) * -6deg)); }
   .hero-receipt { transition: transform .5s cubic-bezier(.2,.8,.2,1); }
-  .hero-stage:hover .hero-receipt { transform: rotate(-5deg) translate(calc(var(--px) * -22px), calc(var(--py) * -16px)); }
   .hero-receipt:hover { transform: rotate(-1deg) translateY(-10px) scale(1.04) !important; cursor: default; }
   .hero-chip { transition: transform .5s cubic-bezier(.2,.8,.2,1), background .5s; }
   .hero-stage:hover .hero-chip { transform: translate(calc(var(--px) * 26px), calc(var(--py) * 20px)); }
@@ -2515,7 +2514,7 @@ h2 .hl { display: block; }
 }
 
 /* Hero monitor (2 Jan 2027, owner request): a big curved monitor with the real software in it. The name of the business sits above it and
-   changes with the screen; five feature boxes float over it and four beside its stand. */
+   changes with the screen; five feature boxes float over it and four stand beside the receipt, which prints the bill on the screen. */
 .hero-show { position: relative; min-width: 0; }
 .hs { display: flex; flex-direction: column; }
 .hs-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 46px; margin: 14px 4px 10px; }
@@ -2539,12 +2538,14 @@ h2 .hl { display: block; }
 .hs-box b { font-size: 12.5px; color: var(--ink); }
 .hs-box small { font-size: 11px; font-weight: 500; color: var(--muted); }
 @keyframes hsFloat { 50% { transform: translateY(-7px); } }
-.hero-show .hero-chip { top: auto; right: auto; left: 50%; bottom: -4%; translate: -50% 0; z-index: 5; width: max-content; }
+.hero-show .hero-chip { top: auto; right: auto; left: auto; right: 1%; bottom: 7%; z-index: 5; width: max-content; }
+.hero-show .hero-receipt { left: 6px; top: 76%; bottom: auto; width: 214px; z-index: 6; }
+.hero-show .r-lines { min-height: 62px; }
+.hero-show .r-line span:last-child { white-space: nowrap; }
 :root[data-theme="dark"] .hs-monitor::after { background: radial-gradient(ellipse at 50% 50%, rgba(0, 0, 0, .75), rgba(0, 0, 0, 0) 70%); }
 @media (min-width: 701px) {
-  /* the last four stand on both sides of the monitor's stand */
-  .hs-boxes.low { position: relative; z-index: 3; grid-template-columns: repeat(2, 14%) 1fr repeat(2, 14%); margin-top: -16.6%; }
-  .hs-boxes.low > :nth-child(3) { grid-column: 4; }
+  /* the last four stand beside the receipt, under the monitor */
+  .hs-boxes.low { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 16px 0 0 240px; }
 }
 @media (min-width: 1000px) {
   .hero { padding-top: 116px; }
@@ -2558,9 +2559,23 @@ h2 .hl { display: block; }
   /* one grid of three, straight down: name, monitor, then all nine boxes */
   .hs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 10px; }
   .hs-head { grid-column: 1 / -1; order: 0; flex-direction: column; gap: 4px; margin: 0; }
-  .hs-monitor { grid-column: 1 / -1; order: 1; margin: 0 -10px 66px; }
+  .hs-monitor { grid-column: 1 / -1; order: 1; margin: 0 -10px 182px; }
   .hs-boxes { display: contents; }
   .hs-box { order: 2; }
-  .hero-show .hero-chip { bottom: -66px; }
+  .hero-show .hero-chip { left: auto; right: 10px; bottom: -98px; padding: 9px 11px; gap: 8px; max-width: calc(100% - 206px); }
+  .hero-show .hero-chip b { font-size: 12px; }
+  .hero-show .hero-chip small { font-size: 10.5px; }
+  .hero .hero-show .hero-receipt { left: 14px; top: 74.5%; bottom: auto; width: 164px; }
+  .hero-show .hero-receipt .paper { padding: 11px 11px 10px; font-size: 9.5px; }
+  .hero-show .r-rule { margin: 7px 0; }
+  .hero-show .r-lines { min-height: 74px; }
+  .hero-show .r-head small { font-size: 8px; }
+  .hero-show .r-total { font-size: 11.5px; }
+  .hero-show .r-status { margin-top: 7px; font-size: 8.5px; }
 }
 @media (prefers-reduced-motion: reduce) { .hs-box, .hs-name { animation: none; } }
+@media (max-width: 385px) { /* small phones: a narrower receipt, so the chip beside it stays clear */
+  .hero .hero-show .hero-receipt { width: 146px; left: 12px; }
+  .hero-show .hero-receipt .paper { padding-inline: 9px; font-size: 9px; }
+  .hero-show .hero-chip { right: 6px; max-width: calc(100% - 182px); }
+}

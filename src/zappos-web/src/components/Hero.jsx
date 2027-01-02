@@ -160,7 +160,7 @@ export default function Hero({ hero, brand, links, release }) {
         </div>
 
         <div className="hero-show">
-          <HeroScreens screens={hero.screens} label={hero.screensLabel} cards={hero.floatCards}>
+          <HeroScreens screens={hero.screens} label={hero.screensLabel} cards={hero.floatCards} phase={phase} bills={bills}>
           <div className={`hero-chip ${phase}`}>
             <span className="chip-ic"><Icon name={chip.icon} size={15} /></span>
             <div>
