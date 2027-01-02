@@ -190,7 +190,7 @@ export function FinalCta({ data, links, brand }) {
 
 export function Footer({ brand, footer, links }) {
   const year = new Date().getFullYear()
-  const socials = [['linkedin', 'linkedin', 'LinkedIn'], ['facebook', 'facebook', 'Facebook'], ['instagram', 'instagram', 'Instagram'], ['google', 'pin', 'ZAP POS on Google Maps'], ['crunchbase', 'crunchbase', 'ZAP POS on Crunchbase'], ['youtube', 'youtube', 'ZAP POS on YouTube']]   // key in links.social, icon, label
+  const socials = [['linkedin', 'linkedin', 'LinkedIn'], ['facebook', 'facebook', 'Facebook'], ['instagram', 'instagram', 'Instagram'], ['google', 'pin', 'ZAP POS on Google Maps'], ['crunchbase', 'crunchbase', 'ZAP POS on Crunchbase'], ['youtube', 'youtube', 'ZAP POS on YouTube'], ['tiktok', 'tiktok', 'ZAP POS on TikTok']]   // key in links.social, icon, label
   return (
     <footer className="footer" id="contact">
       <div className="container">
