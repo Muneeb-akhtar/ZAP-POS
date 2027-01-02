@@ -5,6 +5,7 @@
 - Owner: "use real screen here of zappos and make monitor big", "ultra sharp", "real image product". The drawn monitor and its drawn POS screen are gone (`Mockups.jsx`, `public/media/products/`, the old `.hero-stage`, `.fcard` and `.monitor*` styles). In their place `HeroScreens.jsx` shows a large curved monitor with the real program in it, one screen per business: Retail, General Store, Clothing, Pharmacy, Restaurant, Mobile, Wholesalers, Branches (the owner console), Hardware, Auto Parts.
 - It moves on by itself every 4.5 s; the name above it changes with the screen and the dots jump to one. Not with reduce motion. Only the first screen loads with the page, the others after it.
 - The nine feature tiles (`hero.floatCards`) float over and under the monitor. The ZAP receipt is back at the bottom left and prints the bill that is on the screen; not on phones (owner).
+- The Internet switch note wraps on computers, so it never runs under the receipt.
 - New content: `hero.screens` (img, label, alt, shop, bill, total), `hero.screensLabel`, `footer.photoCredit`.
 - Pictures in `public/media/screens/`: `monitor-*.webp` is the empty monitor, the others only the glass, both at 1104 and 2208 wide and the same size, so they lie exactly on each other. Shops, prices and bills are examples. Product photos: Pexels, and Open Food Facts (CC BY-SA) for the grocery packs; the credit line in the home page's footer must stay while those are shown.
 - Files: `Hero.jsx`, `HeroScreens.jsx`, `Sections.jsx` (Footer), `App.jsx`, `styles.css`, `landing-content.json`.

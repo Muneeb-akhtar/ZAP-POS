@@ -2431,6 +2431,8 @@ h2 .hl { display: block; }
   .hero .hero-copy { padding-top: 22px; }
   .hero .h-rows { font-size: clamp(30px, 2.92vw, 45px); }
   .hero .hero-actions { gap: 10px; }
+  .hero .net-toggle-row { flex-wrap: nowrap; }
+  .hero .net-note { flex: 0 1 auto; min-width: 0; max-width: 235px; white-space: normal; } /* two lines: one line ran under the receipt */
   .hero .hero-actions .btn { padding-inline: 17px; font-size: 15px; white-space: nowrap; }
 }
 @media (max-width: 700px) {
