@@ -2559,23 +2559,10 @@ h2 .hl { display: block; }
   /* one grid of three, straight down: name, monitor, then all nine boxes */
   .hs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 10px; }
   .hs-head { grid-column: 1 / -1; order: 0; flex-direction: column; gap: 4px; margin: 0; }
-  .hs-monitor { grid-column: 1 / -1; order: 1; margin: 0 -10px 182px; }
+  .hs-monitor { grid-column: 1 / -1; order: 1; margin: 0 -10px 66px; }
   .hs-boxes { display: contents; }
   .hs-box { order: 2; }
-  .hero-show .hero-chip { left: auto; right: 10px; bottom: -98px; padding: 9px 11px; gap: 8px; max-width: calc(100% - 206px); }
-  .hero-show .hero-chip b { font-size: 12px; }
-  .hero-show .hero-chip small { font-size: 10.5px; }
-  .hero .hero-show .hero-receipt { left: 14px; top: 74.5%; bottom: auto; width: 164px; }
-  .hero-show .hero-receipt .paper { padding: 11px 11px 10px; font-size: 9.5px; }
-  .hero-show .r-rule { margin: 7px 0; }
-  .hero-show .r-lines { min-height: 74px; }
-  .hero-show .r-head small { font-size: 8px; }
-  .hero-show .r-total { font-size: 11.5px; }
-  .hero-show .r-status { margin-top: 7px; font-size: 8.5px; }
+  .hero-show .hero-chip { left: 50%; right: auto; bottom: -62px; translate: -50% 0; max-width: 100%; }
+  .hero .hero-show .hero-receipt { display: none; } /* owner, 2 Jan 2027: no receipt on phones */
 }
 @media (prefers-reduced-motion: reduce) { .hs-box, .hs-name { animation: none; } }
-@media (max-width: 385px) { /* small phones: a narrower receipt, so the chip beside it stays clear */
-  .hero .hero-show .hero-receipt { width: 146px; left: 12px; }
-  .hero-show .hero-receipt .paper { padding-inline: 9px; font-size: 9px; }
-  .hero-show .hero-chip { right: 6px; max-width: calc(100% - 182px); }
-}
