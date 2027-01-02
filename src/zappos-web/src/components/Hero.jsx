@@ -1,42 +1,9 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useState } from 'react'
 import Icon from './Icons.jsx'
 import DownloadLink from './DownloadLink.jsx'
-import { Monitor, PosBillingScreen } from './Mockups.jsx'
-
-// the POS screen is drawn at this size, then scaled to the monitor (see Monitor)
-const FIT = { w: 540, h: 334 }
+import HeroScreens from './HeroScreens.jsx'
 import { Kicker, Scribble, Squiggle } from './Bits.jsx'
 import { sizeLabel } from '../lib/release.js'
-
-const receiptItems = [
-  ['Denim Jacket', '3,450'],
-  ['Cotton Shirt ×2', '2,980'],
-  ['Leather Shoes', '5,990'],
-  ['Sports Cap', '890'],
-]
-
-function Receipt({ phase, bills }) {
-  return (
-    <div className="hero-receipt" aria-hidden="true">
-      <div className="paper zz">
-        <div className="r-head">
-          <b>ZAP POS</b>
-          <small>Lahore Main · Counter 01</small>
-          <small>12-11-2026 · 3:04 PM</small>
-        </div>
-        <div className="r-rule" />
-        {receiptItems.map(([n, p], i) => (
-          <div className="r-line" key={n} style={{ animationDelay: `${0.6 + i * 0.35}s` }}><span>{n}</span><span>{p}</span></div>
-        ))}
-        <div className="r-rule" />
-        <div className="r-total"><span>TOTAL</span><span>Rs 13,310</span></div>
-        <div className={`r-status ${phase}`}>
-          {phase === 'offline' ? `SAVED OFFLINE · #${1042 + bills}` : phase === 'syncing' ? 'SYNCING…' : `SYNCED · #${1042 + bills}`}
-        </div>
-      </div>
-    </div>
-  )
-}
 
 // Internet demo phases: online → (switch off) offline → (auto, or switch on) syncing → synced → online.
 // It's a visual demo: after a few offline bills the internet comes back by itself.
@@ -64,42 +31,8 @@ export default function Hero({ hero, brand, links, release }) {
   const [before, after] = hero.descriptionBlue ? hero.description.split(hero.descriptionBlue) : [hero.description]
   const [phase, setPhase] = useState('online')
   const [bills, setBills] = useState(0)
-  // phones: the stage is drawn 620px wide like on a laptop and scaled to the phone's width (CSS reads --ss); the space this frees is taken back
-  useEffect(() => {
-    const el = stage.current
-    if (!el) return
-    const DESIGN = 620
-    const fit = () => {
-      if (!matchMedia('(max-width: 720px)').matches) { el.style.removeProperty('--ss'); el.style.marginBottom = ''; el.style.marginLeft = ''; return }
-      const cs = getComputedStyle(el.parentElement)
-      const room = el.parentElement.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)
-      const ss = Math.min(1, room / DESIGN)
-      el.style.setProperty('--ss', ss)
-      el.style.marginLeft = `${(room - DESIGN * ss) / 2}px`
-      // the receipt and the lower tiles hang up to 136px below the stage, so keep that much room too
-      el.style.marginBottom = `${-(1 - ss) * el.offsetHeight + 136 * ss}px`
-    }
-    fit()
-    const ro = new ResizeObserver(fit)
-    ro.observe(el.parentElement)
-    return () => ro.disconnect()
-  }, [])
-  const stage = useRef(null)
   const offline = phase === 'offline'
   const slips = Math.min(bills, slipAmounts.length)
-
-  // Hover: tilt the monitor toward the cursor; floating pieces move at different depths.
-  const onMove = (e) => {
-    const el = stage.current
-    if (!el || e.pointerType === 'touch') return
-    const r = el.getBoundingClientRect()
-    el.style.setProperty('--px', ((e.clientX - r.left) / r.width - 0.5).toFixed(3))
-    el.style.setProperty('--py', ((e.clientY - r.top) / r.height - 0.5).toFixed(3))
-  }
-  const onLeave = () => {
-    stage.current?.style.setProperty('--px', 0)
-    stage.current?.style.setProperty('--py', 0)
-  }
 
   // Every time the home page loads (refresh too, owner request): one big lightning bolt strikes down on the right, behind the POS scene (phones: a small one landing on "Pakistan" in the kicker) (the owner app's thunder look),
   // background only: nothing else moves and the page is readable throughout. Not with reduce motion.
@@ -142,13 +75,6 @@ export default function Hero({ hero, brand, links, release }) {
     else if (phase === 'online') { setBills(0); setPhase('offline') }
     // while syncing / synced the demo finishes on its own
   }
-
-  const status = {
-    online: <span className="app-user"><i className="live" /> Online · synced</span>,
-    offline: <span className="app-user off"><Icon name="wifiOff" size={11} /> Offline · {bills} bills saved</span>,
-    syncing: <span className="app-user sync"><Icon name="cloud" size={11} /> Syncing {bills} bills…</span>,
-    synced: <span className="app-user"><i className="live" /> All {bills} bills synced</span>,
-  }[phase]
 
   const chip = {
     online: { icon: 'cloud', title: '3 branches synced', sub: 'Last sync 2s ago' },
@@ -233,9 +159,8 @@ export default function Hero({ hero, brand, links, release }) {
           </ul>
         </div>
 
-        <div className="hero-stage" ref={stage} onPointerMove={onMove} onPointerLeave={onLeave}>
-          <Monitor className="hero-monitor" fit={FIT}><PosBillingScreen status={status} /></Monitor>
-          <Receipt phase={phase} bills={bills} />
+        <div className="hero-show">
+          <HeroScreens screens={hero.screens} label={hero.screensLabel} />
           <div className={`hero-chip ${phase}`}>
             <span className="chip-ic"><Icon name={chip.icon} size={15} /></span>
             <div>
@@ -267,13 +192,6 @@ export default function Hero({ hero, brand, links, release }) {
               ))}
             </div>
           )}
-          {/* Feature cards float around the monitor (calm bob; hidden on small screens) */}
-          {hero.floatCards?.map((c, i) => (
-            <div className={`fcard fc${i + 1}`} key={c.title} style={{ '--d': `${i * -0.7}s` }} aria-hidden="true">
-              <img src={`/media/features/${c.icon}.svg`} alt="" width="64" height="64" decoding="async" />
-              <div><b>{c.title}</b><small>{c.sub}</small></div>
-            </div>
-          ))}
         </div>
       </div>
     </section>

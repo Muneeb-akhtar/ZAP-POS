@@ -2513,3 +2513,33 @@ h2 .hl { display: block; }
   .ct > .ct-sec, .ct > .pricing-sec { padding-block: 52px; }
   .ct > .ct-facts { margin-bottom: 48px; }
 }
+
+/* Hero monitor (2 Jan 2027, owner request): a big curved monitor with the real software in it, one screen per business */
+.hero-show { position: relative; min-width: 0; }
+.hs { display: flex; flex-direction: column; }
+.hs-monitor { position: relative; aspect-ratio: 2208 / 1689; }
+.hs-monitor::after { content: ''; position: absolute; z-index: -1; left: 14%; right: 14%; bottom: -1.5%; height: 7%; border-radius: 50%; background: radial-gradient(ellipse at 50% 50%, rgba(15, 23, 42, .3), rgba(15, 23, 42, 0) 70%); }
+.hs-monitor img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hs-screen { opacity: 0; transition: opacity 1s ease; }
+.hs-screen.was { opacity: 1; transition: none; } /* the last screen stays under the new one, so the glass never goes dark */
+.hs-screen.on { opacity: 1; z-index: 1; }
+.hs-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 26px; }
+.hs-tabs button { padding: 9px 15px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); font: 600 13.5px/1.2 var(--font-body, inherit); cursor: pointer; transition: background .35s, color .35s, border-color .35s; }
+.hs-tabs button.on { background: #0b74e5; border-color: transparent; color: #fff; }
+.hs-tabs button:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+.hero-show .hero-chip { top: auto; right: auto; left: 2%; bottom: 5%; z-index: 5; }
+:root[data-theme="dark"] .hs-monitor::after { background: radial-gradient(ellipse at 50% 50%, rgba(0, 0, 0, .75), rgba(0, 0, 0, 0) 70%); }
+@media (min-width: 1000px) {
+  .hero .hero-grid { max-width: 1600px; grid-template-columns: minmax(0, .74fr) minmax(0, 1.26fr); gap: 30px; align-items: start; }
+  .hero .h-rows { font-size: clamp(30px, 2.92vw, 45px); }
+  .hero .hero-actions { gap: 10px; }
+  .hero .hero-actions .btn { padding-inline: 17px; font-size: 15px; white-space: nowrap; }
+  .hs-tabs { order: -1; margin: 0 0 20px; }
+}
+@media (max-width: 999px) { .hs-tabs { gap: 7px; } .hero-show .hero-chip { bottom: 150px; } }
+@media (max-width: 700px) {
+  .hs-monitor { margin: 0 -10px; }
+  .hs-tabs { margin-top: 18px; gap: 6px; }
+  .hs-tabs button { padding: 9px 12px; font-size: 13px; }
+  .hero-show .hero-chip { position: static; margin: 14px auto 0; width: max-content; max-width: 100%; }
+}

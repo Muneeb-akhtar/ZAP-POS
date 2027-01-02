@@ -132,6 +132,49 @@
         "title": "Easy switch",
         "sub": "to ZAP POS"
       }
+    ],
+    "screensLabel": "ZAP POS software screens",
+    "screens": [
+      {
+        "img": "retail",
+        "label": "Retail Shops",
+        "alt": "ZAP POS software screen for retail shops: denim, shoes, handbags and watches, with a bill of Rs 16,240"
+      },
+      {
+        "img": "pharmacy",
+        "label": "Pharmacy",
+        "alt": "ZAP POS software screen for pharmacy: medicines and devices, with a bill of Rs 7,660"
+      },
+      {
+        "img": "restaurant",
+        "label": "Restaurant",
+        "alt": "ZAP POS software screen for restaurant: biryani, karahi and burgers, with a bill of Rs 1,770"
+      },
+      {
+        "img": "mobile",
+        "label": "Mobile Shops",
+        "alt": "ZAP POS software screen for mobile shops: phones, headphones and watches, with trade-in and installments"
+      },
+      {
+        "img": "wholesale",
+        "label": "Wholesalers",
+        "alt": "ZAP POS software screen for wholesalers: rice, oil and cola at wholesale rates, with a bill of Rs 22,180"
+      },
+      {
+        "img": "branches",
+        "label": "Multiple Shops & Branches",
+        "alt": "ZAP POS software screen for multiple shops & branches: today's sales of five branches on one page"
+      },
+      {
+        "img": "hardware",
+        "label": "Hardware Store",
+        "alt": "ZAP POS software screen for hardware store: tools, bulbs and paint, with a bill of Rs 30,630"
+      },
+      {
+        "img": "auto",
+        "label": "Auto Parts Shops",
+        "alt": "ZAP POS software screen for auto parts shops: engine oil, rims and filters, with a bill of Rs 23,700"
+      }
     ]
   },
   "ticker": [
