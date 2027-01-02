@@ -2514,32 +2514,53 @@ h2 .hl { display: block; }
   .ct > .ct-facts { margin-bottom: 48px; }
 }
 
-/* Hero monitor (2 Jan 2027, owner request): a big curved monitor with the real software in it, one screen per business */
+/* Hero monitor (2 Jan 2027, owner request): a big curved monitor with the real software in it. The name of the business sits above it and
+   changes with the screen; five feature boxes float over it and four beside its stand. */
 .hero-show { position: relative; min-width: 0; }
 .hs { display: flex; flex-direction: column; }
+.hs-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 46px; margin: 14px 4px 10px; }
+.hs-name { margin: 0; display: inline-flex; align-items: center; gap: 10px; padding: 9px 20px 10px 15px; border-radius: 999px; background: #0b74e5; color: #fff; font: 800 21px/1.2 var(--font-head); letter-spacing: -.02em; animation: hsName .8s cubic-bezier(.2, .8, .2, 1); }
+.hs-name svg { color: var(--yellow); }
+@keyframes hsName { from { opacity: 0; transform: translateY(14px); } }
+.hs-dots { display: flex; align-items: center; }
+.hs-dots button { padding: 11px 4px; border: 0; background: none; cursor: pointer; }
+.hs-dots button::before { content: ''; display: block; width: 9px; height: 9px; border-radius: 9px; background: var(--ink); opacity: .28; transition: width .6s ease, background .6s, opacity .6s; }
+.hs-dots button.on::before { width: 28px; background: #0b74e5; opacity: 1; }
+.hs-dots button:focus-visible { outline: 3px solid var(--yellow); border-radius: 9px; }
 .hs-monitor { position: relative; aspect-ratio: 2208 / 1689; }
 .hs-monitor::after { content: ''; position: absolute; z-index: -1; left: 14%; right: 14%; bottom: -1.5%; height: 7%; border-radius: 50%; background: radial-gradient(ellipse at 50% 50%, rgba(15, 23, 42, .3), rgba(15, 23, 42, 0) 70%); }
-.hs-monitor img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hs-monitor > img { position: absolute; inset: 0; width: 100%; height: 100%; }
 .hs-screen { opacity: 0; transition: opacity 1s ease; }
 .hs-screen.was { opacity: 1; transition: none; } /* the last screen stays under the new one, so the glass never goes dark */
 .hs-screen.on { opacity: 1; z-index: 1; }
-.hs-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 26px; }
-.hs-tabs button { padding: 9px 15px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); font: 600 13.5px/1.2 var(--font-body, inherit); cursor: pointer; transition: background .35s, color .35s, border-color .35s; }
-.hs-tabs button.on { background: #0b74e5; border-color: transparent; color: #fff; }
-.hs-tabs button:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
-.hero-show .hero-chip { top: auto; right: auto; left: 2%; bottom: 5%; z-index: 5; }
+.hs-boxes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.hs-box { display: grid; justify-items: center; align-content: start; gap: 2px; padding: 9px 5px 10px; text-align: center; line-height: 1.25; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 14px 28px -14px rgba(15, 23, 42, .28), 0 2px 5px rgba(15, 23, 42, .06); animation: hsFloat 6.5s ease-in-out var(--d) infinite; }
+.hs-box img { width: 46px; height: 46px; margin-bottom: 3px; }
+.hs-box b { font-size: 12.5px; color: var(--ink); }
+.hs-box small { font-size: 11px; font-weight: 500; color: var(--muted); }
+@keyframes hsFloat { 50% { transform: translateY(-7px); } }
+.hero-show .hero-chip { top: auto; right: auto; left: 50%; bottom: -4%; translate: -50% 0; z-index: 5; width: max-content; }
 :root[data-theme="dark"] .hs-monitor::after { background: radial-gradient(ellipse at 50% 50%, rgba(0, 0, 0, .75), rgba(0, 0, 0, 0) 70%); }
+@media (min-width: 701px) {
+  /* the last four stand on both sides of the monitor's stand */
+  .hs-boxes.low { position: relative; z-index: 3; grid-template-columns: repeat(2, 14%) 1fr repeat(2, 14%); margin-top: -16.6%; }
+  .hs-boxes.low > :nth-child(3) { grid-column: 4; }
+}
 @media (min-width: 1000px) {
+  .hero { padding-top: 116px; }
   .hero .hero-grid { max-width: 1600px; grid-template-columns: minmax(0, .74fr) minmax(0, 1.26fr); gap: 30px; align-items: start; }
+  .hero .hero-copy { padding-top: 22px; }
   .hero .h-rows { font-size: clamp(30px, 2.92vw, 45px); }
   .hero .hero-actions { gap: 10px; }
   .hero .hero-actions .btn { padding-inline: 17px; font-size: 15px; white-space: nowrap; }
-  .hs-tabs { order: -1; margin: 0 0 20px; }
 }
-@media (max-width: 999px) { .hs-tabs { gap: 7px; } .hero-show .hero-chip { bottom: 150px; } }
 @media (max-width: 700px) {
-  .hs-monitor { margin: 0 -10px; }
-  .hs-tabs { margin-top: 18px; gap: 6px; }
-  .hs-tabs button { padding: 9px 12px; font-size: 13px; }
-  .hero-show .hero-chip { position: static; margin: 14px auto 0; width: max-content; max-width: 100%; }
+  /* one grid of three, straight down: name, monitor, then all nine boxes */
+  .hs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 10px; }
+  .hs-head { grid-column: 1 / -1; order: 0; flex-direction: column; gap: 4px; margin: 0; }
+  .hs-monitor { grid-column: 1 / -1; order: 1; margin: 0 -10px 66px; }
+  .hs-boxes { display: contents; }
+  .hs-box { order: 2; }
+  .hero-show .hero-chip { bottom: -66px; }
 }
+@media (prefers-reduced-motion: reduce) { .hs-box, .hs-name { animation: none; } }
