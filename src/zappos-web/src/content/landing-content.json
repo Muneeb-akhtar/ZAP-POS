@@ -141,6 +141,16 @@
         "alt": "ZAP POS software screen for retail shops: denim, shoes, handbags and watches, with a bill of Rs 16,240"
       },
       {
+        "img": "general",
+        "label": "General Store",
+        "alt": "ZAP POS software screen for general store: Tapal Danedar, Shan masala, Rooh Afza and National ketchup, with a bill of Rs 1,560"
+      },
+      {
+        "img": "clothing",
+        "label": "Clothing Store",
+        "alt": "ZAP POS software screen for clothing store: shalwar kameez, lawn suits, khussa and waistcoats, with a bill of Rs 26,750"
+      },
+      {
         "img": "pharmacy",
         "label": "Pharmacy",
         "alt": "ZAP POS software screen for pharmacy: medicines and devices, with a bill of Rs 7,660"
