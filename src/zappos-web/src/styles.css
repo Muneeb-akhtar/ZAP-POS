@@ -201,9 +201,6 @@ h2 .hl { display: block; }
 .hero.is-offline .hero-curve { opacity: .35; }   /* lets the warm offline light through */
 .hero::before { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .8s; background: radial-gradient(900px 600px at 82% 30%, #ffe1bf 0%, transparent 65%), radial-gradient(500px 360px at 10% 90%, #ffedd5 0%, transparent 70%); }
 .hero.is-offline::before { opacity: 1; }
-.hero.is-offline .hero-monitor .monitor-screen { animation: glitch .6s steps(1) 1; box-shadow: 0 0 0 1px rgba(234,88,12,.3), 0 30px 70px -24px rgba(234,88,12,.55), var(--shadow-lg); }
-.hero.is-synced .hero-monitor .monitor-screen { box-shadow: 0 0 0 1px rgba(34,197,94,.3), 0 30px 70px -24px rgba(34,197,94,.5), var(--shadow-lg); }
-@keyframes glitch { 0% { transform: translate(-4px, 2px) skewX(-2deg); filter: saturate(.2) contrast(1.4); } 20% { transform: translate(3px, -2px); filter: hue-rotate(-40deg) brightness(1.3); } 40% { transform: translate(-2px, 0); filter: brightness(.6); } 60% { transform: translate(2px, 1px); filter: saturate(.3); } 80% { transform: translate(-1px, 0); filter: none; } 100% { transform: none; filter: none; } }
 
 .net-toggle-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 30px; }
 .net-toggle { display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; border-radius: 999px; background: var(--surface); border: 1.5px solid var(--line); box-shadow: var(--shadow); font-size: 14.5px; font-weight: 600; color: var(--ink); transition: border-color .3s, background .3s; }
@@ -229,9 +226,6 @@ h2 .hl { display: block; }
 .trust li { display: inline-flex; align-items: center; gap: 7px; font-size: 16px; font-weight: 600; color: var(--ink); }
 .trust svg { width: 18px; height: 18px; stroke-width: 3; color: #16a34a; }
 :root[data-theme="dark"] .trust svg { color: #4ade80; }
-
-.hero-stage { position: relative; padding: 30px 0 40px 30px; }
-.hero-monitor .monitor-screen { transition: box-shadow .7s; }
 .app-user.off { color: #ea580c; font-weight: 600; }
 .app-user.sync { color: var(--brand-600); font-weight: 600; }
 
@@ -288,46 +282,21 @@ h2 .hl { display: block; }
 /* Feature tiles around the hero monitor: drawn pictures in /media/features, calm bob.
    Two-column hero (900px and up): one row of five tiles across the top of the stage, level with the top of the headline column,
    each tile a fifth of the stage width, so it fits any screen. From 1540px the last three move to a column at the right edge.
-   Under 900px (stacked hero) the row stays down to 600px; phones skip it. */
-.fcard { position: absolute; z-index: 2; top: 0; width: calc(20% - 8px); min-width: 0; padding: 10px 4px 9px; display: grid; justify-items: center; gap: 4px; text-align: center; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 18px 36px -14px rgba(15,23,42,.28), 0 2px 6px rgba(15,23,42,.06); animation: fcardBob 3.2s ease-in-out var(--d, 0s) infinite; transition: translate .22s cubic-bezier(.2,.7,.3,1), box-shadow .22s ease, border-color .22s ease; }
-.fcard img { width: min(54px, 58%); height: auto; aspect-ratio: 1; }
-.fcard > div { display: grid; line-height: 1.25; }
-.fcard b { font-size: clamp(10.5px, 1.05vw, 12px); color: var(--ink); }
-.fcard small { font-size: clamp(9px, .85vw, 10px); font-weight: 500; color: var(--muted); }
-.fc1 { left: 0; }
-.fc2 { left: 20%; }
-.fc3 { left: 40%; }
-.fc4 { left: 60%; }
-.fc5 { left: 80%; }
-.fc6, .fc7, .fc8, .fc9 { display: none; } /* shown from 1101px and on phones only (the tablet row holds five) */
+   Under 900px (stacked hero) the row stays down to 600px; phones skip it. */ /* shown from 1101px and on phones only (the tablet row holds five) */
 @media (min-width: 1101px) {
   /* the receipt and the lower tiles hang up to 126px under the stage: keep that room, or the blue ticker covers them on narrow laptops */
-  .hero-grid .hero-stage { align-self: start; margin-bottom: 130px; }
   .hero-copy { align-self: start; } /* the words start level with the top tiles, not centred lower down */
   /* the receipt hangs below the monitor's bottom border, so it no longer covers the bill */
   .hero-receipt { bottom: -122px; }
   /* two-column hero: two tiles on top, three in a column at the right edge */
-  .fcard { width: 104px; padding: 10px 6px 9px; }
-  .fcard img { width: 54px; }
-  .fc2 { left: 142px; }
-  .fc3, .fc4, .fc5 { top: auto; left: auto; right: 0; }
-  .fc3 { bottom: 0; }
-  .fc5 { bottom: 134px; }
-  .fc4 { bottom: 268px; }
   .hero-chip { top: 108px; right: -14px; bottom: auto; }
   /* two more tiles under the monitor, to the right of the receipt */
-  .fc6, .fc7, .fc8 { display: grid; top: auto; right: auto; bottom: -126px; }
   /* third tile on the top row; the sync chip sits a little lower so the two never meet */
-  .fc9 { display: grid; top: 0; left: 284px; }
-  .fc6 { left: 236px; }
-  .fc7 { left: 354px; }
-  .fc8 { left: 472px; }
 }
 /* laptops (1101 to 1539px): a little less room for the headline, the column sits inside the stage so nothing is cut off */
 @media (min-width: 1101px) and (max-width: 1539px) {
   .hero-grid { grid-template-columns: .86fr 1.14fr; gap: 40px; }
   .h-rows { font-size: 3.3vw; }
-  .hero .hero-stage { padding-right: 118px; }
   .hero-chip { right: 118px; }
 }
 /* desktop and laptop: a tighter left column, so there is less empty space under the monitor */
@@ -348,78 +317,25 @@ h2 .hl { display: block; }
   .net-toggle-row { flex-wrap: nowrap; }
   .lead { font-size: 16.5px; }
 }
-@keyframes fcardBob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
-@media (prefers-reduced-motion: reduce) { .fcard { animation: none; } }
 @media (min-width: 1101px) and (max-width: 1319px) { .net-note { font-size: 20px; white-space: nowrap; } } /* the switch note stays on one line */
-@media (min-width: 1540px) {
-  /* as far out as the page edge allows, up to clear of the monitor */
-  .fc3, .fc4, .fc5 { right: max(-132px, calc(584px - 50vw)); }
-}
-@media (min-width: 600px) { .hero .hero-stage { padding-top: 124px; } }
 /* the one-row tiles use the top edge, so the sync chip drops to the bottom-right corner of the stage */
 @media (min-width: 600px) and (max-width: 1100px) { .hero-chip { top: auto; bottom: 52px; } }
 
 /* ---------- Monitor frame ---------- */
 .monitor { width: 100%; }
-.monitor-screen { background: var(--solid); padding: 10px; border-radius: 16px; box-shadow: var(--shadow-lg); aspect-ratio: 16 / 10; }
-.monitor-neck { width: 16%; height: 40px; margin: 0 auto; background: linear-gradient(90deg, #cbd5e1, #e2e8f0, #cbd5e1); }
-.monitor-base { width: 34%; height: 10px; margin: 0 auto; border-radius: 6px 6px 10px 10px; background: linear-gradient(180deg, #e2e8f0, #94a3b8); box-shadow: 0 16px 30px -10px rgba(15,23,42,.35); }
 
 /* The hero monitor's stand (desktop only; phones keep the plain stand), drawn to look like real smooth aluminium: a slab neck that widens into the foot,
    a flat foot seen in perspective with a thin front edge, and a soft contact shadow on the desk */
-@media all {
-  .hero-monitor { position: relative; }
-  /* smooth outlines (SVG curves used as masks): the neck curves out into the foot, the foot has rounded ends */
-  .hero-monitor { --stand-neck: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M27 0H73C73 52 78 82 96 100H4C22 82 27 52 27 0Z'/%3E%3C/svg%3E"); --stand-foot: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M14 0H86C95 0 98 10 99.5 45C100 75 99 100 93 100H7C1 100 0 75 .5 45C2 10 5 0 14 0Z'/%3E%3C/svg%3E"); }
-  .hero-monitor::after { content: ""; position: absolute; z-index: -1; left: 24%; right: 24%; bottom: -12px; height: 22px; border-radius: 50%; background: radial-gradient(ellipse at 50% 50%, rgba(15, 23, 42, .38), rgba(15, 23, 42, 0) 70%); filter: blur(5px); }
-  .hero-monitor .monitor-neck { width: 24%; height: 52px; border-radius: 0; -webkit-mask: var(--stand-neck) 0 0 / 100% 100% no-repeat; mask: var(--stand-neck) 0 0 / 100% 100% no-repeat;
-    background: linear-gradient(180deg, rgba(15, 23, 42, .28), rgba(15, 23, 42, 0) 38%), linear-gradient(180deg, rgba(236, 239, 244, 0) 55%, #eceff4 100%), linear-gradient(90deg, #a9b2bf, #d6dce4 25%, #eef1f5 45%, #cfd5de 68%, #b2bac6 88%, #a1abb8); }
-  .hero-monitor .monitor-base { position: relative; z-index: 1; width: 46%; height: 20px; margin-top: -9px; border-radius: 0; -webkit-mask: var(--stand-foot) 0 0 / 100% 100% no-repeat; mask: var(--stand-foot) 0 0 / 100% 100% no-repeat;
-    background: linear-gradient(180deg, #eceff4 0, #dde2e9 40%, #bcc4cf 72%, #8c96a5 100%); }
-  :root[data-theme="dark"] .hero-monitor::after { background: radial-gradient(ellipse at 50% 50%, rgba(0, 0, 0, .7), rgba(0, 0, 0, 0) 70%); }
-}
 
 /* A screen with `fit`: the UI is drawn at a fixed width and scaled down/up to the screen, so every part of the POS stays visible (phones too: the same whole screen, just smaller) */
-  .monitor-screen.fit { position: relative; overflow: hidden; }
   /* out of the flow, so its drawn size never changes the monitor's size */
   /* a little tighter inside, so the scaled screen can stay large */
-  .monitor-screen.fit .app-body { padding: 10px 12px; }
-  .monitor-screen.fit .app-top { margin-bottom: 8px; }
-  .monitor-screen.fit .bill-lines { gap: 5px; }
-  .monitor-screen.fit .bill-line { padding: 4px 9px 4px 5px; }
-  .monitor-screen.fit .bill-cust { padding: 6px 10px; }
-  .monitor-screen.fit > .app { position: absolute; left: 10px; top: 10px; width: var(--aw); height: var(--ah); transform: scale(var(--k)); transform-origin: 0 0; }
 
 /* App UI inside screens */
 .app { display: grid; grid-template-columns: 44px 1fr; height: 100%; background: var(--surface); border-radius: 8px; overflow: hidden; font-size: 11px; }
-.app-rail { background: var(--bg-soft); border-right: 1px solid var(--line); display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 10px 0; }
-.app-rail span { width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; color: var(--muted); }
-.app-rail span.on { background: var(--brand-100); color: var(--brand-700); }
-.app-rail svg:first-child { margin-bottom: 6px; }
-.app-body { padding: 12px 14px; display: flex; flex-direction: column; min-width: 0; }
-.app-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
 .app-user { display: inline-flex; align-items: center; gap: 6px; font-size: 10px; color: var(--muted); white-space: nowrap; }
-.app-title { font-family: var(--font-head); font-weight: 800; font-size: 14px; color: var(--ink); }
-.app-title em { font-style: normal; font-weight: 600; color: var(--brand-600); font-size: 11px; margin-left: 6px; }
 
 .bill { display: grid; grid-template-columns: 1.5fr 1fr; gap: 12px; flex: 1; }
-.bill-lines { display: grid; align-content: start; gap: 6px; }
-.bill-cust { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding: 8px 10px; border-radius: 8px; background: var(--brand-50); color: var(--brand-700); font-size: 10px; }
-.bill-cust b { color: var(--ink); }
-.bill-line { display: grid; grid-template-columns: 28px 1fr auto auto; align-items: center; gap: 10px; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px 6px 6px; }
-.bill-thumb { width: 28px; height: 28px; border-radius: 6px; object-fit: cover; background: linear-gradient(135deg, var(--brand-100), var(--brand-200)); }
-.bill-line b { display: block; color: var(--ink); font-size: 11px; }
-.bill-line small { font-size: 9.5px; font-weight: 500; color: var(--muted); }
-.bill-qty { color: var(--muted); }
-.bill-amt { white-space: nowrap; }
-.bill-side { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; }
-.bill-row { display: flex; justify-content: space-between; color: var(--muted); }
-.bill-total { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px dashed var(--line); padding-top: 8px; margin-top: 2px; color: var(--ink); font-weight: 600; }
-.bill-total b { font-family: var(--font-head); font-size: 20px; color: var(--brand-600); }
-.bill-pay { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; margin-top: auto; }
-.bill-pay span { text-align: center; border: 1px solid var(--line); background: var(--surface); border-radius: 6px; padding: 4px 0; font-size: 10px; }
-.bill-pay span.on { border-color: var(--brand-500); color: var(--brand-700); background: var(--brand-50); font-weight: 600; }
-.bill-btn { display: flex; align-items: center; justify-content: center; gap: 6px; background: var(--brand-500); color: #fff; font-weight: 700; border-radius: 8px; padding: 8px; }
 
 
 
@@ -1816,7 +1732,6 @@ h2 .hl { display: block; }
   .nav-actions { margin-left: auto; }
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
   .hero-curve { display: none; }
-  .hero-stage { max-width: 680px; width: 100%; margin: 0 auto; }
   .counters-head, .hw-inner, .faq-grid { grid-template-columns: 1fr; gap: 24px; }
   .chat { justify-self: start; }
   .footer-top { grid-template-columns: 1fr 1fr 1fr; }
@@ -1996,16 +1911,11 @@ h2 .hl { display: block; }
   /* chat assistant: above the phone bar, and its window uses the phone's width */
   :root { --agentio-right: 14px; --agentio-bottom: calc(86px + env(safe-area-inset-bottom)); }
   .phone-bar .btn { justify-content: center; min-height: 52px; padding: 0 16px; font-size: 16.5px; white-space: nowrap; } .phone-bar .btn-wa { flex: 1; }
-  .hero-stage { padding: 40px 0 70px; }
   .h-rows { font-size: min(8.4vw, 46px); }
   .hr-row { white-space: normal; } /* the keyword headline is longer than one phone line */
   .scribble.left.net-note .arrow { transform: rotate(145deg); }
-  .monitor-screen { padding: 6px; border-radius: 12px; aspect-ratio: auto; height: 260px; }
-  .monitor-neck { height: 22px; }
   .app { grid-template-columns: 1fr; }
-  .app-rail { display: none; }
   .bill { grid-template-columns: 1fr; }
-  .bill-line:nth-child(n+3), .bill-cust, .bill-pay, .bill-row { display: none; }
   .hero-receipt { width: 170px; left: -6px; bottom: 0; }
   .hero-chip { right: -4px; top: 0; }
   .ticker-track span { font-size: 19px; }
@@ -2078,7 +1988,6 @@ h2 .hl { display: block; }
    Only on devices with a real pointer, and never when the
    visitor asked for reduced motion.
    ============================================================ */
-.hero-stage { --px: 0; --py: 0; }
 .scan { position: relative; overflow: hidden; }
 .laser { position: absolute; left: -4%; right: -4%; top: 0; height: 2px; background: #ef4444; box-shadow: 0 0 8px 2px rgba(239,68,68,.65); opacity: 0; pointer-events: none; }
 
@@ -2121,11 +2030,9 @@ h2 .hl { display: block; }
   .nav-dl { transition: color .2s; }
 
   /* Hero: monitor tilts toward the cursor; layers move at different depths */
-  .hero-monitor { transition: transform .5s cubic-bezier(.2,.8,.2,1); transform: perspective(1400px) rotateY(calc(var(--px) * 8deg)) rotateX(calc(var(--py) * -6deg)); }
   .hero-receipt { transition: transform .5s cubic-bezier(.2,.8,.2,1); }
   .hero-receipt:hover { transform: rotate(-1deg) translateY(-10px) scale(1.04) !important; cursor: default; }
   .hero-chip { transition: transform .5s cubic-bezier(.2,.8,.2,1), background .5s; }
-  .hero-stage:hover .hero-chip { transform: translate(calc(var(--px) * 26px), calc(var(--py) * 20px)); }
 
   /* Internet switch lifts and the handwritten arrow points at it */
   .net-toggle { transition: transform .2s, box-shadow .2s, border-color .3s, background .3s; }
@@ -2240,10 +2147,7 @@ h2 .hl { display: block; }
    edge, the monitor on a silver stand. Phones and the chat keep their own dark frame (he preferred it). */
 :root[data-theme="dark"] :is(.monitor-screen, .video-frame, .wl-screen) { background: #0a0c11; box-shadow: 0 0 0 2px #aeb7c4, var(--shadow-lg); }
 :root[data-theme="dark"] .wl-screen { box-shadow: 0 0 0 1px #aeb7c4; }
-:root[data-theme="dark"] :is(.monitor-neck, .monitor-base) { filter: brightness(.88); }
 :root[data-theme="dark"] .app { background: #0b1324; }
-:root[data-theme="dark"] .app-rail { background: #09101e; }
-:root[data-theme="dark"] .bill-thumb { background: linear-gradient(135deg, #17325c, #1f4c8c); }
 :root[data-theme="dark"] .net-toggle b { color: #4ade80; }
 :root[data-theme="dark"] .net-toggle.off { background: rgba(234,88,12,.12); border-color: rgba(251,146,60,.45); }
 :root[data-theme="dark"] .net-toggle.off > svg, :root[data-theme="dark"] .net-toggle.off b,
@@ -2401,37 +2305,11 @@ h2 .hl { display: block; }
    Hero.jsx sets --ss (the scale) and pulls the page up by the space the scaling frees. */
 @media (max-width: 720px) {
   .hero-grid { grid-template-columns: minmax(0, 1fr); }
-  .hero .hero-stage { width: 620px; max-width: none; padding: 124px 118px 40px 30px; transform: scale(var(--ss, .56)); transform-origin: 0 0; justify-self: start; }
-  .hero .fcard { display: grid; width: 104px; padding: 10px 6px 9px; border-radius: 18px; }
-  .hero .fcard img { width: 54px; }
-  .hero .fcard b { font-size: 12px; }
-  .hero .fcard small { font-size: 10px; }
-  .hero .fc1 { top: 0; left: 0; }
-  .hero .fc2 { top: 0; left: 142px; }
-  .hero .fc3, .hero .fc4, .hero .fc5 { top: auto; left: auto; right: 0; }
-  .hero .fc3 { bottom: 0; }
-  .hero .fc5 { bottom: 134px; }
-  .hero .fc4 { bottom: 268px; }
-  .hero .fc6, .hero .fc7, .hero .fc8 { top: auto; right: auto; bottom: -126px; }
-  .hero .fc6 { left: 236px; }
-  .hero .fc7 { left: 354px; }
-  .hero .fc8 { left: 472px; }
-  .hero .fc9 { top: 0; left: 284px; }
   .hero .hero-chip { top: 108px; right: 118px; bottom: auto; }
   .hero .hero-receipt { display: block; width: 210px; left: -18px; bottom: -122px; }
-  .monitor-screen.fit { padding: 10px; border-radius: 16px; aspect-ratio: 16 / 10; height: auto; }
-  .monitor-screen.fit .app { grid-template-columns: 44px 1fr; }
-  .monitor-screen.fit .app-rail { display: flex; }
-  .monitor-screen.fit .bill { grid-template-columns: 1.5fr 1fr; }
-  .monitor-screen.fit .bill-line:nth-child(n+3) { display: grid; }
-  .monitor-screen.fit .bill-cust, .monitor-screen.fit .bill-row { display: flex; }
-  .monitor-screen.fit .bill-pay { display: grid; }
 }
 
 /* feature tiles float quickly (3.2s, each a beat apart); on hover (mouse only) a quick extra lift with a firmer shadow and a blue edge */
-@media (hover: hover) and (pointer: fine) {
-  .fcard:hover { translate: 0 -4px; border-color: var(--brand-300, var(--brand-200)); box-shadow: 0 22px 40px -14px rgba(15, 23, 42, .34), 0 2px 6px rgba(15, 23, 42, .08); }
-}
 
 /* Shop types page: a card per shop type, a drawn picture on top (light and dark), three facts, a link to the shop's own page */
 .ip-shops { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }

@@ -188,7 +188,7 @@ export function FinalCta({ data, links, brand }) {
   )
 }
 
-export function Footer({ brand, footer, links }) {
+export function Footer({ brand, footer, links, home = false }) {
   const year = new Date().getFullYear()
   const socials = [['linkedin', 'linkedin', 'LinkedIn'], ['facebook', 'facebook', 'Facebook'], ['instagram', 'instagram', 'Instagram'], ['google', 'pin', 'ZAP POS on Google Maps'], ['crunchbase', 'crunchbase', 'ZAP POS on Crunchbase'], ['youtube', 'youtube', 'ZAP POS on YouTube'], ['tiktok', 'tiktok', 'ZAP POS on TikTok']]   // key in links.social, icon, label
   return (
@@ -217,6 +217,8 @@ export function Footer({ brand, footer, links }) {
           <span className="legal"><a href="/privacy">Privacy</a><a href="/terms">Terms</a></span>
         </div>
         {footer.note && <p className="footer-note">{footer.note}</p>}
+        {/* the grocery packs on the hero monitor are from Open Food Facts (CC BY-SA), which asks for a credit: keep it while they are shown */}
+        {home && footer.photoCredit && <p className="footer-note">{footer.photoCredit} <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener noreferrer nofollow">Open Food Facts</a></p>}
       </div>
       <div className="wordmark" aria-hidden="true">ZAP POS</div>
     </footer>

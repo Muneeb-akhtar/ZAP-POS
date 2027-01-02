@@ -112,7 +112,7 @@ export default function App({ initialContent, path = '/' }) {
         <Faq data={c.faq} brand={c.brand} links={links} />
         <FinalCta data={c.finalCta} links={links} brand={c.brand} />
       </main>
-      <Footer brand={c.brand} footer={c.footer} links={links} />
+      <Footer brand={c.brand} footer={c.footer} links={links} home />
       <WhatsAppFloat data={c.whatsappButton} links={links} />
       <PhoneBar data={c.phoneBar} links={links} phone={c.brand.phone} />
     </>
